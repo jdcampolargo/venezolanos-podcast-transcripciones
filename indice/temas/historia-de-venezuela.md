@@ -4,8 +4,12 @@ Podcast y transcripciones sobre la historia de Venezuela: desde la conquista y l
 
 [Explorar este tema en VenezolanosPodcast.com](https://www.venezolanospodcast.com/temas/historia-de-venezuela)
 
-## 385 transcripciones
+## 389 transcripciones
 
+- [Venezuela: tres puntos de inflexión](../../episodios/venezuela-tres-puntos-de-inflexion/transcripcion.md) — 2026-11-11
+- [Venezuela esencial](../../episodios/venezuela-esencial/transcripcion.md) — 2026-11-11
+- [Serie Los del Podio I 4. Sergio Dahbar](../../episodios/serie-los-del-podio-i-4-sergio-dahbar/transcripcion.md) — 2026-11-11
+- [El recuerdo de Venecia](../../episodios/el-recuerdo-de-venecia/transcripcion.md) — 2026-11-11
 - [Los del podio 4. Adrián Pujol](../../episodios/los-del-podio-4-adrian-pujol/transcripcion.md) — 2026-10-01
 - [Los del podio 4. Vasco Szinetar Gabaldón](../../episodios/los-del-podio-4-vasco-szinetar-gabaldon/transcripcion.md) — 2026-09-29
 - [Los del podio 4. Héctor Manrique.](../../episodios/los-del-podio-4-hector-manrique/transcripcion.md) — 2026-09-29

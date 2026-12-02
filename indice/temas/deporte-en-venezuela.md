@@ -4,8 +4,9 @@ Historia del deporte en Venezuela, el hipismo y figuras venezolanas destacadas e
 
 [Explorar este tema en VenezolanosPodcast.com](https://www.venezolanospodcast.com/temas/deporte-en-venezuela)
 
-## 66 transcripciones
+## 67 transcripciones
 
+- [Serie Los del Podio I 4. Sergio Dahbar](../../episodios/serie-los-del-podio-i-4-sergio-dahbar/transcripcion.md) — 2026-11-11
 - [Los del podio 4. Adrián Pujol](../../episodios/los-del-podio-4-adrian-pujol/transcripcion.md) — 2026-10-01
 - [Los del podio 4. Vasco Szinetar Gabaldón](../../episodios/los-del-podio-4-vasco-szinetar-gabaldon/transcripcion.md) — 2026-09-29
 - [Los del podio 4. Héctor Manrique.](../../episodios/los-del-podio-4-hector-manrique/transcripcion.md) — 2026-09-29

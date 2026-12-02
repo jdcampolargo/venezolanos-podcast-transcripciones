@@ -5,8 +5,92 @@
   "idioma": "es-VE",
   "sitio": "https://www.venezolanospodcast.com",
   "fuente_indice": "https://www.venezolanospodcast.com/for-ai.json",
-  "cantidad_transcripciones": 385,
+  "cantidad_transcripciones": 389,
   "episodios": [
+    {
+      "slug": "venezuela-tres-puntos-de-inflexion",
+      "titulo": "Venezuela: tres puntos de inflexión",
+      "descripcion": "Bienvenidos todos a Venezolanos, un programa sobre el país y su historia. En este programa vamos a revisar tres momentos coyunturales o puntos de inflexión en el…",
+      "fecha_publicacion": "2026-11-11",
+      "url_canonica": "https://www.venezolanospodcast.com/episodios/venezuela-tres-puntos-de-inflexion",
+      "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-tres-puntos-de-inflexin-e3s736l",
+      "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/129256085/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485377-44100-2-49f0eeb50e467.m4a",
+      "serie": "Venezuela",
+      "serie_slug": "venezuela",
+      "temas": [
+        {
+          "slug": "historia-de-venezuela",
+          "nombre": "Historia de Venezuela"
+        }
+      ],
+      "palabras": 4954,
+      "sha256_transcripcion": "d1e0045c4acc687c87bbdae98daea277a349d7ad8eb3dce11e4a49c36fc6ec8e"
+    },
+    {
+      "slug": "venezuela-esencial",
+      "titulo": "Venezuela esencial",
+      "descripcion": "Este programa de hoy no forma parte de una serie; es un programa solitario que se titula \"Venezuela, actividad económica esencial\" y el programa es, en cierto…",
+      "fecha_publicacion": "2026-11-11",
+      "url_canonica": "https://www.venezolanospodcast.com/episodios/venezuela-esencial",
+      "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-esencial-e3s73b6",
+      "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/129256230/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485548-44100-2-fb9afc3344442.m4a",
+      "serie": "Venezuela",
+      "serie_slug": "venezuela",
+      "temas": [
+        {
+          "slug": "historia-de-venezuela",
+          "nombre": "Historia de Venezuela"
+        }
+      ],
+      "palabras": 5120,
+      "sha256_transcripcion": "3195bd02cdb5a7d86f918ec3aed11391bab82a74edda36182f83a81d657f0ec6"
+    },
+    {
+      "slug": "serie-los-del-podio-i-4-sergio-dahbar",
+      "titulo": "Serie Los del Podio I 4. Sergio Dahbar",
+      "descripcion": "Y hoy tenemos de invitado a un extraordinario periodista y editor venezolano, Sergio Dahbar. Bienvenido, Sergio. Muchas gracias, me encanta estar aquí.",
+      "fecha_publicacion": "2026-11-11",
+      "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-4-sergio-dahbar",
+      "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-4--Sergio-Dahbar-e3s72to",
+      "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/129255800/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485036-44100-2-7dc71cdfea79a.m4a",
+      "serie": "Serie Los del Podio",
+      "serie_slug": "serie-los-del-podio",
+      "temas": [
+        {
+          "slug": "historia-de-venezuela",
+          "nombre": "Historia de Venezuela"
+        },
+        {
+          "slug": "deporte-en-venezuela",
+          "nombre": "Deporte en Venezuela"
+        },
+        {
+          "slug": "personajes-venezolanos",
+          "nombre": "Personajes venezolanos"
+        }
+      ],
+      "palabras": 5839,
+      "sha256_transcripcion": "bac7aa18cd290dae64d9239ac2fc6eb33f944dee4590f63d7c5a8cce4ac5b832"
+    },
+    {
+      "slug": "el-recuerdo-de-venecia",
+      "titulo": "El recuerdo de Venecia",
+      "descripcion": "El recuerdo de Venecia, obviamente, es Venezuela. Y bueno, si los indígenas de Tierra Firme denominaban esta zona del mundo como Maracapana o Paria, los…",
+      "fecha_publicacion": "2026-11-11",
+      "url_canonica": "https://www.venezolanospodcast.com/episodios/el-recuerdo-de-venecia",
+      "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-recuerdo-de-Venecia-e3s73j5",
+      "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/129256485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485878-44100-2-d6cd1462f4d47.m4a",
+      "serie": "El",
+      "serie_slug": "el",
+      "temas": [
+        {
+          "slug": "historia-de-venezuela",
+          "nombre": "Historia de Venezuela"
+        }
+      ],
+      "palabras": 5072,
+      "sha256_transcripcion": "bc4d2010f8dbf655ae25414393c65cb794133694c7c9925765333c211005d045"
+    },
     {
       "slug": "los-del-podio-4-adrian-pujol",
       "titulo": "Los del podio 4. Adrián Pujol",

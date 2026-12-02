@@ -2,8 +2,9 @@
 
 ## Serie Los del Podio
 
-44 episodios.
+45 episodios.
 
+- [Serie Los del Podio I 4. Sergio Dahbar](../episodios/serie-los-del-podio-i-4-sergio-dahbar/transcripcion.md) — 2026-11-11
 - [Serie Los del Podio I 4. Sunil Daryanani](../episodios/serie-los-del-podio-i-4-sunil-daryanani/transcripcion.md) — 2026-08-30
 - [Serie Los del Podio I 4. Nelson Ortiz](../episodios/serie-los-del-podio-i-4-nelson-ortiz/transcripcion.md) — 2026-08-30
 - [Serie Los del Podio I 4. Bartolomé Díaz Sahagún](../episodios/serie-los-del-podio-i-4-bartolome-diaz-sahagun/transcripcion.md) — 2026-08-30
@@ -570,6 +571,19 @@
 
 - [Rómulo Betancourt. Presidente de la República (1945-1947 y 1959-1964) Cap 2](../episodios/romulo-betancourt-presidente-de-la-republica-1945-1947-y-1959-1964-cap-2/transcripcion.md) — 2019-10-16
 - [Rómulo Betancourt. Presidente de la República (1945-1947 y 1959-1964). Cap 1](../episodios/romulo-betancourt-presidente-de-la-republica-1945-1947-y-1959-1964-cap-1/transcripcion.md) — 2019-10-16
+
+## Venezuela
+
+2 episodios.
+
+- [Venezuela: tres puntos de inflexión](../episodios/venezuela-tres-puntos-de-inflexion/transcripcion.md) — 2026-11-11
+- [Venezuela esencial](../episodios/venezuela-esencial/transcripcion.md) — 2026-11-11
+
+## El
+
+1 episodios.
+
+- [El recuerdo de Venecia](../episodios/el-recuerdo-de-venecia/transcripcion.md) — 2026-11-11
 
 ## La
 
