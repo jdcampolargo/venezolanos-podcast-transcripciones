@@ -73,9 +73,29 @@ class SyncIntegrityTests(unittest.TestCase):
         previous = self.snapshot()
         self.manifest["episodes"].append(self.source_record("nuevo"))
         self.manifest["counts"]["transcripts"] = 2
-        with self.assertRaisesRegex(RuntimeError, "compilaciones distintas"):
+        with self.assertRaisesRegex(sync.MixedBuildError, "compilaciones distintas"):
             self.run_sync(page=lambda url: self.page(url, build_id=url.rsplit("/", 1)[1]))
         self.assertEqual(self.snapshot(), previous)
+
+    def test_cli_retries_a_fresh_crawl_only_after_a_mixed_build(self):
+        changing = sync.MixedBuildError("mixed")
+        with (
+            patch.object(sync, "main", side_effect=[changing, changing, 0]) as crawl,
+            patch.object(sync.time, "sleep") as wait,
+            patch("sys.stderr", new_callable=io.StringIO),
+        ):
+            self.assertEqual(sync.sync_with_build_retry(), 0)
+            self.assertEqual(crawl.call_count, 3)
+            self.assertEqual([call.args for call in wait.call_args_list], [(15,), (30,)])
+
+        with (
+            patch.object(sync, "main", side_effect=RuntimeError("bad digest")) as crawl,
+            patch.object(sync.time, "sleep") as wait,
+        ):
+            with self.assertRaisesRegex(RuntimeError, "bad digest"):
+                sync.sync_with_build_retry()
+            crawl.assert_called_once()
+            wait.assert_not_called()
 
     def test_orphan_on_disk_stops_before_fetching_any_pages(self):
         self.run_sync()

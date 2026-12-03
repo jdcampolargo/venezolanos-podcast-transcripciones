@@ -9,6 +9,7 @@ import json
 import os
 import re
 import shutil
+import sys
 import tempfile
 import time
 import urllib.error
@@ -33,6 +34,10 @@ USER_AGENT = (
 )
 GENERATED_DIRECTORIES = ("episodios", "indice", "datos")
 SLUG_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+
+
+class MixedBuildError(RuntimeError):
+    """The public site was served from multiple builds during one crawl."""
 
 
 class NextDataParser(HTMLParser):
@@ -492,7 +497,7 @@ def main() -> int:
         )
 
     if len(builds) > 1:
-        raise RuntimeError("Las páginas proceden de compilaciones distintas. Repita la sincronización.")
+        raise MixedBuildError("Las páginas proceden de compilaciones distintas.")
 
     previous = {episode["slug"]: episode for episode in existing_episodes}
     public_slugs = {episode["slug"] for episode in episodes}
@@ -552,5 +557,15 @@ def main() -> int:
     return 0
 
 
+def sync_with_build_retry() -> int:
+    for delay in (15, 30):
+        try:
+            return main()
+        except MixedBuildError:
+            print(f"El sitio cambió durante la descarga. Nuevo intento en {delay} s.", file=sys.stderr, flush=True)
+            time.sleep(delay)
+    return main()
+
+
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(sync_with_build_retry())
