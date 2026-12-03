@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-tres-punto
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-tres-puntos-de-inflexin-e3s736l"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/129256085/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485377-44100-2-49f0eeb50e467.m4a"
 palabras: 4954
-sha256_transcripcion: "d1e0045c4acc687c87bbdae98daea277a349d7ad8eb3dce11e4a49c36fc6ec8e"
+sha256_transcripcion: "7a9e27c7e4a252b02d8ba9a28eb4fcd5ed927181224bbc48734a0646bad43e74"
 ---
 
 # Venezuela: tres puntos de inflexión
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com.
 
 Bienvenidos todos a Venezolanos, un programa sobre el país y su historia. En este programa vamos a revisar tres momentos coyunturales o puntos de inflexión en el desarrollo nacional durante el siglo XX. Los tres son hitos de nuestro desarrollo industrial.
 
@@ -34,7 +34,7 @@ Este primer punto de inflexión ocurre durante la dictadura de Juan Vicente Góm
 
 Por ello, el economista argentino Raúl Prebisch, desde la CEPAL, Comisión Económica para América Latina de la Organización de las Naciones Unidas, le dio forma académica y conceptual a lo que Venezuela había comenzado a hacer en septiembre de 1946, cuando el gobierno de Rómulo Betancourt creó la Corporación Venezolana de Fomento, un organismo del Estado cuyo objeto era financiar mediante créditos el desarrollo de un parque industrial nacional.
 
-Para ello se requería, en primer lugar, la creación de centrales eléctricas que lo permitieran. Sin electricidad no hay nada, y así fue como la prioridad crediticia estuvo en la energía eléctrica. Para ello, el Estado no creyó conveniente ser el mismo empresario eléctrico, sino que financió a empresarios privados que lo hicieran.
+Para ello se requería, en primer lugar, la creación de centrales eléctricas que lo permitieran. Sin electricidad no hay nada, y así fue como la prioridad crediticia estuvo en la energía eléctrica. Para ello, el Estado no creyó conveniente ser él mismo empresario eléctrico, sino que financió a empresarios privados que lo hicieran.
 
 Luego, paulatinamente, el esquema se extendió a todas las áreas susceptibles de ser industrializadas. No nació entonces el Estado empresario, sino que se fortaleció el Estado financista del empresario privado que atendiera los desafíos del desarrollo. Este segundo punto de inflexión del que venimos hablando ocurre durante el primer gobierno de Rómulo Betancourt, 1945-1948, cuando gobernaba Acción Democrática, un gobierno socialdemócrata.
 

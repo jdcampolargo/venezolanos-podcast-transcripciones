@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1498-1728-conquista-y-urbanizacion-cap-12-y-ultimo"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1498-1728--Conquista-y-Urbanizacin--Cap-12-y-ltimo-e6n0du"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6045566/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F23dbe2c6f2d0d4ed2bdb54c64c69b359.m4a"
-palabras: 5419
-sha256_transcripcion: "4a5ad2d8b3955952a2499bc1118609840eff0c903cebb356945dfac1ad6d39fe"
+palabras: 5420
+sha256_transcripcion: "9872ce2149c9ea7abf3d8b70b5df14d5dbd88dc63e686ebf48fdd5dcc7b42b61"
 ---
 
 # Venezuela: 1498-1728. Conquista y Urbanización. Cap 12 y último
@@ -58,7 +58,7 @@ Ya regresamos. En esta segunda parte del programa, vamos a ver el caso de los al
 
 Estos amigos de Ortiz, comerciantes e integrantes de la clase criolla en Guanare, dejan medio muerto en la calle al secretario del juez Matos. El juez le reclama a los alcaldes y dice: ¿cómo es posible esto? Le han dado una paliza a mi secretario. Los alcaldes le reclaman al gobernador que hace Matos tareas que no le corresponden. Los alcaldes consideran que el trabajo que está desarrollando Diego de Matos Montañez, persiguiendo a los contrabandistas, no es tarea de él sino funciones del cabildo, y aquí es donde se traba un conflicto entre ambas partes.
 
-El gobernador, por su parte, consulta a un juez superior, Álvarez de Abreu, y este eleva la consulta al virrey de Bogotá. El virrey decide enviar a dos jueces añadidos y cuando estos jueces se presentan donde los alcaldes de Guanare, diciéndoles que prácticamente estaban interviniendo la autoridad de los alcaldes. Los alcaldes se sacan del manga algo imprevisto en ese momento: un mandato de la audiencia de Santo Domingo señalando que habían actuado bien y, por favor, no interfirieran el trabajo de los alcaldes.
+El gobernador, por su parte, consulta a un juez superior, Álvarez de Abreu, y este eleva la consulta al virrey de Bogotá. El virrey decide enviar a dos jueces añadidos y cuando estos jueces se presentan donde los alcaldes de Guanare, diciéndoles que prácticamente estaban interviniendo la autoridad de los alcaldes. Los alcaldes se sacan de la manga algo imprevisto en ese momento: un mandato de la audiencia de Santo Domingo señalando que habían actuado bien y, por favor, no interfirieran el trabajo de los alcaldes.
 
 Bueno, este documento respaldaba a los criollos de Guanare y lleva a que los jueces se retiren a Bogotá derrotados. No logran imponer sus criterios; por el contrario, los criterios que se imponen son los del cabildo de Guanare. De modo que aquí tenemos un caso curioso, es decir, hay un juez que ve interrumpido su trabajo por la solidaridad de los vecinos con uno de los afectados en el trabajo del juez.
 
@@ -118,7 +118,7 @@ Pero el contrabando ya era mucho y es lo que conduce al rey a la cédula de crea
 
 Vamos a ensayar en la última parte del programa unas conclusiones en relación con todo este período histórico de un siglo y unos cuantos, un siglo y dos décadas, porque hemos estado relacionando desde 1498 a 1728, 130 años exactamente. Ya regresamos. En esta última parte del programa vamos a arriesgar seis conclusiones sobre este período. Una primera es que los primeros viajeros de Indias necesitaban obviamente el santo santorum de la corona española, pero el viaje corría por cuenta de ellos, en modo que ellos necesitaban recursos o propios o de los financistas del viaje.
 
-Esto qué quiere decir? Que los capitanes de estas expediciones no eran personas de escasos recursos sino que necesitaban obtenerlos ellos o tener las conexiones con los financistas de los viajes, que a su vez solían venir en el viaje también. De modo que no es cierto que los españoles que llegaron a Venezuela eran todos de los estratos más bajos como se ha querido decir; era una combinación, porque estos capitanes, como les acabo de relatar, necesitaban ser de los estratos medianos y altos en la sociedad o tener conexiones con los financistas que arriesgaran su capital en estas aventuras americanas.
+¿Esto qué quiere decir? Que los capitanes de estas expediciones no eran personas de escasos recursos sino que necesitaban obtenerlos ellos o tener las conexiones con los financistas de los viajes, que a su vez solían venir en el viaje también. De modo que no es cierto que los españoles que llegaron a Venezuela eran todos de los estratos más bajos como se ha querido decir; era una combinación, porque estos capitanes, como les acabo de relatar, necesitaban ser de los estratos medianos y altos en la sociedad o tener conexiones con los financistas que arriesgaran su capital en estas aventuras americanas.
 
 Esa es una primera conclusión obvia. Lo otro: la segunda es que estos hombres venían solos. Estos primeros viajeros venían solos, venían sin esposas, venían sin mujeres. Y los estudios recientes de la vida privada, el período de la conquista y el continente americano en general, demuestran que el mestizaje comenzó muy temprano, tan temprano como la condición solitaria de estos hombres que llegaban muy jóvenes y sin compañía femenina. De modo que eso va a comenzar muy pronto la mezcla, el mestizaje.
 

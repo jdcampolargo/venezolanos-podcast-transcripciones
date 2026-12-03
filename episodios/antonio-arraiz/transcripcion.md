@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "petroleo-y-energia-en-
 url_canonica: "https://www.venezolanospodcast.com/episodios/antonio-arraiz"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Antonio-Arriz-e7pdth"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7173489/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F911a6c04f56a86195eb4185e5d35ab8c.m4a"
-palabras: 4987
-sha256_transcripcion: "f5def98553de5a9c901f7862971b98dd77499d8f5c8c409c6e165ada989238ad"
+palabras: 4989
+sha256_transcripcion: "acebf1543e5f60a8b214693cf5dda9d886c6e256d6246befca590182ba5e1b01"
 ---
 
 # Antonio Arráiz
@@ -48,7 +48,7 @@ Quien mejor explica lo que significó este libro es precisamente Uslar, cuando e
 
 No es poca cosa lo que está diciendo Uslar Pietri y, en verdad, fue así: un poemario que sacudió el universo de la poesía venezolana. Allí en ese libro podemos captar una vocación americanista y, como venimos diciendo, un desdén por las formas poéticas de aquel tiempo. Arráiz desarrolla una palabra directa, sin metáforas, dura y seca, que corre hacia su referente a toda velocidad.
 
-No está presente la experimentación lúdica típica de la vanguardia; no está presente el ideograma ni la nueva conciencia espacial. Pero sí está presente la urgencia renovadora, el viril espíritu afirmativo y la solidaridad wittmaniana.
+No está presente la experimentación lúdica típica de la vanguardia; no está presente el ideograma ni la nueva conciencia espacial. Pero sí está presente la urgencia renovadora, el viril espíritu afirmativo y la solidaridad whitmaniana.
 
 Ya lo dijo Picón Salas, nada menos que don Mariano Picón Salas, refiriéndose a este libro: “El libro más desnudamente dedicado al sol que haya producido la nueva poesía venezolana se llama Áspero, de Antonio Arráiz”.
 
@@ -62,7 +62,7 @@ A su vez está escribiendo en la cárcel y saca en papelitos subrepticios, en la
 
 En la próxima parte del programa veremos entonces estos libros que nacen de la experiencia carcelaria y estos poemas escritos en la cárcel pero que muy poco tienen que ver con la experiencia carcelaria. Ya regresamos.
 
-Comentábamos en el anterior del programa que Arráiz logra sacar de las cárceles de Las Tres Torres y de La Rotunda, la primera en Barquisimeto y la segunda en Caracas, en papelitos escondidos, los poemas que van a formar parte del libro que se publica en Buenos Aires, Parsimonia, en 1932. Y esa experiencia carcelaria la va a recoger en su novela Puros hombres, de 1938. Esta novela, junto con Memorias de un venezolano de la decadencia, de José Rafael Pocaterra, constituye uno de los fundamentales testimonios literarios del infierno de la tiranía gomecista.
+Comentábamos en la parte anterior del programa que Arráiz logra sacar de las cárceles de Las Tres Torres y de La Rotunda, la primera en Barquisimeto y la segunda en Caracas, en papelitos escondidos, los poemas que van a formar parte del libro que se publica en Buenos Aires, Parsimonia, en 1932. Y esa experiencia carcelaria la va a recoger en su novela Puros hombres, de 1938. Esta novela, junto con Memorias de un venezolano de la decadencia, de José Rafael Pocaterra, constituye uno de los fundamentales testimonios literarios del infierno de la tiranía gomecista.
 
 Cuando muere el general Gómez, Arráiz sale de la cárcel y se va a Colombia; luego se va a Ecuador y por allá va a pasar unos cuatro meses viendo otros lugares del mundo. Regresa a Venezuela en abril de 1936.
 
@@ -82,7 +82,7 @@ En verdad, ese poemario termina de expresar algo que Arráiz viene trabajando de
 
 Veamos ahora lo que dice el periodista y crítico Jesús Sanoja Hernández en el prólogo a Puros hombres de la edición de Monte Ávila Editores, en la colección El Dorado, que es la colección popular de Monte Ávila Editores. Voy a leerles tres párrafos sobre esta novela, y estos párrafos la definen muy bien. Dice Jesús Sanoja sobre Puros hombres:
 
-“A la audacia en creación de personajes con antihéroes, seres de la canalla, niños sacrificados, ex hombres, homicidas, coroneles de Semana Santa, vagos y homosexuales, Arráiz sumó el empleo desafiante del lenguaje como antes no se había hecho en la novela, que cuando mucho había exhibido la manipulación de un criollismo con claves demasiado conocidas. El argot hampón, la jerga carcelaria, los niveles del lenguaje popular, el boceo y la adecuación fidelísima entre personaje y medios expresivos significaron en 1938 un viraje en la narrativa venezolana”.
+“A la audacia en creación de personajes con antihéroes, seres de la canalla, niños sacrificados, ex hombres, homicidas, coroneles de Semana Santa, vagos y homosexuales, Arráiz sumó el empleo desafiante del lenguaje como antes no se había hecho en la novela, que cuando mucho había exhibido la manipulación de un criollismo con claves demasiado conocidas. El argot hampón, la jerga carcelaria, los niveles del lenguaje popular, el voseo y la adecuación fidelísima entre personaje y medios expresivos significaron en 1938 un viraje en la narrativa venezolana”.
 
 Y luego sigue diciendo Sanoja:
 
@@ -114,7 +114,7 @@ Estos son textos sobre los episodios guerreros del siglo XIX venezolano que Arr�
 
 Los días de la ira es un libro asombroso, estremecedor: un recuento pormenorizado de esos días de ira, de violencia política y guerrillera durante el siglo XIX venezolano. Y en paralelo a esta obra literaria, aludíamos antes a su trabajo de pedagogo, siempre a cuatro manos con Luis Eduardo Egui. Entre los dos escribieron Mi primer libro de Venezuela, en 1948; Mi segundo libro de Venezuela y Mi tercer libro de Venezuela; estos eran libros para la escuela primaria. Escribieron juntos Geografía de Venezuela en el año 58, Historia de Venezuela en el año 58, Geografía general para secundaria y normal en 1951 y Geografía económica de Venezuela en 1956.
 
-Por cierto, todos estos libros los escribe Arráiz con Egui a la distancia, Egui en Venezuela y Arráiz viviendo en Nueva York. Pero esa vida en Nueva York, si se quiere propicia para el trabajo intelectual, le sirvió enormemente a Arráiz porque la producción en estos años es asombrosa, notable. ¿No? ¿Qué se va a Nueva York y va a vivir allá de 1949 al momento de su muerte en 1962? Pues todo indica que después del golpe a Rómulo Gallegos, en noviembre del 48, la desilusión de Arráiz ya era supina, máxima. Y no lo soportó: abandonó la dirección de El Nacional y se fue, volvió al Nueva York de sus años juveniles.
+Por cierto, todos estos libros los escribe Arráiz con Egui a la distancia, Egui en Venezuela y Arráiz viviendo en Nueva York. Pero esa vida en Nueva York, si se quiere propicia para el trabajo intelectual, le sirvió enormemente a Arráiz porque la producción en estos años es asombrosa, notable. ¿No? ¿Por qué se va a Nueva York y va a vivir allá de 1949 al momento de su muerte en 1962? Pues todo indica que después del golpe a Rómulo Gallegos, en noviembre del 48, la desilusión de Arráiz ya era supina, máxima. Y no lo soportó: abandonó la dirección de El Nacional y se fue, volvió al Nueva York de sus años juveniles.
 
 Fue el golpe de Delgado Chalbaud y Pérez Jiménez contra Gallegos, fue la gota que rebasó el vaso y él sintió que necesitaba otros aires. Estaba hasta la coronilla de la expresión militarista en la política venezolana y prefirió irse a tomar aire. Consiguió un trabajo como director del boletín en español de la Organización de las Naciones Unidas, en Manhattan, y allí estuvo trabajando muchos años. Hay muchas fotos de Arráiz en la Asamblea de las Naciones Unidas, en momentos álgidos de la organización. Es un capítulo largo porque allá estuvo del 49 al 62: estamos hablando de 13 años seguidos viviendo en Nueva York, trabajando en las Naciones Unidas y escribiendo temas venezolanos, como lo decíamos antes.
 

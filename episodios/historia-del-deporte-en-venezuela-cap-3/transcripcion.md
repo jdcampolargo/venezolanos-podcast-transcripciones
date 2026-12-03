@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-deporte-en-venezuela-cap-3"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Deporte-en-Venezuela--Cap-3-e7srto"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7286136/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Feccd08fb362b30f231044285b3c4cf71.m4a"
-palabras: 4734
-sha256_transcripcion: "6883f2471aec52efc759069c64a7aa4543c1aedca6bb722f91971e15cee8ca9d"
+palabras: 4735
+sha256_transcripcion: "344295c9b1125b9fd95def1ef31c5d03d54a4b7933db5564dbaa0017412d2c27"
 ---
 
 # Historia del Deporte en Venezuela. Cap 3
@@ -68,7 +68,9 @@ Bueno, la participación de Venezuela en la Serie del Caribe también da cuenta 
 
 La segunda etapa de la Serie del Caribe comienza 10 años después, en 1970, y se prolonga hasta la actualidad, y esperemos que no se detenga. El país con más triunfos obtenidos en la Serie del Caribe es República Dominicana con 19, le sigue Puerto Rico con 10, México 9, Venezuela 7 y Cuba 1. Venezuela gana la Serie del Caribe por primera vez en 1970 con los Navegantes de Magallanes. Luego repiten los Navegantes de Magallanes en 1979, después los Leones de Caracas ganan en 1982 y le siguen los triunfos de las Águilas del Zulia en 1984 y en 1989.
 
-Y el de los Leones de Caracas en 2006, y los Tigres de Aragua en el 2009. Y dejamos para final esta concisa relación con nuestra historia en el béisbol el último y extraordinario acontecimiento: la consagración de José Altuve, declarado en 2017 como el jugador más valioso de la Liga Americana.\n+\n+En su séptima campaña en la Gran Carpa, Altuve disputó su quinto Juego de Estrellas, ganó su tercer título de bateo con el mejor promedio en todas las Grandes Ligas y fue el líder en jonrones, con 204 imparables. Se convirtió en el primero en la historia de los mayores en lograrlo por cuatro temporadas consecutivas. Es un verdadero fenómeno del béisbol José Altuve, al igual que Miguel Cabrera.
+Y el de los Leones de Caracas en 2006, y los Tigres de Aragua en el 2009. Y dejamos para final esta concisa relación con nuestra historia en el béisbol el último y extraordinario acontecimiento: la consagración de José Altuve, declarado en 2017 como el jugador más valioso de la Liga Americana.
+
+En su séptima campaña en la Gran Carpa, Altuve disputó su quinto Juego de Estrellas, ganó su tercer título de bateo con el mejor promedio en todas las Grandes Ligas y fue el líder en jonrones, con 204 imparables. Se convirtió en el primero en la historia de los mayores en lograrlo por cuatro temporadas consecutivas. Es un verdadero fenómeno del béisbol José Altuve, al igual que Miguel Cabrera.
 
 Bueno, y esta es a grandes pinceladas la historia del béisbol en Venezuela, lo esencial por supuesto. Vamos a entrar ahora en un deporte muy practicado y realmente poco conocido por sus grandes logros, que es el boliche o el bowling como también se le conoce. Vamos a comenzar por referir, como siempre, el origen histórico de este deporte. Bueno, son muchas las referencias históricas: la práctica del lanzar una pelota contra unos objetos detenidos a la distancia, ese es el principio inicial del bowling.
 

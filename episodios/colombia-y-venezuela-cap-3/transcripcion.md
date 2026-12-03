@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/colombia-y-venezuela
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Colombia-y-Venezuela--Cap-3-e7s1bo"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7258936/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Ff39f61c4e1223deeda8cb10b861045db.m4a"
 palabras: 4725
-sha256_transcripcion: "bd1315cbfd89049ceb60434c79e9e2c8bad946896405e969ca649db0c6888f8d"
+sha256_transcripcion: "762906b41bb9d34b5d191e80f1f6b784b1315acc69c22027de0a1a02ec11dd94"
 ---
 
 # Colombia y Venezuela. Cap 3
@@ -66,7 +66,7 @@ Y en este orden de ideas, es el momento de recordar que un Estado sin recursos c
 
 En Venezuela la guerrilla sobrevivió apenas siete años y fue derrotada. Y realmente nunca fue una amenaza significativa, el Estado venezolano contó con los recursos para tener unas Fuerzas Armadas equipadas para la tarea. Y ese hecho señala lo evidente: el Estado venezolano, vía explotación petrolera, ha sido notablemente más poderoso que el colombiano sobre todo a partir de 1914, mientras la empresa privada ha podido crecer con mayor holgura y pertinencia en Colombia que en Venezuela. Donde la empresa privada ha competido con un Estado empresario, un Estado interventor que no ha fomentado, que no ha establecido el mejor ambiente para que la empresa privada venezolana se desarrolle.
 
-De lo que vengo hablando, en otras palabras, es de lo que Octavio Paz hablaba cuando se refería al logro filantrópico, se refería al Estado como el ogro filantrópico. Es decir, un monstruo de mil cabezas que en todas partes del mundo dice trabajar por los humildes y termina en medio del populismo comprometiendo el desarrollo, algo así como un padre sobreprotector que impide el crecimiento sano del niño, lo protege y lo asfixia. Este ogro filantrópico del que hablaba Octavio Paz, el gran ensayista mexicano, no ha podido existir en Colombia porque no han tenido los recursos a ese Estado para convertirse en un ogro filantrópico.
+De lo que vengo hablando, en otras palabras, es de lo que Octavio Paz hablaba cuando se refería al ogro filantrópico, se refería al Estado como el ogro filantrópico. Es decir, un monstruo de mil cabezas que en todas partes del mundo dice trabajar por los humildes y termina en medio del populismo comprometiendo el desarrollo, algo así como un padre sobreprotector que impide el crecimiento sano del niño, lo protege y lo asfixia. Este ogro filantrópico del que hablaba Octavio Paz, el gran ensayista mexicano, no ha podido existir en Colombia porque no han tenido los recursos a ese Estado para convertirse en un ogro filantrópico.
 
 Paz hablaba de ese ogro filantrópico porque en México también en algunos momentos de su historia se vivió de cerca esta circunstancia cuando México fue un productor de petróleo muy, muy grande y el Estado era inmensamente rico. Hoy en día ya no es así pero conoció a ese ogro y además lo pudo estudiar en distintos países del mundo. Bueno, este Estado interventor empresario va a depender del ingreso petrolero. Claro, esto tiene un talón de Aquiles importante, pues se depende enteramente al precio internacional del petróleo y esos precios, el precio internacional del petróleo, es un factor incontrolable para Venezuela.
 

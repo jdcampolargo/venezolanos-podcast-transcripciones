@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-fina-torres-cap-8"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-los-del-podio-III--Fina-Torres--Cap-8-e2jlr9t"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/86747901/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-4-14%2F377627108-44100-2-6eddf21903f53.m4a"
-palabras: 6383
-sha256_transcripcion: "6c29621110a663fb1e64ca1da3680b27b34d2917bec145fc34cbb0ea3bbd27c6"
+palabras: 6384
+sha256_transcripcion: "131859014bd39a8bb88ad9579f5b51a3241e724f2a273bba389a46fe15ba7347"
 ---
 
 # Serie los del podio III. Fina Torres. Cap 8.
@@ -38,7 +38,7 @@ Y bueno, el papá aparte también siempre compraba películas en 16 milímetros,
 
 Las veíamos en todos los cines de la época: El Lido, el Broadway, todos esos cines que existían, pero eran las películas que además se comentaban. Yo me acuerdo mi mamá, que era una señora burguesa con todas sus amigas burguesas, hablando del silencio de Bergman, o sea, con unos comentarios chafísimos o unos comentarios tipo que moralidad no sé qué y no sé cuánto. No como análisis, claro... No, simplemente cómo puede ser una señora de su casa viendo una película fuerte que no le entiende mucho, pero sí siente la fuerza, ¿no? Y entonces yo creo que entre esos dos universos salí yo bien chiquita.
 
-O sea que es desde niña, que tu padre te fue acercando al cine desde un punto de vista técnico y en la católica tuviste algún profesor del cine que recuerdas?
+O sea que es desde niña, que tu padre te fue acercando al cine desde un punto de vista técnico. ¿Y en La Católica tuviste algún profesor del cine que recuerdas?
 
 No, lo que pasa es que como yo tenía esa, digamos, vocación o como lo llames desde muy chiquita, desde los, qué te digo, 11, 12, 13, 14 años, cuando ya me di cuenta de que el cine comercial, el cine de gran pantalla se hacía y que las mujeres participaban... Acuérdate que los 50 no eran tan evidentes en la cuestión de las mujeres. Yo me interesé muchísimo y siempre decidí qué es lo que yo quería hacer. Y entonces, claro, cuando tú tienes como un objetivo muy claro desde muy joven, todo lo que andas enfocando en el camino es para ver cómo logras estudiar y hacer lo que tú quieres hacer porque en esa época en Venezuela, cuando ya tenía 14 años, que eran los 60, pues no había escuelas de cine en Venezuela.
 
@@ -170,7 +170,7 @@ Somos Unión Radio Cultural. Estamos conversando con Fina Torres. Fina, te dejab
 
 Bueno, mira, con Havana Eva tengo que decir que fue una película que filmamos prácticamente todo en Cuba salvo un día en Caracas. Yo creo, de todas las filmaciones que yo he hecho, la filmación más comovedora y más placentera fue la de... Curiosamente, mira, que la situación del cubano no es fácil, que todo es muy precario y tienes que tener mucho cuidado si se te echa a perder algo, se te estropea o es difícil reemplazarlo. Claro. El pueblo cubano es tan generoso, tan lindo, tan servicial, todo el mundo está ansioso de ayudarte, que realmente fue una filmación para mí súper, súper linda, y es una película que yo quiero mucho.
 
-Una película muy divertida porque yo la hice en coproducción con Cuba, claro, con el ICAIC, obviamente es muy difícil no hacer producción con el ICAIC, y fue la película que fue filmada en Cuba con los permisos de todo. Hoy, cuando ya se terminó y ya estaba listo para ser exhibido y distribuido en Cuba, la prohibieron o la dejaron exibir en las salas. Caramba, qué lástima, ¿no? Qué cosa, ¿no?, tan curiosa y sin embargo fíjate que el embajador de Cuba en Venezuela en ese momento, esa época, y a él la esposa les encantó y me invitaron a almorzar en su casa y todo, entonces una cosa loquísima, pero se vio en otros sitios, ¿no?
+Una película muy divertida porque yo la hice en coproducción con Cuba, claro, con el ICAIC, obviamente es muy difícil no hacer producción con el ICAIC, y fue la película que fue filmada en Cuba con los permisos de todo. Hoy, cuando ya se terminó y ya estaba listo para ser exhibido y distribuido en Cuba, la prohibieron o no la dejaron exhibir en las salas. Caramba, qué lástima, ¿no? Qué cosa, ¿no?, tan curiosa y sin embargo fíjate que el embajador de Cuba en Venezuela en ese momento, esa época, y a él la esposa les encantó y me invitaron a almorzar en su casa y todo, entonces una cosa loquísima, pero se vio en otros sitios, ¿no?
 
 No se vio en Cuba, claro, y en todos, o sea, no es que fue prohibida en el mundo sino que no la distribuyeron en Cuba porque, bueno, la nomenclatura o digamos como la cosa ortodoxa dice que es una película que se burla de la revolución o algo así y fue pues muy, muy... Fue una película con mucha discusión porque había gente que decía que bueno, cómo era posible que yo filmara en Cuba, que yo era lo que fuera. Y nosotros del otro lado decía que esa película era contra la revolución. O sea, ¿que quedaste en el medio? Siempre, cuando uno tiene una posición centro siempre te atacan de los dos lados.
 
@@ -180,7 +180,7 @@ Lo que llaman allá indie, ¿no? Cine indie. Indy. Y cuando arrancamos resulta q
 
 Y toda la belleza en la película sucede en Izteléi, Izteláis, es una zona que es muy particular porque es una zona donde anteriormente, en los años 20 o 30, fue pasando como de población a población. Primero estaban los judíos, después estaban los irlandeses y por último todos los inmigrantes mexicanos. Todas son casitas como de estilo victoriano muy simples, muy nada de elegancia, contrariamente muy sencillita, así, pero dentro del contexto es puro México, entonces todo está en español y entonces hay, o sea, es una cosa sincrética que a mí me parece interesantísima y eso era todo el interés que yo tenía, que esa historia se desarrollara allí.
 
-Y luego entonces llegaron estos, hicieron ese coproductor que se las conseguí yo con México, se dieron cuenta de que filmar en México era muchísimo más barato y entonces mudaron la producción a Monterrey. Ok. Monterrey no tiene absolutamente nada que ver, o sea, nada qué ver con Izteléi, nada qué ver, entonces yo empecé a sufrir, ya sufrí y he sufrido, entonces renuncié, dije de lo que yo no firmaba así. Bueno, y así fue. Entonces como guionista y como productora ejecutiva.
+Y luego entonces llegaron estos, hicieron ese coproductor que se las conseguí yo con México, se dieron cuenta de que filmar en México era muchísimo más barato y entonces mudaron la producción a Monterrey. Ok. Monterrey no tiene absolutamente nada que ver, o sea, nada que ver con Izteléi, nada que ver, entonces yo empecé a sufrir, ya sufrí y he sufrido, entonces renuncié, dije de lo que yo no firmaba así. Bueno, y así fue. Entonces como guionista y como productora ejecutiva.
 
 Bueno. Y Liz en septiembre, que es del año 2014, esa sí fue otra experiencia, ¿no? Esa otra experiencia.
 

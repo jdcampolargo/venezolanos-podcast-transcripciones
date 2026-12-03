@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "independencia-de-venezuela", "economia-en-vene
 url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1728-1830-guipuzcoana-e-independencia-cap-7"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1728-1830--Guipuzcoana-e-Independencia--Cap-7-e6oqkq"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6105178/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F17fb30576bf8bdda2ffaa5f82ac8e440.m4a"
-palabras: 5450
-sha256_transcripcion: "924a7fae5ebf99b01ffc1e21f0e59fe55afb07f96212a3ceeb39510325863845"
+palabras: 5452
+sha256_transcripcion: "6b529f7efe809e3aca9f2ff3fd72bc308e0c76d04e1d7d819af1f71e18ba3c8a"
 ---
 
 # Venezuela: 1728-1830. Guipuzcoana e Independencia. Cap 7
@@ -124,7 +124,7 @@ Allí se dedica a la cría de ganado vacuno y allí nace su hijo Juan Germán, e
 
 De modo que en esa sociedad colonial esa es una combinatoria muy poco favorable para que Roscio pudiera estudiar en la Universidad de Caracas porque se necesitaba para estudiar demostrar la limpieza de sangre y en el caso de Roscio era imposible. Sin embargo, la ley tenía algunos resquicios y un conde o noble de la época podía responder por el joven. Y eso es lo que va a ocurrir cuando la hija del Conde de San Javier, María de Luz Pacheco, decide respaldar a Juan Germán Roscio para que estudie en la Universidad de Caracas y que se venga a vivir a Caracas para tal fin.
 
-Esto va a ocurrir y el muchacho, que es sumamente aventajado, se gradúa con honores en 1794, cuando se doctora en Derecho Canónico. Y en 1800 se doctora en Derecho Civil. Es conocida la historia según la cual el Colegio de Abogados de entonces le impide ejercer el derecho porque no tiene limpieza de sangre, y el propio Roscio se defiende asimismo como abogado que era ya.
+Esto va a ocurrir y el muchacho, que es sumamente aventajado, se gradúa con honores en 1794, cuando se doctora en Derecho Canónico. Y en 1800 se doctora en Derecho Civil. Es conocida la historia según la cual el Colegio de Abogados de entonces le impide ejercer el derecho porque no tiene limpieza de sangre, y el propio Roscio se defiende a sí mismo como abogado que era ya.
 
 Inicia un juicio ante la Real Audiencia y la Real Audiencia sentencia a su favor el año 1805. ¿Por qué sentencia a su favor? Por los brillantes alegatos de Roscio, por sus destrezas jurídicas y porque había un argumento de mucho peso: si me dejaron estudiar aunque soy mestizo, ¿cómo no me van a dejar ejercer ahora que me he graduado? En ese caso no me hubieran dejado estudiar. La línea argumental funcionó y la Real Audiencia permite el ingreso de Juan Germán Roscio al Colegio de Abogados, lo que permitía que pudiese ejercer el derecho.
 

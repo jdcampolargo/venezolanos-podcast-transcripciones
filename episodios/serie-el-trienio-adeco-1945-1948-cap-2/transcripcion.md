@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-el-trienio-adeco-1945-1948-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Trienio-adeco-1945-1948--Cap-2-e34bj5d"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/104237677/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-17%2F402296297-44100-2-1105f9d9da8c4.m4a"
-palabras: 5539
-sha256_transcripcion: "7e63b9cc033dad650a2a28089b77aae33ecc2e41c1ce80f9e56eedee4529b951"
+palabras: 5538
+sha256_transcripcion: "2d06bc5258960db6a7f8e1e72f5b110f43ba4dfc7b35388087a4532785e4558d"
 ---
 
 # Serie El Trienio Adeco (1945-1948). Cap 2.
 
 ## Transcripción
 
-Nuestro programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melani Pieruzzi, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como arroba pistola cultural. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia, en esta serie que venimos desarrollando sobre El Trienio Adeco 1945-1948.
+Nuestro programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melani Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como arroba pistola cultural. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia, en esta serie que venimos desarrollando sobre El Trienio Adeco 1945-1948.
 
 Este es el segundo capítulo de esa serie. En el programa anterior estuvimos viendo los primeros decretos que emanaron de la Junta Revolucionaria de Gobierno. En este capítulo seguiremos viendo esto, y también debemos recordar que la Confederación de Trabajadores de Venezuela, la CTV, se creó en 1947, contribuyendo a cerrar el círculo de las organizaciones sindicales obreras.
 
@@ -48,7 +48,7 @@ El Estado se comprometía a proteger esa industria naciente mediante el establec
 
 En particular, lo siguiente: la exposición de motivos al proyecto de decreto sobre calificaciones, promociones y exámenes en educación primaria, secundaria y normal, firmado por el Ministerio de Educación, Humberto García Arocha, despertó inquietud en un sector. En esa exposición se delineaba una política educativa que significaba un cambio sustancial en relación con lo que se había establecido antes.
 
-Afirmó García Arocha, refiriéndose a unas diferencias que se formulan en el decreto 321 en relación con la educación pública y la privada, esto dijo Humberto García Arocha: "Las razones y fundamentos para establecer semejante distinción descansan en la concepción filosófica que estimamos debe sostenerse frente al proceso educativo en general, en el cual el único responsable de su orientación y verdadero sentido debe ser el Estado, que dirige en cauce y vigila la enseñanza".
+Afirmó García Arocha, refiriéndose a unas diferencias que se formulan en el decreto 321 en relación con la educación pública y la privada, esto dijo Humberto García Arocha: "Las razones y fundamentos para establecer semejante distinción descansan en la concepción filosófica que estimamos debe sostenerse frente al proceso educativo en general, en el cual el único responsable de su orientación y verdadero sentido debe ser el Estado, que dirige, encauza y vigila la enseñanza".
 
 Bueno, las instituciones de enseñanza dirigidas por congregaciones religiosas reaccionaron de inmediato ante el Estado como único responsable, entre comillas, de la orientación de la enseñanza, un principio que dejaba completamente de lado a la familia y a la llamada educación católica. Bueno, en la próxima parte del programa seguiremos viendo la polvareda que se levantó en relación con el decreto 321. Ya regresamos. En breve continúa ¡Venezolanos!
 
@@ -100,7 +100,7 @@ Luego pide la palabra el diputado Fernando Branger y afirma: "Realmente estoy as
 
 "Hoy, cuando queremos atribuir al presidente de la República la facultad de nombrar y remover a los presidentes de Estado, estamos estrangulando el federalismo". El diputado Aquiles Jorá manifestó que con la elección popular del presidente se corría el riesgo de que muchas veces el pueblo fuera tras un caudillo o un candidato X que después defraudara las esperanzas del pueblo. "Yo quisiera manifestarle al representante Jorá que esas son consecuencias inevitables de todo principio democrático".
 
-"De todos sistemas democráticos, que se basa fundamentalmente en la soberanía popular, es el pueblo soberano absoluto el que debe correr con la contingencia de sus propios hierros. Y no el presidente de la República, el que acogotando la expresión de la soberanía popular trate de imponerle en un momento dado a un Estado o un presidente que no marche y que no haya sido producto fiel de una gesta eleccionaria". Y como vemos, lo dicho por el diputado Branger tenía peso, lo expresado por Gómez Mora todavía más.
+"De todos sistemas democráticos, que se basa fundamentalmente en la soberanía popular, es el pueblo soberano absoluto el que debe correr con la contingencia de sus propios yerros. Y no el presidente de la República, el que acogotando la expresión de la soberanía popular trate de imponerle en un momento dado a un Estado o un presidente que no marche y que no haya sido producto fiel de una gesta eleccionaria". Y como vemos, lo dicho por el diputado Branger tenía peso, lo expresado por Gómez Mora todavía más.
 
 Ahora veamos qué responde el diputado Luis Lander, de Acción Democrática. Recordemos que el tema es espinoso, ya que se trata de una bandera que Acción Democrática levantó durante años y ahora la está bajando del asta y la está guardando, dice Lander. Estudiando detenidamente la cuestión de los poderes ejecutivos en todos los estados hemos llegado a la conclusión que se corre el riesgo de anarquizar la política del país entregando la elección en forma que se pretende, haciendo la votación directa.
 
@@ -124,7 +124,7 @@ Bueno, imagínense, otro miembro de la oposición que pone el acento en la contr
 
 ¿Por qué lo hizo? ¿Por qué no dio el paso si la oposición no adversaba la propuesta? Bueno, vamos a seguir buscando respuesta en la última parte del programa. Ya regresamos.
 
-En breve continúa Venezolanos. Somos Unión Radio Cultural. ¿Estás escuchando Unión Radio Cultural?
+En breve continúa Venezolanos. Somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural.
 
 Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com, somos Unión Radio Cultural. Estamos de regreso con Venezolanos. Somos Unión Radio Cultural.
 

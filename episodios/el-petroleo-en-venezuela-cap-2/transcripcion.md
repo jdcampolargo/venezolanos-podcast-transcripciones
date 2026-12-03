@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "economia-en-venezuela", "petroleo-y-energia-en
 url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venezuela-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Petrleo-en-Venezuela--Cap-2-e7kotp"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7020921/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fea15071e29652d450dd7502182bdef9c.m4a"
-palabras: 5184
-sha256_transcripcion: "37a0ce75a939f240bebb9fbdff582f2d7380331fa34ce122a8c9e0a4f2e2f471"
+palabras: 5183
+sha256_transcripcion: "d1d51819e5525c52156a3dc154eedabf4a238aa983126e0a9b4aa93b119d34e0"
 ---
 
 # El Petróleo en Venezuela. Cap 2
@@ -26,7 +26,7 @@ Les decía entonces que ya separada Venezuela de Colombia gobernaba el general J
 
 Los orígenes romanos y españoles de nuestra legislación en cuanto a minas son enteramente inspirados en la vieja institución regalista y señorial, según lo cual los yacimientos mineros pertenecen al soberano, teniendo por objeto satisfacer las personales necesidades de los príncipes, quienes pueden concederlos a los súbditos mediante mercedes reales, en virtud de las cuales los interesados se obligaban a prestar a los señores determinadas regalías".
 
-Aclaremos que el soberano al que se está refiriendo Planchar Burguillos no es el pueblo, es el rey, por eso se habla de sistema regalista, que viene de regalia. Planchar previamente ha aludido a las cuatro posibilidades que existen en cuanto a la propiedad de las minas. Se refiere al sistema de accesión, en el cual el dueño del suelo es dueño del subsuelo; ese es el que impera en los Estados Unidos, por ejemplo. El sistema de regalía es cuando el Estado es dueño de la mina y concede el dominio a los particulares mediante un canon o arrendamiento.
+Aclaremos que el soberano al que se está refiriendo Planchar Burguillos no es el pueblo, es el rey, por eso se habla de sistema regalista, que viene de regalía. Planchar previamente ha aludido a las cuatro posibilidades que existen en cuanto a la propiedad de las minas. Se refiere al sistema de accesión, en el cual el dueño del suelo es dueño del subsuelo; ese es el que impera en los Estados Unidos, por ejemplo. El sistema de regalía es cuando el Estado es dueño de la mina y concede el dominio a los particulares mediante un canon o arrendamiento.
 
 El sistema de la libre minería, res nullius, es aquel en el que el particular es dueño de la mina y el Estado regulariza la explotación. Y el sistema dominial es aquel en el que el dominio directo del Estado sobre la mina permite la concesión del derecho a explotación. Ese es el vigente en Venezuela. Desde la colonia española hasta nuestros días ha prevalecido este sistema dominial que se diferencia del de las regalías en que el dominio es facultativo, es decir, el Estado puede o no otorgar la concesión.
 
@@ -66,7 +66,7 @@ Dice el doctor Vargas, en relación con el petróleo, una opinión que no le est
 
 Porque un empresario particular sacaría, según mi parecer, muchísimas más ventajas de un administrador puesto por gobierno, y estas ventajas particulares vendrían a ser públicas e incluso directamente útiles al erario, dando el arrendatario bastante duración para alentar al empresario a entrar en trabajos y en desarrollar su especulación, sin prolongarla tanto o hacerla indefinida que prive al gobierno de participar de las ventajas acaso grandes que esta propiedad pública pueda dar el primer empresario".
 
-Bueno, todo un programa de políticas públicas, con lujo de exactitud y prescripción para darle un marco a las tareas de explotación del asfalto por parte de los particulares y como lo concebía Vargas, con la supervisión, el beneficio, la nación, el Estado. Muy interesante esta participación del doctor Vargas en relación con el petróleo venezolano. Echemos ahora una mirada al mundo, ¿qué está ocurriendo?, para qué él entonces... Bueno, tenemos que los yacimientos más grandes de petróleo del mundo hasta comienzos del siglo XX fueron los de Bakú, capital de Azerbaiyán, en la península de Absherón, el mar Caspio.
+Bueno, todo un programa de políticas públicas, con lujo de exactitud y prescripción para darle un marco a las tareas de explotación del asfalto por parte de los particulares y como lo concebía Vargas, con la supervisión, el beneficio, la nación, el Estado. Muy interesante esta participación del doctor Vargas en relación con el petróleo venezolano. Echemos ahora una mirada al mundo, ¿qué está ocurriendo? Para aquel entonces... Bueno, tenemos que los yacimientos más grandes de petróleo del mundo hasta comienzos del siglo XX fueron los de Bakú, capital de Azerbaiyán, en la península de Absherón, el mar Caspio.
 
 Pero también había petróleo en la región de Languedoc, al sur de Francia. Al igual que en Alsacia se reportan emanaciones del petróleo en estas regiones en el siglo XVII y XVIII. También había afloramientos de brea, en menores cantidades pero los había, en Italia cerca de Módena, cerca de Parma, donde ya en el siglo XVIII se saca de los pozos y afloramientos con cubos como si fuera agua que no estuviese sacando un pozo. Y será también en Italia donde el físico italiano Alejandro Volta estudie lo que se llamaba entonces el gas de los pantanos, es decir, el metano, al que llamaba Volta el aire inflamable de los pantanos.
 

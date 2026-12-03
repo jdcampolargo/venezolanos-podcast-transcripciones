@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venez
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Petrleo-en-Venezuela--Cap-3-e7kp2m"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7021078/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F8295a18e7e4c2d99bc4b36bba63068ca.m4a"
 palabras: 4813
-sha256_transcripcion: "7c87605fabeb01180a23d50562151b340dea790c8cf42e238cf6f9c789f7d7c4"
+sha256_transcripcion: "de42cb303e5a38b2ffe4a5fdf3ae7f8020b1b220f8f0f012d684ad9041e7c9a6"
 ---
 
 # El Petróleo en Venezuela. Cap 3
@@ -56,9 +56,9 @@ De allí que el 3 de septiembre de 1878 el Ejecutivo Regional concede la licenci
 
 Ya regresamos.
 
-Decíamos en la parte anterior del programa que en ésta veríamos la composición accionaria de Petrolia del Táchira. Eran accionistas, además de Manuel Antonio Pulido, José Antonio Valdó, Carlos González Bona, José Gregorio Villafañe, Rafael María Maldonado y Pedro Rafael Rincónes. Ellos forman una junta directiva que decide enviar a Pedro Rafael Rincónes a los Estados Unidos, con el objeto de indagar acerca de los mejores instrumentos que se conseguían entonces para la perforación y extracción del petróleo. Rincónes viaja en 1879 a Pensilvania a estudiar in situ la industria petrolera y allá compra un equipo de perforaciones y un pequeño sistema de destilación, es decir, una pequeña refinería.
+Decíamos en la parte anterior del programa que en esta veríamos la composición accionaria de Petrolia del Táchira. Eran accionistas, además de Manuel Antonio Pulido, José Antonio Valdó, Carlos González Bona, José Gregorio Villafañe, Rafael María Maldonado y Pedro Rafael Rincones. Ellos forman una junta directiva que decide enviar a Pedro Rafael Rincones a los Estados Unidos, con el objeto de indagar acerca de los mejores instrumentos que se conseguían entonces para la perforación y extracción del petróleo. Rincones viaja en 1879 a Pensilvania a estudiar in situ la industria petrolera y allá compra un equipo de perforaciones y un pequeño sistema de destilación, es decir, una pequeña refinería.
 
-En 1880, al año siguiente, llegan a La Alquitrana los aparatos que compra Rincónes. El año siguiente, en 1881, la alcaldía de Rubio exonera del pago de impuestos a Petrolia del Táchira por 25 años; fue una manera de colaborar con el emprendimiento. Durante los primeros meses de 1882 se instalan los aparatos en La Alquitrana: nos referimos al taladro de percusión y a una unidad de destilación que vienen a sustituir lo que se usaba hasta ese momento allí, que era tan rudimentario como mantas y cubos. Se escurrían las mantas en unos cubos y ese era el petróleo que se sacaba.
+En 1880, al año siguiente, llegan a La Alquitrana los aparatos que compra Rincones. El año siguiente, en 1881, la alcaldía de Rubio exonera del pago de impuestos a Petrolia del Táchira por 25 años; fue una manera de colaborar con el emprendimiento. Durante los primeros meses de 1882 se instalan los aparatos en La Alquitrana: nos referimos al taladro de percusión y a una unidad de destilación que vienen a sustituir lo que se usaba hasta ese momento allí, que era tan rudimentario como mantas y cubos. Se escurrían las mantas en unos cubos y ese era el petróleo que se sacaba.
 
 El primer pozo productivo de Petrolia se denominó, lógicamente, Eureka. Para 1884 ya la empresa extraía unos 954 litros diarios de crudo; lo refinaban allí en su pequeñísima refinería, que tenía una capacidad de refinación de 2 mil litros diarios. Con esto abastecían las necesidades del consumo local e incluso exportaban a Colombia el kerosén que producía y que se utilizaba en el alumbrado tanto público como doméstico. Los tachirenses, por cierto, recuerdan con gran orgullo que la plaza principal de San Cristóbal se alumbraba con el kerosén de La Alquitrana.
 
@@ -72,7 +72,7 @@ Los costos eran muy altos y las dificultades del transporte eran mayúsculas tam
 
 Como vemos, esta primera empresa petrolera venezolana fue de capital e iniciativa privadas, bajo el régimen de concesión. Logró modestos alcances, pero los tuvo. Le faltó capital para seguir explotando los pozos y explorando más, y apenas llegó a abastecer gasolina a los primeros vehículos. Por eso no acompañó el auge del transporte en Venezuela cuando se comenzaron a construir carreteras y se intentaron automóviles a escala verdaderamente comercial; cuando eso comenzó a ocurrir ya Petrolia languidecía.
 
-Petrolia del Táchira, 1878: hacendados, médicos y empresarios tachirenses, Manuel Antonio Pulido, José Antonio Valdó, Carlos González Bona, José Gregorio Villafañe, Rafael María Maldonado y Pedro Rafael Rincónes. Ahora, veamos otro episodio interesante que es el lago de asfalto de Guanoco y unas nuevas concesiones que van a otorgarse. ¿Cuándo comienza a extraerse asfalto del lago de Guanoco? Eso comienza en 1883 cuando Antonio Guzmán Blanco le otorga la concesión del lago de asfalto al norteamericano Horacio Hamilton.
+Petrolia del Táchira, 1878: hacendados, médicos y empresarios tachirenses, Manuel Antonio Pulido, José Antonio Valdó, Carlos González Bona, José Gregorio Villafañe, Rafael María Maldonado y Pedro Rafael Rincones. Ahora, veamos otro episodio interesante que es el lago de asfalto de Guanoco y unas nuevas concesiones que van a otorgarse. ¿Cuándo comienza a extraerse asfalto del lago de Guanoco? Eso comienza en 1883 cuando Antonio Guzmán Blanco le otorga la concesión del lago de asfalto al norteamericano Horacio Hamilton.
 
 En sociedad con el general venezolano Jorge Phillips es una concesión que va a durar 25 años. ¿Dónde queda el lago de asfalto de Guanoco? Entonces quedaba en lo que se denominaba el estado Bermúdez; hoy en día queda entre el estado Sucre y el estado Monagas.
 

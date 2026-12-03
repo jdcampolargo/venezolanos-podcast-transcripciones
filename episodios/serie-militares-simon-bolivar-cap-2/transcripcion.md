@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-simo
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Simn-Bolvar--Cap-2-evukml"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/32510101/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-04-29%2Ff55720f98a1c50ba392981ffddc2ea9a.m4a"
 palabras: 5765
-sha256_transcripcion: "6caf2f569a875d00d8c041ca635a57b02983650b64b2b86de074d375e1aca35d"
+sha256_transcripcion: "3cfe5a45973b7e03270eb531c5bf14236ba06a97fd63c03d6cd67c4141125dd4"
 ---
 
 # Serie Militares. Simón Bolívar. Cap 2
@@ -28,7 +28,7 @@ Lo interesante de esto es que para Bolívar el federalismo se convierte en un an
 
 Una constitución que él redacta de su puño y letra. Es evidente que la presidencia vitalicia y hereditaria es más una tesis monárquica que republicana, eso por donde se le vea. En el Manifiesto de Cartagena además hay otra causa aludida por su autor, por Simón Bolívar, que es el terremoto de 1812, que no solo afectó severamente a Caracas sino a la región centro occidental del país, dejando varias ciudades muy afectadas.
 
-Él también va a aludir a una cierta filantropía, y esto lo dice con ironía, que según él se apoderó de las autoridades venezolanas a la luz de la Constitución de 1811. Dice él que este espíritu impidió que se fortalecieran las fuerzas militares y también alude entre las causas el faccionalismo que debilitó a la República ante el desafío bélico. ¿El faccionalismo va a ser algo? Que será también un tormento a lo largo de toda la vida política del Libertador, que le atribuye unas consecuencias muy, muy importantes al faccionalismo.
+Él también va a aludir a una cierta filantropía, y esto lo dice con ironía, que según él se apoderó de las autoridades venezolanas a la luz de la Constitución de 1811. Dice él que este espíritu impidió que se fortalecieran las fuerzas militares y también alude entre las causas el faccionalismo que debilitó a la República ante el desafío bélico. El faccionalismo va a ser algo que será también un tormento a lo largo de toda la vida política del Libertador, que le atribuye unas consecuencias muy, muy importantes al faccionalismo.
 
 He de hacer notar por otra parte que no menciona a Miranda entre las causas, cosa que sí había hecho en su momento cuando lo entrega a Monteverde él mismo, o señala como el culpable del desastre. Después, una vez que bajaron las aguas, se olvida de Miranda felizmente y no señala, por supuesto, que la pérdida de la plaza de Puerto Cabello a su cargo fue la acción determinante para que se perdiera la República. Bueno, no deja de ser desconcertante que de unas derrotas bélicas realmente se le responsabilice al texto constitucional.
 
@@ -138,7 +138,7 @@ El 10 llegan Cajigal y De La Calzada. Mientras Bolívar y Mariño, que están en
 
 Y una junta de notables deliberaba acerca de qué opciones tienen y Bolívar impone su criterio. Con su vehemencia característica, evacuar la ciudad y huir a Oriente hacia donde ya había partido el general Mariño y los patriotas conservaban alguna fuerza bélica. El 7 de julio, afirma Francisco Javier Yanes en su libro Compendio de la Historia de Venezuela, abandonaron la ciudad cerca de veinte mil personas; unos fueron a La Guaira a buscar embarcarse hacia algún destino al que fuera y otros hacia el oriente del país.
 
-También afirma Yanes que perecieron las tres cuartas partes a fuerza de hambre, cansancio, sed y desnudez. Y el 16 de julio de 1814 entró Boves a una Caracas completamente desolada. Entretanto las fuerzas patriotas sobrevivientes de una y otra derrota se reunieron en Aragua de Barcelona junto con los inmigrantes orientales. Aquí están incluidos mujeres, ancianos, niños.
+También afirma Yanes que perecieron las tres cuartas partes a fuerza de hambre, cansancio, sed y desnudez. Y el 16 de julio de 1814 entró Boves a una Caracas completamente desolada. Entretanto las fuerzas patriotas sobrevivientes de una y otra derrota se reunieron en Aragua de Barcelona junto con los emigrantes orientales. Aquí están incluidos mujeres, ancianos, niños.
 
 Y ante el avance de Morales al frente de 6.000 hombres deciden darle batalla. Otra catástrofe. Bolívar logra reunir a 2.000 hombres mal armados mientras Bermúdez alcanza a armar a otros 1.000. Bolívar propone un plan que Bermúdez considera que expone a los orientales mientras los centrales quedan en resguardo, y Bermúdez no acepta el plan de Bolívar.
 

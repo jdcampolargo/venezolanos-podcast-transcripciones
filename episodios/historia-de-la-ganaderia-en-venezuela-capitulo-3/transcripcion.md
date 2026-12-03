@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "economia-en-venezuela", "empresas-e-industria-
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-la-ganaderia-en-venezuela-capitulo-3"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-la-Ganadera-en-Venezuela--Captulo-3-e629t9"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5367145/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F8bc41482e24f633cebfc271d2d60d299.m4a"
-palabras: 5430
-sha256_transcripcion: "27c4af7351af7e3bf5a2263e4c2c057393b5b4d6af22cbba57b62ba2f86631ad"
+palabras: 5431
+sha256_transcripcion: "ec9eb1bbf0ead83a802d88d8747e934e4b6f471c63b088043205fcc5d2e4e666"
 ---
 
 # Historia de la Ganadería en Venezuela. Capítulo 3
@@ -34,7 +34,7 @@ Bueno, el fruto principal que la Compañía Guipuzcoana va a exportar, y de mane
 
 Esto, ¿por qué ocurre? No porque se deje producir la curtiembre en Venezuela, sino por el ascenso sostenido del cacao, porque además la Compañía Guipuzcoana tenía un sistema de financiamiento de las cosechas que era favorable para los agricultores y, además, trajo a mucha gente de la provincia vizcaína a vivir en Venezuela y a cultivar la tierra siempre en función del cacao, que era el fruto príncipe de aquel tiempo. De modo que la Compañía Guipuzcoana, en términos políticos, por otra parte, los juicios son muy diversos.
 
-Lo que sí es cierto es que produce un malestar particular en los criollos de la tenencia de la tierra que se habían acostumbrado a comerciar libremente o subrepticiamente con México y ahora tenían una situación que los desmejoraba muchísimo. En relación con esta nueva situación que plantea la Compañía Guipuzcoana en cuanto a los criollos, Roland Hossie y su estudio sobre la Compañía Guipuzcoana dice lo siguiente, y vale la pena que lo refiramos. Dice:
+Lo que sí es cierto es que produce un malestar particular en los criollos de la tenencia de la tierra que se habían acostumbrado a comerciar libremente o subrepticiamente con México y ahora tenían una situación que los desmejoraba muchísimo. En relación con esta nueva situación que plantea la Compañía Guipuzcoana en cuanto a los criollos, Roland Hussey y su estudio sobre la Compañía Guipuzcoana dice lo siguiente, y vale la pena que lo refiramos. Dice:
 
 "La Compañía de Caracas frecuentemente fue culpable de dirigir su monopolio en perjuicio de la colectividad, culpable por su intervención en el comercio legal de sus competidores y merece reproches por su política de precios; ciertamente, algunas veces creó escasez de mercancías y falta de mercado para los productos de Venezuela. Con frecuencia sus agentes fueron hombres dominantes, bruscos y sin tacto. Los ministros reales, con algunas excepciones, fueron criaturas suyas, pero la compañía hubiera sido odiada igualmente si no hubiera tenido nada de esto. Los venezolanos vieron su mayor pecado en su oposición al comercio de contrabando".
 
@@ -68,7 +68,7 @@ De modo que esa población estaba dedicada a la agricultura y a la ganadería en
 
 "El puerto de Barcelona, cuyo nombre apenas se encuentra en nuestros mapas, se refiere a Barcelona, Puerto La Cruz, estado de Anzoátegui hoy en día. Hace activísimo comercio desde el año 1795; por este puerto salen en gran parte los productos de las grandes estepas que se extienden desde la falda meridional de la serranía costanera hasta el Orinoco, las cuales abundan en ganados de toda especie, así como en las Pampas de Buenos Aires. La industria mercantil de estas comarcas está basada en la necesidad que tienen las grandes y pequeñas Antillas de carne salada, de reses, mulas y caballos".
 
-Este párrafo desmiente lo que hemos venido diciendo, no, pero sí abre una ventana que no estaba advertida. Es un enclave en Oriente desde donde salen exportaciones de carne salada, reses, mulas y caballos traídas hasta Barcelona desde los llanos hacia las Antillas. Es un comercio de gran magnitud, no lo creemos, pero a Humboldt le sorprende porque lo ve o presencia la faena en el puerto de Barcelona y lo registra.
+¿Este párrafo desmiente lo que hemos venido diciendo? No, pero sí abre una ventana que no estaba advertida. Es un enclave en Oriente desde donde salen exportaciones de carne salada, reses, mulas y caballos traídas hasta Barcelona desde los llanos hacia las Antillas. Es un comercio de gran magnitud, no lo creemos, pero a Humboldt le sorprende porque lo ve o presencia la faena en el puerto de Barcelona y lo registra.
 
 También tomemos en cuenta que cuando Humboldt pasa por Venezuela estamos en el año 1800, es decir ya hacia finales del siglo XVIII la situación venezolana ha ido ya cambiando, no es lo mismo que a mediados del siglo XVIII. Y si bien el cacao sigue siendo el rey de los productos de exportación, es evidente que el ganado ha crecido en grandes cantidades y como refiere Humboldt se exporta ganado en pie. A su vez se exporta ganado mular y caballar, o sea que ese es un punto bien interesante.
 
@@ -146,8 +146,8 @@ No es necesario abundar en mayores pruebas en relación al papel esencial que ju
 
 Por su parte, el historiador británico John Lynch, que hemos citado antes, estima que el ganado se redujo a causa de la guerra de 4,5 millones de cabezas en 1812 a 256 mil en 1823. Sin llegar a descreer de las cifras de Lynch, la verdad es que las cifras anteriores eran menores a 4,5 millones de cabezas de ganado en 1812, pero en todo caso hubo una reducción sustancial, de eso no hay la menor duda.
 
-¿Cuándo comienzan a recuperarse los rebaños? Pues a partir de 1821, ya como señalamos, la guerra terrestre desaparece. La última batalla, como sabemos, es la Batalla Naval del Lago de Maracaibo en 1823. Pero no es una batalla que requiera las cantidades de ganado y que requiera un ejército ecuestre e hipedestre como era el ejército patriota.
+¿Cuándo comienzan a recuperarse los rebaños? Pues a partir de 1821, ya como señalamos, la guerra terrestre desaparece. La última batalla, como sabemos, es la Batalla Naval del Lago de Maracaibo en 1823. Pero no es una batalla que requiera las cantidades de ganado y que requiera un ejército ecuestre y pedestre como era el ejército patriota.
 
 Las aventuras guerreras posteriores del Libertador, del Gran Mariscal de Ayacucho, Antonio José de Sucre, y Juan José Flores en Ecuador, etcétera, no van a requerir del ganado venezolano sino el ganado de la zona en donde van a ocurrir estos episodios bélicos. Bueno, este es el comienzo del siglo XIX y la ganadería durante el período de la Guerra de la Independencia. En nuestro próximo programa seguiremos avanzando en la historia de la ganadería en el siglo XIX venezolano.
 
-Esto es Venezolanos, un programa sobre el país y su historia. Me acompaña en la producción Merizosa, en la dirección técnica Víctor Hugo Rodríguez, y Fernando Camacho. Me consiguen por correo electrónico en rafaelarays@hotmail.com, en Facebook y Twitter. Y la semana que viene continuamos con nuestra historia de la ganadería en Venezuela. Hasta pronto.
+Esto es Venezolanos, un programa sobre el país y su historia. Me acompaña en la producción Mery Sosa, en la dirección técnica Víctor Hugo Rodríguez, y Fernando Camacho. Me consiguen por correo electrónico en rafaelarraiz@hotmail.com, en Facebook y Twitter. Y la semana que viene continuamos con nuestra historia de la ganadería en Venezuela. Hasta pronto.

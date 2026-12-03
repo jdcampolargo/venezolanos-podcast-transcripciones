@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/la-cultura-en-venezu
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-cultura-en-Venezuela--Siglo-XX--Cap-3-ltimo-e31326a"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/100812426/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-4%2F397788388-44100-2-a52fc627d42b.m4a"
 palabras: 4641
-sha256_transcripcion: "5a8d1dc4ab2f3d989e284727229083743c46d5d6553195e581ec6cf2c458820f"
+sha256_transcripcion: "20bc7f87782a6a940c7919912047b445603f0ecc78c7478254abdfe4a8f05241"
 ---
 
 # La cultura en Venezuela. Siglo XX. Cap 3 (último)
@@ -48,7 +48,7 @@ De modo que Rajatabla comienza su andadura en la década de los años 70 y toma 
 
 Bien, y en materia fotográfica en esta década de los años 70, pues ya Paolo Gasparini tiene un trabajo que lo acerca a la maestría. Alexis Pérez Luna avanza también. Luis Brito se está formando en Europa y José Sigala está adelantando una de las mejores obras fotográficas de aquellos años y años posteriores.
 
-Y también comienza su trabajo de retratista Vasco Szinetar. María Teresa Boulton da un paso en su tarea de historiadora de la fotografía venezolana. Despuntan también los valiosísimos trabajos de Gorka Gorronzoro y la pasión crítica y el estudio fotográfico de su hermana, Josúned Ronzorro, que murió muy joven lamentablemente. También empieza a trabajar Carlos Germán Rojas, un fotógrafo excelente, así como Roberto Fontana y Ana Luisa Figueredo en aquellos años.
+Y también comienza su trabajo de retratista Vasco Szinetar. María Teresa Boulton da un paso en su tarea de historiadora de la fotografía venezolana. Despuntan también los valiosísimos trabajos de Gorka Dorronsoro y la pasión crítica y el estudio fotográfico de su hermana, Josune Dorronsoro, que murió muy joven lamentablemente. También empieza a trabajar Carlos Germán Rojas, un fotógrafo excelente, así como Roberto Fontana y Ana Luisa Figueredo en aquellos años.
 
 En cine son los años de El pez que fuma, de Román Chalbaud, que es del año 1977; de Crónica del subversivo latinoamericano, de 1975; y La empresa perdona un momento de locura, en 1978, ambas de Mauricio Ballerstein, un mexicano que pasó muchos años de su vida en Venezuela haciendo cine. También de esta década, Soy un delincuente del año 1976, El reincidente del año 1977, ambas de Clemente de la Cerda, y País portátil es de 1977, la película de Iván Feo. Y otra, de Alfredo Anzola, muy divertida y graciosa, Se solicita muchacha de buena presencia y motorizado con moto propia, es del año 77.
 
@@ -80,7 +80,7 @@ Bueno, entonces en los años ochenta el panorama literario se enriquece particul
 
 De modo que también va a ser importante ese fenómeno de la aparición al mismo tiempo de un conjunto grande y muy valioso de voces femeninas. Y en las artes visuales, en los ochenta, también aparecen pintores de gran interés, como es el caso de Ernesto León, Carlos Serpa, Alfred Wenemoser y Roberto Obregón. En esos años hay una eclosión de galerías privadas: la ya vieja y consolidada Galería Mendoza, pero también aparecen los espacios Cálidos en el edificio del Ateneo de Caracas, la Galería Soto Vento. Y todo esto fue abonando el terreno para que se creara la Feria Internacional de Arte de Caracas, que tuvo momentos extraordinarios.
 
-Llegó a hacer una feria de primer orden en toda América Latina. Bueno, y entonces también el universo museístico en los años 80: van a sumarse a las instituciones ya existentes otras. En las existentes, pues la Galería de Arte Nacional, el Museo de Bellas Artes, el Museo de Arte Contemporáneo de Caracas, pero surge el Museo Alejandro Otero en La Rinconada, una obra arquitectónica de Pedro Mendoza. Y el Museo Jacobo Borges en Catia; la casa donde vivió Arturo Michelena se convirtió en un museo, el Museo Arturo Michelena.
+Llegó a ser una feria de primer orden en toda América Latina. Bueno, y entonces también el universo museístico en los años 80: van a sumarse a las instituciones ya existentes otras. En las existentes, pues la Galería de Arte Nacional, el Museo de Bellas Artes, el Museo de Arte Contemporáneo de Caracas, pero surge el Museo Alejandro Otero en La Rinconada, una obra arquitectónica de Pedro Mendoza. Y el Museo Jacobo Borges en Catia; la casa donde vivió Arturo Michelena se convirtió en un museo, el Museo Arturo Michelena.
 
 El museo Armando Reverón fue recuperado y mejorado en el Castillete allá en Macuto, la zona de las 15 letras del litoral. El museo Mario Abreu de Maracay fue fortalecido, el Museo de Barquisimeto que se creó en el viejo hospital Antonio María Pineda. El Centro de Arte Lía Bermúdez de Maracaibo se creó en un edificio bellísimo donde quedaba el mercado popular de Maracaibo, a orillas del lago. El Centro Cultural Consolidado abrió sus puertas como un aporte desde la empresa privada al mundo cultural, en particular las artes plásticas.
 

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "arte-y-musica-en-venezuela", "personajes-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/martin-tovar-y-tovar"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Martn-Tovar-y-Tovar-e5rq9d"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5154541/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Ff0f0a2fdc5d747f3811b96acc7d02650.m4a"
-palabras: 5146
-sha256_transcripcion: "3f774227849bf8f780a43346e5510c70f00878217277e5d0b6a84a1444a9a380"
+palabras: 5145
+sha256_transcripcion: "47946dc66e7f7471319ee0880a7c838a49e8eeb0621e4354b067f2f7185c7e80"
 ---
 
 # Martín Tovar y Tovar
@@ -40,7 +40,7 @@ La firma se va a llamar Meneses y Tovar. Adquieren las máquinas de Stapler y de
 
 No hay recintos en los que pueda continuar con su formación y su familia hace el esfuerzo de enviarlo a Europa. Hacen un esfuerzo importante y se embarca Martín Tovar hacia Madrid. Estamos en el año 1850. Allá va a estar, en esa primera estadía europea, cinco años.
 
-Su padre lo ayuda con lo que produce la hacienda Mopía que señalamos al comienzo del programa y se lleva una cantidad de cartas caraqueñas con el objeto de que la famosísima Academia de San Fernando, en Madrid, le abra sus puertas. Lo ayuda mucho una carta desde el embajador de España en Caracas dirigida al Marqués de Ramiza, que tenía mucha influencia en la Academia de San Fernando, recomendando su talento particular desde joven, y logra inscribirse allá. Es entonces cuando es alumno de José de Madrazo en colorido y composición, de Federico de Madrazo en arqueología y ropaje.
+Su padre lo ayuda con lo que produce la hacienda Mopía que señalamos al comienzo del programa y se lleva una cantidad de cartas caraqueñas con el objeto de que la famosísima Academia de San Fernando, en Madrid, le abra sus puertas. Lo ayuda mucho una carta del embajador de España en Caracas dirigida al Marqués de Ramiza, que tenía mucha influencia en la Academia de San Fernando, recomendando su talento particular desde joven, y logra inscribirse allá. Es entonces cuando es alumno de José de Madrazo en colorido y composición, de Federico de Madrazo en arqueología y ropaje.
 
 De Antonio Esquivel en anatomía pictórica, de Patricio Rodríguez en perspectiva y de Francisco José Fabre en historia y costumbres. Sobre este episodio, Enrique Planchard, quizá su primer biógrafo, señala lo siguiente: "El joven venezolano, ya obediente al sentimiento de ponderación que lo caracterizará siempre, no se deja alucinar por ninguna de estas tendencias". Se refiere a las tendencias pictóricas a la moda en su tiempo en Madrid.
 
@@ -70,7 +70,7 @@ Va a impartir clases de dibujo natural, lineal y topográfico. ¿A cuánta gente
 
 Este retrato ecuestre está fuertemente influido por la pintura europea. Allí estaba la influencia europea muy claramente y si no es por una palmera que se alza en el follaje del cuadro, el follaje de fondo podría parecer la campiña europea. Y no lo era porque ahí estaba un signo tropical por excelencia como es la palmera, allí en el follaje. En 1862 Tovar va a regresar a París y allá va a estar por año y medio.
 
-Entonces profundiza todavía más su formación. En ese año y medio va a frecuentar pintores contemporáneos. Va a haber exposiciones, va a intentar colocar algunas de sus obras en París, que se muestren en alguna exposición colectiva, y nada de esto ocurre. Realmente son intentos fallidos hasta que regresa a Caracas en 1864 y se asocia con José Antonio Salas.
+Entonces profundiza todavía más su formación. En ese año y medio va a frecuentar pintores contemporáneos. Va a ver exposiciones, va a intentar colocar algunas de sus obras en París, que se muestren en alguna exposición colectiva, y nada de esto ocurre. Realmente son intentos fallidos hasta que regresa a Caracas en 1864 y se asocia con José Antonio Salas.
 
 Instalan, en la esquina de Principal, en la Plaza Bolívar, un comercio que se llamó Fotografía Artística de Tovar y Salas. En el anuncio que promovía el establecimiento comercial, se los voy a leer porque es muy interesante de lo que podía vivir un pintor entonces. Dicen: "En este establecimiento, frente al Palacio del Gobierno, se hace todo género de trabajos fotográficos desde las más pequeñas dimensiones hasta el tamaño natural.
 
@@ -84,7 +84,7 @@ Es cuando entonces su compañero de aulas en la escuela primaria, Antonio Guzmá
 
 Y que organiza junto con Ramón Bolet lo que se tiene como la primera exposición artística que hubo en la capital. En esa primera exposición artística estuvieron tres obras de Tovar y Tovar: La Miseria, el retrato de Isaac J. Pardo y Un estudio del natural. Este retrato de Isaac J. Pardo, por supuesto, debe ser el padre o el abuelo del gran historiador y escritor Isaac Pardo, un hombre del siglo XX.
 
-Junto a las obras de Tovar estaban también en esas paredes de aquella primera exposición caraqueña obras de Celestino Martínez, Anton Gehring, el alemán que pasó por aquí, Dénicanor y Ramón Bolet Peraza, los hermanos, y de Ramón de la Plaza. La afluencia de público fue mucho mayor de lo que se estimaba y se contabilizaron en esa exposición, a lo largo del período en que estuvo abierta, alrededor de 12 mil personas, lo cual era algo verdaderamente excepcional.
+Junto a las obras de Tovar estaban también en esas paredes de aquella primera exposición caraqueña obras de Celestino Martínez, Anton Gehring, el alemán que pasó por aquí, Nicanor y Ramón Bolet Peraza, los hermanos, y de Ramón de la Plaza. La afluencia de público fue mucho mayor de lo que se estimaba y se contabilizaron en esa exposición, a lo largo del período en que estuvo abierta, alrededor de 12 mil personas, lo cual era algo verdaderamente excepcional.
 
 Cuando termina la exposición, Spence regresa a Inglaterra y se lleva muchas de las piezas que él mismo había adquirido de estos jóvenes pintores venezolanos. El año 1872 va a ser importante en la vida caraqueña, venezolana y en la vida de Tovar también. ¿Por qué? Porque Guzmán Blanco decreta la construcción del Palacio Federal Legislativo y el edificio que actualmente funciona la Asamblea Nacional de Venezuela.
 
@@ -128,7 +128,7 @@ Trae una gran expectativa: ver cómo era la obra, qué dimensiones, cómo tratab
 
 Tenía una relación con la vida de las personas muy estrecha en aquel entonces. Entonces llega finalmente a Caracas el cuadro y llega a su sitio: el Salón de Sesiones del Consejo Municipal, que era la antigua capilla del Seminario de Santa Rosa, el lugar exacto donde tuvo lugar, valga la redundancia, la escena pintada por Tovar, es decir, la firma del Acta de la Independencia el 5 de julio de 1811. Tiempo después la obra se traslada al Salón Elíptico, pero cuando llega, llega al lugar donde los hechos ocurrieron.
 
-Sobre esta obra opina Enrique Bernardo Núñez que es un ícono definitivo similar a la Silba de Bello, a La vuelta a la patria de Pérez Bonalde, o a la música del Gloria al Bravo Pueblo. Ciertamente coincidimos con Núñez en que se trata de uno de los íconos de la nacionalidad fundamentales. Muy bien, luego, hacia 1883, cuando va a tener lugar el centenario del natalicio del Libertador y está gobernando Antonio Guzmán Blanco, se decide por continuar la celebración del natalicio proponiendo a Tovar y Tovar un nuevo encargo que va a conducir al firmado de un contrato entre el gobierno de Guzmán y Tovar y Tovar para la realización de unos lienzos.
+Sobre esta obra opina Enrique Bernardo Núñez que es un ícono definitivo similar a la Silva de Bello, a La vuelta a la patria de Pérez Bonalde, o a la música del Gloria al Bravo Pueblo. Ciertamente coincidimos con Núñez en que se trata de uno de los íconos de la nacionalidad fundamentales. Muy bien, luego, hacia 1883, cuando va a tener lugar el centenario del natalicio del Libertador y está gobernando Antonio Guzmán Blanco, se decide por continuar la celebración del natalicio proponiendo a Tovar y Tovar un nuevo encargo que va a conducir al firmado de un contrato entre el gobierno de Guzmán y Tovar y Tovar para la realización de unos lienzos.
 
 ¿Qué lienzos son esos, dónde los va a pintar, cuántos años le va a tomar y qué se espera del trabajo de Tovar? Es algo que veremos en la última parte del programa. Ya regresamos. Aludíamos en la parte anterior del programa el contrato, firmado entre Guzmán Blanco y Tovar y Tovar. Es un contrato donde el pintor se compromete a pintar siete grandes lienzos.
 

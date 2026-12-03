@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-II--Cap-8--Mara-Guinand-e2c1n0d"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/78748109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-16%2F355947399-44100-2-1635f949f27bd.m4a"
 palabras: 5977
-sha256_transcripcion: "35af3ede17bdaf973324e0ff4fa8eb0e250b262124aac12b1d591dbaf99b01f1"
+sha256_transcripcion: "2ee9e98f57bb98815555bfa9f11264d6803d75973fe6481fea74ffd2a9d8ee81"
 ---
 
 # Serie Los del podio II. Cap 8. María Guinand
@@ -52,7 +52,7 @@ En esa época también hacía ballet en la Escuela Interamericana de Ballet en L
 
 Cantaba en el coro de la Escuela de Música que dirigía Alberto Grau también. Después entró el bachillerato, empecé el bachillerato y seguí mis estudios normales, mis estudios de música. Yo tenía muchas inquietudes sociales y trabajé mucho en los grupos del colegio, en el centro de estudiantes, las palestras, en todo lo que era la acción, el barrio de Los Manolos, las clases de alfabetización. Y ese trabajo era sobre todo un trabajo docente, y a mí me apasionó desde siempre trabajar con gente y hacer docencia.
 
-En realidad, durante toda mi carrera escolar nunca pensé que definitivamente me inclinaría hacia la música, aunque no estaba segura tampoco cuando terminé mi bachillerato qué hacer, hacia dónde quería tomar. Claro, y cuando terminas el bachillerato entras a estudiar en la Universidad Católica Andrés Bello, claro. Y te toca la huelga estudiantil del año setenta y dos, tenías diecinueve años. ¿Hiciste huelga? También, me votaron de la Universidad Católica, también fui de las expulsadas; era yo creo de las más jóvenes.
+En realidad, durante toda mi carrera escolar nunca pensé que definitivamente me inclinaría hacia la música, aunque no estaba segura tampoco cuando terminé mi bachillerato qué hacer, hacia dónde quería tomar. Claro, y cuando terminas el bachillerato entras a estudiar en la Universidad Católica Andrés Bello, claro. Y te toca la huelga estudiantil del año setenta y dos, tenías diecinueve años. ¿Hiciste huelga? También, me botaron de la Universidad Católica, también fui de las expulsadas; era yo creo de las más jóvenes.
 
 En realidad fue una experiencia extraordinaria; en ese momento para mí la música era muy importante, pero estudiar en la universidad era también un gran reto. Y te interesaba la política. Me interesaba la política, me interesaba el cambio que pudiese producirse en la universidad; en ese momento conocí gente tan maravillosa como el padre Ugalde, como Arturo Sosa, el padre Weitak, todos aquellos grandes líderes, y Ovello, que era rector, así es. Tenernos que enfrentar, tener que escuchar, tener que acompañar y también tomar decisiones fueron unos años, yo creo, para mi familia un poco difíciles.
 
@@ -102,7 +102,7 @@ Un crecimiento exponencial que se vio acompañado también de la creación de m�
 
 Bueno, en la próxima parte del programa estamos conversando con María Guinand. ¿Nos cuentas cómo lograron eso? Porque en cada uno de esos lugares había un director coral que no podían ser Alberto y tú porque no tienen el don de la ubicuidad, ¿cómo se logró esto? Ya regresamos a Los del Podio con María Guinand.
 
-Conversando con María Guinand, con su vida y su obra. Nos estaba relatando cómo se fueron creando coros en empresas e universidades a lo largo de todo el país, pero ¿cómo lograron ustedes tener directores para cada una de esas? ¿Cómo se fueron formando? Mira, el proceso fue un proceso, no yo no diría...
+Conversando con María Guinand, con su vida y su obra. Nos estaba relatando cómo se fueron creando coros en empresas y universidades a lo largo de todo el país, pero ¿cómo lograron ustedes tener directores para cada una de esas? ¿Cómo se fueron formando? Mira, el proceso fue un proceso, no yo no diría...
 
 No fue un proceso vertical, o sea, no fue decretado. Eso fue un proceso absolutamente horizontal y yo pienso que la horizontalidad es la esencia del canto coral. O sea, tú no puedes decretar un movimiento coral, eso se va a ir dando. Entonces muchos coros querían hacer, muchos coros querían estar y siempre hubo espacios para la formación en algunos casos, por ejemplo, de primer nivel, niveles básicos, niveles medios y niveles más profesionales.
 
@@ -116,7 +116,7 @@ Bueno, hicimos toda una estrategia durante meses de trabajo muy detallado, muy p
 
 Claro, claro, yo pienso que es importantísimo que los padres que quieren que sus niños tengan la experiencia de la música lo hagan inicialmente en forma colectiva; es más enriquecedor hacerlo acompañado. Nosotros en la Fundación Schola Cantorum tenemos un programa de coros infantiles que llamamos Construir Cantando y los tenemos ubicados en la región capital. Nosotros no estamos en todo el país porque somos una fundación pequeña, también están los núcleos del sistema donde hay coro. Y donde los niños también pueden entrar a cantar y tocar, pero también pueden entrar a cantar; entonces yo sí diría que vale la pena que los padres y las madres de niños que tienen talento y que tienen deseos les den la oportunidad.
 
-Existen también otros coros pequeños de iniciativas privadas o en escuelas. Ha disminuido esa horizontalidad y ese esplendor en los últimos años, por todas las dificultades, particularmente económicas y de migraciones fuera del país. Pero yo diría que después de la pandemia todo ha empezado como a encausarse de nuevo, con mucho entusiasmo y deseos, para que esa historia que hemos construido siga su camino. Ahora, la voz es un instrumento, ¿verdad?
+Existen también otros coros pequeños de iniciativas privadas o en escuelas. Ha disminuido esa horizontalidad y ese esplendor en los últimos años, por todas las dificultades, particularmente económicas y de migraciones fuera del país. Pero yo diría que después de la pandemia todo ha empezado como a encauzarse de nuevo, con mucho entusiasmo y deseos, para que esa historia que hemos construido siga su camino. Ahora, la voz es un instrumento, ¿verdad?
 
 Así es. ¿Cómo aún...? Es decir, yo, un niño de 10 años que tiene buena voz pero le gusta el violín o le gusta el piano, ¿cómo puede decidir? O sea, ¿cómo se decide lo de la voz? Eso no lo puedes decidir a los diez años.
 
@@ -128,7 +128,7 @@ Entonces esos lazos son la esencia del canto coral. Eso va a ocurrir en febrero 
 
 Es decir, en el coro, el coro es como el paso inicial. Después, dependiendo del coro, por ejemplo la Schola Cantorum ha sido un coro que ha, digamos, no empieza desde cero sino que empieza en la Schola Cantorum a nivel ya donde tienes más lectura musical y más conocimiento o más experiencia. Y de la escuela han surgido grandes músicos, voces, o sea, Isabel Palacios, Ana María Fernández, Alfredo Rujeles, por mencionarte algunos de la primera escuela, pero las nuevas generaciones, Cristian Grases. Tantos otros directores, educadores musicales, cantantes y directoras de orquesta, es decir, encuentran en el coro y en una escuela una escuela de, a través del canto, también aprender estilos, historia, relacionarse con el mundo musical.
 
-Aprender repertorios, diversas obras, diversos compositores. Claro. Y tu faceta de formación musical, la composición, ¿ha tenido algún lugar?, es decir, ¿en algún momento pensaste? Me hubiese gustado mucho, pero sabes que en mi vida no ha habido tiempo, porque yo a la vez he tenido que dedicarme mucho para la herencia y organización de la institución. Porque en esto del canto coral, si no tienes una estructura o plataforma, si no tienes los recursos, las posibilidades, no puedes hacer nada.
+Aprender repertorios, diversas obras, diversos compositores. Claro. Y tu faceta de formación musical, la composición, ¿ha tenido algún lugar?, es decir, ¿en algún momento pensaste? Me hubiese gustado mucho, pero sabes que en mi vida no ha habido tiempo, porque yo a la vez he tenido que dedicarme mucho para la gerencia y organización de la institución. Porque en esto del canto coral, si no tienes una estructura o plataforma, si no tienes los recursos, las posibilidades, no puedes hacer nada.
 
 Y nosotros, ¿qué hicimos?, también abrirnos las ventanas hacia el mundo, exportar nuestro trabajo, decir aquí está Venezuela, esto somos nosotros, Latinoamérica tiene un potencial enorme coral y Venezuela tiene grandes compositores, y abriéndose la ventana hacia el mundo también pues se requerían recursos, se requería tiempo, se requería estructura. Eso exigía mucho. Y bueno, sí, yo te puedo decir que yo tuve la suerte de que alguien me dijera: bueno, María, lo hago por ti, simplemente te toca.
 

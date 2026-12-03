@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-5--Carlos-Oteyza-e1vh379"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/65620649/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F65620649%2Ff308bccbd0569900c23731f2c4f3398e.m4a"
 palabras: 7485
-sha256_transcripcion: "db4a9a8af20bcca637cb9b10c5b73ff814895d816b0f18cfdc2bc1ff0abf1f23"
+sha256_transcripcion: "c85b7ffc7e8d0c74691b60efdad4ea74bdbd589a0ad39a4c74fdd93e3fe92a77"
 ---
 
 # Serie Los del podio I. Cap 5. Carlos Oteyza
@@ -28,7 +28,7 @@ Y bueno, ya hay consumo; ahora uno lo ve en comparación a los otros países de 
 
 Es decir, vivir al lado, cerca de un colegio como me tocó a mí, ir a pie al colegio, tener campo de fútbol, béisbol. Y en una Venezuela, digamos, de prosperidad, si bien como todos sabemos los primeros años de los 50 vivíamos en dictadura, pero quiero decir de comodidad, como se veía, se veía muy bien. Entonces no tengo sino recuerdos bonitos y creo que buena parte del país, lo vamos a decir también, la prueba, porque por más que sea fue una época en que si tú no estabas al margen eras un privilegiado, era un momento en que había ascenso social, había crecimiento. Estamos de acuerdo, ¿no?
 
-Totalmente de acuerdo. Y fíjate lo siguiente: ese lema mundial de la Compañía de Jesús que a mí me gusta mucho, amar y servir, influyó mucho en tu formación, te pregunto. La formación de los jesuitas, viendo en retrospectiva tu vida, ha sido importante para tu trabajo y su manera de ser.
+Totalmente de acuerdo. Y fíjate lo siguiente: ¿ese lema mundial de la Compañía de Jesús que a mí me gusta mucho, amar y servir, influyó mucho en tu formación?, te pregunto. ¿La formación de los jesuitas, viendo en retrospectiva tu vida, ha sido importante para tu trabajo y su manera de ser?
 
 Seguramente sí, fue una formación, búsqueda también de la excelencia. Entonces, evidentemente que uno no se daba cuenta porque uno creía que todo el sistema de educación todo el mundo lo recibió igual que uno. Pero después se da cuenta cuando ve los diferentes colegios que de verdad fue una formación privilegiada. Y hubo un aspecto interesante, Rafael, en que yo formaba parte en esa época, los 13-14 años que uno está en plena adolescencia, del Centro Excursionista Loyola donde subía el Ávila.
 

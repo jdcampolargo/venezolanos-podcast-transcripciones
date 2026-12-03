@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-6-e8cbcr"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7793499/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F1ad9d77212261364927b1b341a66ffa3.m4a"
 palabras: 5026
-sha256_transcripcion: "37446faa4aa28fb43872e749a57c02306716760f9cd0d3cb7be2dcb4dab9f126"
+sha256_transcripcion: "242b489d214948b8f45d8b5ec13d1ba4af34ff461c709ff5aabe619bc5e61d86"
 ---
 
 # Siglo XIX Venezolano. Cap 6.
@@ -144,7 +144,7 @@ Y mientras Bolívar organiza su ejército y desde comienzos de febrero hasta el 
 
 Esto fue un desastre para Bolívar y su ejército. Si bien Morillo es herido de un lanzazo en la cadera, Bolívar pierde la mayor parte de la infantería y muchos pertrechos. Y además en esa batalla son heridos nada menos que Urdaneta, Anzoátegui, Valdés y Torres, y Bolívar logra huir hacia Calabozo y luego hacia el hato San Pablo.
 
-Y después se desplaza hacia San José de Tiznados y allí descansa en un hato cercano que se llama El Rincón de los Toros, donde sufre un atentado, el segundo; el atentado del Rincón de los Toros, el primero fue en Jamaica. ¡El atentado del Rincón de los Toros! ocurre el 16 de abril de 1818 y los hechos han sido relatados por el propio Bolívar en el Diario de Bucaramanga a Luis Perú de la Croix, y también lo relata el general Páez en su autobiografía.
+Y después se desplaza hacia San José de Tiznados y allí descansa en un hato cercano que se llama El Rincón de los Toros, donde sufre un atentado, el segundo; el atentado del Rincón de los Toros, el primero fue en Jamaica. El atentado del Rincón de los Toros ocurre el 16 de abril de 1818 y los hechos han sido relatados por el propio Bolívar en el Diario de Bucaramanga a Luis Perú de la Croix, y también lo relata el general Páez en su autobiografía.
 
 Las dos versiones coinciden perfectamente y señalan que los realistas estaban buscando el lugar de descanso de Bolívar en su hamaca que estaba colgada en una mata, y alguien les chismió que él estaba allí, pero estaban por su parte Bolívar y Santander dialogando mientras Bolívar se calzaba las botas sentado a la hamaca. Y comenzó una descarga que casi los mata a los dos, a Bolívar y a Santander, y a Briseño Méndez y a Ibarra, que estaban por allí, Pedro Briseño Méndez y Diego Ibarra. Pero milagrosamente ninguno fue alcanzado por los disparos, los favoreció la oscuridad de la noche y lograron escapar a pie hasta que al amanecer hallaron sus caballos.
 

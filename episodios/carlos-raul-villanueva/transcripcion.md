@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/carlos-raul-villanue
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Carlos-Ral-Villanueva-e638cl"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5398357/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Fcd6abd9e314292f38e88ce66401e4dc2.m4a"
 palabras: 5085
-sha256_transcripcion: "c55a78cd1aa8d98615f6d9d58dfa13c4309025bec56b62807931e122054121f9"
+sha256_transcripcion: "5122186651f47a573de0161d465a909bc71c386399b4b387640cf3864e575e82"
 ---
 
 # Carlos Raúl Villanueva
@@ -32,7 +32,7 @@ Ahora, se crea la Facultad de Arquitectura y Urbanismo. El doctor William Ossott
 
 Sigue diciendo Fossi: "El primer cuerpo consultivo en la facultad, o sea, su Consejo de Catedráticos, queda integrado en la siguiente forma: Willy Ossott, decano; Tomás Sanabria, director; Carlos Raúl Villanueva, Carlos Guinand, Diego Carbonell, Luis Eduardo Chatén y Ernesto Fuenmayor".
 
-Ese es el momento creacional, en dos etapas: primero Escuela de Arquitectura en 1941 y después Facultad de Arquitectura y Urbanismo ya en período lectivo 50-51. Echa esta aclaratoria, echemos un vistazo a lo que ha ocurrido antes y hallamos lo siguiente. Quienes primero hicieron arquitectura con vocación pública entre nosotros fueron los ingenieros: ese fue el caso de Olegario Meneses.
+Ese es el momento creacional, en dos etapas: primero Escuela de Arquitectura en 1941 y después Facultad de Arquitectura y Urbanismo ya en período lectivo 50-51. Hecha esta aclaratoria, echemos un vistazo a lo que ha ocurrido antes y hallamos lo siguiente. Quienes primero hicieron arquitectura con vocación pública entre nosotros fueron los ingenieros: ese fue el caso de Olegario Meneses.
 
 Estamos hablando del siglo XIX. Meneses diseñó la parte sur de la vieja Universidad Central de Venezuela, y también el desaparecido Cementerio de los Hijos de Dios. Por cierto, este cementerio fue un imán para los pintores y los fotógrafos; hay obras de Nikolá Ferdinandov, el ruso que vivió varios años en Venezuela. Hay una serie de fotografías de Alfredo Boulton sobre el Cementerio de los Hijos de Dios, que desapareció lamentablemente.
 
@@ -40,7 +40,7 @@ En Valencia estaba Alberto Lutoski, quien diseña el Mercado La Ciudad. En Carac
 
 Y también, a finales del siglo XIX, vamos a hallar a Antonio Malaucena, que diseña el Circo Metropolitano de Caracas. Este fue un coso taurino anterior al Nuevo Circo de Caracas y también vamos a tener que Alejandro Chatén diseña el Teatro Nacional, la Academia Militar de La Planicie, la Biblioteca Nacional, el Nuevo Circo de Caracas y el Hotel Miramar en Macuto. Como vemos, las obras de Chatén son muchas y de gran importancia.
 
-Comienza a ocurrir que en el siglo XX ya regresan al país o llegan por primera vez, según el caso, algunos venezolanos que han estudiado arquitectura en Europa o en Norteamérica porque en Venezuela no había donde estudiarla; ese va a ser el caso de Carlos Guinand, Sandos de Gustavo Wallace, de un vasco que se va a quedar toda su vida entre nosotros y que va a hacer una obra de gran importancia. Me refiero a Manuel Mujica Millán. También va a ser el caso de Carlos Raúl Villanueva, de quien estamos hablando hoy.
+Comienza a ocurrir que en el siglo XX ya regresan al país o llegan por primera vez, según el caso, algunos venezolanos que han estudiado arquitectura en Europa o en Norteamérica porque en Venezuela no había donde estudiarla; ese va a ser el caso de Carlos Guinand Sandoz, de Gustavo Wallace, de un vasco que se va a quedar toda su vida entre nosotros y que va a hacer una obra de gran importancia. Me refiero a Manuel Mujica Millán. También va a ser el caso de Carlos Raúl Villanueva, de quien estamos hablando hoy.
 
 De Mujica Millán no podemos dejar de señalar que trazó y construyó buena parte de las viviendas principales de la Urbanización Campo Alegre en Caracas. También es el arquitecto de la actual Catedral de Mérida, del Aula Magna de los edificios centrales de la Universidad de los Andes en Mérida, por citar algunas de las obras de Manuel Mujica Millán. Y entonces llegamos a uno de esos venezolanos que llega de Europa, que es Carlos Raúl Villanueva.
 

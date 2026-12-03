@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/juan-nuno"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Juan-Nuo-e6eldo"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5772152/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2F3e40bd98700ed5a16bf36c35c0cf22a0.m4a"
 palabras: 5813
-sha256_transcripcion: "a63667f1e28f590d3cab67090002f9239909625f93dc5bbc45dfcd80135a6279"
+sha256_transcripcion: "fd36ff76d2e35d754997595504d48c8c574358ef357ad593cc1f4dcbcda043cc"
 ---
 
 # Juan Nuño
@@ -116,7 +116,7 @@ Y yo vengo y le repregunto sobre un libro que a mí me gusta mucho de él que se
 
 Dos puntos, lo literario. Filosóficamente no queda nada o casi nada y esto me atrevo a decirlo hasta en los lugares sagrados académicos y discutirlo durante horas. Lo que queda filosóficamente de Sartre son sus primeros trabajos sobre psicología, el ensayo en la teoría de las salvaciones es muy interesante y moderno, también va a quedar su crítica sobre Husserl, pero el ladrillo de El ser y la nada conservará vigencia por algunos párrafos literarios excelentes. En la última parte del programa continuaremos ventilando la vida y obra de este extraordinario filósofo venezolano de origen español, Juan Nuño. Ya regresamos.
 
-Veníamos en la parte anterior del programa hablando de una entrevista con Juan Nuño, en la que yo le voy a repreguntar lo siguiente. Le digo regresando a la advertencia de 1980: allí califica al cristianismo como alimento de piaras y, sumando esto a las críticas fuertes que les hace el marxismo, pareciera que hacia ambas doctrinas tiene una animadversión común. El marxismo y el cristianismo llegarán a un acuerdo de convergencia o se seguirán disputando el mismo mercado, le pregunto, ¿y Nuño responde? Son dos cosas no incompatibles, estoy convencido que se están disputando el mismo mercado y de ello pueden salir arreglos o un enfrentamiento colosal, no voy a profetizar lo que va a salir, pero hay tendencias hacia el arreglo.
+Veníamos en la parte anterior del programa hablando de una entrevista con Juan Nuño, en la que yo le voy a repreguntar lo siguiente. Le digo regresando a la advertencia de 1980: allí califica al cristianismo como alimento de piaras y, sumando esto a las críticas fuertes que les hace el marxismo, pareciera que hacia ambas doctrinas tiene una animadversión común. ¿El marxismo y el cristianismo llegarán a un acuerdo de convergencia o se seguirán disputando el mismo mercado?, le pregunto, y Nuño responde: Son dos cosas no incompatibles, estoy convencido que se están disputando el mismo mercado y de ello pueden salir arreglos o un enfrentamiento colosal, no voy a profetizar lo que va a salir, pero hay tendencias hacia el arreglo.
 
 Por ejemplo, la Teología de la Liberación es una forma de tomar contacto con el otro lado. Pero además, la historia del cristianismo, que es mucho más rica que la del marxismo, autoriza pensar que el cristianismo siempre se las ha arreglado con sus enemigos y se las ha arreglado de mejor manera que es fagocitándolos. Y al final se apodera de toda la estructura enemiga, no impunemente, eso se hace recibiendo algún tipo de contaminación, pero al fin y al cabo quedando el cristianismo como único actor en escena. No me voy a remontar a los tiempos de Constantino, pero es evidente que el cristianismo dejó de ser aquella secta judía original para convertirse en la religión del imperio.
 

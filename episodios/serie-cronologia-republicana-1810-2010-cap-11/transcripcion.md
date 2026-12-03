@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-rep
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-11-e3k0euh"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/120650129/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-28%2F425034322-44100-2-23bc41eae287b.m4a"
 palabras: 5068
-sha256_transcripcion: "a767513b760a027e64590ad00fbbc9c8280aafb5406567460fd634f1925cbd3d"
+sha256_transcripcion: "6f44d17d8f7d73398c118801ea72273786e4f37cb6a420a2df1b04650312fda4"
 ---
 
 # Serie Cronología republicana 1810-2010. Cap 11.
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundour.com. Bienvenidos a Venezolanos, un programa sobre el país y su historia, en este capítulo 11 de la cronología republicana que venimos haciendo, que cubre de 1810 al año 2010.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundour.com. Bienvenidos a Venezolanos, un programa sobre el país y su historia, en este capítulo 11 de la cronología republicana que venimos haciendo, que cubre de 1810 al año 2010.
 
 Y este capítulo lo comenzamos con el 23 de enero de 1958. Recordemos que en noviembre de 1957 Pérez Jiménez anunció que las elecciones tendrían lugar bajo la modalidad de un plebiscito en el que los electores optarían por la continuación de su gobierno o no. Por supuesto, el resultado de los comicios del 15 de diciembre fue abrumadoramente favorable a Pérez Jiménez, cosa que la oposición denunció, de la manera que pudo en medio de la censura, como un fraude.
 

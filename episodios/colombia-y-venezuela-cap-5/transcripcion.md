@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/colombia-y-venezuela
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Colombia-y-Venezuela--Cap-5-e7s1je"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7259182/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F6387e59003b022da5d41c0209d6ecf5d.m4a"
 palabras: 5354
-sha256_transcripcion: "40392e0d4217c616a8da50b4835d110a5750f647db03180985c98832e8b20b5d"
+sha256_transcripcion: "2af06d7598f75ed1d384aa289435ff8aa7930119116ec7f2705a3c48c68e60a3"
 ---
 
 # Colombia y Venezuela. Cap 5
@@ -26,7 +26,7 @@ Van abordando, a través de distintos trabajos convocados por estos editores, 23
 
 Las relaciones sociales que en ellos se desarrollaban eran de una absoluta novedad en comparación con los modelos peninsulares, puesto que eran hombres dominados por la presencia femenina indígena debido a la ausencia de mujeres españolas, por lo menos en las primeras décadas del siglo XVI. Allí se fue creando un modo mestizo o indiano de alimentarse, de vestirse, de amoblar las viviendas y de hablar. Esto es un detalle muy importante.
 
-Por ejemplo, en el caso venezolano, gracias a estudios de José Liceo López en el Archivo de Indias, en Sevilla, sabemos que oficialmente se trasladaron alrededor de 5.000 peninsulares a Venezuela a lo largo de 300 años, un poco, pero también sabemos, de acuerdo con sus estudios, que de esos cinco mil apenas el 11% eran mujeres y muchas de esas mujeres eran monjas, de modo que eran célibes.
+Por ejemplo, en el caso venezolano, gracias a estudios de José Eliseo López en el Archivo de Indias, en Sevilla, sabemos que oficialmente se trasladaron alrededor de 5.000 peninsulares a Venezuela a lo largo de 300 años, un poco, pero también sabemos, de acuerdo con sus estudios, que de esos cinco mil apenas el 11% eran mujeres y muchas de esas mujeres eran monjas, de modo que eran célibes.
 
 De modo que tanto en Venezuela como en Colombia el proceso de mestizaje comenzó de inmediato, porque estos hombres venían solos y solteros en su gran mayoría. Se nos olvida que la influencia no solo se produjo de Europa hacia América, sino también al revés, cuando ellos señalan que esos españoles también fueron influidos en su manera de alimentarse, de vestirse y de amoblar sus viviendas. Y hasta hablar, pues, también eso es cierto y muy cierto.
 

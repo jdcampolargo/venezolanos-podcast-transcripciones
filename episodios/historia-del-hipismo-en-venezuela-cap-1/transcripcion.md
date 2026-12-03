@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-hipismo-en-venezuela-cap-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-hipismo-en-Venezuela--Cap-1-e7vd23"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7369219/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F23b3a18b080eeccac7b0ddfeda02f223.m4a"
-palabras: 4784
-sha256_transcripcion: "4950d608f2a2a03255a7106a9a1ea9b5f093a231882d3cd69c61678c53e16b5a"
+palabras: 4786
+sha256_transcripcion: "443cfc4e6a0f1a3f88c097bff2f2487995aad87edd59809ca63eb43d1fc25382"
 ---
 
 # Historia del Hipismo en Venezuela. Cap 1
@@ -82,7 +82,7 @@ Parece magia, pero no, eso es así. Bueno, durante las primeras décadas de crea
 
 Eso no hay duda alguna. En el pura sangre se advierten cuatro movimientos: el paso, el trote, el medio galope y el galope. Anne-Charlish también describe con una prosa poética muy hermosa los pasos del purasangre y su porte; su porte, vamos a leerles este párrafo, dice Anne-Charlish: "La alzada de pura sangre es variable con un promedio de dieciséis manos. Su pelaje fino y sedoso es generalmente negro, marrón, bayo o castaño, siendo menos común el zaino. Su aristocrática cabeza, con grandes ojos inteligentes, la soporta un cuello orgullosamente arqueado, con espaldas fuertes y amplio pecho. Su dorso corto, poderosa grupa y magníficas piernas todos contribuyen a su extrema velocidad, largo y fácil andar, y lo hacen el caballo más valioso del mundo".
 
-Bueno, ratos uno piensa que está escribiendo algo distinto a un caballo, porque es muy poética la descripción. Bueno, veamos qué enfermedades, qué afecciones aquejan al pura sangre. Son varias: las fatigas musculares muy frecuentes, sobre todo después de arduos entrenamientos, o después de las carreras también, que son fatigadísimos. ¿Qué otra lesión? Pues las lesiones en articulaciones son comunes. Son comunes el entumecimiento y calambre, dolor de espalda y embarramiento.
+Bueno, a ratos uno piensa que está escribiendo algo distinto a un caballo, porque es muy poética la descripción. Bueno, veamos qué enfermedades, qué afecciones aquejan al pura sangre. Son varias: las fatigas musculares muy frecuentes, sobre todo después de arduos entrenamientos, o después de las carreras también, que son fatigadísimos. ¿Qué otra lesión? Pues las lesiones en articulaciones son comunes. Son comunes el entumecimiento y calambre, dolor de espalda y embarramiento.
 
 Son frecuentes en los purasangres las fracturas, aunque no suelen ser fatales. Hay otra afección que sí puede hacerlo si no se trata a tiempo, me refiero al cólico; esos cólicos que les dan a los pura sangre pueden ser por causa de indigestión, por obstrucción intestinal o una úlcera gástrica; en cualquier caso, si no se tratan a tiempo son fatales. El cuidado del purasangre pasa por vacunas periódicas, desparasitación, por supuesto, una alimentación balanceada, administración de vitaminas y minerales, entre otras prescripciones. Veamos ahora los antecedentes históricos tanto americanos como venezolanos del caballo y, en particular, el pura sangre.
 
@@ -100,7 +100,7 @@ Y fíjense, de nuevo son dos caballos, un desafío de caballos. Bueno, como vemo
 
 Por cierto, un espectáculo siempre dominical. También constatamos que al general Páez le gustaban mucho las apuestas y las carreras, pero se ve que ello no fue suficiente como para promover la construcción del hipódromo. Tampoco lo hicieron los hermanos Monagas en su paso por la presidencia, José Tadeo y José Gregorio. Y luego, pues, en medio de la Guerra Federal, muy poco probable que se construya un hipódromo en ninguna parte; las guerras siempre son terribles y devastadoras y en medio de la guerra era improbable que hubiese espacio mental para proyectar un hipódromo.
 
-Ya después, con la llegada de Guzmán Blanco al poder en 1870 y la concertación pacífica entre los caudillos regionales, las condiciones fueron dándose para que se construyera el primer hipódromo que hubo en Venezuela. Y no estamos hablando de un hipódromo en Caracas ni en Maracaibo ni en Valencia. Estamos hablando del Hipódromo del Callao, el primer hipódromo que se construyó en Venezuela en 1876, y ustedes están preguntando por qué. ¿Porque el Callao o qué pasó allí? Y la verdad es que todo se debe a la iniciativa de un empresario, de don Antonio Liccioni.
+Ya después, con la llegada de Guzmán Blanco al poder en 1870 y la concertación pacífica entre los caudillos regionales, las condiciones fueron dándose para que se construyera el primer hipódromo que hubo en Venezuela. Y no estamos hablando de un hipódromo en Caracas ni en Maracaibo ni en Valencia. Estamos hablando del Hipódromo del Callao, el primer hipódromo que se construyó en Venezuela en 1876, y ustedes están preguntando por qué. ¿Por qué el Callao o qué pasó allí? Y la verdad es que todo se debe a la iniciativa de un empresario, de don Antonio Liccioni.
 
 ¿Quién era Antonio Liccioni? Un corso nacido en el pueblo de Pino en 1817, y ese corso había migrado a los llanos de Casanare, en Colombia, y estando allí dedicado a la cría de ganado conoce a Juan Crisóstomo Falcón y a Antonio Guzmán Blanco, quienes se habían refugiado en territorio colombiano después de la derrota en la batalla del Coplé, estamos hablando de 1860. Ambos caudillos, tanto Falcón como Guzmán Blanco, hay que diferenciarlo con su padre Antonio Leocadio, entusiasmaron a Liccioni a venir a Venezuela cuando ellos tomaran el poder, y así fue. Este corso se anima cuando ellos llegan al poder en 1863-1864, cruza la frontera y se establece en Ciudad Bolívar, Angostura.
 

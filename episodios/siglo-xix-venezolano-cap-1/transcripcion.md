@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-1-e8c72e"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7789070/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2Fe918f5fcd1d146ea34942313d622a50c.m4a"
-palabras: 4773
-sha256_transcripcion: "c4fbb885385add6b300a95901246ad425c9feb04f328b06c72a471db44e879e6"
+palabras: 4772
+sha256_transcripcion: "be7f1d5f51e77fa6c7a7d2c409161fb2365c374d1a370c32da76ce20de8d4146"
 ---
 
 # Siglo XIX Venezolano. Cap 1
@@ -38,7 +38,7 @@ Un conjunto de 13 provincias británicas en la América del Norte se independiza
 
 A partir de 1786 el rey crea la Real Audiencia de Caracas y es aquí donde se van a ventilar los juicios que los súbditos españoles de la Capitanía General de Venezuela tienen entre ellos o frente al Estado, a los organismos públicos o entre los particulares. De modo que ese también es un paso importante en la consolidación de esa unidad política. Después vamos a tener, en este camino hacia la libertad, la rebelión de José Leonardo Chirino en 1795.
 
-En Coro, donde se revela con buena parte de la población esclava frente a la autoridad, lo interesante es que él alude a la ley de los franceses. Él ya sabe que ha pasado algo en Francia, que se llama la Revolución Francesa, en 1789, y lo está inspirando a él seis años después, en 1795. En la ciudad de Coro esta rebelión es sofocada, pero es un primer indicio de libertad y el segundo, en ese siglo XVIII, es ya de más importancia porque es el proyecto Manuel Gual y José María España. Este episodio lo tiene muy bien estudiado Pedro Grases, un volumen de estudio sobre el origen de la rebelión de Gual y España.
+En Coro, donde se rebela con buena parte de la población esclava frente a la autoridad, lo interesante es que él alude a la ley de los franceses. Él ya sabe que ha pasado algo en Francia, que se llama la Revolución Francesa, en 1789, y lo está inspirando a él seis años después, en 1795. En la ciudad de Coro esta rebelión es sofocada, pero es un primer indicio de libertad y el segundo, en ese siglo XVIII, es ya de más importancia porque es el proyecto Manuel Gual y José María España. Este episodio lo tiene muy bien estudiado Pedro Grases, un volumen de estudio sobre el origen de la rebelión de Gual y España.
 
 Y hay que señalar lo siguiente: el 3 de febrero de 1796 se tiene previsto que estalle una revolución en el día de San Blas en España, la Revolución Liberal. ¡En España! Pero esa rebelión en España es develada antes y no tiene lugar. ¿Qué se proponían aquellos revolucionarios españoles? Suplantar a la monarquía española por una república, porque eran liberales.
 
@@ -90,7 +90,7 @@ Y bien, este hombre logra que la corona británica lo respalde para invadir tier
 
 Y el 27 de abril intentan desembarcar en Ocumare, pero los espías del capitán general de entonces, Manuel Guevara y Vasconcelos, le habían informado de las peripecias de Miranda, que sus fuerzas lo esperaban para derrotarlo. Las goletas son atrapadas por dos barcos españoles, son apresados 58 tripulantes. El Leander logra escapar y recala en Bonaire ese mismo día. Este intento de Ocumare ha fracasado: 10 de los tripulantes son ahorcados en Puerto Cabello tres meses después y el resto queda prisionero.
 
-De modo que Guevara y Vasconcelos no le tiembla el pulso. El Leander navega de buen aire a Trinidad, luego a Granada y Barbados, buscando un apoyo inglés más efectivo. Y el 23 de julio sale la segunda expedición mirandina desde Trinidad, con más gente y nuevos pertrechos. Intentan tomar Margarita pero son repelidos.
+De modo que Guevara y Vasconcelos no le tiembla el pulso. El Leander navega de Bonaire a Trinidad, luego a Granada y Barbados, buscando un apoyo inglés más efectivo. Y el 23 de julio sale la segunda expedición mirandina desde Trinidad, con más gente y nuevos pertrechos. Intentan tomar Margarita pero son repelidos.
 
 Incluso una de las embarcaciones es tomada por una nave española. Pasan la noche en Coche y al día siguiente siguen hacia Coro, lugar escogido para el desembarco. El 3 de agosto de 1806 Miranda toca tierra e iza la bandera de Venezuela por primera vez en tierra firme, amarillo, azul y rojo. Pero no hay nadie en La Vela de Coro esperándolo, tampoco en la ciudad de Coro.
 

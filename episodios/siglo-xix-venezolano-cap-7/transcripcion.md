@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-7-e8cbf0"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7793568/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F3e9e7771846c64d29df5959837bb85c4.m4a"
 palabras: 5242
-sha256_transcripcion: "bfa73ecd09b02d1af2cdc12000d989aa52d6126d77243e7ade82e401b3e048ec"
+sha256_transcripcion: "56cfb7cc76a9bccbe0b752b01dd738f3a5d78bb8e32d60842648af5eec3df3ee"
 ---
 
 # Siglo XIX Venezolano. Cap 7
@@ -82,7 +82,7 @@ Entonces Morillo también cruza el Arauca y va a su encuentro. Tenemos a Morillo
 
 Morillo tiene mil doscientos hombres, le cortan el paso a Páez y sus lanceros. Y cuando Páez los ve venir, implementa su plan y retrocede. Se deja perseguir hasta que se voltea al grito de "vuelvan caras", se lanza sobre el enemigo y los españoles desconcertados son lanceados con gran furia por los llaneros, y para colmo de males en la retirada aparatosa van atropellándose a sí mismos y causándose estragos ellos mismos hasta que se refugian en los bosques de las inmediaciones.
 
-Entre los héroes de esta acción en las Queseras del Medio, es justicia recordar a los coroneles Cornelio Muñoz y Francisco Aramendi, así como a los tenientes coroneles Francisco Farfán, José Manuel Ráis, Juan José Rondón, el famoso Rondón, y Leonardo Infante. Esta saña es vista por todo el ejército patriota, lleva el prestigio de Páez hasta la cúspide y Bolívar redacta una proclama consagrando a los 150 lanceros como héroes. Por su parte Morillo se retira hacia Chaguas y Bolívar se retira hacia Caujaral, de modo que esta es la acción bélica de las Queseras del Medio.
+Entre los héroes de esta acción en las Queseras del Medio, es justicia recordar a los coroneles Cornelio Muñoz y Francisco Aramendi, así como a los tenientes coroneles Francisco Farfán, José Manuel Ráis, Juan José Rondón, el famoso Rondón, y Leonardo Infante. Esta hazaña es vista por todo el ejército patriota, lleva el prestigio de Páez hasta la cúspide y Bolívar redacta una proclama consagrando a los 150 lanceros como héroes. Por su parte Morillo se retira hacia Achaguas y Bolívar se retira hacia Caujaral, de modo que esta es la acción bélica de las Queseras del Medio.
 
 En la próxima parte del programa continuamos con estos y otros hechos. Ya regresando, en el anterior del programa estuvimos viendo el hecho bélico de las Queseras del Medio, y mientras tanto también Bolívar avanzaba en su proyecto de ir hacia Nueva Granada. Y los días previos al comienzo de la marcha hacia allá, Bolívar reorganiza a su ejército en función de lo que se propone. Soublette continúa como jefe del estado mayor, a Páez le ordena distraer a Morillo avanzando hacia Cúcuta, pero finalmente no lo hace y permanece dominando sus predios Páez.
 
@@ -134,6 +134,6 @@ Tampoco podían rendirse. Así es como Bolívar, que está en enero de 1821 en B
 
 Por su parte, de la Torre advierte que se ha violado el armisticio, entonces Bolívar regresa a Venezuela y el 28 de abril de 1821 rompe formalmente el armisticio y prepara la batalla final, que como sabemos no fue tal porque la última batalla no fue la Batalla de Carabobo el 24 de junio de 1821, sino la batalla naval en el lago de Maracaibo en 1823. Pero esta sí va a ser la última batalla en Venezuela en que participa Bolívar, por eso se ha señalado tan insistentemente a la Batalla de Carabobo como la última cuando en el fondo no lo fue.
 
-En nuestro próximo programa vamos a ver la Batalla de Carabobo, el Congreso de Cúcuta de 1821 y la campaña del sur de Bolívar y de Sucre, y cómo va ascendiendo la estrella de Antonio José de Sucre, y veremos también la Batalla del Lago de Maracaibo, y cuando Páez toma Puerto Cabello y allí sí pues terminan los españoles en Venezuela. Pero eso será nuestro próximo programa, como siempre ha sido un gusto hablar para ustedes. Me acompañan en la producción Fernando Camacho e Inmaculada Sebastiano y en el control técnico Giancarlo Caravaggio.
+En nuestro próximo programa vamos a ver la Batalla de Carabobo, el Congreso de Cúcuta de 1821 y la campaña del sur de Bolívar y de Sucre, y cómo va ascendiendo la estrella de Antonio José de Sucre, y veremos también la Batalla del Lago de Maracaibo, y cuando Páez toma Puerto Cabello y allí sí pues terminan los españoles en Venezuela. Pero eso será nuestro próximo programa, como siempre ha sido un gusto hablar para ustedes. Me acompañan en la producción Fernando Camacho e Inmaculada Sebastiano y en el control técnico Giancarlos Caraballo.
 
 A mí me consiguen en mi correo electrónico, Rafael Arráiz arroba Hotmail, o en Twitter, arroba Rafael Arráiz, hasta nuestro próximo encuentro de esta serie sobre la historia política venezolana del siglo XIX. ¡Suscríbete!

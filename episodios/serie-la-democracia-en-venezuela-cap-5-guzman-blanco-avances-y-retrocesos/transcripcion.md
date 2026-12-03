@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-5-guzman-blanco-avances-y-retrocesos"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-La-democracia-en-Venezuela--Cap-5--Guzmn-Blanco-avances-y-retrocesos-e2595h6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/71652326/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F71652326%2Ffe631fddc9fc6047463b218b574739ba.m4a"
-palabras: 5287
-sha256_transcripcion: "5789cea9070acc6ae5bbd3bf1788628ecd5fa75dd49b98b776d44e5c70a269cd"
+palabras: 5288
+sha256_transcripcion: "fb41b47af640e2cf51d156b0a1758419ff0e6d574661cf97b70ba47ef6ab889a"
 ---
 
 # Serie La Democracia en Venezuela. Cap 5. Guzmán Blanco: avances y retrocesos.
 
 ## Transcripción
 
-Suscríbete. Este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Abier-Virgoz, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. También puedes seguir la transmisión en vivo en MundoUR.com: es buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos puedes seguir en arroba mundourweb y arroba Radio Escuela UR.
+Suscríbete. Este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. También puedes seguir la transmisión en vivo en MundoUR.com: es buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos puedes seguir en arroba mundourweb y arroba Radio Escuela UR.
 
 En este quinto capítulo de esta serie que venimos desarrollando, La democracia en Venezuela, vamos a hablar de los años de gran influencia de Antonio Guzmán Blanco. Y cómo, en esos años, el proyecto democrático venezolano se vio en algunos casos favorecido y en otros casos realmente disminuido.
 
@@ -28,7 +28,7 @@ Vamos a llevar una relación de estos hechos. Este es un período de influencia 
 
 De modo que Guzmán Blanco va a desempeñar la presidencia de la República una primera vez entre 1870 y 1877, una segunda vez entre 1879 y 1884, y una tercera entre 1886 y 1888. Paz absoluta no hubo, tuvo períodos. Ese primer período presidencial del abogado de la Universidad Central de Venezuela, que era Antonio Guzmán Blanco, se conoce como el Septenio.
 
-Y, a la vez, general hecho en el campo de batalla, ese primer período se inicia —como dije antes— con la entrada triunfante a Caracas del hijo de Antonio Leocadío Guzmán al frente de la Revolución de Abril. Allí va a tener un éxito que consiste en haber congregado en torno al mosaico de los caudillos regionales que estaban batallando en contra de José Ruperto Monagas. Y esos caudillos regionales estuvieron dispuestos a reconocer la supremacía de Guzmán Blanco y sumarse al ejército desde el momento mismo en que desembarcó en Curamichate, procedente de Curaçao.
+Y, a la vez, general hecho en el campo de batalla, ese primer período se inicia —como dije antes— con la entrada triunfante a Caracas del hijo de Antonio Leocadio Guzmán al frente de la Revolución de Abril. Allí va a tener un éxito que consiste en haber congregado en torno al mosaico de los caudillos regionales que estaban batallando en contra de José Ruperto Monagas. Y esos caudillos regionales estuvieron dispuestos a reconocer la supremacía de Guzmán Blanco y sumarse al ejército desde el momento mismo en que desembarcó en Curamichate, procedente de Curaçao.
 
 Así fue como su ejército llegó a reunir cerca de 8000 hombres y se impuso en las inmediaciones de Caracas sobre el de José Ruperto Monagas, que era mucho menor en número y poderío. De inmediato Guzmán Blanco va a reconocer la Constitución Nacional de 1864, iba a nombrar su gabinete. De modo que el poder no era un instrumento extraño para Guzmán Blanco, lo había conocido muchísimo durante el gobierno de Falcón y además había nacido en un hogar donde su padre buscó el poder todos los minutos de su vida, de modo que había crecido muy cerca de los mecanismos del laberinto del poder.
 
@@ -64,7 +64,7 @@ En ella, dos reformas en relación con la constitución anterior son dignas de m
 
 Luego la promulgación de esta constitución de 1874 fue la gota que rebasó el vaso para los generales Pulido y Colina, quienes estuvieron al lado de Guzmán hasta ese momento; se alzan en armas. Y esta vez el ejército de Guzmán ya tiene 20 mil hombres, mientras que estos adversarios, Pulido y Colina, no llegan a la mitad. Bueno, por supuesto el poder constituido tuvo una victoria y Guzmán sigue en sus cambios; uno de ellos fue el cambio del nombre de su partido: dejaría de llamarse Partido Liberal y ahora se denominaría Gran Partido Liberal Amarillo.
 
-Guzmán soñaba con que la mayoría de los candidatos presidenciales surgieran de ese partido, así fue. El debate electoral se animó a partir de finales de 1875. Y después de haber apoyado al general Herménez Hildo Sabarce, Guzmán se decide por la candidatura del general Francisco Linares Alcántara, uno de los caudillos que lo siguió desde el momento mismo de su desembarco en Curamichate.
+Guzmán soñaba con que la mayoría de los candidatos presidenciales surgieran de ese partido, así fue. El debate electoral se animó a partir de finales de 1875. Y después de haber apoyado al general Hermenegildo Zavarce, Guzmán se decide por la candidatura del general Francisco Linares Alcántara, uno de los caudillos que lo siguió desde el momento mismo de su desembarco en Curamichate.
 
 Guzmán Blanco entregó la Presidencia de la República el 20 de febrero de 1877 y el 18 de mayo se embarca con destino a Francia por el puerto de La Guaira, en condición de ministro plenipotenciario del gobierno de Venezuela; así era como se llamaban entonces los embajadores. Él se va de embajador a Francia.
 
@@ -72,7 +72,7 @@ Bien, por su parte Linares Alcántara se impuso y al asumir el cargo juró hacer
 
 Esto ha debido poner ya en guardia a Guzmán, que estaba en París, y esto lo hizo Linares Alcántara apenas Guzmán tenía seis días embarcado en la nave que lo llevaba a Francia, de modo que venía un cambio. Y la reacción contra Guzmán, encarnada por Linares Alcántara, tomó cuerpo muy rápidamente y se convoca a una Asamblea Nacional Constituyente buscando que se regresara al período de cuatro años que fijaba la Constitución del 64 y no al período de dos años.
 
-Bueno, esto puso en aviso a Guzmán, ya entendió Guzmán lo que se proponía Linares. Linares fue avanzando en su reforma, fue sumando seguidores a su persona y realmente llegó a tener un caudal importante de gente que respaldaba todas las reformas antiguzmancistas. Pero, estando en funciones de gobierno, Linares Alcántara en La Guaira enferma súbitamente de una afección bronquial, y fallece en la casa del compañero Gipuzcoana el 30 de noviembre de 1878. Pues la sorpresa fue mayúscula, esto no estaba en el panorama de nadie.
+Bueno, esto puso en aviso a Guzmán, ya entendió Guzmán lo que se proponía Linares. Linares fue avanzando en su reforma, fue sumando seguidores a su persona y realmente llegó a tener un caudal importante de gente que respaldaba todas las reformas antiguzmancistas. Pero, estando en funciones de gobierno, Linares Alcántara en La Guaira enferma súbitamente de una afección bronquial, y fallece en la casa de la Compañía Guipuzcoana el 30 de noviembre de 1878. Pues la sorpresa fue mayúscula, esto no estaba en el panorama de nadie.
 
 Y entonces Nicanor Bolet Peraza le propone a la Asamblea Constituyente que se designe al general José Gregorio Valera, un hermano de Linares Alcántara, como designado para sustituirlo. Y el general Gregorio Sedeño, por su lado, se alza en armas y busca el poder por la vía de las armas con una revolución que se llamó reivindicadora, cuyo objeto era regresar al poder de Guzmán Blanco. Y eso fue lo que ocurrió, eso fue lo que ocurrió.
 
@@ -90,7 +90,7 @@ Y ocurrió muy pronto que los ingresos que recibían los ferrocarriles no cumpl�
 
 A partir de marzo de 1882, buena parte del año 82 la empleó Guzmán en preparar el gabinete, ya que se cumpliría el centenario del natalicio del Libertador y por este motivo Guzmán presiona intensamente a la compañía inglesa que estaba construyendo el ferrocarril Caracas-La Guaira, para que pudiese inaugurarse en el año centenario del nacimiento de Bolívar. Y se inauguran en Parque Carabobo la Iglesia de la Santa Capilla y la Exposición Nacional, que a manera parisina se montó en Caracas con el objeto de dar a conocer los progresos industriales y artísticos del país. Este año además, Guzmán funda la Academia Venezolana de la Lengua, correspondiente de la Real Academia Española.
 
-Él fue su primer director; coinciden diversos historiadores acerca de la importancia de 1883 como el año que comenzó el culto bolivariano en Venezuela. Este bienio, 1882-1884, concluye con la determinación por parte del ilustre americano de no optar a un nuevo período y el Consejo Federal elige al candidato de Guzmán, que era Joaquín Crespo. Bueno, el bienio que va a gobernar Crespo entre el año 84 y 86, Crespo no se revela contra Guzmán como sí lo hizo Linares Alcántara, más bien desarrolló una continuación de su obra. Y Guzmán vuelve y es electo para el bienio que sigue, que sería el de 1886.
+Él fue su primer director; coinciden diversos historiadores acerca de la importancia de 1883 como el año que comenzó el culto bolivariano en Venezuela. Este bienio, 1882-1884, concluye con la determinación por parte del ilustre americano de no optar a un nuevo período y el Consejo Federal elige al candidato de Guzmán, que era Joaquín Crespo. Bueno, el bienio que va a gobernar Crespo entre el año 84 y 86, Crespo no se rebela contra Guzmán como sí lo hizo Linares Alcántara, más bien desarrolló una continuación de su obra. Y Guzmán vuelve y es electo para el bienio que sigue, que sería el de 1886.
 
 Bueno, así fue, él regresa ya de París porque en los dos años de Joaquín Crespo estuvo de nuevo como embajador en Europa y Guzmán es electo, por supuesto, en abril por el Consejo Federal de Gobierno y desembarca en La Guaira. Ya entonces su hija Carlota Guzmán y Barra se había casado con el duque de Morny; era una de las grandes aspiraciones de Guzmán que sus hijas se casaran con nobles franceses o europeos, con que ella entrara en la nómina de la realeza europea, casándose con un duque.
 
@@ -118,7 +118,7 @@ A partir de entonces el conflicto va en ascenso, Crespo se alza en armas y denom
 
 Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para algunas sugerencias sobre este espacio, estamos de regreso con Venezolanos. Somos Unión Radio Cultural.
 
-Joaquín Crespo, al frente de la Revolución Legalista, entra a Caracas el 6 de octubre de 1892 y de inmediato toma medidas. El embargo de los bienes de 340 funcionarios del gobierno saliente de Andueza Palacio; Crespo se negaba a reconocer las deudas en que habían ocurrido el Estado con motivo de las acciones militares que adelantó Andueza para defenderse del propio Crespo, era un tema complejo. Bueno, el gobierno de Crespo, después de las negociaciones del rigor, llega a un acuerdo con el Banco de Venezuela, dirigido por Manuel Antonio Matos, acerca del pago que el Estado había contraído con la institución bancaria.
+Joaquín Crespo, al frente de la Revolución Legalista, entra a Caracas el 6 de octubre de 1892 y de inmediato toma medidas. El embargo de los bienes de 340 funcionarios del gobierno saliente de Andueza Palacio; Crespo se negaba a reconocer las deudas en que había incurrido el Estado con motivo de las acciones militares que adelantó Andueza para defenderse del propio Crespo, era un tema complejo. Bueno, el gobierno de Crespo, después de las negociaciones del rigor, llega a un acuerdo con el Banco de Venezuela, dirigido por Manuel Antonio Matos, acerca del pago que el Estado había contraído con la institución bancaria.
 
 Por otra parte, Crespo promueve una asamblea constituyente que va a redactar una nueva Constitución, que es promulgada el 12 de junio de 1893. Esa constitución regresó al período constitucional de cuatro años y se logró, por la vía de una revolución armada, volver al período de cuatro años. Se instituyó de nuevo en la Constitución del 93 el voto directo y se instituyó de nuevo el voto secreto. De modo que se subsanan los retrocesos democráticos en que se habían incurrido durante los gobiernos de Guzmán Blanco y Crespo, pues en una actitud verdaderamente democrática en ese momento promueve esto.
 

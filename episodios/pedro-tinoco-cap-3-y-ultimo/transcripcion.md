@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "empresas-e-industria-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/pedro-tinoco-cap-3-y-ultimo"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Pedro-Tinoco--Cap-3-y-ltimo-e1ia90t"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/51765725/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F51765725%2F403fe85fcf78306a7e84650526b3b03c.m4a"
-palabras: 5269
-sha256_transcripcion: "0260f29c2e939272c4b498638d370182789e1750cb69a77e3cf9d18989a20949"
+palabras: 5268
+sha256_transcripcion: "8ba4e75a550899aa2e6989aa2cd9527b8aa843458d3532ced2a14e15cf72068c"
 ---
 
 # Pedro Tinoco. Cap 3 y último
@@ -128,7 +128,7 @@ Bien, Pedro Tinoco falleció el 30 de marzo de 1993, tenía 65 años y bueno, es
 
 Lo primero que hay que decir es una trayectoria sorprendente por varios motivos. Lo primero que surge es advertir que no cursó sus estudios primarios y secundarios en Venezuela, de modo que sus amigos de infancia e adolescencia quedaron en Suiza y los Estados Unidos. Y realmente su destino venezolano comienza a forjarse a los 16 años cuando regresa a vivir en Caracas.
 
-De tal modo que todo el sentimiento de nacionalidad le fue transmitido por su padre, no por la madre que estaba ausente sino por el padre, y ha debido ser portentoso el sentido de venezolaneidad del padre porque Tinoco fue un venezolano con raíces muy profundas aquí. Y por otra parte, es cierto que regresa al país a trabajar en el escritorio de su padre, que no era cualquier oficina sino uno de los bufetes principales de Venezuela. De tal modo que no le toca crear una firma y un prestigio, sino que le toca incrementarlo e engrandecerlo.
+De tal modo que todo el sentimiento de nacionalidad le fue transmitido por su padre, no por la madre que estaba ausente sino por el padre, y ha debido ser portentoso el sentido de venezolaneidad del padre porque Tinoco fue un venezolano con raíces muy profundas aquí. Y por otra parte, es cierto que regresa al país a trabajar en el escritorio de su padre, que no era cualquier oficina sino uno de los bufetes principales de Venezuela. De tal modo que no le toca crear una firma y un prestigio, sino que le toca incrementarlo y engrandecerlo.
 
 Es decir, la plataforma desde la que despega sus viajes es óptima para sus propósitos: el derecho, la economía y el sistema financiero e incluso la vida política. Dicho de otro modo, el padre le entrega un testigo ya muy avanzado en carrera y a él le toca llevarlo mucho más lejos, pero con ventaja sobre sus competidores. Por supuesto, esto lejos de demeritarlo lo interpela con mayores exigencias y más responsabilidades.
 
@@ -150,4 +150,4 @@ Eso dice Omar Camero Zamora. Bien. Y hemos estado acercándonos al final del bre
 
 El mundo de la asesoría empresarial, el mundo del derecho, y bueno, un factor fundamental para entender la Venezuela que va de 1955 a 1993, fecha en la que él va a irse de este mundo. Y quizás ahora podríamos agregar que tampoco se entienden los años que le suceden cuando, por su ausencia, pudiera pensarse que el país comenzó a transitar por territorios un tanto difíciles y quizá allí no estuvo Tinoco para advertir las tempestades que se avecinaban, ¿verdad?, en materia económica y política.
 
-No creo que me reste señalar nada de lo fundamental el tránsito vital de Pedro Tinoco por este mundo. Creo que hemos dado una vuelta bastante completa en estos tres capítulos que me hemos dedicado a su vida y obra y nos ha permitido acercarnos a la Venezuela política, empresarial, financiera y jurídica de la segunda mitad del siglo XX venezolano. Como siempre ha sido un placer hablar para ustedes. Soy Rafael Arráiz Lucca. Me consiguen en mi correo electrónico rafaelarraiz@hotmail.com, me consiguen en Twitter, arroba rafaelarraiz. Me acompaña en la producción Inmaculada Sebastiano y en la Dirección Técnica está Jean Caraballo, siempre diligente en sus tareas. Hasta nuestro próximo encuentro cuando comenzaremos otra serie en nuestro programa Venezolanos.
+No creo que me reste señalar nada de lo fundamental el tránsito vital de Pedro Tinoco por este mundo. Creo que hemos dado una vuelta bastante completa en estos tres capítulos que hemos dedicado a su vida y obra y nos ha permitido acercarnos a la Venezuela política, empresarial, financiera y jurídica de la segunda mitad del siglo XX venezolano. Como siempre ha sido un placer hablar para ustedes. Soy Rafael Arráiz Lucca. Me consiguen en mi correo electrónico rafaelarraiz@hotmail.com, me consiguen en Twitter, arroba rafaelarraiz. Me acompaña en la producción Inmaculada Sebastiano y en la Dirección Técnica está Jean Caraballo, siempre diligente en sus tareas. Hasta nuestro próximo encuentro cuando comenzaremos otra serie en nuestro programa Venezolanos.

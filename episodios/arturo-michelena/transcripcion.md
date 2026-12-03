@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "arte-y-musica-en-venezuela", "cultura-en-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/arturo-michelena"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arturo-Michelena-e6eksp"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5771609/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2F87d44c4eab5d26d7358691ce1f01e533.m4a"
-palabras: 5104
-sha256_transcripcion: "c9c1b844df93392c7b97fee82dffdd28129e90dce1c42ecda2d5d3cddfb85142"
+palabras: 5105
+sha256_transcripcion: "14713aebd441989a88a5aa612c5ddacc2e7b396ce2f3e8496367facb5e87091a"
 ---
 
 # Arturo Michelena
@@ -92,7 +92,7 @@ No cabe duda de que la escogencia de Laurens como maestro fue obra de las sugere
 
 Veamos varios factores que inciden en esto. En primer lugar, su maestro era opuesto al impresionismo, nos referimos a Laurens. En segundo lugar, su introductor, Tovar y Tovar, también era opuesto o no le interesaba simplemente. Y en tercer lugar, el éxito lo daba el Salón oficial de París y hacia allá iban todos sus esfuerzos, es decir, a complacer el gusto que el Salón cobijaba y que en el Salón se había ido modelando.
 
-Si esto no era así, ¿cómo sobrevivía Michelena en París?, sino triunfaban en el Salón, ¿cómo sostenía su beca? Y él tenía esa necesidad imperiosa de triunfar para justificar el esfuerzo que se estaba haciendo en Venezuela para que él estuviese allí.
+Si esto no era así, ¿cómo sobrevivía Michelena en París?, si no triunfaban en el Salón, ¿cómo sostenía su beca? Y él tenía esa necesidad imperiosa de triunfar para justificar el esfuerzo que se estaba haciendo en Venezuela para que él estuviese allí.
 
 Y otra cosa importante: recordemos que el pintor que llega a París es un autodidacta y es conveniente que pase por todas las técnicas académicas formales requeridas, que no ha podido obtener en Venezuela porque simplemente en Venezuela no había una academia donde esto se enseñara. Y todo este conocimiento lo encarna el maestro Laurens en la Académie Julian, en París.
 
@@ -108,7 +108,7 @@ Era una deferencia hacia un hombre muy importante en Venezuela y Guzmán les exp
 
 Michelena igual decide quedarse sin apoyo oficial. Ya entonces el modesto éxito del retrato de Henri Daguerre le había reportado algunos recursos para subsistir en lo adelante y sueña con enviar al Salón de 1887. El maestro Laurens lo respalda con confianza, su familia hace un gran esfuerzo para hacerle llegar algunos recursos, y bueno, veremos entonces qué va a ocurrir en ese Salón de 1887. En la próxima parte del programa. Ya regresamos.
 
-Decidimos en la parte anterior del programa que Michelena decide quedarse en París por su cuenta y riesgo. Así lo hace y trabaja muy duro para enviar al Salón de 1887 dos obras: Una visita electoral y El niño enfermo.
+Dijimos en la parte anterior del programa que Michelena decide quedarse en París por su cuenta y riesgo. Así lo hace y trabaja muy duro para enviar al Salón de 1887 dos obras: Una visita electoral y El niño enfermo.
 
 Es con esta segunda, El niño enfermo, con la que nuestro pintor triunfa y se le confiere la medalla de oro de segunda clase, que es lo máximo a lo que puede aspirar un extranjero en el Salón de París. ¡El galardón ha sido otorgado por unanimidad de los miembros del jurado! Y no exageramos si decimos que a partir de ahí la vida fue otra para Arturo Michelena.
 

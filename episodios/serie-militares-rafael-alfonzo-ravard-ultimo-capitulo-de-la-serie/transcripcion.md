@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-rafa
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Rafael-Alfonzo-Ravard-ltimo-captulo-de-la-serie-e1c1482"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/45174466/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-12-21%2Fb1a5459b8ed86aec8863ee735a93aff5.m4a"
 palabras: 4566
-sha256_transcripcion: "a041fa3d8a5a908215af1b88a58b6db16ee34cb5ab4aa3c8bcd836fae37f6f8a"
+sha256_transcripcion: "1c8cee14abdb50db3f5eac0028c0ef3215ea4676beb0cd704e387e0d6b2abd8a"
 ---
 
 # Serie Militares. Rafael Alfonzo Ravard (último capítulo de la serie)
@@ -84,7 +84,7 @@ Imagínense la destacadísima actuación que va a tener él en esta circunstanci
 
 En la próxima parte del programa seguiremos viendo la epopeya fundadora de empresas por parte de Rafael Alfonzo Ravard. Ya regresamos.
 
-Bueno, una vez que Alfonzo Ravard está al frente de la CVG, empiezan los trabajos de planificación y construcción de la represa de Guri, que es una hechura suya en su totalidad, desde los primeros trazos hasta la selección del lugar donde se va a establecer. Hay una foto extraordinaria en la que están Betancourt, Juan Pablo Pérez Alfonzo y Rafael Alfonzo Ravard viendo el terreno donde los estudios técnicos coordinados por Alfonzo señalan que debe hacerse la represa de Guri, que dará pie a la central hidroeléctrica.
+Bueno, una vez que Alfonzo Ravard está al frente de la CVG, empiezan los trabajos de planificación y construcción de la represa de Guri, que es una hechura suya en su totalidad, desde los primeros trazos hasta la selección del lugar donde se va a establecer. Hay una foto extraordinaria en la que están Betancourt, Juan Pablo Pérez Alfonso y Rafael Alfonzo Ravard viendo el terreno donde los estudios técnicos coordinados por Alfonzo señalan que debe hacerse la represa de Guri, que dará pie a la central hidroeléctrica.
 
 Allí comienza la construcción. También se advierte la necesidad de que la CVG tenga una empresa específicamente dedicada al tema eléctrico y, en 1963, Alfonzo Ravard funda Edelca, Electrificación del Caroní, C.A., una de las mejores empresas públicas que ha tenido Venezuela, junto con el Metro de Caracas, por supuesto. El Metro de Caracas lo fundó el ingeniero José González Lander y, mientras estuvo en vida y durante unos cuantos años más, funcionó impecablemente.
 

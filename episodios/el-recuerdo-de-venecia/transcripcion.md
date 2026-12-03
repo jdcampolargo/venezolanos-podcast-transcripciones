@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/el-recuerdo-de-venec
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-recuerdo-de-Venecia-e3s73j5"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/129256485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485878-44100-2-d6cd1462f4d47.m4a"
 palabras: 5072
-sha256_transcripcion: "bc4d2010f8dbf655ae25414393c65cb794133694c7c9925765333c211005d045"
+sha256_transcripcion: "3e9a6a9a59d7bd4176d8f5a7a25efa230a2bf5cd9ac913ab8d43052f653b9b53"
 ---
 
 # El recuerdo de Venecia
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puede seguir en Instagram como @PisoLaCultural y también puede seguir la transmisión en vivo en www.mundovr.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia. El programa de hoy se titula "El recuerdo de Venecia".
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puede seguir en Instagram como @PisoLaCultural y también puede seguir la transmisión en vivo en www.mundovr.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia. El programa de hoy se titula "El recuerdo de Venecia".
 
 El recuerdo de Venecia, obviamente, es Venezuela. Y bueno, si los indígenas de Tierra Firme denominaban esta zona del mundo como Maracapana o Paria, los colonizadores españoles la rebautizaron como Venezuela. Se ha explicado que, al penetrar en el lago de Maracaibo y ver por primera vez los palafitos de los moradores, la imagen les recordó a Venecia, la serenísima ciudad sobre las aguas en Italia.
 
@@ -70,7 +70,7 @@ Recuerdo en este instante un haiku japonés que ilustra perfectamente lo que pue
 
 ¿Quién nos dice que no está en la violencia de la conquista el origen de nuestra indiferencia frente al infierno carcelario, por ejemplo? ¿Quién dice que no está en la colonización el origen de nuestra indolente e ineficaz administración de justicia, por citar un ejemplo? ¿Quién niega que las instituciones políticas de la colonia no son la explicación de la morosidad de nuestros servicios públicos actuales, por ejemplo?
 
-Bien, es una verdad de Perogrullo y, sin embargo, hay que repetirla porque se olvida fácilmente a qué me refiero: en el pasado está la explicación, la dilucidación del presente, evidentemente.
+Bien, es una verdad de Perogrullo y, sin embargo, hay que repetirla porque se olvida fácilmente. ¿A qué me refiero? En el pasado está la explicación, la dilucidación del presente, evidentemente.
 
 Y desde la silla en que nos sentamos frente a la computadora para navegar en Internet, se nos olvida que venimos de ser y quizás somos todavía aquel conglomerado humano que Bolívar definió en la Carta de Jamaica. Voy a citar palabras del Libertador, muy lúcidas, por lo demás. Dice en la Carta de Jamaica: "Nosotros somos un pequeño género humano, poseemos un mundo aparte, cercado por dilatados mares, nuevo en casi todas las artes y ciencias, aunque en cierto modo viejo en los usos de la sociedad civil".
 

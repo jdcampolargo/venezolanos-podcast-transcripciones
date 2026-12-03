@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/los-del-podio-4-elis
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-del-podio-4--Elisa-Vegas-e3phnuh"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/126459281/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-29%2F432867001-44100-2-bfb03ef892a75.m4a"
 palabras: 7020
-sha256_transcripcion: "83e450e8ed04b590f5f74f954509284681035e70c141cfc7bdf096586a10ebe6"
+sha256_transcripcion: "b88bd0c7925f013b1fa9b2ce0870090ccf61218b5e4e3b1f0fbd5c4cfc9f6f78"
 ---
 
 # Los del podio 4. Elisa Vegas
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia.
 
 En esta cuarta temporada de la serie Los del Podio, hoy tenemos el gusto de tener entre nosotros a Elisa Vegas, con quien vamos a conversar. Es una directora de orquesta, una música importantísima en Venezuela y, además, prácticamente un ejemplo, porque, que yo sepa, es la única directora activa de orquesta. Sé que hay otras, pero no con la intensidad con la que Elisa desarrolla su trabajo al frente de la Orquesta Gran Mariscal de Ayacucho. Bienvenida, Elisa.
 

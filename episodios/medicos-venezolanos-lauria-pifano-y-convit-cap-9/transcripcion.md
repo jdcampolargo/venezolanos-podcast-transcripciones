@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "ciencia-medicina-y-educacion-en-venezuela", "p
 url_canonica: "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-lauria-pifano-y-convit-cap-9"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Mdicos-venezolanos--Laura--Pifano-y-Convit--Cap-9-e867s4"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7593284/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-26%2F7d3f69afd9bc4cf68ff32a3a2b9ff1c2.m4a"
-palabras: 4557
-sha256_transcripcion: "54af7534080356da732446483f2ca5e3e343114f70645509f75c440f2db5f43b"
+palabras: 4558
+sha256_transcripcion: "a326c14409c518f1800596566494f137dd5c110db396ed5ffdb0590948245f7d"
 ---
 
 # Médicos Venezolanos. Lauría, Pifano y Convit. Cap 9
@@ -44,7 +44,7 @@ Y en esa zona del país, en 1929 el futuro doctor Pifano va a presentar su tesis
 
 Bueno, en el año 29 se viene a vivir a Caracas. Se inscribe en la Facultad de Medicina. Dice el doctor Musi una anécdota muy simpática: se viene de allá en un camión de estacas que está cargado de verduras y él viene allá atrás también, se confunde con apios, tomates, cebollas, desde San Felipe hasta Caracas, en un camión con estacas. Y llega a Caracas a estudiar, por supuesto, tiene muy pocos recursos económicos y consigue un cargo de profesor de biología en el Liceo San José de Los Teques, en 1932.
 
-Iba y venía, daba sus clases, eso lo ayudaba con su presupuesto para vivir en alguna pensión caraqueña, como era lo usual de todos los interioranos venezolanos que se venían a estudiar a Caracas, que se alojaban y no tenían familia en Caracas, que se alojaban en las pensiones. Y aquí dice el doctor Musi que a los 23 años da frutos su conocimiento maduro sobre serpientes y ponzoñas, y 27 de julio de 1935 obtiene el título de Doctor en Ciencias Médicas con una investigación dirigida por el Dr. Enrique Tejera Guevara e intitulada Contribución al estudio etiopatogénico y clínico del empozoñamiento ofídico en Venezuela. Como les dije, se esmeró muchísimo en el tema del veneno de las serpientes, de la culebra y las picaduras en los animales también. ¡Bien!
+Iba y venía, daba sus clases, eso lo ayudaba con su presupuesto para vivir en alguna pensión caraqueña, como era lo usual de todos los interioranos venezolanos que se venían a estudiar a Caracas, que se alojaban y no tenían familia en Caracas, que se alojaban en las pensiones. Y aquí dice el doctor Musi que a los 23 años da frutos su conocimiento maduro sobre serpientes y ponzoñas, y el 27 de julio de 1935 obtiene el título de Doctor en Ciencias Médicas con una investigación dirigida por el Dr. Enrique Tejera Guevara e intitulada Contribución al estudio etiopatogénico y clínico del empozoñamiento ofídico en Venezuela. Como les dije, se esmeró muchísimo en el tema del veneno de las serpientes, de la culebra y las picaduras en los animales también. ¡Bien!
 
 En la próxima parte del programa continuamos con esta vida larga, fértil y hermosa del doctor Félix Pifano Capdevil. Ya regresamos. Una vez que se graduó el doctor Pifano, de quien venimos hablando desde la parte anterior del programa, retorna a su ciudad natal, a San Felipe, y es designado jefe de Servicio de Medicina Interna en el Hospital San Agustín de San Felipe, pero cuando el doctor Tejera es designado ministro de Sanidad y Asistencia Social.
 

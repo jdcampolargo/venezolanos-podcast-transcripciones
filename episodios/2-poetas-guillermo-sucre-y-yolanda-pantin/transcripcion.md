@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/2-poetas-guillermo-s
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/2-poetas--Guillermo-Sucre-y-Yolanda-Pantin-e7sb3m"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7268918/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F366ca26007b71936c44b949a2fb4b800.m4a"
 palabras: 4947
-sha256_transcripcion: "14bb5db40b2c5bc0b708a793defb8e991afb1175e7263cb2b24fd7085cf03f05"
+sha256_transcripcion: "bf5aecc7319066e04405d7c998749634ba88f56ae0f1938ab2d08151afcff5af"
 ---
 
 # 2 poetas. Guillermo Sucre y Yolanda Pantin
 
 ## Transcripción
 
-Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia. Hoy vamos a dedicarnos a los poetas y vamos a empezar con un poeta Guayanes, con Guillermo Sucre, nacido en 1933, tiene esto: la importancia de su obra ensayística ha conducido a que la crítica de poesía no atienda con suficiente dedicación a su obra poética. Algo similar ocurrió con la poesía de Octavio Paz; el valor de los ensayos de Octavio Paz era de tal magnitud que su poesía, con frecuencia, era vista en un segundo plano y se cometía así un desafuero, porque no hay manera de entender el ensayo de Paz sin su poesía, ni su poesía sin su ensayo.
+Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia. Hoy vamos a dedicarnos a los poetas y vamos a empezar con un poeta guayanés, con Guillermo Sucre, nacido en 1933, tiene esto: la importancia de su obra ensayística ha conducido a que la crítica de poesía no atienda con suficiente dedicación a su obra poética. Algo similar ocurrió con la poesía de Octavio Paz; el valor de los ensayos de Octavio Paz era de tal magnitud que su poesía, con frecuencia, era vista en un segundo plano y se cometía así un desafuero, porque no hay manera de entender el ensayo de Paz sin su poesía, ni su poesía sin su ensayo.
 
 Algo similar ocurre con Guillermo Sucre, pero no es de la ensayística de Sucre ni de la penetración crítica extraordinaria de Guillermo Sucre recogida en esa obra excepcional que es La máscara, la transparencia, de lo que nos vamos a ocupar en este programa, sino de su obra poética. Su obra poética se ha ofrecido lentamente a lo largo de ya muchos años, casi 60 años, porque su primer poemario, Mientras suceden los días, es de 1961, es decir, hace 57 años.
 
@@ -102,7 +102,7 @@ Para ver el conjunto, parece decir Yolanda Pantín, es necesaria la separación 
 
 La distancia que ella establece, más que una distancia en sí misma, es un horror frente a la cursilería, frente a la autocompasión y frente al narcisismo; esto es obvio que molesta mucho a la poeta. Y esta distancia y frialdad no son sino estrategias ordenadas por la aspiración de serenidad, que es un imperativo en Yolanda Pantín. Es como si en ella cualquier grito o cualquier otra manifestación sucedánea de la histeria fuese un ruido, un estorbo, y allí su palabra está regida por la urgencia de una visión clara, prístina. De modo que ver claro es el mayor anhelo de Yolanda.
 
-Pero su anhelo también está matizado por una fuerza contraria, el astivo. De allí que la obra de Pantín sea un compendio de sus fuerzas interiores y pase del convenio a la dentellada con gran facilidad. El lector advierte que entre líneas bulle una atención que solo la serenidad ha logrado dominar, mitigar.
+Pero su anhelo también está matizado por una fuerza contraria, el hastío. De allí que la obra de Pantín sea un compendio de sus fuerzas interiores y pase del convenio a la dentellada con gran facilidad. El lector advierte que entre líneas bulle una atención que solo la serenidad ha logrado dominar, mitigar.
 
 Allí dice en Poema del escritor lo siguiente; les leo: "El escritor descubre el mundo, ha salido de sí con penosa tarea; nada lo agobia tanto como desprenderse de su interioridad y sus cálidas materias". Y luego vamos a tener en 1993 su libro Los bajos sentimientos, donde se profundiza aún más lo que es más que una opción escenográfica; es una estrategia. Me refiero al viaje, que forma parte esencial y buena parte de la obra poética de Yolanda Pantín. De allí que su poesía ha ido haciéndose cosmopolita en sus espacios, como si el relato del poeta fuese el del caracol, que sale de su concha a caminar y mirar el mundo.
 

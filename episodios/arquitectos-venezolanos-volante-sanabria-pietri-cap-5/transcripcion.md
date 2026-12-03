@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/arquitectos-venezola
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arquitectos-venezolanos--Volante--Sanabria--Pietri--Cap-5-e8osuv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/8204703/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-28%2F09d4fb0ba6c3f9ef51eb0d88fef681cc.m4a"
 palabras: 5041
-sha256_transcripcion: "595fc092254727f04237e18e006eb19f0fbba89960b493544d889d0514553be8"
+sha256_transcripcion: "2840903b280fb063358945330db1cdb96cd7559295e61a55833d454712726f99"
 ---
 
 # Arquitectos Venezolanos. Volante, Sanabria, Pietri. Cap 5.
@@ -174,7 +174,7 @@ Y aquí empiezan sus obras públicas, pocas, pero algunas: la Estación Maripér
 
 También lo es un edificio muy particular que yo lo veía con frecuencia en mi infancia, en El Paraíso, que es el edificio Los Morochos, en la avenida principal del Pinar, en El Paraíso. Cualquiera que haya pasado o viva por allí: esa es la avenida donde está la Iglesia de La Coromoto, en El Paraíso.
 
-Es un edificio muy particular, cómo escribirlo, pues no hay manera de ignorarlo, y eso es un poco la característica de las obras de Alejandro Pietri. Es una edificación que está sustentada sobre una sola columna y todo es como una retícula de pequeños espacios cuadrangulares. Allí vivía un amigo muy querido con quien estudiaba el bachillerato; ahí está el edificio, es una singularidad en la zona.
+Es un edificio muy particular, cómo describirlo, pues no hay manera de ignorarlo, y eso es un poco la característica de las obras de Alejandro Pietri. Es una edificación que está sustentada sobre una sola columna y todo es como una retícula de pequeños espacios cuadrangulares. Allí vivía un amigo muy querido con quien estudiaba el bachillerato; ahí está el edificio, es una singularidad en la zona.
 
 Lo mismo ocurre con el Edificio Park Avenue en la urbanización Los Palos Grandes, en la avenida Santiago de León, y con el edificio Valencia, en la avenida principal de La Carlota, en el cruce con la Francisco de Miranda. Son edificios que llevan su sello muy particularmente, según los conocedores.
 

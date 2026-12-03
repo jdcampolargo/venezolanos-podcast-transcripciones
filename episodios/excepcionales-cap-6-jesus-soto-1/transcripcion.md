@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-6-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales--Cap-6--Jess-Soto-1-ea3m2j"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/9606675/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-10%2F1c8b3f764b7bbb6f1fe617c89070faa2.m4a"
 palabras: 6728
-sha256_transcripcion: "b80b2116077331f7dc47fd784797643afa77f7a41d1c6a7e5c27331fc64260e4"
+sha256_transcripcion: "81327b30d2c8326649d29a7542dc23fd588c0378fce06b221b9a77ade0e99114"
 ---
 
 # Excepcionales. Cap 6. Jesús Soto (1)
@@ -70,7 +70,7 @@ El barco salía desde Ciudad Bolívar, bajaba por el Orinoco, después pasaba pa
 
 Sí, le digo yo, el caimán del Orinoco está muy diezmado. Y él dice: eso lo destrozaron. El barco iba con un práctico, el patrón jefe, y el capitán le entregaba a un señor especialista que iba llevando al barco por los pedacitos donde podía pasar; era una experiencia muy linda, sobre todo conocer el mar. Uno se bañaba en el mar; yo me acuerdo de que llegamos también a Margarita y de regreso, porque no recuerdo si el día de hoy o de mañana, estábamos nosotros en Araya cogiendo sal en las salinas de Araya.
 
-Y fue el 24 de junio cuando murió Gardel en Medellín y eso es una cosa de desesperación en ese barco, aquel mujererío llorando. Llevo esa imagen y esas formas tan maravillosas, piramidales de la sal, y los niños nadando a profundidades increíbles cuando tú les tirabas dinero. Es su primer viaje mítico, le digo yo a él. «Claro», me responde el maestro Soto, bajando el Orinoco, toda la selva del Orinoco y después toda esa costa por Puerto Cabello; todo se iba parando en todas partes y después de regreso hacia lo mismo, ahí conocí Caracas.
+Y fue el 24 de junio cuando murió Gardel en Medellín y eso es una cosa de desesperación en ese barco, aquel mujererío llorando. Llevo esa imagen y esas formas tan maravillosas, piramidales de la sal, y los niños nadando a profundidades increíbles cuando tú les tirabas dinero. Es su primer viaje mítico, le digo yo a él. «Claro», me responde el maestro Soto, bajando el Orinoco, toda la selva del Orinoco y después toda esa costa por Puerto Cabello; todo se iba parando en todas partes y después de regreso hacía lo mismo, ahí conocí Caracas.
 
 De regreso el barco se paró unos días en La Guaira y mi abuela y yo subimos a Caracas. La plaza Bolívar era pequeña; Caracas en esa época tenía 300 y pico mil habitantes, una cosa así, Ciudad Bolívar tenía 20.000 o menos. Pero tengo el recuerdo perfecto de los cerros, de la niebla que me maravilló también porque eso no existía, y me encantó también ese mundo popular que se ha perdido últimamente. Durante mi época en la escuela existían los choferes que se reunían en las plazas y eran los grandes chistosos, los tipos que inventaban todos los piropos; era una referencia muy linda y la manera de hablar.
 
@@ -166,6 +166,6 @@ La música serial... Y después empezó la música electrónica con algunos apar
 
 A mí Beethoven me parece que tenía demasiados instrumentos para hacer la misma cosa y yo estuve ahí un poco retirado de ese tipo de música, pero una vez que Pierre Boulez presentó La Gran Fuga de Beethoven eso me pareció maravilloso. Y allí empecé a respetar a Beethoven; tal vez cuando él fue perdiendo el oído se concentró en la música pura, en la pureza de la música, independientemente los supertimbres, y reúnen esa pieza una maravilla. Y me enamoré de la última parte, los cuartetos y todas esas cosas de Beethoven. Pero siguió siendo para mí Bach el elemento esencial. En esta época Inocente Palacios estaba creando aquellos festivales de música latinoamericana.
 
-Bien. Vamos a quedarnos hoy en este punto, en el próximo programa vemos la segunda parte de esta entrevista que, como les dije al principio, ocurrió en 2003 y Soto murió en 2005. Es una de las últimas entrevistas de Soto, o no entrevista larga que vamos a referirles en dos programas, este que está terminando hoy y el próximo de esta serie sobre venezolanos excepcionales. Habló para ustedes Rafael Arráiz Lucca. En la producción me acompañan Inmaculada Sebastiano y en la Dirección Técnica, Giancarlo Caravaggio.
+Bien. Vamos a quedarnos hoy en este punto, en el próximo programa vemos la segunda parte de esta entrevista que, como les dije al principio, ocurrió en 2003 y Soto murió en 2005. Es una de las últimas entrevistas de Soto, o no entrevista larga que vamos a referirles en dos programas, este que está terminando hoy y el próximo de esta serie sobre venezolanos excepcionales. Habló para ustedes Rafael Arráiz Lucca. En la producción me acompañan Inmaculada Sebastiano y en la Dirección Técnica, Giancarlos Caraballo.
 
 A mí me consiguen en mi correo electrónico con Rafael Arraiz, arroba hotmail.com, y en Twitter, arroba rafaelarraiz; ha sido como siempre un gusto hablar para ustedes. Hasta nuestro próximo encuentro.

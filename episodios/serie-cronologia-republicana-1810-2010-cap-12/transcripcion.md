@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-rep
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-12-e3ko5g2"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/121426882/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-13%2F426071786-44100-2-749c5723f453e.m4a"
 palabras: 5510
-sha256_transcripcion: "ac8d3a67e92cdfb93a3d97a8ee97c88595d364b80bfe8ca56a6801fe45687586"
+sha256_transcripcion: "015ce320af8efada543302ec596acde1dc746e949fd80f0d47d2cee44f4dd3be"
 ---
 
 # Serie Cronología republicana 1810-2010. Cap 12.
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @pisolacultural y también puedes seguir la transmisión en vivo en www.mundour.com.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @pisolacultural y también puedes seguir la transmisión en vivo en www.mundour.com.
 
 Bienvenidos todos a Venezolanos, un programa sobre el país y su historia. En esta serie que venimos haciendo, titulada Cronología Republicana, de 1810 al 2010, en el programa anterior quedamos en 1967. En efecto, en agosto de este año 67, Mario Vargas Llosa recibe el Premio Internacional de Novela Rómulo Gallegos por su novela "La casa verde". El Premio Rómulo Gallegos, como popularmente se le conoce, fue durante muchos años el más codiciado galardón novelístico del mundo de habla hispana.
 
@@ -74,7 +74,7 @@ Y llegamos a 1974, cuando asume la presidencia de la República el señor Carlos
 
 Este ascenso trajo como consecuencia que Pérez pudiera comenzar un gobierno el 12 de marzo de 1974 con gran apoyo popular, con un definitivo respaldo en el Congreso Nacional y con el impulso que traía de la campaña electoral, que se articuló sobre la base de un lema entonces oportuno: "Democracia con energía". Esta consigna respondía a estudios de mercado electoral que indicaban que los votantes le reclamaban a la democracia su incapacidad para tomar decisiones mientras añoraban la dictadura militar, que las tomaba en exceso. Puede afirmarse que la campaña electoral del 73 fue la primera que utilizó métodos modernos de mercadeo político y logró convertir a un candidato al que se asociaba con la represión durante el segundo gobierno de Betancourt, cuando Pérez fue ministro de Relaciones Interiores y enfrentó la insurgencia guerrillera con gran valentía y determinación.
 
-Bueno, convirtieron a aquel hombre, aquel ministro de Relaciones Interiores, en un personaje abierto a las grandes mayorías. Y llegamos a 1975, cuando José Antonio Abreu funda el Sistema Nacional de Orquestas Juveniles con el respaldo decidido del presidente Carlos Andrés Pérez. El economista y músico José Antonio Abreu integró el equipo de Cordiplan, presidido por el ministro Gumersindo Rodríguez.
+Bueno, convirtieron a aquel hombre, aquel ministro de Relaciones Interiores, en un personaje abierto a las grandes mayorías. Y llegamos a 1975, cuando José Antonio Abreu funda el Sistema Nacional de Orquestas Juveniles con el respaldo decidido del presidente Carlos Andrés Pérez. El economista y músico José Antonio Abreu integró el equipo de Cordiplan, presidido por el ministro Gumercindo Rodríguez.
 
 El equipo diseñó el Plan de la Gran Venezuela, implementado por el primer gobierno de Pérez. Y estando en Cordiplan, el maestro Abreu entusiasma al presidente Pérez para crear un Sistema Nacional de Orquestas Infantiles y Juveniles. Recibe respaldo y desde entonces Abreu ha sabido ganarse el apoyo de todos los gobiernos venezolanos para consolidar el sistema de orquestas en el país.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/ricardo-zuloaga"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Ricardo-Zuloaga-e5rol3"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5152867/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F4dfb68cc3e22aa455ee9b8172e49027d.m4a"
 palabras: 5207
-sha256_transcripcion: "531e4854e60339b655132db832daf0a22cfd1137f870fe497a2c433e7ee5de11"
+sha256_transcripcion: "3742f97997e3c5798e3c7ecf7748574a10060191a6395d9117a41c92ea09b533"
 ---
 
 # Ricardo Zuloaga
@@ -70,7 +70,7 @@ Entonces, el presidente de la empresa de la Electricidad de Caracas, Juan Esteba
 
 Y también comenta en el acto de inauguración el general Úslar. Dice lo siguiente: "En nombre del Ejecutivo Nacional y singularmente en el del presidente de la República, deseo el éxito más cabal a esta obra de progreso que involucra el desenvolvimiento en las industrias venezolanas y me permito felicitar al ingeniero señor Zuloaga, que la ha realizado, y a la junta directiva de la empresa". Bueno, esto que dice el general Úslar es muy optimista porque realmente las industrias de Venezuela para 1897 eran ínfimas, casi inexistentes.
 
-De hecho uno de los principales problemas que va a enfrentar Zuloaga es que le ofrece energía eléctrica a las pocas industrias que había y las industrias dicen que no. Ellos se mueven con carbón, se mueven de otra manera; no le compran el servicio. Va a ser la Cervecería Nacional el primer cliente en Electricidad de Caracas, que para ayudar a Zuloaga le compra el servicio y entonces se encienden las luces. Se hace una fiesta y la Cervecería Nacional invita a sus clientes relacionados con amigos, que era como entonces se decía, para que vean cómo funciona esto que ha inventado o que ha traído Zuloaga a Caracas.
+De hecho uno de los principales problemas que va a enfrentar Zuloaga es que le ofrece energía eléctrica a las pocas industrias que había y las industrias dicen que no. Ellos se mueven con carbón, se mueven de otra manera; no le compran el servicio. Va a ser la Cervecería Nacional el primer cliente de Electricidad de Caracas, que para ayudar a Zuloaga le compra el servicio y entonces se encienden las luces. Se hace una fiesta y la Cervecería Nacional invita a sus clientes relacionados con amigos, que era como entonces se decía, para que vean cómo funciona esto que ha inventado o que ha traído Zuloaga a Caracas.
 
 Estamos, les repito, en 1897. Las dificultades de Zuloaga son tan grandes que tiene que ofrecer el servicio gratis durante seis meses, de manera que los usuarios, que eran básicamente las industrias, probaran su eficiencia y después lo contrataran. Esto resulta alucinante al día de hoy, las dificultades que un empresario puede enfrentar en los comienzos. No ha empezado el siglo XX todavía.
 

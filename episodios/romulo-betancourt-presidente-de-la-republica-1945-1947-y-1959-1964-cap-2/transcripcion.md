@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/romulo-betancourt-pr
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Rmulo-Betancourt--Presidente-de-la-Repblica-1945-1947-y-1959-1964-Cap-2-e7pdf6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7173030/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F3d30c0314c82b16f7b5fd1bfeaf0289f.m4a"
 palabras: 5168
-sha256_transcripcion: "ccb3470502fadcadd67e8b1e419012d33c7cbf7c8926157f23e37fff0943d51e"
+sha256_transcripcion: "108d17b6f9e4878ce295ae3a965ac38d6d66163b35da4f6bce931ad2e5bff890"
 ---
 
 # Rómulo Betancourt. Presidente de la República (1945-1947 y 1959-1964) Cap 2
@@ -72,7 +72,7 @@ De ese año también es un hecho de la mayor importancia en el que ha participad
 
 El año siguiente, 1961, es el año en que durante ese segundo gobierno de Betancourt se promulga la nueva Constitución Nacional. Esa Constitución del 61 recoge muchas de las disposiciones y el espíritu que tenía la Constitución de 1947, proclama la democracia representativa. Ratifica, digamos, los períodos presidenciales en cinco años, la elección directa, universal y secreta, sin reelección inmediata, pero fijando la posibilidad para diez años después del abandono del cargo. Siempre me he preguntado si esto fue lo correcto, me inclino a pensar que no, ya que los presidentes en Venezuela en el marco de la Constitución del 61 no pasaban a retiro sino que empezaba su campaña al día siguiente de abandonar el poder.
 
-Pasan 10 años en campaña. Me pregunto en qué contribuyó esto al relevo generacional, ¿en qué contribuyó eso a la renovación de la dirigencia de los partidos políticos? Pienso que la respuesta es que nada. Por otra parte, más allá de este señalamiento, la Constitución de 1961 será la de más larga duración en nuestra historia: 38 años de vigencia. Quizás la que le sigue es la de 1830, y tiene vigencia hasta 1857, son 27 años; bueno, a esta Constitución, como sabemos, la va a sustituir la Constitución de 1999.
+Pasan 10 años en campaña. Me pregunto: ¿en qué contribuyó esto al relevo generacional? ¿En qué contribuyó eso a la renovación de la dirigencia de los partidos políticos? Pienso que la respuesta es que nada. Por otra parte, más allá de este señalamiento, la Constitución de 1961 será la de más larga duración en nuestra historia: 38 años de vigencia. Quizás la que le sigue es la de 1830, y tiene vigencia hasta 1857, son 27 años; bueno, a esta Constitución, como sabemos, la va a sustituir la Constitución de 1999.
 
 Las sublevaciones militares no cesan para Betancourt, en 1961 seguimos en eso y el 20 de febrero el coronel Edicto Ramírez se levanta en la Academia Militar e intenta tomar el Palacio de Miraflores, cosa que no alcanza a materializar. El 25 de junio se alzan un conjunto de oficiales en Barcelona, eso se llamó el Barcelonazo, tampoco tuvieron éxito. En ese momento es entonces cuando el Congreso del Partido Comunista de Venezuela decide enfrentar al gobierno por el camino de las armas, rechazando el rumbo electoral. Entonces comienzan a prepararse para la clandestinidad y la lucha armada.
 

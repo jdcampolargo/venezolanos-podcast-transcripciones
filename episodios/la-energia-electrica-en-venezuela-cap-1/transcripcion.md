@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/la-energia-electrica
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-energa-elctrica-en-Venezuela--Cap-1-e7s0gv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7258079/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F3b69288ffdd326e8dc2aa7b5f0d6c6f5.m4a"
 palabras: 4705
-sha256_transcripcion: "e957b5923a41641b05e39dc77dddfaaed776fc1aa19757b86ae59b04638adca3"
+sha256_transcripcion: "a3853bdecaeb5b9dd475ff7520d2c3ee80ff7611994a1dac5e930f859922ae0f"
 ---
 
 # La Energía Eléctrica en Venezuela. Cap 1
@@ -62,7 +62,7 @@ El físico y matemático francés André-Marie Ampère, que vive entre 1775 y 18
 
 En 1835, el bostoniano Samuel Morse, que vive entre 1791 y 1867, crea el telégrafo en los Estados Unidos y un código para comunicarse con él. Como ustedes podrán suponer, se trata del Código Morse, en homenaje al apellido de este bostoniano llamado Samuel Morse. Luego, en 1854, el barón de Kelvin, el irlandés William Thomson, que era como se llamaba el barón de Kelvin, un hombre que vivió entre 1824 y 1907, va a propiciar el desarrollo del cable trasatlántico, estableciéndose el primero entre Nueva York y Londres en 1866.
 
-Los aportes a la termodinámica y electricidad por parte de Thompson son cuantiosos, desde su formación de físico y matemático. En 1868, el obrero autodidacta belga Teófilo Gramme, que vivió entre 1826 y 1901, dio un paso fundamental: fabricó la primera máquina de corriente continua, es decir el dínamo, hay personas que le dicen dínamo, yo prefiero decirle dínamo, que ha sido la piedra angular de la industria eléctrica. A los 25 años, Teófilo Gramme, que ni siquiera sabía leer y escribir pero que tenía un ingenio suficiente para concebir el primer dínamo que se registra en la historia, logra esa pieza esencial para el desarrollo de la industrialización de las fuerzas eléctricas.
+Los aportes a la termodinámica y electricidad por parte de Thomson son cuantiosos, desde su formación de físico y matemático. En 1868, el obrero autodidacta belga Teófilo Gramme, que vivió entre 1826 y 1901, dio un paso fundamental: fabricó la primera máquina de corriente continua, es decir el dínamo, hay personas que le dicen dínamo, yo prefiero decirle dínamo, que ha sido la piedra angular de la industria eléctrica. A los 25 años, Teófilo Gramme, que ni siquiera sabía leer y escribir pero que tenía un ingenio suficiente para concebir el primer dínamo que se registra en la historia, logra esa pieza esencial para el desarrollo de la industrialización de las fuerzas eléctricas.
 
 Una prueba más de que los autodidactas históricamente han aportado mucho, porque el talento y el ingenio también están en ellos, por supuesto. Luego, en esta concatenación de hechos que venimos señalando, en 1876 el ingeniero escocés Alexander Graham Bell, 1847-1922, inventa el teléfono. La madre de Bell comenzó a perder la audición a los 12 años y su hijo se dedicó a los estudios de acústica; quería entender y remediar la pérdida de capacidad auditiva de su progenitora.
 
@@ -84,7 +84,7 @@ De esto que nosotros, por este conducto por el que yo estoy llegando hasta usted
 
 En la próxima parte del programa, veremos entonces la llegada paulatina de la fuerza eléctrica a Venezuela. Ya regresamos. Les decía en el anterior del programa que ahora vamos a ver cómo ocurrieron los hechos en Venezuela, cuándo y cómo se inserta en esta cadena de avances científicos y tecnológicos.
 
-Esto va a ocurrir en 1856, cuando el ingeniero Manuel de Montúfar, que vive entre 1817 y 1870, va a atender la primera línea de telégrafos entre Caracas y La Guaira, con el respaldo del gobierno de José Tadeo Monagas, 1856. Antes de esto, el alumbrado público se lograba exiguamente con faroles en los que se consumía aceite de coco o manteca de coco. Luego, la introducción en Venezuela del querosén ocurre en 1856 también, y para 1860, cuatro años después, era el combustible habitual de los faroles del centro de Caracas y de muchas ciudades venezolanas.
+Esto va a ocurrir en 1856, cuando el ingeniero Manuel de Montúfar, que vive entre 1817 y 1870, va a tender la primera línea de telégrafos entre Caracas y La Guaira, con el respaldo del gobierno de José Tadeo Monagas, 1856. Antes de esto, el alumbrado público se lograba exiguamente con faroles en los que se consumía aceite de coco o manteca de coco. Luego, la introducción en Venezuela del querosén ocurre en 1856 también, y para 1860, cuatro años después, era el combustible habitual de los faroles del centro de Caracas y de muchas ciudades venezolanas.
 
 De modo que para 1860 tuvimos alumbrado público gracias al querosén; antes lo había, pero con el aceite de coco o la manteca de coco, como también se le denomina, era de menor eficiencia. Ya cuando el querosén, el alumbrado mejoró notablemente. Luego se intenta sustituir el querosén por el gas, esto va a ocurrir durante el tercer gobierno de José Antonio Páez, pero es un intento que no logra resultados. El querosén va a seguir reinando, reforzado además con la importación de lámparas y la agilidad de su transporte.
 

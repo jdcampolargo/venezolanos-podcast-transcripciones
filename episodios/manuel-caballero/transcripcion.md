@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/manuel-caballero"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Manuel-Caballero-e6ela0"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5772032/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2F4c760eb372ae5b871c5215f48dfa7c03.m4a"
 palabras: 5311
-sha256_transcripcion: "2bcbc230b284a35d24aeec978b6d4ca587ac8142f7d11e1d21d685ac225fbe3f"
+sha256_transcripcion: "5aa474b8c6a84fdb59be2be2c044d40c6fcee6f2aaf1854f0a58a86430dc4397"
 ---
 
 # Manuel Caballero
 
 ## Transcripción
 
-¡Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia. Hoy, en esta serie que venimos desarrollando de personajes venezolanos, vamos a hablar de la vida y obra de un barquisimetano. Nació en 1931 y falleció en Caracas en el año 2010, nada menos que uno de los grandes historiadores de todos los tiempos: Manuel Caballero. ¿Qué podemos decir de Caballero para comenzar? Pues que fue el dueño de la escritura elocuente.
+Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia. Hoy, en esta serie que venimos desarrollando de personajes venezolanos, vamos a hablar de la vida y obra de un barquisimetano. Nació en 1931 y falleció en Caracas en el año 2010, nada menos que uno de los grandes historiadores de todos los tiempos: Manuel Caballero. ¿Qué podemos decir de Caballero para comenzar? Pues que fue el dueño de la escritura elocuente.
 
 De eso no cabe la menor duda: un historiador fértil, feraz, que ejerció el periodismo durante muchos años y que vivió 79 años, casi 80. También podemos decir de Caballero que era un hombre de ideas, un intelectual, y podemos hacer un bosquejo de su obra, de su trabajo. Allí señalamos que comprende cinco líneas de realización.
 

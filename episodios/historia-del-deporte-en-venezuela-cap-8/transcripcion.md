@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-deporte
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Deporte-en-Venezuela--Cap-8-e7tddh"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7304049/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F3a0add341db7b1500a605859205e5f44.m4a"
 palabras: 4342
-sha256_transcripcion: "b005c21de429975a63300c234b1178cb829a1b72d0afb888c758f5eda621390f"
+sha256_transcripcion: "2609da3d39bb5a4c75bc92146d618f94c989ac559528efab0787c794befa6a8d"
 ---
 
 # Historia del Deporte en Venezuela. Cap 8
@@ -148,6 +148,6 @@ Bueno, como vemos, más allá de las vicisitudes el motociclismo deportivo está
 
 Y el estado del autódromo, el de Turagua y el de San Carlos, pues no es el mejor en este momento. De modo que lamentablemente Venezuela no atraviesa por su mejor momento en el motociclismo.
 
-En nuestro próximo programa, que será el noveno, vamos a comenzar con la natación, siempre en este orden alfabético que hemos seguido desde el primer programa y que nos ha hecho revisar los siguientes deportes: el ajedrez, la apnea, atletismo, automovilismo, baloncesto, béisbol, boliche, boxeo, ciclismo, coleo, ecuestre, esgrima, esquí acuático, fútbol, gimnasia, golf, halterofilia y hípismo, judo, karate, lucha olímpica, montañismo y motociclismo, que fue el último de los que vimos hoy.
+En nuestro próximo programa, que será el noveno, vamos a comenzar con la natación, siempre en este orden alfabético que hemos seguido desde el primer programa y que nos ha hecho revisar los siguientes deportes: el ajedrez, la apnea, atletismo, automovilismo, baloncesto, béisbol, boliche, boxeo, ciclismo, coleo, ecuestre, esgrima, esquí acuático, fútbol, gimnasia, golf, halterofilia y hipismo, judo, karate, lucha olímpica, montañismo y motociclismo, que fue el último de los que vimos hoy.
 
 Bueno, como siempre ha sido un gusto hablar para ustedes, habló Rafael Arráiz Lucca y esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho. A mí me consiguen por mi correo electrónico Rafael Arráiz, arroba Hotmail, y por Twitter arroba Rafael Arráiz. Como les dije al principio, seguimos en esta serie sobre la historia del deporte en Venezuela y este ha sido nuestro octavo programa, ya nos acercamos al final, estamos por el motociclismo y en el próximo será la natación. Hasta nuestro próximo encuentro.

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-16-y-ultimo"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-16-y-ltimo-e8cd4i"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7795282/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2Fd95aba15c9a8d705344c5ecc0e945a3b.m4a"
-palabras: 5074
-sha256_transcripcion: "4c71e5e3c0fb86c8c81a712bd0f7617d505228a450bfd2fc1244ffbd95d27c9b"
+palabras: 5075
+sha256_transcripcion: "4b25370008878e317d07e2c555efbfa63cbd9664507022048d2563566bd2f5b9"
 ---
 
 # Siglo XIX Venezolano. Cap 16 y último.
@@ -102,7 +102,7 @@ E inicia su revolución liberal restauradora el 23 de mayo de 1899 y se proponí
 
 Zoila Rosa de Castro va a ser conocida en Venezuela como doña Zoila y allá administraba Cipriano Castro una hacienda de su propiedad justo al lado de la hacienda de su compadre Juan Vicente Gómez, quien también estaba en el exilio colombiano por razones políticas. De modo que ambos vieron, tanto Castro como Gómez, la debilidad del gobierno de Andrade, que no lograba consolidar un poder similar al que detentaba su mentor fallecido. Y ellos vieron que era el momento, la coyuntura, su oportunidad.
 
-Y así fue como Cipriano Castro organizó un comando revolucionario integrado por Juan Vicente Gómez, Manuel Antonio Pulido, Emilio Fernández, Régulo Olivares, Rólan Prato y Santiago Briseño Alestarán, quienes estaban todos en el exilio. Y ese comando invade el territorio nacional a partir del 23 de mayo y libra su primera batalla al día siguiente en Tononó, eso está muy cerca de San Cristóbal. Y van a continuar con encontronazos bélicos en los lugares de Las Pilas, El Zumbador, Cordero, Tobar, y ya en Tobar el ejército sobrepasaba a los 1500 soldados.
+Y así fue como Cipriano Castro organizó un comando revolucionario integrado por Juan Vicente Gómez, Manuel Antonio Pulido, Emilio Fernández, Régulo Olivares, Froilán Prato y Santiago Briceño Ayesterán, quienes estaban todos en el exilio. Y ese comando invade el territorio nacional a partir del 23 de mayo y libra su primera batalla al día siguiente en Tononó, eso está muy cerca de San Cristóbal. Y van a continuar con encontronazos bélicos en los lugares de Las Pilas, El Zumbador, Cordero, Tovar, y ya en Tovar el ejército sobrepasaba a los 1500 soldados.
 
 Y así van avanzando hasta que se acercan al centro del país y vencen en Parapara, en Nirgua y en Tocuyito, el 14 de septiembre de 1899. Entonces ya se hace evidente que el ejército que comanda Cipriano Castro va a llegar a Caracas triunfante. Eso va a ocurrir el 22 de octubre de 1899, después de haber negociado la entrega del poder el día antes con el general Luciano Mendoza, y el 20 de octubre el general Ignacio Andrade es abandonado por sus seguidores y traicionado por algunos de ellos.
 
@@ -124,7 +124,7 @@ Cuando se crea ese vacío de poder, cuando Bonaparte toma el poder en España, s
 
 Por supuesto, Brasil es un caso aparte porque Brasil va a ser imperio hasta muy avanzado el siglo XIX, Pedro de Braganza, y es una historia muy diferente a la de las antiguas capitanías generales, virreinatos y provincias españolas en América, de Brasil, como se llama aparte del Imperio Portugués. De modo que los sucesos de creación de los estados modernos van a comenzar, grosso modo, a partir del 19 de abril de 1810.
 
-En el caso venezolano se da un punto de inflexión importantísimo con la Constitución de 1811 y el acta de la independencia del 5 de julio de 1811. Y viene un período de guerra prolongado y viene el proyecto de integración gran colombiana de Simón Bolívar, que va a convertir a Venezuela en un departamento de la República de Colombia entre 1819 y 1830, cuando se refunda, se restaura, la República de Venezuela en la ciudad de Valencia, a Casa de las Estrellas, bajo el poder de José Antonio Páez. Y entonces van a transcurrir esos 70 años de 1830 a 1890, que fueron los años que trabajamos en este programa.
+En el caso venezolano se da un punto de inflexión importantísimo con la Constitución de 1811 y el acta de la independencia del 5 de julio de 1811. Y viene un período de guerra prolongado y viene el proyecto de integración gran colombiana de Simón Bolívar, que va a convertir a Venezuela en un departamento de la República de Colombia entre 1819 y 1830, cuando se refunda, se restaura, la República de Venezuela en la ciudad de Valencia, en la Casa de la Estrella, bajo el poder de José Antonio Páez. Y entonces van a transcurrir esos 70 años de 1830 a 1890, que fueron los años que trabajamos en este programa.
 
 En estos 70 años Venezuela va a estar signada por la inestabilidad política y el fenómeno del caudillismo, con unas enormes dificultades para consolidar un estado moderno. Y como todos sabemos, forma parte del Estado moderno el control del territorio. Y el fenómeno del caudillismo era una expresión de un no-control del territorio y signó los cambios de poder en buena parte del siglo XIX.
 
@@ -136,4 +136,4 @@ Pero es lamentable que haya terminado en medio de un fraude electoral y que Cres
 
 De modo que es un siglo que está por estudiarse, que a los venezolanos por lo general, tengo la impresión de que conocemos poco, y creo que ahí hay una cantidad de matices y circunstancias que explican muchos de los hechos y las coyunturas que vivimos los venezolanos de hoy.
 
-Hasta aquí nuestro programa de hoy y nuestra serie. Habló para ustedes Rafael Arráiz Lucca. Esto es Venezolanos. Un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la dirección técnica Giancarlo Caravaggio. ¡Hasta nuestro próximo encuentro!
+Hasta aquí nuestro programa de hoy y nuestra serie. Habló para ustedes Rafael Arráiz Lucca. Esto es Venezolanos. Un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la dirección técnica Giancarlos Caraballo. ¡Hasta nuestro próximo encuentro!

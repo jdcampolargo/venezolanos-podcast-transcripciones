@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/5-academicos-de-la-l
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/5-acadmicos-de-la-Lengua--Briceo-I--Venegas-F--Daz-S--Subero--Bermdez-e7s7s8"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7265608/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F92a76e55e407f83b96a8c4e713ff8de3.m4a"
 palabras: 4917
-sha256_transcripcion: "6f3dc452af45a2820d2b659783cb0ba4418ebaf7455e23862c7acbb488866eb0"
+sha256_transcripcion: "2963e2276eec00a40c915392aa1bd4c00fad8b13a35a7371387daf85662b06bb"
 ---
 
 # 5 académicos de la Lengua. Briceño I, Venegas F, Díaz S, Subero, Bermúdez.
@@ -84,7 +84,7 @@ Y siempre que hablábamos me refería a labores pendientes, obras por rescatar, 
 
 Y forman legión los alumnos a quienes impartió asignaturas del profesor Subero en la Universidad Central de Venezuela, en la Universidad Católica Andrés Bello, en la Universidad Simón Bolívar. Hizo una carrera académica hasta llegar a ser doctor en letras y profesor titular. Dictó seminarios en posgrados de muchas universidades nacionales y en varias universidades norteamericanas y europeas y fue reconocido por sus pares condecorado, celebrados tanto por sus labores de investigador y profesor como su propia obra literaria. Incluso en el año 2002 la gran logia amazónica le entregó la banda de honor del orden ilustre americano Antonio Guzmán Blanco.
 
-Yo no supe si Efraín fue mazón o no, pero lo condecoró la logia amazónica con su condecoración más alta. Y en el momento de su muerte yo escribí algo que voy a leerles, un párrafo decía: "Entonces en Pampatar están de luto, se fue uno de sus hijos más útiles". Y miren que ese pueblo ha dado muchos. El 16 de octubre de este año Efraín Subero habría cumplido 76 años, pero se fue con un número más redondo, 75. Me hará falta, ya me había acostumbrado a su vecindad en la academia, a sus sugerencias.
+Yo no supe si Efraín fue masón o no, pero lo condecoró la logia amazónica con su condecoración más alta. Y en el momento de su muerte yo escribí algo que voy a leerles, un párrafo decía: "Entonces en Pampatar están de luto, se fue uno de sus hijos más útiles". Y miren que ese pueblo ha dado muchos. El 16 de octubre de este año Efraín Subero habría cumplido 76 años, pero se fue con un número más redondo, 75. Me hará falta, ya me había acostumbrado a su vecindad en la academia, a sus sugerencias.
 
 A su rapidez margariteña, a su querer de buen amigo, a su abundante anecdotario sobre la literatura venezolana, ámbito imaginario y espiritual al que le había dedicado todos sus años desde los ángulos del bibliógrafo, antólogo, ensayista, poeta, folclorólogo y periodista. Uno se emociona de recordar a Efraín porque fue un gran amigo y en su obra más reciente, creo que es la última que publicó en el año 2005, se titula El libro de la Navidad Venezolana. Allí entrega un compendio único sobre este acontecimiento cultural y religioso del mundo occidental que es la Navidad, y allí cuando Subero fija el criterio de la edición afirma algo que puede ser tenido como un autorretrato o un epigrama de sí mismo y de su obra. Dice Subero de aquella edición: "El compilador quiso ser exhaustivo y ecuánime".
 

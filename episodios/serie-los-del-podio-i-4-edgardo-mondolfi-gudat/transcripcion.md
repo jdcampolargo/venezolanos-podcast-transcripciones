@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-4--Edgardo-Mondolfi-Gudat-e3n2g9u"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/123862782/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-6%2F429345595-44100-2-9c6c82afd97a3.m4a"
 palabras: 6321
-sha256_transcripcion: "4730bdc00bee436c6b40ff585cbc62994f0360e9356452503b090d0292af8c55"
+sha256_transcripcion: "41b1231f73ae6c6b4214c788973419e6b3a196152e7a15ec1ed77a19fd146de5"
 ---
 
 # Serie Los del Podio I 4. Edgardo Mondolfi Gudat
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puede seguir en Instagram como @PisoLaCultural y también puede seguir la transmisión en vivo en www.mundovr.com.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puede seguir en Instagram como @PisoLaCultural y también puede seguir la transmisión en vivo en www.mundovr.com.
 
 Bienvenidos todos a "Venezolanos", un programa sobre el país y su historia. En la continuación de esta serie que venimos desarrollando, titulada "Los del Podio", hoy vamos a conversar con un historiador principal de Venezuela, que es el profesor Edgardo Mondolfi Gudat. Bienvenido, Edgardo.
 
@@ -46,7 +46,7 @@ Sí, ya estaban todos ellos casi que en sus carreras universitarias cuando realm
 
 En la Alta Florida. Y el colegio más cercano era el colegio Humboldt, que fue donde estudié yo. Ok.
 
-Y estudiaste en la sección venezolana o la alemana? En la sección venezolana. Pero algo de alemán aprendiste.
+¿Y estudiaste en la sección venezolana o la alemana? En la sección venezolana. Pero algo de alemán aprendiste.
 
 Sí, pero en aquel entonces todavía no era un colegio concebido de manera integrada, sino que eran dos secciones, una que se regía por el Ministerio de Educación venezolano y el otro por el Ministerio de Educación del Gobierno Federal alemán, pero estábamos obligados a estudiar alemán. Ya. Durante toda la primaria como el bachillerato.
 
@@ -100,13 +100,13 @@ Ah, ¿verdad? Claro. Entonces era casi imposible poder asistir a una clase porqu
 
 Bueno, y una vez que te gradúas en letras en el año 89, trabajas en Monte Ávila editores por un tiempo. Ya vamos a hablar de eso, pero vamos a continuar con tu formación académica para después entrar en la formación laboral. Te vas a hacer una maestría en asuntos internacionales en American University en Washington entre el año 1992 y 1996.
 
-Creo que en esa época también te vinculas intelectualmente con el entonces embajador de Venezuela que era Simón Alberto González, ¿no? Sin duda alguna quien se convierte en otro mentor, otro tutor importante en mi carrera. En ese entretanto fue que estuve en Monte Ávilaa contigo.
+Creo que en esa época también te vinculas intelectualmente con el entonces embajador de Venezuela que era Simón Alberto González, ¿no? Sin duda alguna quien se convierte en otro mentor, otro tutor importante en mi carrera. En ese entretanto fue que estuve en Monte Ávila contigo.
 
 Debo mencionar que todavía te lo agradezco muchísimo. Fue mi primer empleo formal. Igual que Michael Penfold, que siempre me lo recuerda, que fue su primer empleo.
 
-Mi primer empleo formal. No sé si quieras que refresquemos esa historia. Fue que a propósito de estar tú dirigiendo Monte Ávilaa que me comentaste que se iba a conformar esta comisión del Bicentenario José Antonio Páez, que iba a estar a cargo del expresidente Luis Herrera Campins y que si a mí me interesaba trabajar como editor de esa colección.
+Mi primer empleo formal. No sé si quieras que refresquemos esa historia. Fue que a propósito de estar tú dirigiendo Monte Ávila que me comentaste que se iba a conformar esta comisión del Bicentenario José Antonio Páez, que iba a estar a cargo del expresidente Luis Herrera Campins y que si a mí me interesaba trabajar como editor de esa colección.
 
-Y así fue que yo estuve contigo y compartimos dos, tres años en Monte Ávilaa. Y con el presidente Herrera, que también fue una gran experiencia y otra gran presencia en mi vida fue la del presidente Herrera. Ya tú tenías una relación con él, al menos afectiva, porque entiendo que el presidente Herrera había nombrado a tu padre embajador en Kenia.
+Y así fue que yo estuve contigo y compartimos dos, tres años en Monte Ávila. Y con el presidente Herrera, que también fue una gran experiencia y otra gran presencia en mi vida fue la del presidente Herrera. Ya tú tenías una relación con él, al menos afectiva, porque entiendo que el presidente Herrera había nombrado a tu padre embajador en Kenia.
 
 Así es. Y allá vivieron tus padres varios años. Así es.
 
@@ -114,7 +114,7 @@ Tú también, ¿no? Estuve un año. En un entretanto durante la carrera en letra
 
 Y efectivamente mi papá fue designado embajador por Luis Herrera en Nairobi ante el Programa de Naciones Unidas para el Medio Ambiente. Y papá siempre fue herrerista, digamos, dentro de sus inclinaciones por el COPEI. Y lo conocía, ¿no?
 
-No tanto como vine a conocerlo luego desde que me incorporé a estas tareas en Monte Ávilaa, ¿no? Pero a partir de allí para mí fue una revelación asombrosa. El trato y la interacción con Herrera.
+No tanto como vine a conocerlo luego desde que me incorporé a estas tareas en Monte Ávila, ¿no? Pero a partir de allí para mí fue una revelación asombrosa. El trato y la interacción con Herrera.
 
 Era un hombre con quien uno podía entenderse totalmente a sus anchas. De esa etapa fuiste editor y en algunos casos traductor de Bolívar, Ideas de un Espíritu Visionario, Páez, Las Razones del Héroe, Miranda, La Aventura de la Libertad, Pensamiento Conservador del Siglo XIX, Pensamiento Liberal del Siglo XIX, Francisco de Miranda en Francia y testigos norteamericanos de la expedición de Miranda. Casi todos entre 1990, 91 y 92, año en el que te vas a hacer la maestría.
 
@@ -128,7 +128,7 @@ Yo me he dado cuenta de que lo único que me había interesado en esos dos años
 
 Y después regresaste a Venezuela y se inicia una etapa de tu trabajo como diplomático que te lleva a distintos países. Claro. Estuve en la Argentina.
 
-Y en la propia Washington estuve incorporado a la Embajada, pero luego sí estuve en el servicio interno al regresar de Caracas y una vez más en el servicio exterior cuando me destinaron a Buenos Aires. Viviste cuántos años en Buenos Aires? Cuatro.
+Y en la propia Washington estuve incorporado a la Embajada, pero luego sí estuve en el servicio interno al regresar de Caracas y una vez más en el servicio exterior cuando me destinaron a Buenos Aires. ¿Viviste cuántos años en Buenos Aires? Cuatro.
 
 Bastante. ¿Cómo fue esa experiencia desde el punto de vista de la literatura, de la historia, una ciudad con grandes librerías? Claro, claro.
 
@@ -156,7 +156,7 @@ Además fue un reto de 150 títulos. Yo estuve a cargo de los primeros 100 porqu
 
 Qué fascinante. Yo me he quedado ahí enganchado porque de verdad que es una práctica verdaderamente fascinante. De esa experiencia, bueno, porque encargar biografías, digamos, hacerle seguimiento a los autores que entregan tarde, que no entregan.
 
-Qué experiencia obtuviste? Sí, yo tuve que traer con un rebenque en la mano porque además era muy ambicioso el proyecto. Fue una una alianza entre el diario El Nacional y Ban Caribe, la Fundación Ban Caribe, Carlos Hernández de Delfino en particular fue el entusiasta promotor de esta colección junto con Don Simón Alberto González en El Nacional y teníamos que hacer entregas de cada 15 días de un volumen para que estuvieran los quioscos.
+¿Qué experiencia obtuviste? Sí, yo tuve que traer con un rebenque en la mano porque además era muy ambicioso el proyecto. Fue una una alianza entre el diario El Nacional y Ban Caribe, la Fundación Ban Caribe, Carlos Hernández de Delfino en particular fue el entusiasta promotor de esta colección junto con Don Simón Alberto González en El Nacional y teníamos que hacer entregas de cada 15 días de un volumen para que estuvieran los quioscos.
 
 Entonces teníamos que hacer una programación, grandes tirajes con anticipación para que los autores pudieran cumplir, corregir las pruebas y tener el libro a tiempo en los quioscos. Estamos hablando de 24 biografías al año. Exacto.
 
@@ -242,9 +242,9 @@ Sin duda, Polanco se ocupó del siglo XIX, de las relaciones de Estados Unidos y
 
 Qué nos puedes decir de eso, de esa de esa vida que por qué es tan atractiva para ti? Bueno, estoy más feliz con esta vida que con la otra, he podido dedicarme más a esta dinámica más sedentaria y más dedicada, como dices, tú a la investigación, más sedentaria y más solitaria, más solitaria, sin duda, tiene eso, sin duda, la soledad, pero una soledad enriquecedora también. Claro, bueno, Borges decía que la soledad era adictiva y la verdad es que sí, y no hay duda, peligrosamente adictiva, peligrosamente adictiva, habría que agregar, sí, pero tú lo combinas también con el ejercicio, porque entiendo que todas las tardes no sé si nadas o corres, bueno, trato de mantenerme, tú sabes, más o menos mi propio, que haces nada, juegas tenis, camino rápidamente en la caminadora, pero a buena velocidad, a buena velocidad para tratar de castigar mi adiposidad.
 
-Bueno, bueno, en esta última parte por lo general hablamos de temas personales, tú estás casado con Josefina Blanco Valdés, tienes dos hijos, así es, háblanos de tu entorno familiar, a qué se dedican tus hijos, qué están estudiando. Bueno, Edgardo Ignacio, que es el mayor, justamente terminó su carrera en la Universidad de Texas en Austin en comunicación política y está optando por derecho, por estudiar derecho como segunda carrera allá en la Universidad de Tulane en Nueva Orleans, ya fue admitido, y mi hija Josefina Eugenia está cursando Derecho en la Universidad Metropolitana. Ah, pero los dos se descartaron por el derecho.
+Bueno, bueno, en esta última parte por lo general hablamos de temas personales, tú estás casado con Josefina Blanco Valdés, tienes dos hijos, así es, háblanos de tu entorno familiar, a qué se dedican tus hijos, qué están estudiando. Bueno, Edgardo Ignacio, que es el mayor, justamente terminó su carrera en la Universidad de Texas en Austin en comunicación política y está optando por derecho, por estudiar derecho como segunda carrera allá en la Universidad de Tulane en Nueva Orleans, ya fue admitido, y mi hija Josefina Eugenia está cursando Derecho en la Universidad Metropolitana. Ah, pero los dos se decantaron por el derecho.
 
-Al final se descartaron por la carrera que su padre asumió como carrera fallida, y Josefina, mi esposa, es psicóloga de la Central, egresada de la Universidad Central, hizo su maestría también en Washington en la Universidad George Washington, acaba de concluir su doctorado en psicología en la Universidad Católica de modo que ya somos los dos doctores en la casa, y ella ha sido profesora de larga trayectoria en la Universidad Metropolitana, también en la Universidad Central, en la escuela de psicología y en la Universidad Metropolitana, en la escuela de psicología nuestra.
+Al final se decantaron por la carrera que su padre asumió como carrera fallida, y Josefina, mi esposa, es psicóloga de la Central, egresada de la Universidad Central, hizo su maestría también en Washington en la Universidad George Washington, acaba de concluir su doctorado en psicología en la Universidad Católica de modo que ya somos los dos doctores en la casa, y ella ha sido profesora de larga trayectoria en la Universidad Metropolitana, también en la Universidad Central, en la escuela de psicología y en la Universidad Metropolitana, en la escuela de psicología nuestra.
 
 Bien, de modo que los hijos de ustedes crecieron en un ambiente de profesores, un ambiente de libros, bueno, y eso incide mucho en el desarrollo de los muchachos.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-II--Cap-3--Arnoldo-Jos-Gabaldn-e2an9mj"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/77358227/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-9-17%2Fdafae99b-011c-03e9-0696-713bf1f5d505.mp3"
 palabras: 5736
-sha256_transcripcion: "c3051ea541fbca7f73d9ca72abba158344922e8ddf01ba4baa1fdb95513cb19d"
+sha256_transcripcion: "69be506e28c4ab439bf20ed043ec143a069ea5d2cf145560316c28da88a1f751"
 ---
 
 # Serie Los del podio II. Cap 3. Arnoldo José Gabaldón
@@ -60,7 +60,7 @@ Entonces pues tú tendrás que prepararte para estudiar derecho primero, para ha
 
 Ah bueno, ya la fascinación por el agua estaba presente. Bueno, vamos a una pausa y regresamos en esta grata conversación con Arnoldo José Gabaldón Berti. Ya volvemos.
 
-Para algunas sugerencias sobre este espacio, pueden escribirnos al correo rafaelarraiz@hotmail.com y en Twitter, arroba rafaelarraiz. Somos Unión Radio Cultural. Estamos de regreso con Venezolanos, somos Unión Radio Cultural. En Los del Podio, segunda temporada, estamos conversando hoy con Arnoldo Gavaldón Berti y hemos recorrido en la primera parte del programa su formación maracayera, trujillana, caraqueña, jesuita y ahora en nuestro diálogo lo tenemos graduado de ingeniero civil en la Universidad Católica Andrés Bello, y la revelación que nos ha hecho de su vocación por la ingeniería hidráulica.
+Para algunas sugerencias sobre este espacio, pueden escribirnos al correo rafaelarraiz@hotmail.com y en Twitter, arroba rafaelarraiz. Somos Unión Radio Cultural. Estamos de regreso con Venezolanos, somos Unión Radio Cultural. En Los del Podio, segunda temporada, estamos conversando hoy con Arnoldo Gabaldón Berti y hemos recorrido en la primera parte del programa su formación maracayera, trujillana, caraqueña, jesuita y ahora en nuestro diálogo lo tenemos graduado de ingeniero civil en la Universidad Católica Andrés Bello, y la revelación que nos ha hecho de su vocación por la ingeniería hidráulica.
 
 Fíjense lo siguiente: cuando el ingeniero Gabaldón se gradúa entra a trabajar en la sección de presas, de la División de Diseño, Dirección y Obras Hidráulicas del Ministerio de Obras Públicas. Ahí trabajó entre el año 61 y 63. Después fue ingeniero al servicio de la Unidad de Planificación de la Dirección de Obras Hidráulicas del Ministerio de Obras Públicas en el año 63 y 64.
 
@@ -140,7 +140,7 @@ Lo importante de esa apreciación, él había venido a Caracas... ¿Tienes el re
 
 Porque ahí en adelante se desencadenaron... Claro, claro. Y bueno después te vamos a hallar ya varios años después como individuo de número de la Academia de Ciencias Físicas, Matemáticas y Naturales en el año 2007. Pero antes de esto, recuerdo que volviste a la universidad. Me parece que diste clases de nuevo una vez ya separado de la vida pública propiamente...
 
-Yo empecé a dar mis clases desde el año 79. El doctor Maíz Vallenilla, un gran rector, sí, fue el director de la Universidad Simón Bolívar, un hombre estupendo por sus concepciones y por las instituciones que logró crear. Siendo ministro yo, habíamos tenido buenas relaciones en colaboración entre ministerios públicos y la universidad, me dijo: yo quisiera que cuando usted se retire de la función pública sea profesor en la universidad. Bueno, yo lo tomé como tantas cosas que le dicen a uno cuando uno tiene un cargo elevado, pero el doctor Maíz tenía muy buena memoria y lo llamó. Bueno, fíjate, entonces me lo encuentro en otro cóctel, ya terminada mi gestión, como tres meses después y, caramba, qué bueno que lo encuentro porque usted se acuerda que yo le ofrecía, quisiera que usted fuera profesor a tiempo convencional y vea a ver cómo.
+Yo empecé a dar mis clases desde el año 79. El doctor Mayz Vallenilla, un gran rector, sí, fue el director de la Universidad Simón Bolívar, un hombre estupendo por sus concepciones y por las instituciones que logró crear. Siendo ministro yo, habíamos tenido buenas relaciones en colaboración entre ministerios públicos y la universidad, me dijo: yo quisiera que cuando usted se retire de la función pública sea profesor en la universidad. Bueno, yo lo tomé como tantas cosas que le dicen a uno cuando uno tiene un cargo elevado, pero el doctor Mayz tenía muy buena memoria y lo llamó. Bueno, fíjate, entonces me lo encuentro en otro cóctel, ya terminada mi gestión, como tres meses después y, caramba, qué bueno que lo encuentro porque usted se acuerda que yo le ofrecía, quisiera que usted fuera profesor a tiempo convencional y vea a ver cómo.
 
 Y ahí empezaron 31 años de ejercicio como profesor a tiempo convencional en la Universidad Simón Bolívar, que después me honró nombrándome profesor honorífico de la universidad, título que aprecio mucho, por eso no era honorario el término este ya así. ¿Qué materia daba?
 

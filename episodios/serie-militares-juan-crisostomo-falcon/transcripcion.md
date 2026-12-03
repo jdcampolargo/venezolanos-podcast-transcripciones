@@ -13,18 +13,18 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-juan
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Juan-Crisstomo-Falcn-e15e6ts"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/38263164/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-08-04%2F34e81f152a7dad7bcfd19782115b1676.m4a"
 palabras: 5557
-sha256_transcripcion: "e02c1f1f4a78a4155282f22fdd5e35c54231ac91cb3b31476b84dc6350a62f21"
+sha256_transcripcion: "c83a2e6c4f64f642022b98698e24a3292f98bed762e614ccdeccf40321f24e4b"
 ---
 
 # Serie Militares. Juan Crisóstomo Falcón
 
 ## Transcripción
 
-"Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia. Mi número de productor nacional independiente: 30.720. Hoy, en la continuación de la serie sobre militares venezolanos, hablaremos de Juan Crisóstomo Falcón Sábarse, nacido en la península del Paraguán el 27 de enero de 1820, en el hato Tabe, en Jadacaquiva, y fallece en Martinica, en la ciudad de Fort-de-France, el 29 de abril de 1870.
+"Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia. Mi número de productor nacional independiente: 30.720. Hoy, en la continuación de la serie sobre militares venezolanos, hablaremos de Juan Crisóstomo Falcón Sábarse, nacido en la península del Paraguaná el 27 de enero de 1820, en el hato Tabe, en Jadacaquiva, y fallece en Martinica, en la ciudad de Fort-de-France, el 29 de abril de 1870.
 
 De modo que vivió 50 años. Hijo de José Yldefonso Falcón, quien había nacido en Santo Domingo, y de Josefa Sábarse, una paraguanera. El núcleo familiar de los Falcón lo integraban Estefana, que estaba casada con Ezequiel Zamora, Mercedes, Concepción y Juan Crisóstomo.
 
-Juan Crisóstomo, por su parte, primero casó con María Rita Arias y tuvo dos hijos, Romualdo y Francisca Falcón, y después casó con Luisa Isabel Pachano Muñoz. Estamos hablando de un matrimonio de 1857 y no tuvo hijos con ella. Según su más reciente biógrafo, Tomás Estraca, en la biografía publicada en la Biblioteca Biográfica venezolana, los Falcón formaban un clan adinerado en Paraguán, pero según Carlos González Batista, un historiador regional falconiano, no eran tan acaudalados como señala Estraca.
+Juan Crisóstomo, por su parte, primero casó con María Rita Arias y tuvo dos hijos, Romualdo y Francisca Falcón, y después casó con Luisa Isabel Pachano Muñoz. Estamos hablando de un matrimonio de 1857 y no tuvo hijos con ella. Según su más reciente biógrafo, Tomás Estraca, en la biografía publicada en la Biblioteca Biográfica venezolana, los Falcón formaban un clan adinerado en Paraguaná, pero según Carlos González Batista, un historiador regional falconiano, no eran tan acaudalados como señala Estraca.
 
 En todo caso tenían bienes de fortuna, digo yo. En lo que sí coinciden tanto Estraca como González Batista es en la cultura de Falcón: era un lector sistemático que se hizo dueño de un saber universal muy destacado en el conjunto de los hombres de su tiempo.
 
@@ -46,7 +46,7 @@ Esto lo hace Tirso Salavarría en nombre de Juan Crisóstomo Falcón, quien no e
 
 El 22 de febrero ya Zamora estaba al frente del Ejército Federal de Occidente. De inmediato se le sumaron muchos hombres en rebeldía frente al gobierno de Castro y el 25 se lanzó la proclama del gobierno provisional del Estado Independiente de Coro. Mientras tanto Falcón está en la isla de San Tomás y lo toma por sorpresa el adelanto de Salavarría, también los pasos de su cuñado Ezequiel Zamora.
 
-Entonces viene de San Tomás a Curazao para estar más cerca y, finalmente, desembarca Falcón en Palma Sola y le dirige una proclama al país el 24 de julio de 1859. Recordemos que Pedro Guál va a gobernar entre el 2 de agosto y el 29 de septiembre de 1859, día en que Manuel Felipe de Tovar, quien era vicepresidente de la República, asume la presidencia. Estos dos meses de igual modo son de grandes convulsiones para el país.
+Entonces viene de San Tomás a Curazao para estar más cerca y, finalmente, desembarca Falcón en Palma Sola y le dirige una proclama al país el 24 de julio de 1859. Recordemos que Pedro Gual va a gobernar entre el 2 de agosto y el 29 de septiembre de 1859, día en que Manuel Felipe de Tovar, quien era vicepresidente de la República, asume la presidencia. Estos dos meses de igual modo son de grandes convulsiones para el país.
 
 Tanto Zamora como Falcón van librando batallas y la nación vive en el mayor caos, al punto que el vicepresidente Tovar no pudo asumir su cargo por hallarse escondido en La Guaira. Luego llega a Caracas vía Puerto Cabello y Valencia sorteando infinidad de dificultades. El país estaba en guerra y ardía por los cuatro costados; finalmente Manuel Felipe de Tovar asume la presidencia de la República el 29 de septiembre de 1859.
 
@@ -142,7 +142,7 @@ Un espacio dedicado a la difusión de vida y obra de los genios creadores, direc
 
 Los sábados a las seis de la mañana y once de la noche, y domingos, a las ocho de la mañana. Somos Unión Radio Cultural. Ustedes escuchan Venezolanos. ¡Somos Unión Radio Cultural!
 
-Hablábamos en la parte anterior del programa como Falcón daba muestras de un extraño desapego en relación con el mando administrativo de la república. Se ausentaba con mucha frecuencia a su terruño, a Coro, dejaba encargado a uno o a otro, por lo general Antonio Guzmán Blanco, y bueno, finalmente se formó una crisis. El mariscal Falcón tuvo que cambiar el gabinete y tuvo la impresión de que regresaba la calma una vez que hizo eso.
+Hablábamos en la parte anterior del programa cómo Falcón daba muestras de un extraño desapego en relación con el mando administrativo de la república. Se ausentaba con mucha frecuencia a su terruño, a Coro, dejaba encargado a uno o a otro, por lo general Antonio Guzmán Blanco, y bueno, finalmente se formó una crisis. El mariscal Falcón tuvo que cambiar el gabinete y tuvo la impresión de que regresaba la calma una vez que hizo eso.
 
 Y se fue a Coro otra vez, el 7 de noviembre, mientras en la prensa corría el rumor de que Falcón buscaría una modificación constitucional para reelegirse, emulando a José Tadeo Monagas y desatendiendo la lección histórica que recibió Monagas como consecuencia de sus pretensiones continuistas. De esto dialogaron el mariscal Falcón y Guzmán Blanco, mostrándose Guzmán Blanco totalmente opuesto a la modificación constitucional con miras a la reelección, por supuesto Guzmán Blanco también aspiraba, como era una aspiración legítima y natural.
 

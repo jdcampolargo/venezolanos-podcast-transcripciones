@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-anto
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Antonio-Jos-de-Sucre-e144qi3"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/36907011/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-07-08%2F941a3fdd3e124f1ffd26ca844cad59ff.m4a"
 palabras: 5695
-sha256_transcripcion: "58c372db1bb0c6fb1499ff396e3ae49664b7a1f40c0e032bae4b1b130449c03d"
+sha256_transcripcion: "e79c6a45ec0bd1258e02096fad4678b6ee8324b5ed46ca762ebc7aa92b9d97b9"
 ---
 
 # Serie Militares. Antonio José de Sucre
@@ -32,7 +32,7 @@ Luego, ya con la República, integró la Junta Suprema del Gobierno de Cumaná y
 
 Es muy poco lo que se sabe de la infancia de Antoñito Sucre. Integraba una de las familias de la elite cumaneza, como es obvio, y su padre era una autoridad en la ciudad. De tal modo que creció con el poder metido dentro de la casa.
 
-También es cierto que conoció la tristeza infinita de la orfandad, pero siendo integrante de una familia numerosísima, 18 hermanos, la soledad no le acompañó nunca. También sabemos que frecuentó la hacienda de su padre, cerca de Mariguitar en Cachamauré, y fue un nadador aventajadísimo, habiendo pasado su niñez chapuceando en las aguas de los cumanagotos y huyéndole al calor exasperante de la ciudad.
+También es cierto que conoció la tristeza infinita de la orfandad, pero siendo integrante de una familia numerosísima, 18 hermanos, la soledad no le acompañó nunca. También sabemos que frecuentó la hacienda de su padre, cerca de Mariguitar en Cachamauré, y fue un nadador aventajadísimo, habiendo pasado su niñez chapoteando en las aguas de los cumanagotos y huyéndole al calor exasperante de la ciudad.
 
 Sabemos que al morir la madre, ante las exigencias del padre frente a tantos hijos, se ocupó de su educación su tío José Manuel de Sucre, quien lo llevó a estudiar con Juan Pires y Correa. Luego, José Manuel convenció al padre de que enviaran al adolescente a estudiar a Caracas, cosa que se logra al cuidado de su padrino, el arcediano de la Catedral de Caracas, Antonio Patricio de Alcalá.
 
@@ -134,7 +134,7 @@ Los peruanos habían invadido a Colombia en oposición a Bolívar. Como vemos, s
 
 La descomposición del mapa bolivariano se generalizaba. Antes de partir hacia el sur, el Libertador Presidente dispuso que las elecciones para un Congreso constituyente se celebraran en julio de 1829 y la instalación en enero de 1830. Así le ponía fecha de caducidad a su dictadura en Colombia, desdiciendo a los que creían que pretendía perpetuarse con poderes extraordinarios.
 
-Bolívar no perdía el sentido de la realidad y era evidente que su gobierno fuerte, lejos de poner orden y acabar con la anarquía que tanto temía, estaba haciendo aguas por todas partes. A la rebelión antivolivariana se va a sumar el general Córdoba. Y el Congreso constituyente convocado por Bolívar se reúne a partir del 2 de enero de 1830, en Bogotá.
+Bolívar no perdía el sentido de la realidad y era evidente que su gobierno fuerte, lejos de poner orden y acabar con la anarquía que tanto temía, estaba haciendo aguas por todas partes. A la rebelión antibolivariana se va a sumar el general Córdoba. Y el Congreso constituyente convocado por Bolívar se reúne a partir del 2 de enero de 1830, en Bogotá.
 
 El Libertador se presenta el 15 de enero seriamente resentido de salud, así lo confirman diversos testimonios directos. Allí impone al mariscal Sucre como presidente del Congreso y al obispo de Santa Marta, José María Estévez, como vicepresidente. Curiosamente llamó el Congreso admirable a la Asamblea que tuvo muy poco de ello, sobre todo para él, que acudió en medio de la mayor amargura.
 

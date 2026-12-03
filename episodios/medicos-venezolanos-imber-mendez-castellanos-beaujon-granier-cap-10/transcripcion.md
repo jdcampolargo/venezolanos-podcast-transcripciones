@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "ciencia-medicina-y-educacion-en-venezuela", "p
 url_canonica: "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-imber-mendez-castellanos-beaujon-granier-cap-10"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Mdicos-venezolanos--mber--Mndez-Castellanos--Beaujon--Granier--Cap-10-e8amab"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7739147/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2Fdce2876d89bea63b302c51c34559e234.m4a"
-palabras: 4490
-sha256_transcripcion: "ec8dfe630ee62adcfd9662fd0f4c73cba083ea80b6612f8cb63c8c22e181cb7f"
+palabras: 4491
+sha256_transcripcion: "90034efa007be6d23c625bf63a60b3355b3444f9c329a44fe40d63109170f773"
 ---
 
 # Médicos Venezolanos. Ímber, Méndez Castellanos, Beaujon, Granier. Cap 10
@@ -114,6 +114,6 @@ Sus tareas como embajador están, digamos, vinculadas con o tienen fuente su alt
 
 Y en el caso del doctor Granier, pues, fue particularmente exitosa esa embajada de él en Francia. También fue reconocido con la Orden del Libertador, la Orden Francisco de Miranda, la Andrés Bello y también recibió órdenes en reconocimiento a su trayectoria en Francia, en Perú, en Colombia, incluso en Cuba, donde recibió altas distinciones de esos países por sus aportes a la farmacología y la toxicología con sus trabajos como investigador, académico o médico.
 
-Bien, esta fue entonces la vida del doctor Marcel Granier Doye y este es el cuarto y último médico cuya vida revisamos en este programa número 10. Estimamos que van a ser 12 los programas que vamos a hacer en esta serie de ilustres médicos venezolanos que venimos haciendo. Y es un esquema que nos ha resultado propicio, formidable, y no descartamos en el futuro hacerlo mismo con otras profesiones, por supuesto arquitectos o historiadores, como ingenieros, y un largo etcétera, y un muy, muy largo etcétera, pintores, músicos. Todos los venezolanos que han construido esta extraordinaria nación que nos pertenece. Bien.
+Bien, esta fue entonces la vida del doctor Marcel Granier Doye y este es el cuarto y último médico cuya vida revisamos en este programa número 10. Estimamos que van a ser 12 los programas que vamos a hacer en esta serie de ilustres médicos venezolanos que venimos haciendo. Y es un esquema que nos ha resultado propicio, formidable, y no descartamos en el futuro hacer lo mismo con otras profesiones, por supuesto arquitectos o historiadores, como ingenieros, y un largo etcétera, y un muy, muy largo etcétera, pintores, músicos. Todos los venezolanos que han construido esta extraordinaria nación que nos pertenece. Bien.
 
 Habló para ustedes Rafael Arráiz Lucca y esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano, en la dirección técnica Fernando Camacho y Giancarlos Caraballo. A mí me consiguen en mi correo electrónico RafaelArraiz@hotmail.com y en Twitter @RafaelArraiz. Hasta nuestro próximo encuentro.

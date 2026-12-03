@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "economia-en-venezuela", "empresas-e-industria-
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-la-ganaderia-en-venezuela-capitulo-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-la-Ganadera-en-Venezuela--Captulo-1-e61pef"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5350287/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F283f68791f420140292078541ffa8f4d.m4a"
-palabras: 5220
-sha256_transcripcion: "b90db5e415bcf0eb438b2173a34720f55b837a942891652b286bc66c5ff4eaf5"
+palabras: 5221
+sha256_transcripcion: "f2bd22137c9e5430328b7c9dfaafa978269e5ce4257d6b97776b51bea5bf72a4"
 ---
 
 # Historia de la Ganadería en Venezuela. Capítulo 1
@@ -52,7 +52,7 @@ En la próxima parte del programa continuaremos con estos prolegómenos, este pr
 
 Esa primera raza que se establece en Inglaterra va a ser el shorthorn, una raza muy conocida pero que llegará a Venezuela muchos años después. El ganado que traen los españoles se conforma con base en tres troncos raciales que se dan en España: el tronco turdetano, formado por las razas retinta, berrenda y rubia gallega; el tronco ibérico, que es el que comprende a los toros de lidia y que fue muy escaso en territorio venezolano; y el tronco cantábrico, que es de procedencia por supuesto europea pero con influencia africana. Al igual que el turdetano, se estima que la ganadería criolla americana inicial estuvo muy influenciada por la raza rubia gallega, aunque también influyó la raza casereña, que es considerada lo más antiguo de España y provenía de África. Las razas tudanca e indersiana también influyeron en los cruces iniciales.
 
-Todo esto es verdaderamente asombroso imaginar que el ganado criollo que hoy vemos pastar, si no ha tenido cruces, pues proviene de estos primeros ejemplares que llegan con los españoles. Pero hay que preguntarse, y eso lo responderemos luego, a dónde llegan. Antes señalemos que a lo largo de estos cinco siglos el crecimiento de estos mamíferos domesticables en América ha sido extraordinariamente grande. Démosnos cuenta que hace 500 años no pastaba ni un solo bovino en América y ahora podemos señalar que alrededor del 37% del ganado del mundo está en América.
+Todo esto es verdaderamente asombroso imaginar que el ganado criollo que hoy vemos pastar, si no ha tenido cruces, pues proviene de estos primeros ejemplares que llegan con los españoles. Pero hay que preguntarse, y eso lo responderemos luego, a dónde llegan. Antes señalemos que a lo largo de estos cinco siglos el crecimiento de estos mamíferos domesticables en América ha sido extraordinariamente grande. Démonos cuenta que hace 500 años no pastaba ni un solo bovino en América y ahora podemos señalar que alrededor del 37% del ganado del mundo está en América.
 
 Estamos hablando de alrededor de 1.350 millones de bovinos en el continente americano, y de esos 1.350 en América del Sur los países que mayor cantidad de ganado tienen son Brasil, la Argentina, Uruguay, Colombia y Venezuela. Recuerden ustedes que el ganado donde se da de manera más poderosa es en los llanos. Por eso, fíjense que en la lista no aparece Ecuador, no aparece Bolivia, no aparece Perú, porque son los países andinos donde hay ganado, pero no estos ganados que se pueden desarrollar en grandes extensiones como son la Pampa argentina, los llanos de Brasil, la Pampa uruguaya y los llanos de Colombia y Venezuela, que son los venezolanos particularmente propicios para el desarrollo de la ganadería.
 
@@ -122,4 +122,4 @@ Después tenemos el registro de exportación del año siguiente, que muchos de e
 
 Pero estos y otros temas fascinantes de esta historia de la ganadería en Venezuela los vamos a ver en nuestro próximo programa. En este que está terminando hemos revisado el prólogo, los antecedentes y el siglo XVI, que es el siglo donde se introduce el ganado europeo en el continente americano y, en nuestro caso, en Venezuela. Habló para ustedes Rafael Arráiz Lucca.
 
-Esto es Venezolanos, un programa sobre el país y su historia. Me acompaña en la producción Merizosa, en la dirección técnica Víctor Hugo Rodríguez y Fernando Camacho, me consiguen a través de mi correo electrónico rafaelarraiz@hotmail.com, a través de Facebook y Twitter. Ha sido un gusto hablar para ustedes, hasta nuestro próximo encuentro.
+Esto es Venezolanos, un programa sobre el país y su historia. Me acompaña en la producción Meri Sosa, en la dirección técnica Víctor Hugo Rodríguez y Fernando Camacho, me consiguen a través de mi correo electrónico rafaelarraiz@hotmail.com, a través de Facebook y Twitter. Ha sido un gusto hablar para ustedes, hasta nuestro próximo encuentro.

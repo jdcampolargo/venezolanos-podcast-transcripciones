@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-rep
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-10-e3k0eqt"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/120650013/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-28%2F425034134-44100-2-6bb3124572bdd.m4a"
 palabras: 5190
-sha256_transcripcion: "d2d66adb21a89c8252194885dee2d94e153953840b66eb33bd1de298b2ca6815"
+sha256_transcripcion: "7d1bbb15ac3832f4ff5be1c38ec2dadc53ce6870e71978d63e547f16f4327ac3"
 ---
 
 # Serie Cronología republicana 1810-2010. Cap 10.
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundour.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundour.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia.
 
 Y en el programa número 9 vimos, en el año 1945, específicamente el 2 de diciembre de ese año, la iniciación de la campaña antimalárica por parte del doctor Arnoldo Gabaldón y sus cuadrillas. Recordemos que el doctor Gabaldón conoció de las posibilidades efectivas del DDT en la erradicación del zancudo transmisor del paludismo después de que fueron comprobadas sus propiedades insecticidas y, sobre todo, la duración de su efecto en el tiempo.
 

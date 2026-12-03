@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-hispanoamerica
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Hispanoamrica--Cap1-e2lbpeo"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/88515480/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-5-26%2F381763431-44100-2-84a72c6e85066.m4a"
 palabras: 4615
-sha256_transcripcion: "b9b924269bf59192e22699bc1460e2fbff99c51eca51495e66b453aaad999ab4"
+sha256_transcripcion: "4429b042db034880cc8d0fa00ef900348012de2d0fa3a3d13ceb08b42645e2bb"
 ---
 
 # Serie Hispanoamérica. Cap1.
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. También puedes seguir la transmisión en vivo en mundowr.com: debes buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3.
+Este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. También puedes seguir la transmisión en vivo en mundour.com: debes buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3.
 
 Hispanoamérica, es decir, la porción del continente americano que fue inicialmente conquistada y colonizada por España. Nos vamos a centrar en esta zona del mundo. Lo primero que nos vamos a preguntar es: ¿quiénes vienen desde allá?
 

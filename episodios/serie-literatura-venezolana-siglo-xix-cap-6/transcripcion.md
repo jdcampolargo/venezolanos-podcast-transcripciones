@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "literatura-venezolana"
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-literatura-venezolana-siglo-xix-cap-6"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Literatura-Venezolana-Siglo-XIX--Cap-6-e1qnudu"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/60602238/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F60602238%2F4631175ea235f98682cfcadf2bf72d11.m4a"
-palabras: 5411
-sha256_transcripcion: "05ba964eb45fa7e5ddefbd647b891bcedc0c97850b4b718a7575e45533513882"
+palabras: 5409
+sha256_transcripcion: "ac3597c87b2da507013e21eab5d30e983d780160c3add9fbfe4b4306ed6d3cbc"
 ---
 
 # Serie Literatura Venezolana Siglo XIX. Cap 6.
@@ -74,7 +74,7 @@ Vivió la diatriba política y el llamado literario con igual énfasis. Casi que
 
 Luego se va a Holanda de agregado a la legación venezolana allá, luego se mueve a Boston y luego regresa a Venezuela y es nombrado secretario de Gobierno del estado Zulia. En 1901 lo tenemos de nuevo en Holanda, pero en 1905 es el gobernador del territorio Amazonas, donde se enfrenta al manejo inescrupuloso del negocio del caucho y es hecho preso en Ciudad Bolívar después de un enfrentamiento armado donde le dio muerte a sus contendores. Se va a Europa entonces hasta 1908.
 
-Regresa y lo eligen diputado, y comienza su oposición a Serrima, a Juan Vicente Gómez, y es confinado en la cárcel de La Rotunda hasta 1910, y ese año sale a un largo destierro, hasta 1936. Y en sus años españoles adelanta el trabajo de editor más asombroso que venezolano alguno haya hecho fuera de su país, me refiero a la editorial América, un prodigio de 300 títulos aproximadamente. En España también es nombrado gobernador de las provincias de Almería y Navarra, pero muerto Gómez regresa a su país, quema las naves españolas y es distinguido con el nombramiento de presidente del estado Miranda.
+Regresa y lo eligen diputado, y comienza su oposición acérrima a Juan Vicente Gómez, y es confinado en la cárcel de La Rotunda hasta 1910, y ese año sale a un largo destierro, hasta 1936. Y en sus años españoles adelanta el trabajo de editor más asombroso que venezolano alguno haya hecho fuera de su país, me refiero a la editorial América, un prodigio de 300 títulos aproximadamente. En España también es nombrado gobernador de las provincias de Almería y Navarra, pero muerto Gómez regresa a su país, quema las naves españolas y es distinguido con el nombramiento de presidente del estado Miranda.
 
 Y después, entre 1939 y 1941, es designado embajador en Uruguay hasta que finalmente, de visita en Buenos Aires, cae fulminado por un infarto. Y este resumen, que pasa por alto sus refriegas en duelo, en las que dio muerte a sus adversarios, que olvida sus pleitos personales y sus galanteos incesantes con mujeres de diversísima condición, desde una monja hasta una princesa, también pasa por alto lo más importante que son sus libros, pero el personaje lo ameritaba y luego nos ocuparemos de algunos de sus libros.
 
@@ -88,7 +88,7 @@ Y probablemente ninguna serenidad presente, tampoco fue la búsqueda de la belle
 
 Y porque en ellos vibra un pathos muy particular y muy extraño a la pacatería venezolana de su tiempo. Dice Max Henríquez Ureña en Breve historia del modernismo lo siguiente, cito: "Propulsor del modernismo en Venezuela fue Rufino Blanco Fombona. Aunque la mayor parte de su obra está en prosa, fue él quien llevó el acento modernista a la poesía venezolana".
 
-Fin de la cita, y ese acento que señala el ensayista comienza con Trovadores y trobas en 1899, que lleva un prólogo de Díaz Rodríguez, y fue publicado por la editorial de El Cojo Ilustrado. Blanco Fombona cuenta entonces 25 años y asume la impronta modernista con fervor hasta su último poemario, Mas Orcas de Oro, del año 1943. Ya el modernismo había sido sustituido hace años por la vanguardia, de modo que si descontamos su poema "Juventud, patria", la obra poética de Blanco Fombona está compuesta por seis títulos.
+Fin de la cita, y ese acento que señala el ensayista comienza con Trovadores y trobas en 1899, que lleva un prólogo de Díaz Rodríguez, y fue publicado por la editorial de El Cojo Ilustrado. Blanco Fombona cuenta entonces 25 años y asume la impronta modernista con fervor hasta su último poemario, Mazorcas de oro, del año 1943. Ya el modernismo había sido sustituido hace años por la vanguardia, de modo que si descontamos su poema "Juventud, patria", la obra poética de Blanco Fombona está compuesta por seis títulos.
 
 Como vemos, no constituye la faceta más prolífica de su autor, pero no cabe la menor duda que su poesía modernista fue la primera que se leyó de algún autor venezolano. Su poesía, aunque rinde tributos en el altar modernista, no se caracteriza por el oropel; por el contrario, su palabra discurre como al margen del desmedido preciosismo que fue propio del movimiento modernista. La crítica ha visto en la residumbre de su poesía, lejana de los afeites minuciosos, la patentización de su carácter criollo.
 

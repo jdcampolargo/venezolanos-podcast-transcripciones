@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-2-presidentes-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-2-presidentes--Rafael-Caldera--Cap-1-e1g50iq"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/49496090/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F49496090%2Ff7d875baa7ce0707d0b8bb4228bb2ad1.m4a"
 palabras: 4721
-sha256_transcripcion: "d399548450314cf43e89d86a603a1118e78443fada17f2ca07ddd3e77bfaceb3"
+sha256_transcripcion: "352431aa5bb3c12efc79696e7a234254b1b9592e07407a5e2ab34ff74ec26a03"
 ---
 
 # Serie 2 Presidentes. Rafael Caldera. Cap 1.
@@ -38,7 +38,7 @@ Su socialcristianismo se hizo manifiesto en la UNE, Unión Nacional de Estudiant
 
 Esta organización tuvo influencia notable en los procesos políticos de Centroamérica en las décadas de los años 80, cuando al frente a ella, o de manera muy influyente, estuvo Arístides Calvani. Por otra parte, conviene recordar que la UNE vino a agrupar a los estudiantes católicos, entonces con inocultables rasgos derechistas en aquel entonces.
 
-Y estos estudiantes se distinguían de la FEB, la Federación de Estudiantes de Venezuela, una organización constituida antes y con evidentes realizaciones, por supuesto al margen del credo católico, tampoco negándolo. ¿Qué realización tuvo la FEB? Nada menos que la legendaria Semana del Estudiante de 1928.
+Y estos estudiantes se distinguían de la FEV, la Federación de Estudiantes de Venezuela, una organización constituida antes y con evidentes realizaciones, por supuesto al margen del credo católico, tampoco negándolo. ¿Qué realización tuvo la FEV? Nada menos que la legendaria Semana del Estudiante de 1928.
 
 Su tratado sobre Derecho del trabajo, un libro de consulta obligada durante muchos años, lo respaldaba su participación en la redacción de la Ley del Trabajo en tiempos del gobierno de Eleazar López Contreras y la pertinencia de sus conocimientos sobre la materia, así como su esmero en la aprobación de la ley. Entre 1936 y 1938, de sus 20-22 años, Caldera fue subdirector de la Oficina Nacional del Trabajo, siendo esta su primera responsabilidad en la administración pública. Recordemos que sumaba 20 años cuando recibe las designaciones por parte del gobierno de Eleazar López Contreras.
 
@@ -98,7 +98,7 @@ Y allí entonces el Pacto de Punto Fijo en su composición tripartita se deshace
 
 Y en este esquema, tanto Caldera como COPEI, desde el gobierno de Betancourt, continuaron creciendo políticamente. La administración de varios ministerios durante este gobierno contribuyó decididamente a que siguiesen creciendo, así como el papel significativo de Caldera en el Congreso Nacional, ya después durante el gobierno de Raúl Leoni, que va de 1964 a 1969.
 
-COPEI y Caldera, los demócratas cristianos, no van a formar parte del gobierno de Leoni. Más bien Leoni va a asociarse para gobernar con las fuerzas de Arturo Úslar Pietri, que se había presentado como candidato en 1963, y con las fuerzas de URD. De modo que eso se llamó la ancha base, incluida Acción Democrática, el FND, Frente Nacional Democrático de Arturo Úslar, y a URD de Jóvito Villalba, y Caldera y COPEI quedaron fuera del gobierno creciendo solos.
+COPEI y Caldera, los demócratas cristianos, no van a formar parte del gobierno de Leoni. Más bien Leoni va a asociarse para gobernar con las fuerzas de Arturo Uslar Pietri, que se había presentado como candidato en 1963, y con las fuerzas de URD. De modo que eso se llamó la ancha base, incluida Acción Democrática, el FND, Frente Nacional Democrático de Arturo Uslar, y a URD de Jóvito Villalba, y Caldera y COPEI quedaron fuera del gobierno creciendo solos.
 
 Y esto fue muy favorable tanto para Caldera como para COPEI porque pudieron hacer una oposición frontal al gobierno, cosa que no podían hacer mientras formaban parte del gobierno de Betancourt. Así fue como Caldera se presentó a la presidencia de la República en las elecciones de 1968 y, por primera vez en nuestra historia republicana del siglo XX, el presidente electo en ejercicio, que era Raúl Leoni, le entregaba el mando a otro electo de un partido distinto. Eso no había pasado antes. El hecho fue un ejemplo paradigmático de democracia.
 
@@ -114,7 +114,7 @@ Esto lo logra en alianza con el MEP, el Movimiento Electoral del Pueblo, el part
 
 Recordemos que la apuesta fue atrevida por parte del gobierno de Caldera, ya que no solo integraría un gobierno de copeyanos exclusivamente, más estos tres independientes que mencioné, sino que no tenía mayoría parlamentaria. Lo que lo obligaba a entenderse con Acción Democrática en el seno del Congreso Nacional, como señalaremos luego, y el cuadro político después de las elecciones se recompuso a la luz de los resultados de 1968.
 
-Por ejemplo, las fuerzas políticas que en 1963 respaldaron a Úslar Pietri, Larrazábal y Villalba decrecieron notablemente en 1968 y estos votos que ellos perdieron fueron trasladados, recogidos tanto por COPEI como la Cruzada Cívica Nacionalista. El partido de Marcos Pérez Jiménez, quien para entonces ya había cumplido cuatro años en cárcel en la penitenciaría general de Venezuela, en San Juan de los Morros, y comenzaba a soñar con una candidatura a la Presidencia de la República para el año 1973, cosa que no ocurrió como veremos luego.
+Por ejemplo, las fuerzas políticas que en 1963 respaldaron a Uslar Pietri, Larrazábal y Villalba decrecieron notablemente en 1968 y estos votos que ellos perdieron fueron trasladados, recogidos tanto por COPEI como la Cruzada Cívica Nacionalista. El partido de Marcos Pérez Jiménez, quien para entonces ya había cumplido cuatro años en cárcel en la penitenciaría general de Venezuela, en San Juan de los Morros, y comenzaba a soñar con una candidatura a la Presidencia de la República para el año 1973, cosa que no ocurrió como veremos luego.
 
 Y AD, por su parte, bajó su votación producto de su tercera división. Recordemos que no hubo un acuerdo y Luis Beltrán Prieto Figueroa se separó de Acción Democrática, fundó el MEP y Acción Democrática se presenta en las elecciones de 1968 con la candidatura de Gonzalo Barrios. De modo que allí se redujo ostensiblemente la votación de Acción Democrática porque con Prieto y el MEP se fue un conjunto muy importante de acciondemocratistas.
 

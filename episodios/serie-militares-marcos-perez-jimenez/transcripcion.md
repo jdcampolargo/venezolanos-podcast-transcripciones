@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-marc
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Marcos-Prez-Jimnez-e1bcki3"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/44503043/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-12-08%2F7b27a2cfdd96eb91304683da268d4d0a.m4a"
 palabras: 5225
-sha256_transcripcion: "12a49f7a82ef4b974d112c4d4b1a9e1d15070dbde36e9eb38f352e7fb2fa0c35"
+sha256_transcripcion: "a6144d986cb34d24fde9ab62422bfc8718f02b6879951dcabae6ec2202ab13e6"
 ---
 
 # Serie Militares. Marcos Pérez Jiménez
@@ -22,7 +22,7 @@ sha256_transcripcion: "12a49f7a82ef4b974d112c4d4b1a9e1d15070dbde36e9eb38f352e7fb
 
 Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos. Un programa sobre el país y su historia. En la serie de militares que venimos desarrollando desde hace ya varias semanas, hoy nos toca trabajar a Marcos Pérez Jiménez, que nace en Michelena en 1914 y fallece en Madrid en el año 2001, a los 87 años. Era el hijo número 16 de 17 hijos que tuvo Juan Pérez Bustamante en dos matrimonios; él nace en el matrimonio de Pérez Bustamante con Adela Jiménez Cobos, que era cucuteña.
 
-Típico caso, verdad, esa frontera política entre el estado Táchira y el Norte de Santander en Colombia, donde ha sido históricamente una frontera muy permeable, muy flexible. A Pérez Jiménez lo vamos a tener entonces estudiando en Cúcuta la escuela secundaria, en el Colegio Gremios Unidos de Cúcuta, entiendo que los cucuteños sabrán precisamente de qué colegio estoy hablando. Y lo vamos a tener luego, en 1931, cuando ingresa en la Academia Militar de Venezuela; tiene 17 años. Un caso además bastante frecuente en el Táchira, en esas familias de muchísimos hijos.
+Típico caso, ¿verdad?, esa frontera política entre el estado Táchira y el Norte de Santander en Colombia, donde ha sido históricamente una frontera muy permeable, muy flexible. A Pérez Jiménez lo vamos a tener entonces estudiando en Cúcuta la escuela secundaria, en el Colegio Gremios Unidos de Cúcuta, entiendo que los cucuteños sabrán precisamente de qué colegio estoy hablando. Y lo vamos a tener luego, en 1931, cuando ingresa en la Academia Militar de Venezuela; tiene 17 años. Un caso además bastante frecuente en el Táchira, en esas familias de muchísimos hijos.
 
 Aquí estamos hablando de 17 hijos de Juan Pérez Bustamante, que algunos de ellos entraban en la Academia Militar, era una manera de encontrar un destino personal laboral para los muchachos de aquellas familias. De modo que eso es lo que va a ocurrir en 1931, cuando Marcos Evangelista Pérez Jiménez ingrese en la Academia Militar de Venezuela y tiene 17 años. Va a egresar de allí en 1934 como subteniente.
 
@@ -124,4 +124,4 @@ Finalmente, Marcos Pérez Jiménez muere en Madrid el 20 de septiembre del año 
 
 Bien, la dictadura de Pérez Jiménez es siempre polémica. Uno por las redes sociales lee y escucha opiniones laudatorias de lo que él realizó; lo cierto es que se trata de una dictadura militar, con persecuciones, con torturas, con violaciones sistemáticas de los derechos humanos, donde no imperó la democracia, y también de una dictadura militar que construyó, construyó mucho, eso no se puede negar, sobre todo en la ciudad de Caracas. Y llegó a hacerse de la ciudad una ciudad moderna, ejemplar, extraña en el concierto de las capitales de América Latina. Bien, esta es la vida y obra de Marcos Pérez Jiménez, polémica, interesante por supuesto, y desde el punto de vista democrático en ningún caso ejemplar.
 
-Habló para ustedes Rafael Arráiz Lucca. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la Dirección Técnica, Giancarlo Caravaggio. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba rafaelarraiz.
+Habló para ustedes Rafael Arráiz Lucca. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la Dirección Técnica, Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba rafaelarraiz.

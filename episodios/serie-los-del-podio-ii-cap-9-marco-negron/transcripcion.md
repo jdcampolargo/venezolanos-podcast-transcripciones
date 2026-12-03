@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-II--Cap-9--Marco-Negrn-e2c82au"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/78956318/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-21%2F1eeb5dc2-f0d4-8c9e-7784-606c07944c82.mp3"
 palabras: 5669
-sha256_transcripcion: "808cf5d3aa449975dd2d6ec0c8e26d1f3e09b43cf3372c247b779241e1049305"
+sha256_transcripcion: "df2fe97c3362cef9572c64e9f57acf2de079fb599a5386b776ee0050da40d9bb"
 ---
 
 # Serie Los del podio II. Cap 9. Marco Negrón
@@ -170,7 +170,7 @@ Eso estaba lleno de ranchos, es decir, una cosa que pagaban alquileres miserable
 
 Bueno, era un edificio metálico y desarmable que trajo una exposición italiana a Caracas y se lo donó a la Zona Rental. Entonces ese edificio se alquilaba para eso, pero producían muy poco dinero, poco dinero. Primero me llama ese Domingo, que se hace, yo le digo, bueno, y lo primero que hay que hacer es cambiar el presidente, sin descalificarlo, pero ellos hicieron la fase inicial de apropiarse del terreno, que era importante, pero de ahí no pudieron seguir.
 
-Claro, entonces hay que nombrar a alguien. Y me pidió nombre. El primer nombre que les propuse, ya lo había propuesto varias veces, era Pedro Pablo Ospuro, una persona competente, honorable. El ingeniero municipal del plan del año 52. Exacto, y presidente del Colegio de Ingenieros.
+Claro, entonces hay que nombrar a alguien. Y me pidió nombre. El primer nombre que les propuse, ya lo había propuesto varias veces, era Pedro Pablo Azpúrua, una persona competente, honorable. El ingeniero municipal del plan del año 52. Exacto, y presidente del Colegio de Ingenieros.
 
 Y amigo a Caldera, por si acaso, porque en esa época el presidente lo nombraba el presidente de la fundación o el presidente de la República. Eso nunca prosperó. Incluso yo insistí con algunos decanos en tratar de mover eso por allí. Vamos a una pausa, Marco. Finalmente el que presidió el fondo fuiste tú, ¿no? Claro.
 

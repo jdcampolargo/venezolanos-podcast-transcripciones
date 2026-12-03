@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venez
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Petrleo-en-Venezuela--Cap-14-e7mb45"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7072325/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F2cc1441dfacc8567365a4b70c9422988.m4a"
 palabras: 4813
-sha256_transcripcion: "a449b5e26fd4fa6c57ff148e15ed82ff3068f7e4b54597d511887c30ffd87d5c"
+sha256_transcripcion: "40ffbced57de0f8d59420cc5e51a5ec1bd3261e18ef24b0ccda0f1acd1ae989c"
 ---
 
 # El Petróleo en Venezuela. Cap 14
@@ -22,7 +22,7 @@ sha256_transcripcion: "a449b5e26fd4fa6c57ff148e15ed82ff3068f7e4b54597d511887c30f
 
 La presidencia de Jaime Lusinchi. Él asume la presidencia el 2 de febrero de 1984 y designa a Arturo Hernández Grisanti como ministro de Energía y Minas. Entonces Hernández Grisanti era la autoridad máxima en Acción Democrática en materia petrolera.
 
-Había sido viceministro de Minas e Hidrocarburos del prealfonso entre 1959 y 1963, en el segundo gobierno de Rómulo Betancourt. Entonces Hernández Grisanti apenas contaba con 32 años. Ya varios años después era todo un experto petrolero maduro y estuvo Hernández Grisanti al frente del ministerio durante casi toda la gestión de Lusinchi.
+Había sido viceministro de Minas e Hidrocarburos de Pérez Alfonzo entre 1959 y 1963, en el segundo gobierno de Rómulo Betancourt. Entonces Hernández Grisanti apenas contaba con 32 años. Ya varios años después era todo un experto petrolero maduro y estuvo Hernández Grisanti al frente del ministerio durante casi toda la gestión de Lusinchi.
 
 Se separó del cargo en los meses finales de 1988 para optar al Senado en representación de su estado natal, Sucre. Hernández Grisanti, como lo señala su segundo apellido, era riocaribeño. El 8 de agosto de 1988 es sustituido por Julio César Gil, quien va a terminar el período del presidente Lusinchi al frente de la cartera de Energía y Minas, como lo prometió en la campaña electoral; Lusinchi y Caldera porque los dos lo prometieron.
 
@@ -102,9 +102,9 @@ Ese plan es entregado a finales del 89 y cuando designa a Sosa Pietri, en febrer
 
 Lo que quiero decir es que el plan que ellos elaboran, en el fondo, es una continuidad de esas tres líneas estratégicas: internacionalización, aseguramiento para los crudos extra pesados y acento en el incremento. Esta última línea estratégica, el aumento de la producción, se acogió sin duda porque era evidente que las demandas petroleras mundiales eran crecientes.
 
-Así se advertía desde hace ya un tiempo y que era un hecho que las economías China e India se incorporaban paulatinamente al mundo occidental, al liberalismo o el capitalismo, a la economía de mercado, y en consecuencia demandarían mayores cantidades de crudo. Este plan que venimos refiriendo, por otra parte, evidentemente se enfrentaba a la tendencia de los opepistas en la industria petrolera, que no concebían la conciliación de las dos líneas a contraria, me refiero, aumentar la producción y no vulnerar las cuotas asignadas por la OPEP.
+Así se advertía desde hace ya un tiempo y que era un hecho que las economías China e India se incorporaban paulatinamente al mundo occidental, al liberalismo o el capitalismo, a la economía de mercado, y en consecuencia demandarían mayores cantidades de crudo. Este plan que venimos refiriendo, por otra parte, evidentemente se enfrentaba a la tendencia de los opepistas en la industria petrolera, que no concebían la conciliación de las dos líneas contrarias, me refiero, aumentar la producción y no vulnerar las cuotas asignadas por la OPEP.
 
-En esta línea de defensa de la OPEP y de sus criterios estaba el ministro Armas, pero al presidente de PDVSA está enfrentado esa línea. Sin embargo, bueno, Pérez los tiene a los dos, con criterios enfrentados, y él, digamos que en el medio. ¿Por qué hacía Pérez este tipo de designaciones, de personajes que no estaban alineados en relación con sus políticas, es algo que no podemos discernir en este momento, pero sí tenemos algunas sospechas de los motivos.
+En esta línea de defensa de la OPEP y de sus criterios estaba el ministro Armas, pero al presidente de PDVSA está enfrentado esa línea. Sin embargo, bueno, Pérez los tiene a los dos, con criterios enfrentados, y él, digamos que en el medio. ¿Por qué hacía Pérez este tipo de designaciones, de personajes que no estaban alineados en relación con sus políticas? Es algo que no podemos discernir en este momento, pero sí tenemos algunas sospechas de los motivos.
 
 Cuando se venza el período de Sosa Pietri, este no es ratificado por Pérez. Busca al ministro de Educación, Gustavo Roosen, y lo designa presidente de PDVSA. ¿Hay cambios en relación con el plan presentados por Justi cuando se designa a Roosen? No, en lo esencial continúa.
 

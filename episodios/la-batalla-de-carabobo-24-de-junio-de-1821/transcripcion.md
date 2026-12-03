@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/la-batalla-de-carabo
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-Batalla-de-Carabobo--24-de-junio-de-1821-e637vu"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5397950/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F54f1b3a028833585c5c9d8627cc26aba.m4a"
 palabras: 4931
-sha256_transcripcion: "657873b543a8028fadbeb7a0120fddfcbcfe29ace25bfa9fd6f4e93be581c042"
+sha256_transcripcion: "59549c9a3325eab0979a984e46c801f8d9c942c68a691976681ddd2ed04c7d2f"
 ---
 
 # La Batalla de Carabobo. 24 de junio de 1821.
@@ -102,7 +102,7 @@ Por cierto, algo similar ocurre en Colombia con el tema de las batallas. No fue 
 
 Recordemos que en medio del euforio por la victoria Bolívar hace bueno lo que pauta la ley de creación de Colombia, del 17 de diciembre de 1819. Me refiero a la reunión de un Congreso en una ciudad equidistante, y esa ciudad fue Cúcuta. Y el Congreso va a reunirse el 30 de agosto de 1821, en medio de las victorias bolivarianas y con todo el viento a favor de Bolívar; ese Congreso es el que redacta la Constitución de Cúcuta en 1821.
 
-Una Constitución con un espíritu centralista similar al de la Constitución de Angostura de 1819. Aquí Bolívar ya está cercano o iniciando el camino de su apogeo, de su cúspide. Parte de su ejército se va con él hacia el sur a la conquista del sur. La Conquista del Sur, me estoy refiriendo a la conquista de Ecuador y de Perú, donde el personaje bélico central va a hacer a quien Bolívar llamaba el Hombre de la Guerra, que es el mariscal Sucre.
+Una Constitución con un espíritu centralista similar al de la Constitución de Angostura de 1819. Aquí Bolívar ya está cercano o iniciando el camino de su apogeo, de su cúspide. Parte de su ejército se va con él hacia el sur a la conquista del sur. La Conquista del Sur, me estoy refiriendo a la conquista de Ecuador y de Perú, donde el personaje bélico central va a ser a quien Bolívar llamaba el Hombre de la Guerra, que es el mariscal Sucre.
 
 Allí entonces se dan las batallas de Bomboná, de Pichincha; el 24 de mayo de 1822 se da finalmente la batalla de Ayacucho cuando es derrotado el último ejército grande que les queda a los españoles en América, el ejército del virrey del Perú. Es interesante ver cómo estaba formado el ejército patriota comandado por Antonio José de Sucre, fíjense. El mariscal todavía no era mariscal, es posterior a la victoria, por supuesto.
 

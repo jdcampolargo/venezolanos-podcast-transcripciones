@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-rep
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-6-e3iop4e"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/119349838/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-1%2Fbaef45e7-2ae6-95d9-4559-8e3359ef5833.mp3"
 palabras: 5084
-sha256_transcripcion: "2e5df091a5c654ee772531f14d37e549c0a1cee0bfe599557b5ccf0bc5c6319c"
+sha256_transcripcion: "f1d92531e50caf6671a885b040b3817f484713eb33b6a1a1c9fea3da334c4a58"
 ---
 
 # Serie Cronología republicana 1810-2010. Cap 6
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @pisolacultural y también puedes seguir la transmisión en vivo en www.mundour.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @pisolacultural y también puedes seguir la transmisión en vivo en www.mundour.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia.
 
 Habíamos comenzado en el capítulo quinto de esta serie con lo que podemos llamar la era Guzmán Blanco, que comienza en 1870, con su primera presidencia de las tres que tuvo, el 27 de abril. Y tenemos que el 27 de junio firma el Decreto de Instrucción Pública, Gratuita y Obligatoria y comienza el forcejeo con la Iglesia católica. Contemporáneamente con estos hechos militares, el presidente Guzmán Blanco emitió varios decretos históricos, entre ellos este que señalo el 27 de junio.
 

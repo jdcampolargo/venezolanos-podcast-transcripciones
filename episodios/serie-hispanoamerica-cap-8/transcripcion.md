@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-hispanoamerica
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Hispanoamrica--Cap-8-e2muiab"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/90179339/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-7-7%2F384457155-44100-2-86911a19f6d14.m4a"
 palabras: 4917
-sha256_transcripcion: "6b8d3dafdb8bda36d2ea5c9bb4b111c3c1dc73315b5e727e36b847de8d5a4f06"
+sha256_transcripcion: "01100a58fab5621e23efe2e3bf419efbd4e70d0818c5d72b3f9068db632d52b9"
 ---
 
 # Serie Hispanoamérica. Cap 8.
@@ -134,7 +134,7 @@ Esta guerra en El Salvador va a terminar con los Acuerdos de Paz de Chapultepec,
 
 También un venezolano fue un actor importante en todos estos procesos de paz: me estoy refiriendo a Arístides Calvani, que fue un líder importante de la democracia cristiana en Venezuela y sobre todo en Centroamérica. Le consagró muchos años de su vida a la solución de estos conflictos en Centroamérica y la búsqueda de la paz.
 
-Y lamentablemente falleció en un vuelo aéreo entre Ciudad de Guatemala e Ithical. Muy lamentablemente fallecieron él, su esposa y dos de sus hijas, y Calvani estaba destinado a desempeñar un papel importantísimo, todavía más importante del que había desempeñado.
+Y lamentablemente falleció en un vuelo aéreo entre Ciudad de Guatemala y Tikal. Muy lamentablemente fallecieron él, su esposa y dos de sus hijas, y Calvani estaba destinado a desempeñar un papel importantísimo, todavía más importante del que había desempeñado.
 
 Bien, en la próxima parte del programa veremos los últimos episodios de la Guerra Fría en América Latina. Ya regresamos.
 

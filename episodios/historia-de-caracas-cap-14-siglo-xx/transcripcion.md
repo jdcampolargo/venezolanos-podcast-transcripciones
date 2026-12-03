@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-14--Siglo-XX-e2tesl9"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/97005673/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-13%2F393017564-44100-2-bc0397a02d599.m4a"
 palabras: 4937
-sha256_transcripcion: "7293cbc2b0aae21f1f696d33aba1974c44291cbcfecd458ccb1d8bef78f438a2"
+sha256_transcripcion: "1ca3627794a06e1d3064c4759a65e7bd9e16007ce043693e6bbb8cde1ff8c1f6"
 ---
 
 # Historia de Caracas. Cap 14. Siglo XX.
@@ -32,7 +32,7 @@ Muchos años después, en 1972, los Herazo y San Román, con su empresa Bica, co
 
 Hoy no se había construido todavía la avenida Río de Janeiro; también del año 1951 es el velódromo Teo Capriles, inaugurado en diciembre. Fue diseñado por el ingeniero venezolano de origen suizo Hermann Blaser y venía a refrendar la afición ciclística venezolana que tenía Teo Capriles. Teo Capriles vivió entre 1907 y 1982, y allí se escenificaron los primeros Juegos Bolivarianos, donde Venezuela ganó medalla de oro. También desde este año 51, ¡qué cantidad de obras se hicieron!
 
-Se trazó la urbanización industrial Los Cortijos del Urdes en la vieja hacienda de caña de azúcar de la familia Sárraga-Alcántara. Ahí se levantó el primero del Club Campestre, Los Cortijos, en 1944, y luego en el 51 se hizo el trazado de la urbanización industrial. Allí se instalaron, por ejemplo, la Chrysler, Coca-Cola, la Cervecería Polar, Mavesa, entre otras industrias venezolanas de la época. De modo que, y enfrente también se estableció la zona industrial de Los Ruices.
+Se trazó la urbanización industrial Los Cortijos de Lourdes en la vieja hacienda de caña de azúcar de la familia Sárraga-Alcántara. Ahí se levantó el primero del Club Campestre, Los Cortijos, en 1944, y luego en el 51 se hizo el trazado de la urbanización industrial. Allí se instalaron, por ejemplo, la Chrysler, Coca-Cola, la Cervecería Polar, Mavesa, entre otras industrias venezolanas de la época. De modo que, y enfrente también se estableció la zona industrial de Los Ruices.
 
 También de estos años van a ser los mercados municipales: el de Quinta Crespo es de 1951, el de Coche es de 1952 y el de Guaicaipuro de 1953. Y comienza a construirse la llamada entonces autopista del Este, en el tramo Puente Moedano-La California. Este tramo se construye entre 1951 y 1955; la autopista llegó en 1955 a la urbanización de La California, ahí terminaba y uno daba la vuelta, yo esto todavía lo recuerdo de niño. Luego, en 1961, se inauguró el distribuidor El Pulpo y en 1972 el distribuidor El Ciempiés.
 

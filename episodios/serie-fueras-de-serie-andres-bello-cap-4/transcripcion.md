@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-fueras-de-serie-andres-bello-cap-4"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Fueras-de-Serie--Andrs-Bello-e2fpu1q"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/82687482/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-1-14%2F56182271-8045-2bba-931b-ac1b1449cb19.mp3"
-palabras: 5173
-sha256_transcripcion: "23655161ce5a87927d6f83c3b5fc44a64db3ceb5fbe26562e555beccf2c34689"
+palabras: 5174
+sha256_transcripcion: "fa6aa6219c420fe7914c129ca5078264715d1f58d02b886d8dc3edf7b7766fb5"
 ---
 
 # Serie Fueras de Serie. Andrés Bello.. Cap 4
@@ -46,7 +46,7 @@ Por lo demás, si otra cosa demuestra Calzavara con documentos de su libro, es q
 
 Ese libro se titula Calendario manual y guía universal de forasteros en Venezuela para el año 1810. Desde 1808 Bello y algunos mantuanos le oponían a José Bonaparte los derechos de Fernando VII y le juraban lealtad al rey en contra del usurpador francés. El mismo Bello lo dice, pero las circunstancias reservaban a Venezuela la satisfacción de ser uno de los primeros países del Nuevo Mundo donde se oyó jurar espontánea y unánimemente odio eterno al tirano que quiso romper tan estrechos vínculos, fin de la cita.
 
-El tirano al que se refiere Bello es el mismo al que alude en el Gloria al Bravo Pueblo en su primera versión, no la que terminó de organizarse por instrucciones de Antonio Guzmán Blanco. En aquella primera versión se lee: "Pensaba en su trono que el ardid ganó darnos duras leyes el usurpador". Y luego decía: "Previó sus cautelas nuestro corazón y a su inícuo fraude opuso el valor".
+El tirano al que se refiere Bello es el mismo al que alude en el Gloria al Bravo Pueblo en su primera versión, no la que terminó de organizarse por instrucciones de Antonio Guzmán Blanco. En aquella primera versión se lee: "Pensaba en su trono que el ardid ganó darnos duras leyes el usurpador". Y luego decía: "Previó sus cautelas nuestro corazón y a su inicuo fraude opuso el valor".
 
 El usurpador es Bonaparte, evidentemente, pero estas estrofas fueron eliminadas y sólo se dejaron aquellas que no aludían directamente a los sucesos peninsulares. Esta operación, según infiere Calzavara, le fue encomendada por Guzmán Blanco a Eduardo Calcaño. En la próxima parte del programa seguimos abundando sobre este tema fascinante. Ya regresamos.
 
@@ -100,7 +100,7 @@ El pintor Juan Pedro López era un pintor importante en los últimos años del s
 
 De ese ascenso queda el relato del sabio alemán en su libro fundamental El viaje a las regiones equinocciales del Nuevo Continente. Al parecer, el interés botánico del joven poeta Andrés Bello se vio súbitamente fortalecido cuando Humboldt le abrió las puertas de su sabiduría. Pero más allá de esta anécdota, según la cual no subió al cerro del Ávila, lo cierto es que en la silva es notable el conocimiento de la flora propiamente americana.
 
-En ella es como si la ausencia de las figuras de la mitología clásica se hubiese cubierto por lo específicamente americano. En verdad hay dos flechas que está disparando Bello desde su proyecto americano: por una parte le da voz a lo particular, que es el patrimonio de estas repúblicas que están naciendo, que además necesitan fortalecer su individualidad, y además busca Bello revelarle poéticamente un mundo a los europeos. Ese mundo sobre el que la taxonomía del varón de Humboldt ya ha hecho su trabajo, ese es el que adquiere estatura poética al ser nombrado por el humanista caraqueño.
+En ella es como si la ausencia de las figuras de la mitología clásica se hubiese cubierto por lo específicamente americano. En verdad hay dos flechas que está disparando Bello desde su proyecto americano: por una parte le da voz a lo particular, que es el patrimonio de estas repúblicas que están naciendo, que además necesitan fortalecer su individualidad, y además busca Bello revelarle poéticamente un mundo a los europeos. Ese mundo sobre el que la taxonomía del barón de Humboldt ya ha hecho su trabajo, ese es el que adquiere estatura poética al ser nombrado por el humanista caraqueño.
 
 Dos son los sujetos a los que Bello se dirige: al americano, quien necesita ser verbalizado para existir, y al europeo, que es capaz de legitimar su discurso. La segunda etapa en su poesía concluye, como dijimos, en 1829. Bello trata de regresar a Venezuela, pero las condiciones no le son propicias. Escribe cartas, pide regresar, pero en 1829 Bolívar está enfrentando una crisis de grandes proporciones y no puede garantizarle a su amigo un regreso eficiente, mínimamente acomodado, y entonces Bello recibe la invitación de Chile que le abre sus puertas.
 
@@ -134,13 +134,13 @@ Con la salvedad de no haber vivido en la República de Venezuela, porque cuando 
 
 Esto fue una batalla denodada, no solo me refiero a la etapa de gravísimas penurias que padeció en Londres antes de que la República de Colombia lo empleara como secretario en la embajada, sino el encuentro con la muerte. Cuando digo la República de Colombia me estoy refiriendo a ese período el que los historiadores colombianos y venezolanos llaman la Gran Colombia. Yo lo llamo Colombia porque la denominación Gran Colombia, como sabemos, jamás existió, pero lo aclaro para que sepamos de qué período estamos hablando.
 
-Bueno, él enviudó su primera esposa y de los trece hijos que tuvo con las dos esposas con quienes compartió la vida, el propio Bello vio morir a ocho; hay que verle la cara a ver morir a ocho hijos. Bueno, esta tragedia no le invadió el ánimo hasta doblegarlo, por el contrario se recuperó trabajando, trabajando, trabajando incesantemente.
+Bueno, él enviudó de su primera esposa y de los trece hijos que tuvo con las dos esposas con quienes compartió la vida, el propio Bello vio morir a ocho; hay que verle la cara a ver morir a ocho hijos. Bueno, esta tragedia no le invadió el ánimo hasta doblegarlo, por el contrario se recuperó trabajando, trabajando, trabajando incesantemente.
 
 Es incomprensible de otra manera lo que hizo en Chile. Por ejemplo, en su país de adopción redactó el Código Civil, reformó la universidad, ya antes dije que se le consideraba su fundador, fue rector de la Universidad de Chile durante 23 años. Es decir, entre 1842 y 1865, el año de su muerte, veintitrés años rector. Y si bien su gramática es muy conocida, celebrada por los especialistas como un monumento y agradecida por los usuarios con fervor, no es menos cierto que sus Principios de derecho internacional, que es una obra menos advertida para el gran público, son sumamente importantes.
 
 Lo mismo ocurre en su obra de divulgador científico; gracias a esta biografía de Cunill ahora va a poder conocerse mucho más, ya que Cunill hace énfasis en ella, su obra de divulgador científico y la magnitud de esta obra. Quizás también se ignore que Bello fue de alguna manera un autodidacta, porque Bello estudia en la Universidad de Caracas y obtiene una licenciatura en leyes, pero no se doctoró en los estudios de derecho, quizás absorbido por el trabajo en la Capitanía General, absorbido por la literatura.
 
-Pero no avanzó hacia un doctorado como sí lo hizo su gran amigo Juan Germán Roscio. Eso no le resta al más mínimo mérito, porque su obra es su obra, independientemente de los estudios que él haya o no haya hecho. Y además, cuando él llega a Chile son tantos los conocimientos jurídicos que tiene y la mayoría de los abogados chilenos no los tienen, que tuvieron que titularlo de manera excepcional dado que sus saberes estaban más que certificados; lo doctoraron por los conocimientos que tenía.
+Pero no avanzó hacia un doctorado como sí lo hizo su gran amigo Juan Germán Roscio. Eso no le resta el más mínimo mérito, porque su obra es su obra, independientemente de los estudios que él haya o no haya hecho. Y además, cuando él llega a Chile son tantos los conocimientos jurídicos que tiene y la mayoría de los abogados chilenos no los tienen, que tuvieron que titularlo de manera excepcional dado que sus saberes estaban más que certificados; lo doctoraron por los conocimientos que tenía.
 
 Y hay otra faceta de Bello que no se advierte con toda claridad, y es la de la ascendencia, la autoridad política que tuvo Bello en Chile. Hay una lista de políticos del primer orden, varios presidentes chilenos, que lo tuvieron como su principal consejero. Era un sabio, un maestro, a tal punto su magisterio es de tal naturaleza excepcional y no hay otro que se le compare en Chile.
 

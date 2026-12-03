@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-4-nelson-ortiz"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-los-del-podio-4--Nelson-Ortiz-e3o3ida"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/124946282/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-30%2F430833348-44100-2-58f68cd174574.m4a"
-palabras: 6921
-sha256_transcripcion: "be4460713c0ab9fc0de247b6620f7680cc1267708d8c6ff04f932dad2cb885aa"
+palabras: 6922
+sha256_transcripcion: "e5ddb3a1c90a76ead54ca75f07c28515c043d03d0661d3f7153621c1330bdf3f"
 ---
 
 # Serie Los del Podio I 4. Nelson Ortiz
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com Bienvenidos a Venezolanos, un programa sobre el país y su historia en esta cuarta temporada de la serie Los del Podio.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com Bienvenidos a Venezolanos, un programa sobre el país y su historia en esta cuarta temporada de la serie Los del Podio.
 
 Hoy vamos a conversar con economista venezolano Nelson Ortiz Cusniere. Bienvenido Nelson. Gracias.
 
@@ -38,7 +38,7 @@ Hoy en día es Ucrania, pero cuando ella nace era rusa, entonces en esa repartic
 
 Era una situación muy compleja, había mucha hambre básicamente. Lo que me contaban mis abuelos es que en las situaciones de hambruna y de desempleo, en esa parte de Europa eran terribles pues a raíz sobre todo del impacto de la revolución rusa. Entonces se vienen buscando un nuevo destino, llegan al final de la década de los 20 y se van originalmente a Villa de Cura.
 
-Porque Villa de Cura y después se van de allá a Maracay, porque recuérdense que Gómez estaba asentado en Maracay y entonces Villa de Cura, Estabaragua, pues toda la influencia donde había una buena actividad comercial en el momento. Entonces esa es la razón mis padres se conocen, entre otras cosas, porque ambos estaban muy vinculados al tema agrícola. Claro, pero te iba a preguntar, tu madre estudia aquí en Venezuela toda su vida.
+Porque Villa de Cura y después se van de allá a Maracay, porque recuérdense que Gómez estaba asentado en Maracay y entonces Villa de Cura, estado Aragua, pues toda la influencia donde había una buena actividad comercial en el momento. Entonces esa es la razón mis padres se conocen, entre otras cosas, porque ambos estaban muy vinculados al tema agrícola. Claro, pero te iba a preguntar, tu madre estudia aquí en Venezuela toda su vida.
 
 Mi madre, claro, ella era muy pequeña, economista también, economista también, que obviamente me influenció a mí e influenció a mi hermano Arturo, que como bien lo mencionaste, éramos todos economistas en casa y ella estudia primero con las monjas de la Consolación en Maracay y después de ahí estudia en el Liceo Fermín Toro y del Liceo Fermín Toro brinca a la Universidad Central en su vieja sede. Hay que decir que Pola Ortiz, la madre de Nelson Ortiz, fue una destacadísima economista, individuo de número de la Academia de Ciencias Económicas y Sociales y profesora de larga data en la Universidad Católica Andrés Bello. Y en la Universidad Central también, de hecho, donde originalmente era...
 
@@ -96,7 +96,7 @@ Entonces, no hace falta que seas adecuo, lo que se quiera, al menos que no sea. 
 
 Claro, tiempo de Lusinchi. De Cordiplán y el viceministro con quien me tocó trabajar muy de cerca, Francisco García Palacios, que también como yo venía del Banco Central. Más o menos que hijo de Juan David García Vaca, el gran filósofo español.
 
-Correcto y grabado de Cambridge, Francisco. Además, ¿cómo fue esa experiencia en Cordiplán? Y después relátanos, porque tú regresaste al banco y fuiste asistente de los presidentes del banco en varias oportunidades.
+Correcto y graduado de Cambridge, Francisco. Además, ¿cómo fue esa experiencia en Cordiplán? Y después relátanos, porque tú regresaste al banco y fuiste asistente de los presidentes del banco en varias oportunidades.
 
 Correcto, o sea, yo me voy en el año 85 a Cordiplán a manejar la parte de política macroeconómica en una dirección que en ese momento se llamaba Dirección General de Planificación de Corto Plazo. Pero aparte de eso, a mí también me tocó la responsabilidad en paralelo, porque sólo tenía Cordiplán de ejercer la Secretaría Técnica del Gabinete Económico. Bueno, eso es una gran experiencia, porque de ahí veías todo el panorama económico del país.
 
@@ -148,7 +148,7 @@ José Benjamín, que era el primero, el mismo Benito Raúl Lozada, que fue tres 
 
 Muy bien, Nelson, vamos a un corte comercial. Estamos hablando con el economista Nelson Ortiz. Y esto es Venezolanos, un programa sobre el país y su historia en esta cuarta temporada de la serie Los del Podio.
 
-Ya regresamos. Estamos conversando con Nelson Ortiz, un economista, un destacadísimo economista venezolano que se ha desempeñado tanto en el sector público como en el sector privado y en el sector académico. Nelson, dejas el Banco Central y entras a trabajar en distintas universidades directivas de bancos, de empresas como la Electricidad de Caracas.
+Ya regresamos. Estamos conversando con Nelson Ortiz, un economista, un destacadísimo economista venezolano que se ha desempeñado tanto en el sector público como en el sector privado y en el sector académico. Nelson, dejas el Banco Central y entras a trabajar en distintas juntas directivas de bancos, de empresas como la Electricidad de Caracas.
 
 Recuerdo que fuiste también de la Junta Directiva de Cabendes, del Banco Mercantil. ¿Cómo es esa experiencia de ver la economía desde una Junta Directiva de una empresa grande en Venezuela? Del Mercantil, déjame decirte que no lo fui, aunque me hubiera encantado.
 

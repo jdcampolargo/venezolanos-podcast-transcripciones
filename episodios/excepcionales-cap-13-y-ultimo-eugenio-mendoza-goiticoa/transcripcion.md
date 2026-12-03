@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "empresas-e-industria-en-venezuela", "economia-
 url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-13-y-ultimo-eugenio-mendoza-goiticoa"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales--Cap-13-y-ltimo--Eugenio-Mendoza-Goiticoa-ecps1u"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/12430846/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-04-14%2F793e887ff17118c9ae209191a587858b.m4a"
-palabras: 5537
-sha256_transcripcion: "22a78b64d06b2110190edaf6f5b000dc1324b7dd9b85b15819de376124a5a6c6"
+palabras: 5538
+sha256_transcripcion: "26f4f57ad636428ba570193a2e37c6622172f68e57427cad3c78a8d92fa63358"
 ---
 
 # Excepcionales. Cap 13 y último. Eugenio Mendoza Goiticoa
@@ -28,7 +28,7 @@ La aplicaba antes de que el concepto existiera como tal, antes de que los acadé
 
 Víctor Guédez, una autoridad nacional e internacional en materia de responsabilidad social empresarial, dictando cátedras y cursos en universidades venezolanas y extranjeras. De modo que su autoridad certifica la ubicación de Mendoza Goiticoa como el pionero en Venezuela, cuando prácticamente nadie atendía estos asuntos que hoy en día son cotidianos e insoslayables y prácticamente todas las empresas han incorporado la responsabilidad social empresarial a sus tareas.
 
-Y allí Guédez, en este trabajo, va desgranando cronológicamente los pasos de fundador de instituciones que va dando Mendoza uno a uno. Y eso lo hace Guédez con asombro y con vértigo, porque la tarea de Mendoza era vertiginosa, no se detenía. Al trabajo de Guédez le sigue otro de Edgardo Mondolfi Gudat, titulado El empresario social, y él señala allí que fue Mendoza el primero en repartir dividendos antes de la Ley del Trabajo de 1936 lo ordenara.
+Y allí Guédez, en este trabajo, va desgranando cronológicamente los pasos de fundador de instituciones que va dando Mendoza uno a uno. Y eso lo hace Guédez con asombro y con vértigo, porque la tarea de Mendoza era vertiginosa, no se detenía. Al trabajo de Guédez le sigue otro de Edgardo Mondolfi Gudat, titulado El empresario social, y él señala allí que fue Mendoza el primero en repartir dividendos antes de que la Ley del Trabajo de 1936 lo ordenara.
 
 De nuevo una faceta en la que Mendoza se adelantó a la legislación, y esto es evidente. Y además, Mondolfi se detiene, al igual que Guédez, en las asombrosas listas de realizaciones institucionales de Mendoza. Y entre el texto de Guédez y el de Mondolfi Gudat queda claro el perfil de Mendoza como pionero en Venezuela de la responsabilidad social empresarial.
 
@@ -176,4 +176,4 @@ Miren, la obra de Mendoza es de tal magnitud que un solo programa no va a ser su
 
 Parece la obra del hombre de Estado, pero fue un empresario. Y esto es lo interesante, un empresario con vocación social, cultural, educativa, que fue el pionero de la responsabilidad social empresarial en Venezuela, además de un modelo de empresario que orquestaba empresas sin tener el control total del accionariado. Pero sí tenía la coordinación y la autoridad para adelantar esas empresas.
 
-Hasta aquí el programa de hoy, habló para ustedes Rafael Arráiz Lucca. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho y, en la dirección técnica, Fernando Camacho y Giancarlo Caraballo. A mí me consiguen por mi correo electrónico rafaelarraiz@hotmail.com y en Twitter, arroba Rafael Arrais. Ha sido como siempre un gusto hablar para ustedes, hasta nuestro próximo encuentro.
+Hasta aquí el programa de hoy, habló para ustedes Rafael Arráiz Lucca. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho y, en la dirección técnica, Fernando Camacho y Giancarlos Caraballo. A mí me consiguen por mi correo electrónico rafaelarraiz@hotmail.com y en Twitter, arroba Rafael Arrais. Ha sido como siempre un gusto hablar para ustedes, hasta nuestro próximo encuentro.

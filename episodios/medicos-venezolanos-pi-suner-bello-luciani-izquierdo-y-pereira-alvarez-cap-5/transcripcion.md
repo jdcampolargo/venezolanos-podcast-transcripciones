@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Mdicos-venezolanos--Pi-Suer--Bello--Luciani--Izquierdo-y-Pereira-lvarez--Cap-5-e81alv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7432319/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-26%2Fdb4b2c4c45bfc76a09943ba39faef40c.m4a"
 palabras: 4461
-sha256_transcripcion: "e2677966cd92bf8542a4b5a9a46a8e103d2ba11e15f7f318a809a9aed3db1ac3"
+sha256_transcripcion: "fc4d08533c06100916bc90ff073ba3144c442f8d8ea19f6196d7f64dbb22f75b"
 ---
 
 # Médicos Venezolanos. Pi Suñer, Bello, Luciani, Izquierdo y Pereira Álvarez. Cap 5
@@ -24,7 +24,7 @@ Rafael Arráiz Lucca. Domingo Luciani, José Izquierdo, también conocido como P
 
 Nos vamos a basar en lo dicho por el doctor Juan José Puigbó y por Pedro Grases, su paisano, su coterráneo, porque Augusto Pi Suñer nació en Barcelona, España, era catalán al igual que Pedro Grases. Nació en 1879 y falleció en México en 1965, de modo que el doctor Pi Suñer vivió 86 años. Y buena parte de su vida profesional, de sus grandes aportes a la medicina y a la academia médica ocurrieron en Venezuela.
 
-Era hijo de una pareja de médicos, Jaime Pi Suñer y Carolina Suñer. Estos eran unos médicos importantes en Cataluña, y hay que señalar que esto ha sido frecuente hallarlo. Esas dinastías familiares donde padres, hijos y abuelos son médicos. En programas anteriores señalamos a la dinastía de los Risques y también ocurrió algo similar con los Machado, con Alfredo Machado Nuñez, Gustavo Machado Hernández, Gustavo Machado Rivero, y en el caso de los Pi Suñer, pues.
+Era hijo de una pareja de médicos, Jaime Pi Suñer y Carolina Suñer. Estos eran unos médicos importantes en Cataluña, y hay que señalar que esto ha sido frecuente hallarlo. Esas dinastías familiares donde padres, hijos y abuelos son médicos. En programas anteriores señalamos a la dinastía de los Risques y también ocurrió algo similar con los Machado, con Alfredo Machado Núñez, Gustavo Machado Hernández, Gustavo Machado Rivero, y en el caso de los Pi Suñer, pues.
 
 Su hijo Augusto Pi Suñer se graduó de médico en la Universidad de Madrid en 1900 y fue profesor de fisiología en la Universidad de Sevilla en 1904. Y después va a ser profesor de fisiología en la Universidad de Barcelona entre 1916 y 1939. Allá también va a ser individuo de número de la Real Academia de Medicina de Barcelona, a donde ingresa en 1910. De hecho, va a ser presidente de esa Real Academia de Medicina entre 1926 y 1939 durante 13 años, un período muy largo.
 
@@ -64,7 +64,7 @@ Y en 1920 se muda a Maracaibo, donde se establece, y presenta trabajos sobre el 
 
 No es el caso del doctor Bello, pero hemos pasado revista a un hombre que en pocos años vive en Villa de Cura, en San Cristóbal y ahora en Maracaibo. Y por supuesto en Valencia y por supuesto en Caracas, que fue un venezolano que en muy pocos años conoció, pues, a fondo distintas regiones del país, siempre el ejercicio de la profesión. Vamos a tener que en 1921 viaja a París, a continuar con su formación.
 
-Y allá va a realizar varios cursos en qué? En venereología, en clínica y medicina de los niños, en clínica obstétrica y en clínicas ginecológicas, además de cirugía de urgencia. Regresa en 1923, iba a fundar la Clínica de Salud San José y ese año publicó un trabajo sobre la fiebre tifoidea.
+Y allá va a realizar varios cursos ¿en qué? En venereología, en clínica y medicina de los niños, en clínica obstétrica y en clínicas ginecológicas, además de cirugía de urgencia. Regresa en 1923, iba a fundar la Clínica de Salud San José y ese año publicó un trabajo sobre la fiebre tifoidea.
 
 En 1926 es nombrado director de la Sanidad Nacional, y vuelve a combatir una epidemia de peste. Y en 1927 ocurre su designación como director de la Cruz Roja Venezolana, en Caracas, y en esos años también será jefe interino de clínica médica y miembro de la Filial Venezolana de la Asociación Médica Panamericana, pero va a dedicarse completamente a la Cruz Roja y a la Sanidad Nacional. Y así ayudó a damnificados a lo largo de todo el país, sobre todo con motivo del terremoto de Cumaná que ocurrió en 1929.
 

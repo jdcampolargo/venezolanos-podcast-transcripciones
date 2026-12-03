@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-II--Cap-11--Alberto-Grau-e2cqkav"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/79564575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-5%2F358508189-44100-2-bc4a514435b8d.m4a"
 palabras: 4985
-sha256_transcripcion: "a9fc1e6aeff6470be3c6e597396a68875a28bcd18eef8983e42ddd0c1c3efd9b"
+sha256_transcripcion: "430a7b43a5ca57319e0fc9fcc2db7ccc57ca5a8c9f8f6357a91e1df55f02263c"
 ---
 
 # Serie Los del podio II. Cap 11. Alberto Grau
@@ -30,13 +30,13 @@ Primero, ¿cómo es ese pueblo, Vic, en Barcelona? Vic, esto, casualmente nací 
 
 Nací allí, digamos, y mi papá casualmente tenía un trabajo. Estaba en plena guerra civil española, en el 37, y estuve muy poco tiempo ahí, digamos, no me acuerdo nada de aquella época. María y yo, los niños, estuvimos en Vic; después ya de grandes recorrimos la ciudad y es una ciudad muy simpática y hoy en día muy progresista, ¿sí?
 
-Entonces tus primeros recuerdos son de dónde, Alberto? Yo diría que son ya cuando mi papá, que era republicano, tuvo que salir de España huyendo. Y nosotros, mi mamá y yo, lo seguimos al cabo de unos meses a través de los Alpes en pleno invierno.
+Entonces, ¿tus primeros recuerdos son de dónde, Alberto? Yo diría que son ya cuando mi papá, que era republicano, tuvo que salir de España huyendo. Y nosotros, mi mamá y yo, lo seguimos al cabo de unos meses a través de los Alpes en pleno invierno.
 
 Me explica que salí cubierto de mucha ropa y hasta el papel de periódico por el frío que hacía en aquella época y llegamos a Andorra, donde estuvimos unos cuantos meses antes de terminar, digamos, nuestro primer periplo en Francia. Y estando en Francia les llegan noticias de Venezuela y deciden venirse para acá. ¿Cómo fue esa historia? Ojalá, ojalá fuera así.
 
 Nosotros tuvimos que pasar toda la Segunda Guerra Mundial en Francia. Mi papá al principio y mi mamá estuvieron en una pequeña ciudad, más bien podría decir que es un pequeño pueblo, que queda muy cerca todavía de Perpiñán, la frontera con España, y allí estuvimos unos tres o cuatro años. Y después mi papá tuvo la oportunidad de encontrar el trabajo en Burdeos, Francia, que es donde estuvimos hasta que yo cumplí casi 10 años. Los diez años realmente ya los cumplía aquí en Venezuela y bueno...
 
-O sea que llegasteis el 47 a Venezuela? 48. En el 48 y ahí vas a cumplir 11 años.
+O sea que ¿llegasteis el 47 a Venezuela? 48. En el 48 y ahí vas a cumplir 11 años.
 
 Sí, es verdad. ¿Y cómo escogieron tus padres este país? No lo escogimos, bueno, nuestra vida era una carrera sin una meta todavía definida y nosotros estábamos refugiados en Francia. Y un día nos llegó la noticia de que había un barco, si aquello se le podía llamar.
 
@@ -78,7 +78,7 @@ Qué belleza. Lo que son las cosas... Ahí comenzaste también con el piano creo
 
 Y fue una profesora que me quiso mucho y con ella prácticamente me gradué pianista al cabo de diez años más o menos, ¿sí? Entonces ya vas avanzando, te gradúas de bachiller o no, terminas tus estudios musicales, ¿cómo comienza tu vida profesional? Bueno, mi vida profesional comenzó muy poquito a poco.
 
-Mi papá consiguió el puesto de jefe de utilería de los dos teatros más importantes en aquella época, El Nacional y El Municipal. Por la misma visión que había tenido siempre. Tú fuiste jefe de utilería, tu papá, entonces eso te acercó a esos teatros. Exacto, yo iba además en los años cincuenta, que la situación económica de Venezuela era tan bollante a pesar de la dictadura de Pérez Jiménez, y allí llegaban las mejores orquestas, los mejores directores y teníamos las mejores temporadas de ópera.
+Mi papá consiguió el puesto de jefe de utilería de los dos teatros más importantes en aquella época, El Nacional y El Municipal. Por la misma visión que había tenido siempre. Tú fuiste jefe de utilería, tu papá, entonces eso te acercó a esos teatros. Exacto, yo iba además en los años cincuenta, que la situación económica de Venezuela era tan boyante a pesar de la dictadura de Pérez Jiménez, y allí llegaban las mejores orquestas, los mejores directores y teníamos las mejores temporadas de ópera.
 
 Claro, y de zarzuela venían unas compañías españolas de primerísima categoría. Ahí, pues, digamos, yo tenía la facilidad de asistir a los ensayos, a los conciertos, y bueno, yo ayudaba a mi papá en el trabajo. Tuve contacto con los primeros coros profesionales con el maestro Primo Casale. Primo Casale, por cierto.
 

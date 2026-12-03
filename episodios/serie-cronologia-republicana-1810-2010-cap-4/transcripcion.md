@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-rep
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-4-e3hq6m2"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/118347906/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-12%2F4cc66953-5e54-da0b-279e-42aa47a4ece3.mp3"
 palabras: 5202
-sha256_transcripcion: "dc2bd55954dc5853a76563d203f8826641368c5bd805fd9e14524cf54f290ccc"
+sha256_transcripcion: "4d7e2372f5859c6dce002dba086534bd8dab8a0e367a2665e14558b73d02ccc0"
 ---
 
 # Serie Cronología republicana 1810-2010. Cap 4.
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como arroba pisolacultural y también puedes seguir la transmisión en vivo en www.mundour.com.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como arroba pisolacultural y también puedes seguir la transmisión en vivo en www.mundour.com.
 
 Bienvenidos todos a Venezolanos, un programa sobre el país y su historia. En el tercer capítulo de esta serie, el programa anterior, estuvimos viendo el año 1826 y los hechos vinculados con La Cosiata. Allí nos faltó concluir las consecuencias de esos hechos y comenzamos el programa de hoy retomándolos.
 
@@ -54,11 +54,11 @@ En el decreto de fundación paecista se establecen los objetivos de la instituci
 
 Como vemos, en el espíritu liberal de la época, esta institución responde a una concepción clara de las tareas que desempeña cada sector de la sociedad. Es evidente que la generación de riqueza es asunto de los particulares, con el respaldo y fomento del Estado. También queda claro que a estos sectores productivos no se les quiere en las esferas de la alta política del gobierno, como rezaba el decreto. Como dice el refrán, zapatero a su zapato.
 
-Y llegamos a 1830, el 4 de junio, asesinato de Sucre en Berruecos. El mariscal Sucre decide regresar a Quito con su esposa, Mariana Carcelén, marquesa de Solanda, y su pequeña hija. Parte de Bogotá hacia Quito sin tomar el camino de Buenaventura, que lo llevaría por el océano Pacífico a Guayaquil, sino por el terrestre que forzosamente lo lleva por Popayán y Pasto, una zona históricamente antivolivariana y prorrealista.
+Y llegamos a 1830, el 4 de junio, asesinato de Sucre en Berruecos. El mariscal Sucre decide regresar a Quito con su esposa, Mariana Carcelén, marquesa de Solanda, y su pequeña hija. Parte de Bogotá hacia Quito sin tomar el camino de Buenaventura, que lo llevaría por el océano Pacífico a Guayaquil, sino por el terrestre que forzosamente lo lleva por Popayán y Pasto, una zona históricamente antibolivariana y prorrealista.
 
 Fue asesinado de cuatro balazos muy cerca del bosque de Berruecos, la mañana del 4 de junio de 1830, cuando iba por la espesura del bosque con una comitiva reducida, menos de diez acompañantes. Sobre los autores materiales no hay duda: Apolinar Morillo, José Erazo, Juan Gregorio Sarria, Juan Cusco, Andrés Rodríguez y Juan Gregorio Rodríguez. Una combinatoria de guerrilleros, mercenarios y gente de mal vivir. Sobre los autores intelectuales es otra historia, que veremos en la próxima parte del programa. Ya regresamos.
 
-En breve continúa Venezolanos, somos Unión Radio Cultural. ¿Estás escuchando Unión Radio Cultural? Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarice.com. Somos Unión Radio Cultural.
+En breve continúa Venezolanos, somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarice.com. Somos Unión Radio Cultural.
 
 Estamos de regreso con Venezolanos, somos Unión Radio Cultural. Decíamos en la parte anterior del programa que los autores intelectuales del asesinato de Sucre en Berruecos eran otra historia. En 1839 se hizo preso, por otros motivos, a José Erazo, y se interrogó a Apolinar Morillo, quien confesó que actuaban por instrucciones del general José María Obando, que formaba parte del grupo de enemigos políticos del Libertador.
 

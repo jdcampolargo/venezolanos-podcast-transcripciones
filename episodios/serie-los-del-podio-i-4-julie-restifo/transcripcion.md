@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-4--Julie-Restifo-e3n2g4q"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/123862618/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-6%2F429345372-44100-2-455a28ccf6d17.m4a"
 palabras: 6564
-sha256_transcripcion: "c9057d2899358926ebcad8dcacbfe1a88acf2ba84524a8df77656814d5b1530b"
+sha256_transcripcion: "86d20b939a4e9befbf356e12bdc01dbfad3ad30dde771bec960ec0ceeed2a1d4"
 ---
 
 # Serie Los del Podio I 4. Julie Restifo
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com.
 
 Bienvenida, Julie Restifo, una gran amiga de hace muchísimos años: 48 años actuando en cine, en televisión y en teatro, sobre todo en teatro. Pero vamos a comenzar por el principio, Julie: tú naciste en Long Island, hija de un italiano y una irlandesa. Bueno, mi mamá era de origen italiano e irlandés, sí.
 
@@ -66,7 +66,7 @@ Sí. Pero era civil. Sí, sí, claro. Era en forma civil, es decir, casados lega
 
 Porque era nuestra obsesión en ese momento: el arte lo era todo para nosotros. Claro. El arte y el oxígeno eran nuestra forma de expresarnos y de demostrar lo artistas que éramos.
 
-Claro. En esa época era, bueno, poquitico hechones, pues. Bueno, es una edad y son los años ochenta, que eran muy particulares, ¿no?
+Claro. En esa época era, bueno, poquitico echones, pues. Bueno, es una edad y son los años ochenta, que eran muy particulares, ¿no?
 
 Sí, sí, sí. Y ustedes muy jóvenes y con un ego impetuoso, ¿no? Sí, claro. Bueno, pero el ego es fundamental; si no, no hubieran hecho nada de lo que han hecho.
 

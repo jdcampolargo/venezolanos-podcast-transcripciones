@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-deporte-en-venezuela-cap-4"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Deporte-en-Venezuela--Cap-4-e7ss70"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7286432/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F152ebbaa779b8115e52a77280bfbb44a.m4a"
-palabras: 4590
-sha256_transcripcion: "b869a9bffee52c8a02f1d7eae88ef45f55dde6a8dc4327ea9b5b68c7fff18963"
+palabras: 4589
+sha256_transcripcion: "fceb66dcb357e733de265ed0cf919f37e00536bca43fd325e07e662f1b054d66"
 ---
 
 # Historia del Deporte en Venezuela. Cap 4
@@ -74,7 +74,7 @@ Joaquín escribió un poema que se llama "El Ciclista", donde da fe del enorme e
 
 Dice entonces el poeta: "Cuento uno a uno a mis completos doce años, en esa interminable conmoción del alma que impulsa los pedales, la bicicleta carga en hombros". Hasta aquí el ciclismo venezolano, veamos ahora el coleo y comencemos por preguntarnos, ¿cuándo y dónde comenzaron a colearse toros en Venezuela? Forzosamente esta práctica está vinculada con la introducción del ganado, naturalmente en estas tierras, y el ganado en Venezuela lo introducen los colonizadores españoles, de eso no cabe la menor duda.
 
-Los primeros hatos que establecen a los españoles en América están en la isla La Española. Y también hubo hatos de ganado, aunque la gente se sorprenda, en Margarita y desde ambas islas pasó el ganado a tierra firme. ¿Cuándo empezó a ocurrir esto? En la tercera década del siglo XVI, es decir, en la década de 1530, paulatinamente el ganado va aclimatándose perfectamente en el llano venezolano.
+Los primeros hatos que establecen los españoles en América están en la isla La Española. Y también hubo hatos de ganado, aunque la gente se sorprenda, en Margarita y desde ambas islas pasó el ganado a tierra firme. ¿Cuándo empezó a ocurrir esto? En la tercera década del siglo XVI, es decir, en la década de 1530, paulatinamente el ganado va aclimatándose perfectamente en el llano venezolano.
 
 Y sospechamos que han debido ser los peones de las haciendas, los trabajadores de la hacienda, los que se largaron a caballo a galope detrás de una res para tomarla por la cola y tumbarla. Tenemos algunos testimonios sobre esto, uno muy, muy valioso es el diario de Sir Robert Kerr Porter. Kerr Porter fue diplomático británico acreditado en Venezuela entre 1825 y 1842, de modo que trató y conoció muy bien a Simón Bolívar, sobre todo a José Antonio Páez.
 
@@ -126,7 +126,7 @@ Y Pablo Barrios ha sido campeón nacional infantil en el 78, juvenil en 1980 y n
 
 Y buena parte de la carrera de Pablo Barrios ha transcurrido en la meca de la equitación del mundo, que es Wellington, en el estado de Florida. Wellington es una suerte de meca para este deporte ecuestre en todo el mundo. Las competencias nacionales de este deporte son las siguientes: salto nacional, salto regional, adiestramiento ecuestre, prueba completa y vaulting. También se cuenta con un ranking nacional establecido por puntos.
 
-Por otra parte, a las instituciones afiliadas a la FVDE, además de los clubes citados antes, se suman las siguientes instituciones: la Fundación Ecuestre Brigadier Manuel Pérez Marquís en el Círculo Militar de Maracay; la Escuela de Equitación del Ejército en Fuerte Tiuna; y Troya Establos en Caicaguana, El Latillo. Y en años recientes el logro más aplaudido fue el de Andrés Rodríguez Gómez, nació en 1984, cuando en los Juegos Panamericanos de Toronto del 2015 se consagró como el primer venezolano en ganar medalla en estos juegos continentales y aseguró su participación en Río de Janeiro.
+Por otra parte, a las instituciones afiliadas a la FVDE, además de los clubes citados antes, se suman las siguientes instituciones: la Fundación Ecuestre Brigadier Manuel Pérez Marquís en el Círculo Militar de Maracay; la Escuela de Equitación del Ejército en Fuerte Tiuna; y Troya Establos en Caicaguana, El Hatillo. Y en años recientes el logro más aplaudido fue el de Andrés Rodríguez Gómez, nació en 1984, cuando en los Juegos Panamericanos de Toronto del 2015 se consagró como el primer venezolano en ganar medalla en estos juegos continentales y aseguró su participación en Río de Janeiro.
 
 Lamentablemente, Andrés Rodríguez Gómez falleció en 2016 en un accidente automovilístico cuando apenas tenía 31 años. Por otra parte, al revisar el ranking nacional advertimos que los 10 primeros lugares son como siguen: Noel Vanossoste, Vicente Guillén, Anselmo Alvarado, Alejandro Alvarado, Ana Ríos, Diego Del Barco, Eduardo Cariello, Daniel Márquez, Clarisa Chumaceiro y Lucía Rivero. Y hasta aquí nuestro programa de hoy en el que hemos visto ciclismo, coleo y ecuestre.
 

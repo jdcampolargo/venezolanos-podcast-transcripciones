@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-deporte
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Deporte-en-Venezuela--Cap-7-e7td56"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7303782/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fd2de93cbf483b7b196314dc0f7cfdf4d.m4a"
 palabras: 4746
-sha256_transcripcion: "10f8d2c478e16333cace490c5d3dabe468829d968cf5813b61f3f8578b94d064"
+sha256_transcripcion: "25687f027ea7135e4e38396a1ee2fa7aabd9d1db187fd753548289e97b8292b0"
 ---
 
 # Historia del Deporte en Venezuela. Cap 7
@@ -42,7 +42,7 @@ Este segundo hipódromo de Sabana Grande es obra de una nueva asociación civil 
 
 Luego sabemos que el 23 de mayo de 1899 sale el general Cipriano Castro desde Cúcuta, al frente de la Revolución Liberal Restauradora, y entra triunfante a Caracas el 22 de octubre de ese mismo año. Y la afición hípica quedó en vilo. De hecho, la situación del Jockey Club de Venezuela para el año 1900 era muy crítica, y Cipriano Castro ofrece ayuda, la otorga y se convocan carreras para abril del año 1900. Pero la asistencia de público fue muy exigua y el hipódromo de Sabana Grande, que estaba en terrenos alquilados a la familia Casanova, dejó de prestar servicios.
 
-Ese era un terreno que el Jockey Club alquilaba, pero la familia Casanova lo requirió para otros destinos. De modo que fue entonces cuando Gustavo Zanabria, que era gobernador del Distrito Federal del gobierno de Cipriano Castro, anima a la Junta Directiva del Jockey Club para que compren los terrenos de los hermanos García Primo en la nueva urbanización El Paraíso. Entonces se pagan 22.000 bolívares por las 10 hectáreas, y estos fondos han sido reunidos entre los aficionados, los integrantes del Jockey Club de Venezuela. Cuando esto se logra y se compra el terreno, el gobernador de Caracas Gustavo Zanabria ordena el traslado de la tribuna inglesa que estaba en Sabana Grande a los nuevos terrenos del hipódromo del Paraíso y va a comenzar otra etapa de la historia del hipismo en Venezuela.
+Ese era un terreno que el Jockey Club alquilaba, pero la familia Casanova lo requirió para otros destinos. De modo que fue entonces cuando Gustavo Sanabria, que era gobernador del Distrito Federal del gobierno de Cipriano Castro, anima a la Junta Directiva del Jockey Club para que compren los terrenos de los hermanos García Prín en la nueva urbanización El Paraíso. Entonces se pagan 22.000 bolívares por las 10 hectáreas, y estos fondos han sido reunidos entre los aficionados, los integrantes del Jockey Club de Venezuela. Cuando esto se logra y se compra el terreno, el gobernador de Caracas Gustavo Sanabria ordena el traslado de la tribuna inglesa que estaba en Sabana Grande a los nuevos terrenos del hipódromo del Paraíso y va a comenzar otra etapa de la historia del hipismo en Venezuela.
 
 En ese hipódromo del Paraíso vamos a advertir claramente tres etapas. Esta primera va desde 1908 a 1914, una segunda que va de 1921 a 1928 y una tercera que va de 1932-1959, año en que se inaugura el hipódromo de La Rinconada y cierra sus puertas el Hipódromo del Paraíso. En la próxima parte del programa seguiremos con esta historia del hipismo en Venezuela, ya regresamos.
 

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-juan-jose-flores"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Juan-Jos-Flores-e14gtn0"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/37303456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-07-15%2F5d80152c5ca650d4306dc219ed6ef6d0.m4a"
-palabras: 5485
-sha256_transcripcion: "600a96b6464910d27975aea8bec180493194c91ca7e29ed194d7cb3645285bb4"
+palabras: 5486
+sha256_transcripcion: "cf1735196301a7c2373e54c126e8935990d6a8e9c86bfc5abc64b59258974ad7"
 ---
 
 # Serie Militares. Juan José Flores
@@ -82,7 +82,7 @@ Es innecesario recordar que Flores milita en las filas del bolivarianismo más f
 
 Al terminar la convención con el abandono de los propios seguidores de Bolívar, Flores regresa a Quito para preparar el ejército con el que van a enfrentar a los facciosos peruanos. No obstante, al saber Bolívar que Sucre va en camino de Quito una vez entregada la presidencia de Bolivia, le entrega el mando supremo del Ejército a él, a Sucre, y designa a Flores como su segundo. Esto para Flores ha debido ser un golpe duro, ya que sentía, con buenas razones, que el ejército era suyo, formado y dirigido por él durante varios años. Pero así, Flores le tocó tragar grueso y siguió a Sucre en la batalla del portete de Tarqui, el 27 de febrero de 1829, cuando derrotaron a La Mar y Agustín Gamarra cerca de Cuenca.
 
-De modo que este tema es importante, esta coyuntura entre Sucre y Flores. El Libertador, obviamente, iba a escoger a Sucre, era su pupilo, el hombre que él más admiraba y respetaba, pero para Flores ha debido ser un golpe al autoestima importante. Sin embargo, como militar obediente aceptó, seguramente murmurando, y siguió a las órdenes del general Sucre.
+De modo que este tema es importante, esta coyuntura entre Sucre y Flores. El Libertador, obviamente, iba a escoger a Sucre, era su pupilo, el hombre que él más admiraba y respetaba, pero para Flores ha debido ser un golpe a la autoestima importante. Sin embargo, como militar obediente aceptó, seguramente murmurando, y siguió a las órdenes del general Sucre.
 
 En la próxima parte del programa veremos los próximos acontecimientos. Bueno, después de la victoria en el portete de Tarqui, el 27 de febrero de 1829, Sucre asciende a Flores a general de división. En el propio campo de batalla, después de la victoria. Y desde Quito, el 18 de marzo de 1829, Bolívar le escribe a Flores, respondiéndole una carta que le ha mandado antes Flores. Le dice Bolívar: "Estoy lleno de gratitud por usted, pues sus servicios en esta ocasión han sido incomparables. Todo el mundo está lleno de gratitud por usted.
 
@@ -134,7 +134,7 @@ Esta vez respaldado por García Moreno, y es que Flores quiere restaurar la Rep�
 
 Sale de Guayaquil Flores con rumbo a la isla Puná a derrotar a Urbina, cosa que logra, pero es herido y de regreso a Guayaquil, a la medianoche, fallece Juan José Flores el 1 de octubre de 1864 a bordo del barco que lo llevaba. Aquí hay varias hipótesis, hay una hipótesis que señala que le sobrevino una insuficiencia de orden cardíaco, y hay otra hipótesis que dice que fue herido en el combate, que esto le produjo una circunstancia compleja y finalmente falleció.
 
-En todo caso, en 1864 un hombre nacido el año 1800 tenía 64 años, que para la época era una edad avanzada, aunque hemos visto José Antonio Páez y, no te digo, Monagas llegaron, pasaron de los 80 años: Páez 83, 82, 83, y Monagas 84. Pero 64 años ya era una edad avanzada. ¿Y bueno?
+En todo caso, en 1864 un hombre nacido el año 1800 tenía 64 años, que para la época era una edad avanzada, aunque hemos visto José Antonio Páez y, no te digo, Monagas llegaron, pasaron de los 80 años: Páez 83, 82, 83, y Monagas 84. Pero 64 años ya era una edad avanzada. Y bueno...
 
 No cabe la menor duda que estamos ante un personaje controversial, por decirlo menos. La verdad es que no se distinguió por sus convicciones republicanas y sí, por un amor denodado por el poder. ¿Por qué digo que no se distinguió por su convicción republicana? Porque aun siendo el fundador de la República del Ecuador intentó al Ecuador para la Corona Española. Después, en Costa Rica, intentó a Costa Rica para Inglaterra. De modo que son contradicciones demasiado flagrantes, demasiado de bulto, como para que uno pueda afirmar de que Flores era un republicano convencido.
 
@@ -144,4 +144,4 @@ Claro, con Páez el paralelismo temporal es notable porque la vida de Flores ter
 
 Los restos de Juan José Flores reposan desde su muerte en la Catedral de Quito y allá, por supuesto, se trata de un héroe nacional de gran significación. Gran significación por su condición de fundador de la República del Ecuador, pero de gran significación y también de grandes discusiones, porque Flores tuvo momentos, como hemos relatado a lo largo de este programa, del ensayo biográfico, tuvo momentos muy discutibles, por decirlo menos, sobre todo en estos episodios europeos que pretende para el Ecuador y para Costa Rica la instauración de sucursales imperiales en territorio americano.
 
-Bueno, finalmente es un personaje histórico de mayor importancia. Su vida venezolana es relativamente poca desde su nacimiento y hasta 1821, 21 años. La gran parte de su vida es cuando se convierte en el factor fundamental de la vida ecuatoriana. Hasta aquí nuestro programa de hoy sobre Juan José Flores, general en jefe. Habló para ustedes Rafael Arráiz Lucca y esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la dirección técnica, Giancarlo Caravaggio. A mí me consiguen en mi correo electrónico rafaelaraisarobahotmail.com y en Twitter, arroba Rafael Araiz. Como siempre, ha sido un gusto hablar para ustedes.
+Bueno, finalmente es un personaje histórico de mayor importancia. Su vida venezolana es relativamente poca desde su nacimiento y hasta 1821, 21 años. La gran parte de su vida es cuando se convierte en el factor fundamental de la vida ecuatoriana. Hasta aquí nuestro programa de hoy sobre Juan José Flores, general en jefe. Habló para ustedes Rafael Arráiz Lucca y esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la dirección técnica, Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelaraisarobahotmail.com y en Twitter, arroba Rafael Araiz. Como siempre, ha sido un gusto hablar para ustedes.

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-hispanoamerica
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Hispanoamrica--Cap-4-e2lt1tc"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/89081196/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-6-10%2F382945245-44100-2-95fd8ddab5e3.m4a"
 palabras: 4388
-sha256_transcripcion: "5b59730524bce4f77f0353be60809b1f8f481e071890a9acd10eca9acde1c6b6"
+sha256_transcripcion: "c466a5c56c4c7259e14a2a46a113a31f283b5a1ceed55c41146afe925ff9f21a"
 ---
 
 # Serie Hispanoamérica. Cap 4.
@@ -148,7 +148,7 @@ Bien, estos son los casos que hemos podido revisar. Recapitulo: Haití, México,
 
 Lo de México, por razones obvias, porque se trató de una rebelión popular en sus inicios. Quien quería constituir una república era el pueblo mexicano, a diferencia de los otros países de Hispanoamérica, en donde el proyecto de creación de la república es de los blancos criollos. Incluso pudiera decirse de las élites oligárquicas. En el caso mexicano no. Tan es así que cuando las élites mexicanas deciden independizarse de España lo que crean es el imperio de Agustín Iturbide y no una república democrática, pero claro, muy pronto cambia el viento y finalmente se constituye la república en México, en 1823, y se elige a Guadalupe Victoria, presidente de esa república.
 
-De modo que el caso mexicano es una singularidad. Y además esa singularidad se alimenta con la guerra con los Estados Unidos, donde pierden la mitad de su territorio, y personajes verdaderamente novelescos como Antonio López de Santa Anna, que perdió una pierna en una guerra e enterró la pierna, le hizo una procesión y un entierro de su pierna.
+De modo que el caso mexicano es una singularidad. Y además esa singularidad se alimenta con la guerra con los Estados Unidos, donde pierden la mitad de su territorio, y personajes verdaderamente novelescos como Antonio López de Santa Anna, que perdió una pierna en una guerra y enterró la pierna, le hizo una procesión y un entierro de su pierna.
 
 Y bueno, todo este mundo inicial de México entre caudillos verdaderamente extraños y singulares hasta la aparición de Benito Juárez, que ya era un hombre más dominado por la sensatez y la sindéresis. También vemos ese episodio, vimos ese episodio de ocupación pacífica de los norteamericanos en Texas, que lleva a que Texas durante unos años sea una república independiente, en una circunstancia muy rara, porque es república independiente que le está pidiendo a los Estados Unidos que la acepte como un estado y los estadounidenses dicen que no hasta que finalmente los aceptan en 1844.
 

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos", "ciencia-medicina-y-e
 url_canonica: "https://www.venezolanospodcast.com/episodios/4-profesores-castro-leiva-kelly-guedez-y-stambouli"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/4-Profesores--Castro-Leiva--Kelly--Gudez-y-Stambouli-e7s8n3"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7266467/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F0169b4d080c0fb56c13b3f577d102d1c.m4a"
-palabras: 4530
-sha256_transcripcion: "8e10b1ca36c4d25c53ec2d5bdb37d12430c2b8d617ec96419bedd0785c929c3e"
+palabras: 4531
+sha256_transcripcion: "3f35ddb324a487a3638af353666e312fe4b8fb4348da74e4023d57e6c1e2640b"
 ---
 
 # 4 Profesores. Castro Leiva, Kelly, Guédez y Stambouli.
@@ -64,7 +64,7 @@ Veamos ahora a Janet Kelly, que es una vida y un caso tan interesante porque Jan
 
 Y en efecto, Janet Kelly era la gringa del IESA, una profesora muy estimada que había estudiado en la Universidad Johns Hopkins en los Estados Unidos y había egresado en relaciones internacionales. Pero Janet Kelly llegó mucho más allá que las relaciones internacionales. Fue verdaderamente una pensadora política, con obra publicada y con muchos años dando clases en el IESA y en la Universidad Simón Bolívar. Y también, cuando había avanzado mucho su tarea académica, enamorada de Venezuela como estaba, comenzó a publicar artículos en la prensa y se hizo cada vez más notoria, más conocida.
 
-La requerían programas de radio o programas para televisión, era una voz muy autorizada. Y finalmente ella decide comprar el Daily Journal, que era un periódico en inglés que se publicaba en Venezuela desde hace muchos años, que tenía mucha solera, mucha tradición. Ella lo compra; la situación económica del periódico no era más fácil, según parece, pero ella avanzó con su período y siguió en sus tareas de profesora, de columnista. Y un buen día, para sorpresa de todos, decidió pasar al otro mundo.
+La requerían programas de radio o programas para televisión, era una voz muy autorizada. Y finalmente ella decide comprar el Daily Journal, que era un periódico en inglés que se publicaba en Venezuela desde hace muchos años, que tenía mucha solera, mucha tradición. Ella lo compra; la situación económica del periódico no era más fácil, según parece, pero ella avanzó con su periódico y siguió en sus tareas de profesora, de columnista. Y un buen día, para sorpresa de todos, decidió pasar al otro mundo.
 
 Y a mí me sorprendió muchísimo, no lo esperaba jamás una persona como ella, tan enamorada de la vida, pero esto no hace otra cosa que señalarnos lo que dice el refrán: que la procesión va por dentro. Y ese era el caso de Janet Kelly, esa tan estimada profesora del IESA, la gringa del IESA como ella se llamaba a sí misma; me sorprendió mucho. Y en su momento, en el año 2003, en mi columna escribí un artículo despidiéndola y reflexionando también sobre las personas que deciden por sí mismas irse de este mundo.
 
@@ -86,7 +86,7 @@ Y allí, junto con Juan Carlos Rey y Diego Bautista Urbaneja, con Humberto Njaim
 
 Les recuerdo, este es un libro, si mi memoria no falla, del año 2003, lo que quiere decir que fue escrito en el 2001-2002.
 
-La misión de la política, así entendida, es entonces la de conciliar intereses divergentes en función de la tolerancia y la convivencia pacífica. Bien, el profesor Stambouli comienza a rastrear en su libro: ¿en qué momento comienza a hacer agua o pasar aceite al sistema de partidos en Venezuela? Y cómo va abriéndose camino para la antipolítica, la negación de las políticas de los partidos, y cómo se juntan el hambre con las ganas de comer y se va horadando el sistema que se había ido estableciendo en Venezuela a partir del Pacto de Puntofijo y al reinicio de la democracia en 1958.
+La misión de la política, así entendida, es entonces la de conciliar intereses divergentes en función de la tolerancia y la convivencia pacífica. Bien, el profesor Stambouli comienza a rastrear en su libro: ¿en qué momento comienza a hacer agua o pasar aceite el sistema de partidos en Venezuela? Y cómo va abriéndose camino para la antipolítica, la negación de las políticas de los partidos, y cómo se juntan el hambre con las ganas de comer y se va horadando el sistema que se había ido estableciendo en Venezuela a partir del Pacto de Puntofijo y al reinicio de la democracia en 1958.
 
 Él pasa revista a todo eso: comienza con Medina Angarita, el libro comienza con Medina y termina con los primeros años de Hugo Chávez. Por supuesto, es un libro de hace 15 años, pero ya él allí está advirtiendo varios hechos. Por ejemplo, él señala que, entre otros factores, los medios de comunicación social comenzaron a desempeñar un papel de actores políticos que no les estaba reservado, y algunos de estos medios, a través de sus voceros, desataron sobre la política una campaña del desprestigio que terminó por arruinar lo poco que quedaba del edificio de la democracia de partidos, hirieron de muerte a los partidos y le abrieron espacio en la opinión pública al valor de la antipolítica.
 
@@ -116,4 +116,6 @@ El libro no les rinde culto a un academicismo necesario, sino que penetra en el 
 
 Bueno, hasta aquí el programa de hoy donde le hemos rendido homenaje a estos cuatro profesores venezolanos: Luis Castro Leiva, Janet Kelly, Andrés Stambouli y Víctor Guédez. Todos los profesores de las universidades e institutos de educación superior en Venezuela, donde ha habido un capital intelectual de la mayor importancia, ese capital intelectual ha sabido no solo dar clases y formar a distintas generaciones de venezolanos, sino investigar y escribir. Estos cuatro son un ejemplo apenas, un pequeño ejemplo del gran universo de profesores venezolanos con extraordinarios aportes a nuestra vida en distintos órdenes: en el orden científico, el orden médico, el orden político, sociológico, económico, en todas las áreas en las que se desempeña la comunidad venezolana.
 
-Sirvan entonces estas palabras en homenaje a estos cuatro, en los que quedan simbolizados centenares de miles de profesores venezolanos. Ha sido un gusto hablar para ustedes, soy Rafael Arráiz Lucca y esto es Venezolanos. Un programa sobre el país y su historia.\n+\n+Me acompañan en la producción Inmaculada, Sebastiano y Fernando Camacho, y en la dirección técnica, Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraizarrobahotmail.com y en Twitter arroba Rafael Arraiz. Como siempre ha sido un gusto hablar para ustedes, hasta nuestro próximo encuentro.
+Sirvan entonces estas palabras en homenaje a estos cuatro, en los que quedan simbolizados centenares de miles de profesores venezolanos. Ha sido un gusto hablar para ustedes, soy Rafael Arráiz Lucca y esto es Venezolanos. Un programa sobre el país y su historia.
+
+Me acompañan en la producción Inmaculada, Sebastiano y Fernando Camacho, y en la dirección técnica, Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraizarrobahotmail.com y en Twitter arroba Rafael Arraiz. Como siempre ha sido un gusto hablar para ustedes, hasta nuestro próximo encuentro.

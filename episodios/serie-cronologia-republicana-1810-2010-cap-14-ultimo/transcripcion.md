@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-rep
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-cronologa-republicana-1810-2010--Cap-14-ltimo-e3ko5m6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/121427078/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-13%2F426072030-44100-2-82c515a144176.m4a"
 palabras: 4247
-sha256_transcripcion: "401df67ede78cd95d677c2f238f4e3ca59715b73198f41e2df5dd8d1ce7cdb22"
+sha256_transcripcion: "66cbaadafe2bb534bb17173957126221763911ecc63c19aca028cec1ca8f2d43"
 ---
 
 # Serie cronología republicana 1810-2010. Cap 14 (último)
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia, y llegamos al capítulo número 14 y último de esta serie que hemos venido desarrollando, titulada Cronología republicana 1810-2010, una cronología que cubre 200 años de vida republicana en Venezuela, y una cronología que ha atendido aspectos políticos, históricos, económicos, culturales, de ingeniería, de comunicaciones, etcétera.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia, y llegamos al capítulo número 14 y último de esta serie que hemos venido desarrollando, titulada Cronología republicana 1810-2010, una cronología que cubre 200 años de vida republicana en Venezuela, y una cronología que ha atendido aspectos políticos, históricos, económicos, culturales, de ingeniería, de comunicaciones, etcétera.
 
 No es solo una cronología política, sino que ha contemplado otros hechos de importancia para la vida venezolana en estos 200 años, de 1810 al 2010. Y así es como llegamos al año 2000. En el capítulo 13 concluimos con el deslave de Vargas entre el 5 y el 20 de diciembre, cuando se produjeron unas precipitaciones inusuales en la franja costera central del país en el año 1999.
 

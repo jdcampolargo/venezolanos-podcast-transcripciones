@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/rafael-lopez-pedraza
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Rafael-Lpez-Pedraza-e7pe76"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7173798/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F65fb0933f932389f02c3a9908ac22642.m4a"
 palabras: 5333
-sha256_transcripcion: "581bbec1c733b6df3692c892bb9e3704c424575e0616b40825559f04b9d65d5e"
+sha256_transcripcion: "07221bee9ae734eb4b12b39bbb3dbf70684c6ad915938764316a138c4190f689"
 ---
 
 # Rafael López-Pedraza
@@ -156,4 +156,4 @@ Pudiéramos decir, a través de nociones muy básicas... un tanto populares, sí
 
 Pues bien, por último les comento lo siguiente. Le dice Capriles: "O sea, ves al héroe así como al titán vinculado con el componente psicopático". Y él responde: "Por allí va la cosa; siempre digo que el primero que reaccionó y vio eso fue Eurípides en su ciclo troyano, cuando presentó a todos los héroes que pelearon en Troya como unos asesinos. Porque los héroes que pelearon en Troya mataron a todos los troyanos y no dejaron ni a los hijos para que no fuera posible una venganza".
 
-Fue la carnicería más brutal; eso lo reflexionó Eurípides en el momento en que Atenas estaba sufriendo las guerras del Peloponeso, unas guerras semejantes a lo que sería hoy día una guerra civil. Bueno, hasta aquí los comentarios sobre esta entrevista y hasta aquí el programa. Ha sido un gusto disertar para ustedes sobre este gran psicoanalista venezolano de origen cubano, Rafael López Pedraza. Esto es Venezolanos, un programa sobre el país y su historia, y habló para ustedes Rafael Arráiz Lucca. Me acompañan en la producción Inmaculada Sebastiano y Víctor Hugo Rodríguez, y en la dirección técnica Víctor Hugo Rodríguez y Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarays@hotmail.com y en Twitter @RafaelArraiz, hasta nuestro próximo encuentro.
+Fue la carnicería más brutal; eso lo reflexionó Eurípides en el momento en que Atenas estaba sufriendo las guerras del Peloponeso, unas guerras semejantes a lo que sería hoy día una guerra civil. Bueno, hasta aquí los comentarios sobre esta entrevista y hasta aquí el programa. Ha sido un gusto disertar para ustedes sobre este gran psicoanalista venezolano de origen cubano, Rafael López Pedraza. Esto es Venezolanos, un programa sobre el país y su historia, y habló para ustedes Rafael Arráiz Lucca. Me acompañan en la producción Inmaculada Sebastiano y Víctor Hugo Rodríguez, y en la dirección técnica Víctor Hugo Rodríguez y Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter @RafaelArraiz, hasta nuestro próximo encuentro.

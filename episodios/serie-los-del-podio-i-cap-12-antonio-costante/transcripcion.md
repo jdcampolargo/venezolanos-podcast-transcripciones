@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-12-antonio-costante"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-12--Antonio-Costante-e22h7qt"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/68771101/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F68771101%2F50311b530fb252de4fa984fb4061d5ee.m4a"
-palabras: 5994
-sha256_transcripcion: "7b09f5262dff94dd1548be3aaff55e7165c4514e5c8a5de413a0ce4a467f395e"
+palabras: 5993
+sha256_transcripcion: "2c696b2680fcfec6d1c870b63a048cd94204d826e79acdf20cc870f1fe6ade4e"
 ---
 
 # Serie Los del podio I. Cap 12. Antonio Costante
@@ -24,7 +24,7 @@ Nació en Puerto Ciudad Bolívar, Italia, el 10 de diciembre de 1937 y llegó a 
 
 ¿Cómo te fuiste vinculando con el mundo teatral venezolano, con Álvaro de Rossón, que me da la impresión de que fue la primera llave de la puerta que se te presentó? Sí, yo ese virus del teatro lo tenía allá en el pueblo, allá en Italia. Sí, sí. También descubrí el teatro en una representación amateur que había en casi todos los pueblos italianos, nada menos con Los bandidos de Schiller, o qué puedes imaginar, una cosa que duraba cuatro horas y yo estaba pequeño, pero algo me contaminé ahí.
 
-Entonces después, porque en los pueblos antiguamente se hacía teatro; el carnaval es muy teatral, o sea, se hacen cosas de tipo teatral y eso me interesó muchísimo. También empecé a escribir guiones para lo del carnaval. ¿Pero eras un adolescente? Nada menos, una cosa impresionante, porque era verdaderamente una cosa descarnaval a la antigua, claro, y ocurrían cosas en los guiones.
+Entonces después, porque en los pueblos antiguamente se hacía teatro; el carnaval es muy teatral, o sea, se hacen cosas de tipo teatral y eso me interesó muchísimo. También empecé a escribir guiones para lo del carnaval. ¿Pero eras un adolescente? Nada menos, una cosa impresionante, porque era verdaderamente una cosa de carnaval a la antigua, claro, y ocurrían cosas en los guiones.
 
 ¿Una procesión? No, no, porque era más bien todo pagano. Me refiero a un desfile. Sí, varios de varios estilos; uno, el más espectacular, era un tipo que resaltaba ahí en el pueblo y entregaban a quienes se habían portado mal y bien, los condena o los descondena según cómo podía ser, especial San Pedro, pero muy teatral. Es una cosa muy primitiva, muy teatral, y para un niño era más gigantesco de lo que en verdad había sido.
 
@@ -110,7 +110,7 @@ Hay un momento de ruptura entre Gaveston, se llama el personaje histórico, lo b
 
 Ahí también trabajas en la obra de José Gabriel Núñez, Tú quieres que me coma el tigre. Está La noche de San Juan, sueño de una noche de verano... Esa es una adaptación que escribió yo... de Shakespeare y de Gilberto Pinto, ¿no? Ardiente paciencia, esto es un momento importante porque vino Antonio Skármeta. Vino claro, vino, y eso fue la primera vez que se montó en teatro.
 
-Ahí está, estrenó mundial; había hecho la película pero no lo habían hecho en teatro. Entonces estaban todos los chilenos de Isabel Allende y eso fue en el 84. ¿Dónde fue eso? En el Ateneo, ya en el Ateneo nuevo, no, pero en La Raja Tabla. Es una producción de Rajatabla y eso también, ese es un exitazo.
+Ahí está, estrenó mundial; había hecho la película pero no lo habían hecho en teatro. Entonces estaban todos los chilenos de Isabel Allende y eso fue en el 84. ¿Dónde fue eso? En el Ateneo, ya en el Ateneo nuevo, no, pero en Rajatabla. Es una producción de Rajatabla y eso también, ese es un exitazo.
 
 La gente lloraba porque era una cosa muy conmovedora realmente. Y el muchachito que hizo el protagonista murió a los pocos meses de sida, y era muy querido. De los primeros, ¿no? Porque en el año 84 estaba comenzando. Y Julio Jung que hacía Neruda, que era más Neruda que Neruda, porque igualito, igualito, increíble, Julio.
 
@@ -136,7 +136,7 @@ Y en la Universidad de South California también, que me ofrecieron un puesto, �
 
 Medida por medida de Shakespeare, ¿qué otro autor que ha trabajado mucho?, Pequeños zorros de Lillian Hellman, en Shakespeare. ¿Por qué? Porque Shakespeare, bueno, el otro Pirandello y Shakespeare. La pregunta es obvia, la respuesta... ¿Que en Shakespeare está todo? De la vida está en Shakespeare.
 
-Lo que te abruma la cantidad de genialidades no queda como sepultado delante, si tiene que ver con nada contracorriente. Es demasiado inmenso, demasiado, demasiado. Ahora aquí hay un momento importante y es que empiezas a montar obras de tus amigos o de tus compañeros, ¿no? Es el caso de El acompañante de Isaac Chocrón, es el caso de El Dorado y El amor de Hugo Ulibe. Eso fue una variación importante en el trabajo...
+Lo que te abruma la cantidad de genialidades no queda como sepultado delante, si tiene que ver con nada contracorriente. Es demasiado inmenso, demasiado, demasiado. Ahora aquí hay un momento importante y es que empiezas a montar obras de tus amigos o de tus compañeros, ¿no? Es el caso de El acompañante de Isaac Chocrón, es el caso de El Dorado y El amor de Ugo Ulive. Eso fue una variación importante en el trabajo...
 
 Es casual, esto sabe que uno no puede regir un plan, sobre todo hablando de cosa artística, hablando del teatro, sino que las circunstancias te van llevando así o no. Yo decido eso y creo incluso a niveles... No es así. La vida no funciona así. Bueno, claro que tengo un interés, no voy a montar una cosa que no me gusta, que me guste menos, bueno mira un poquito para el otro lado y ya está claro, sí.
 
@@ -150,7 +150,7 @@ Era una ópera pretenciosa, tenía influencia de varios músicos, bueno, pero bi
 
 Ya estaba en eso, en el Teresa Carreño y eso, entonces como había visto cosas, había visto todas las cosas de teatro porque ya estaba en el Nuevo Grupo. Claro, ella era la vez que fue, fue compañera de Álvaro también, venía... y de Osinacio, ¿no? Sí, eso es una cosa ahí. Entonces me proponen hacer El cónsul, que fue mi gran entrada y que es de Menotti, ya en el Teatro Grande.
 
-Y fue un súper éxito de cantar en inglés y todo eso... ¡Qué maravilloso! Y ahí empecé a ir... una detrás de otra, ¿no? Sí, sí, entonces... El barbero de Sevilla, La Traviata, Cavalleria rusticana, I pagliacci, Così fan tutte, Lucia di Lammermoor y Van Gogh. ¿Esto es valer? Sí, pero es un guion que yo hice para una parte dramática de eso.
+Y fue un súper éxito de cantar en inglés y todo eso... ¡Qué maravilloso! Y ahí empecé a ir... una detrás de otra, ¿no? Sí, sí, entonces... El barbero de Sevilla, La Traviata, Cavalleria rusticana, I pagliacci, Così fan tutte, Lucia di Lammermoor y Van Gogh. ¿Esto es ballet? Sí, pero es un guion que yo hice para una parte dramática de eso.
 
 Ah, sí. Es un ballet de Nebrada. Entonces quisimos meter una parte biográfica, entonces es un guion a partir de la carta que le escribía su hermano, Theo. Entonces se armó un guion y eran dos anfitriones que iban metiéndose en el ballet, metiéndose en el sentido de explicar un poco, que eran Luigi y Carlota Sosa.
 

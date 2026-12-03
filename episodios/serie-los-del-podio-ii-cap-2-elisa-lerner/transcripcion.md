@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-2-elisa-lerner"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-II--Cap-2--Elisa-Lerner-e2a7hd5"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/76841829/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-9-5%2Fa9b7ff93-6e08-97ab-bf6f-b8c0ec2c2afa.mp3"
-palabras: 5345
-sha256_transcripcion: "4ebadd0c9f87cb948f42c51f6ed42f3c3d5871cd51a7f2d748a604591715943a"
+palabras: 5344
+sha256_transcripcion: "b7627bafb9a1d98bfb79d96b7585c72b89f22e7c2b21e4aece53b28d42dfa9e5"
 ---
 
 # Serie Los del podio II. Cap 2. Elisa Lerner
@@ -38,7 +38,7 @@ Claro que él se dedicó también al principio a un comercio muy volátil, que v
 
 San Bernardino se vuelve una urbanización más o menos en el año 43, sí, es así. Y ahí es cuando ustedes se mudan del centro de Caracas a San Bernardino unos años después, porque mi padre... Ahí había una lucha, así como la hubo de que mi madre no quería irse para América, digamos.
 
-Mi padre adoraba el centro de Caracas, pero mi madre ya quería mudarse para San Bernardino, donde ya había una respetable comunidad judía. Pero el centro, tal como lo recuerdo en mi infancia, era de una gran belleza, que creo que sí había pobreza, pero quizás porque yo era una niña y no entendía los inmediatos sufrimientos de unas pobrezas extremas. Siento que era una ciudad luminosa que tenía algo de un a Madrid tropical.
+Mi padre adoraba el centro de Caracas, pero mi madre ya quería mudarse para San Bernardino, donde ya había una respetable comunidad judía. Pero el centro, tal como lo recuerdo en mi infancia, era de una gran belleza, que creo que sí había pobreza, pero quizás porque yo era una niña y no entendía los inmediatos sufrimientos de unas pobrezas extremas. Siento que era una ciudad luminosa que tenía algo de un Madrid tropical.
 
 Qué bonito eso. ¿Y tú estudiaste el bachillerato en el Liceo Andrés Bello? No, yo estudio en el Liceo Fermín Toro los primeros cuatro años porque el Fermín Toro quedaba cuando yo comienzo en la esquina de Reducto y yo vivía, eso es el año 45 precisamente, como al mes o menos del mes, tiene lugar la Revolución de Octubre. Y el liceo quedaba en la esquina de Reducto a Municipales.
 

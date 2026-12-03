@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-6--Siglo-XVIII-e2qrh01"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/94273985/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-11%2F389630665-44100-2-7fc0367f1ce81.m4a"
 palabras: 5832
-sha256_transcripcion: "b274ea4d9e264e81b111835063b02da57523de9df39c60c074d915cf0cb8ae0e"
+sha256_transcripcion: "95823761b8bc51fd84d2921e123d9f717544068c93d9e2036d184d5cf39c5b39"
 ---
 
 # Historia de Caracas. Cap 6. Siglo XVIII
@@ -84,7 +84,7 @@ Inmediatamente después de comer, cada quien se retira a su casa para ir a dormi
 
 ¡Caramba! Mujeres seductoras caraqueñas en 1783, pareciera que esto se convirtió en una tradición urbana. Y hay otra observación de Coriolis que resulta interesante: "Todas tienen amantes públicamente y todo el mundo está enterado a excepción de los pobres maridos. Es un complot universal contra ellos y los demás no se ocupan de otra cosa, sino hacerles las bromas más pesadas, a cual peor que la otra".
 
-Realmente los maridos ignoran las infidelidades de sus esposas, no creemos. Todo parece indicar que se trataba del matrimonio por conveniencia, que el matrimonio por amor no tenía lugar en la alta sociedad caraqueña y, en tal sentido, la relación marital contempló la tolerancia hacia los amores verdaderos de la esposa y el marido. También se refiere a este punto, que para ellos fue del mayor interés.
+¿Realmente los maridos ignoran las infidelidades de sus esposas? No creemos. Todo parece indicar que se trataba del matrimonio por conveniencia, que el matrimonio por amor no tenía lugar en la alta sociedad caraqueña y, en tal sentido, la relación marital contempló la tolerancia hacia los amores verdaderos de la esposa y el marido. También se refiere a este punto, que para ellos fue del mayor interés.
 
 Dice lo siguiente: "Los maridos están acostumbrados a ver cómo los amantes pasan como amigos de las esposas y tranquilamente les permiten jugar el papel que ellos mismos juegan en otro escenario. Cuando los esposos aparecen, son acariciados solo porque están siendo engañados. De este modo creo que cada quien sale ganando".
 
@@ -104,7 +104,7 @@ Es decir, todos señalan la belleza de las mujeres, la coquetería y las habilid
 
 Bueno, se refería a Ávalos, el intendente que buscaba, pero con una gran insistencia, obtener recursos de los criollos por la vía tributaria. Siempre dentro de las reformas, que fueron fundamentalmente reforma económica y tributaria, aunque también tuvieron expresión política. Bueno, la trama urbana iba tejiéndose lentamente; fíjense que para 1784 Caracas contaba con cinco puentes: el de La Pastora, que es Carlos III, que está en pie; el de la Trinidad, el de San Pablo, el de Punceres y el de La Candelaria.
 
-Luego se van a construir muchos más, pero eso lo veremos en la próxima parte del programa. Dijimos en la parte anterior del programa que se habían construido, para 1784, cinco puentes. Recordemos que la topografía de Caracas ofrecía muchos barrancos que salvar, varios riachuelos que cruzar y además la ciudad estaba en una pendiente, de allí que algunos viajeros se preguntaran por qué no se construyó la ciudad en la esplanada de Chacao.
+Luego se van a construir muchos más, pero eso lo veremos en la próxima parte del programa. Dijimos en la parte anterior del programa que se habían construido, para 1784, cinco puentes. Recordemos que la topografía de Caracas ofrecía muchos barrancos que salvar, varios riachuelos que cruzar y además la ciudad estaba en una pendiente, de allí que algunos viajeros se preguntaran por qué no se construyó la ciudad en la explanada de Chacao.
 
 Y en cambio se levantó en la pendiente en que estaba. Bueno, los factores son varios, pero creemos que las cercanías a los ríos influyeron decididamente, así como la cercanía a la costa. O sea, si tú hubieras construido la ciudad de Caracas en Chacao, llegar a lo que hoy en día es la puerta de Caracas en La Pastora para iniciar el camino de los españoles hacia La Guaira, bueno, ya te hubiera tomado horas, porque de Chacao a caballo o a La Pastora, imagínense cuántos sería. De modo que la cercanía al camino hacia la costa creo que fue un factor muy importante, y los ríos, por supuesto.
 

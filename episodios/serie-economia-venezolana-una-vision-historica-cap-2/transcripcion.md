@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "economia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-economia-venezolana-una-vision-historica-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Economa-Venezolana-una-visin-histrica--Cap-2-e1j0rci"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/52505426/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F52505426%2F91746b3762d0a7e0ad016cca8fb1ec7f.m4a"
-palabras: 4819
-sha256_transcripcion: "e7e245e4fc5e8f70c132e6546c4417863addb1b7a8d8c67191f82436ccf9606f"
+palabras: 4818
+sha256_transcripcion: "226216c71eb426d3cf885e649a6dc9fbebc35ad50b8617b2c18db760dc7c02d1"
 ---
 
 # Serie Economía Venezolana: Una Visión Histórica. Cap 2.
 
 ## Transcripción
 
-Rafael Arráiz Lucca. En vivo en www.mundourr.com, debes buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos puede seguir en arroba mundourweb, en arroba Radio Escuela UR y en arroba Rafael Arráiz en Twitter. Mi número de productor nacional independiente es 30.720.
+Rafael Arráiz Lucca. En vivo en www.mundour.com, debes buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos puede seguir en arroba mundourweb, en arroba Radio Escuela UR y en arroba Rafael Arráiz en Twitter. Mi número de productor nacional independiente es 30.720.
 
 Bien, entonces en este segundo capítulo de la historia económica venezolana, o la economía venezolana: una visión histórica, como hemos llamado a esta serie, vamos a recordar que en el programa anterior aludimos a que en el libro Bases cuantitativas de la economía venezolana del profesor Asdrúbal Baptista se señalaba el crecimiento del PIB en el área de agricultura, ganadería y otras actividades entre 1834 y 1848. De modo que la conjunción del capital modesto de los extranjeros, que dicho sea de paso se quedaron para siempre en Venezuela, y los caficultores locales dio un excelente resultado.
 
@@ -152,4 +152,4 @@ En el entretanto hemos visto cómo producciones nacionales comienzan a tener una
 
 De modo que este es el recorrido de estos dos primeros programas; en los próximos dos vamos a trabajar sobre la base de hitos, hitos principales en el desarrollo de la economía venezolana. En estos dos primeros programas hemos hecho un panorama general y los dos próximos que vienen veremos hitos, estudiaremos coyunturas, momentos, hitos donde la economía venezolana experimentó cambios que las condujeron al crecimiento económico o a las expectativas de tener un crecimiento económico importante en nuestra historia. Así lo veremos en el capítulo 3 y 4 que venimos desarrollando.
 
-Y como siempre ha sido un placer disertar para ustedes, recordemos que este programa de Unión Radio Cultural es posible gracias al equipo conformado por Isabela y Turrisa, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. Y también puedes conseguir la transmisión en vivo en www.mundourr.com; debes buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. También recuerda que nos puede seguir en arroba mundourweb, en arroba Radio Escuela UR y a mí en lo particular me consiguen en arroba Rafael Arráiz, en Twitter, y en mi correo electrónico rafaelarraiz@hotmail.com. Hasta la semana que viene cuando continuaremos con esta serie de economía venezolana: una visión histórica.
+Y como siempre ha sido un placer disertar para ustedes, recordemos que este programa de Unión Radio Cultural es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. Y también puedes conseguir la transmisión en vivo en www.mundour.com; debes buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. También recuerda que nos puede seguir en arroba mundourweb, en arroba Radio Escuela UR y a mí en lo particular me consiguen en arroba Rafael Arráiz, en Twitter, y en mi correo electrónico rafaelarraiz@hotmail.com. Hasta la semana que viene cuando continuaremos con esta serie de economía venezolana: una visión histórica.

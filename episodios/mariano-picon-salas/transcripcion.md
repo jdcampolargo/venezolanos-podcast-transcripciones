@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/mariano-picon-salas"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Mariano-Picn-Salas-e630tp"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5390713/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F9a4f740d7f45f4b3aa950a0ccab58c85.m4a"
 palabras: 4873
-sha256_transcripcion: "9d2323d245909fbe94169e3fea4f34c052f08572a55ac3697c3c6545ceb72e59"
+sha256_transcripcion: "6d9fb5c44ad6994fdd031b15ba9be71f903a0d8752fc68b830ff4dcfc5d3850e"
 ---
 
 # Mariano Picón Salas
@@ -48,7 +48,7 @@ En esta biografía ya uno nota lo que será característico en las mejores pági
 
 No pierde tiempo y no se distrae con hechos accesorios. Va a la diana, al hueso, sin olvidar que está escribiendo y que la factura estética de lo que está escribiendo, la escritura, es central. Es tan importante como lo que está diciendo. De modo que la escritura en Picón Salas es protagonista, junto con los hechos que está narrando.
 
-¿Cuánto tiempo le tomó escribir esta obra? Pues sus biógrafos Simón Alberto Consalvi y Gregorio Isambrano, ambos coinciden en que muy poco tiempo. Realmente esa fue la manera como trabajó Picón a lo largo de toda la década, en los años 40, cuando publica buena parte de sus mejores obras.
+¿Cuánto tiempo le tomó escribir esta obra? Pues sus biógrafos Simón Alberto Consalvi y Gregorio Zambrano, ambos coinciden en que muy poco tiempo. Realmente esa fue la manera como trabajó Picón a lo largo de toda la década, en los años 40, cuando publica buena parte de sus mejores obras.
 
 Estoy pensando en Formación y proceso de la literatura venezolana, Viaje al amanecer, De la conquista a la independencia, Miranda, del que hablamos, y Comprensión de Venezuela. De modo que estos libros escritos en la década del cuarenta nos permiten afirmar que fue su década de oro. Por ejemplo, se sabe que Formación y proceso de la literatura venezolana fue escrito en tres meses, con un afán febril, decantando años de lecturas de literatura venezolana, y lo que salía de su pluma eran unas ideas metabolizadas, cribadas durante años.
 
@@ -74,7 +74,7 @@ Miren, este es un fragmento, una lucidez y una pertinencia enorme para entender 
 
 "Psicológicamente, al menos el venezolano ha logrado como pocos pueblos de América una homogeneidad democrática; quizá ninguna nación del continente haya vivido como nosotros un más precoz y tumultuoso proceso de fusión. No existen entre nosotros diferencias ni distancias que obturen e impidan toda comunicación entre el indio, el blanco y el mestizo". De nuevo, extraordinaria observación. Les recuerdo el año 1939, estos dos fragmentos hacen evidente que las percepciones en la realidad venezolana por parte de Picón se nutren ya de su experiencia chilena y checa.
 
-Vivir en otro país del continente tantos años y en Europa, ya para entonces le había dado a Picón un punto de vista rico, variado, tenía como comparar. Por supuesto esto va a profundizarse en los años que vienen, donde vivirá en tantísimos otros sitios y conocerá de cerca tantas otras culturas, me refiero a la etapa de Picón cuando la errancia por el mundo fue intensa. También en otro ensayo, de estos que venimos analizando, este se titula Nota sobre el problema de nuestra cultura, se detiene en el tema de la educación. Vuelve entonces sobre los ejemplos de Andrés Bello, Cecilio Acosta y Simón Rodríguez.
+Vivir en otro país del continente tantos años y en Europa, ya para entonces le había dado a Picón un punto de vista rico, variado, tenía cómo comparar. Por supuesto esto va a profundizarse en los años que vienen, donde vivirá en tantísimos otros sitios y conocerá de cerca tantas otras culturas, me refiero a la etapa de Picón cuando la errancia por el mundo fue intensa. También en otro ensayo, de estos que venimos analizando, este se titula Nota sobre el problema de nuestra cultura, se detiene en el tema de la educación. Vuelve entonces sobre los ejemplos de Andrés Bello, Cecilio Acosta y Simón Rodríguez.
 
 Y teje sobre la médula pedagógica en nuestras posibilidades de desarrollarnos. Luego vamos a tener un gran libro que es De la conquista a la independencia: tres siglos de historia cultural hispanoamericana, de 1944, escrito en Nueva York, en la Universidad de Columbia, donde daba clases y estaba como investigador. Y fue publicado por el Fondo de Cultura Económica de México en su primera edición. Por cierto, este libro en el Fondo de Cultura tiene muchas ediciones, pasan de diez si mis memorias no fallan.
 
@@ -138,4 +138,4 @@ Hay que señalar cuántas veces Picón Salas tuvo el llamado de la vida pública
 
 Y el INCIBA se transformó en el Conac, que el Ministerio de Cultura, y así ha ido evolucionando a lo largo del tiempo. De modo que eso también es distintivo de Picón, que no huyó a sus responsabilidades. No fue solo un escritor de gabinete, sino también un hombre que emprendió trabajo por la colectividad, organizaciones e instituciones como fundador de instituciones. Hasta aquí la vida y obra de este merideño completamente excepcional. Un gran escritor, uno de nuestros grandes ensayistas de todos los tiempos, con una obra absolutamente vigente, ha sido un gusto, un placer discurrir para ustedes.
 
-Esto es Venezolanos, un programa sobre el país y su historia, y les habla Rafael Arráiz Lucca. Me acompañan en la producción Mery Sosa, Víctor Hugo Rodríguez, y en la dirección técnica Víctor Hugo Rodrigues y Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com, en Facebook y en Twitter, arroba Rafael Arraiz, y estos programas los consiguen en www.unionradiocultural.com. Hasta nuestro próximo encuentro.
+Esto es Venezolanos, un programa sobre el país y su historia, y les habla Rafael Arráiz Lucca. Me acompañan en la producción Mery Sosa, Víctor Hugo Rodríguez, y en la dirección técnica Víctor Hugo Rodríguez y Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com, en Facebook y en Twitter, arroba Rafael Arraiz, y estos programas los consiguen en www.unionradiocultural.com. Hasta nuestro próximo encuentro.

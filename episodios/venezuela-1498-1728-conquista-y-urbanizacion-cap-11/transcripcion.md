@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1498-1728-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1498-1728--Conquista-y-Urbanizacin--Cap-11-e6n0a7"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6045447/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Feffff296ee0fcc5fe36c153e3b9b2345.m4a"
 palabras: 5011
-sha256_transcripcion: "93521d62ad5eb6c1a9286418d3280855ffc8d1ab6a5483547434367f413c2e96"
+sha256_transcripcion: "59e4fdddfa49c52eeaaeb04cb9ef751e779c2055256f907fabaf8236461344a2"
 ---
 
 # Venezuela: 1498-1728. Conquista y Urbanización. Cap 11
@@ -108,7 +108,7 @@ Se navega hasta Curazao y después vuelve. Hasta 1705 se tuvieron noticias de é
 
 Como vimos, en el entretanto Ponte enloqueció y pues las tareas que Capocelato desaparecieron porque ya con el nuevo gobernador sus posibilidades eran ínfimas; con Ponte llegaron a ser muchas porque a Ponte no le estaba funcionando correctamente la cabeza. Todo este episodio local forma parte de estas luchas entre el archiduque y Felipe V, por muy distinto de como le tocó a algunos gobernadores anteriores que hemos estado reseñando. En la última parte del programa revisaremos entonces los hechos de Fernando de Rojas y Mendoza y de José Francisco de Cañas y Merino. Ya regresamos.
 
-Hacia 1722 ya la piratería y la práctica del corzo en el Caribe va a disminuir notablemente. Incluso en el caso venezolano va a reducirse antes de 1722, al punto que el gobernador Fernando de Rojas y Mendoza prácticamente no va a tener que enfrentarla. Y él gobierna entre 1706 y 1711, sí le toca una práctica que va en crecimiento para esta fecha, es la práctica del contrabando.
+Hacia 1722 ya la piratería y la práctica del corso en el Caribe va a disminuir notablemente. Incluso en el caso venezolano va a reducirse antes de 1722, al punto que el gobernador Fernando de Rojas y Mendoza prácticamente no va a tener que enfrentarla. Y él gobierna entre 1706 y 1711, sí le toca una práctica que va en crecimiento para esta fecha, es la práctica del contrabando.
 
 Esa práctica conduce a que criollos terratenientes exportadores de sus frutos agrícolas decidan tener sus propias embarcaciones para el envío de los productos y perseguir a los contrabandistas que los perjudicaban y que sobre todo tenían el apoyo, el respaldo, la vista gorda en las islas de enfrente, las islas holandesas, que no eran territorios del Imperio Español y que facilitaban estas tareas del contrabando. Esto va a ir pronunciándose cada vez más a lo largo del siglo XVIII. Apenas está comenzando el siglo y ya se advierten unas primeras manifestaciones. Durante la gobernación de Rojas fallece por su parte el obispo Baños y Sotomayor.
 

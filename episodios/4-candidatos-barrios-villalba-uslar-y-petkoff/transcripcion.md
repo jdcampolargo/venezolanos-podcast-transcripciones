@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/4-candidatos-barrios
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/4-candidatos--Barrios--Villalba--Uslar-y-Petkoff-e7s8du"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7266174/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F56924916d03089fb594af66d13d26ebb.m4a"
 palabras: 4629
-sha256_transcripcion: "dbbb6abaa54180a050e05777638e9ec822ec6ea6d61a127ee6368b64203948cc"
+sha256_transcripcion: "ce191d662f982574259d3788461dac0ea43b243664a957b36efc261652094a2b"
 ---
 
 # 4 candidatos. Barrios, Villalba, Uslar y Petkoff
@@ -60,7 +60,7 @@ También una larga entrevista a dos de los hijos de Jóvito Villalba, Palsides e
 
 Y cualquiera tiene la sensación de que faltó algo, pero eso es perfectamente villalbista, digámoslo así, porque ciertamente Villalba no alcanzó el poder. Y esto, en un político en Venezuela, es algo que deja su trabajo como en el aire, sin que el círculo se cierre. Pero no hay nada más injusto que esta creencia si tomamos en cuenta que muchos otros sí alcanzaron el poder y sus aportes fueron bastante menores que los de Villalba, de modo que este no es el punto.
 
-Nadie pone en duda que Villalba fue un hombre valiente desde aquel discurso en el Panteón Nacional en 1928, en el que desafiaba a la dictadura de Juan Vicente Gómez invitando al Libertador a incorporarse a las luchas juveniles. Lo fue también hasta las elecciones a la Asamblea Constituyente de 1952, en tiempos de la dictadura militar. En esas elecciones, Villalba obtiene la más alta votación, pero Pérez Jiménez, como sabemos, le escamotió el triunfo y el líder margariteño dio pruebas de resistencia.
+Nadie pone en duda que Villalba fue un hombre valiente desde aquel discurso en el Panteón Nacional en 1928, en el que desafiaba a la dictadura de Juan Vicente Gómez invitando al Libertador a incorporarse a las luchas juveniles. Lo fue también hasta las elecciones a la Asamblea Constituyente de 1952, en tiempos de la dictadura militar. En esas elecciones, Villalba obtiene la más alta votación, pero Pérez Jiménez, como sabemos, le escamoteó el triunfo y el líder margariteño dio pruebas de resistencia.
 
 Por otra parte, la consigna "yo y mi partido, mi partido y yo" sembró en el imaginario colectivo la idea de que Villalba era un individualista empedernido. Y la verdad es que, a juzgar por los juicios que emitió a lo largo de su vida sobre sus adversarios políticos, era un hombre sin mesquindades. Eso se desprende en una estupenda entrevista que sostuvo con Alicia Freilich en su libro La Venedemocracia, quizás la más completa y aguda entrevista que quedó de Villalba.
 
@@ -98,7 +98,7 @@ Esa era la percepción que tenía Uslar desde joven acerca de Venezuela, y cualq
 
 O lo escuchaba poco o no lo escuchaba suficientemente, aunque no puede decirse, sería injusto decir, que Uslar no fue profeta en su tierra. De hecho, a partir del cumpleaños ochenta de Arturo Uslar, en 1986, su palabra se convirtió en una suerte de conciencia nacional y hubo reconocimientos de todo tipo. Pasó a ser una suerte de profeta que encarnaba la voz de la autoridad, de modo que no se puede decir que la prédica de Uslar no fue atendida y que él no fue respetado y querido por su gente, por los venezolanos.
 
-Lo que sí se puede decir es que es un personaje dramático porque hay una predicación permanente que no tiene consecuencias mayores, podemos decirlo así. Esta es la pasión mayor de Uslar: Venezuela. Hay otras pasiones también; de su vocación definitoria ha brotado un cuerpo ensayístico que disierne la naturaleza de Hispanoamérica con una penetración pocas veces hallada.
+Lo que sí se puede decir es que es un personaje dramático porque hay una predicación permanente que no tiene consecuencias mayores, podemos decirlo así. Esta es la pasión mayor de Uslar: Venezuela. Hay otras pasiones también; de su vocación definitoria ha brotado un cuerpo ensayístico que discierne la naturaleza de Hispanoamérica con una penetración pocas veces hallada.
 
 Las preguntas que se ha hecho en lo personal las ha trasladado al ámbito colectivo en relación con Hispanoamérica. Siempre Uslar, en sus ensayos, se preguntaba: "¿En relación con nuestro continente quiénes somos?, ¿de dónde venimos?, ¿hacia dónde vamos?" Eran interrogantes que han sido piedra de base de una obra literaria importante, como la de Uslar.
 

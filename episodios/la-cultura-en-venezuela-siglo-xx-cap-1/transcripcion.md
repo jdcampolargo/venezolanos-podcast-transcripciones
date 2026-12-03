@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/la-cultura-en-venezu
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-cultura-en-Venezuela--Siglo-XX--Cap-1-e30dn0l"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/100112853/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-20%2F396899583-44100-2-e9dc9c5efd2d4.m4a"
 palabras: 5207
-sha256_transcripcion: "a892119a149c44f1816ab56c039f0bd210749dafda19ff53ba86c10f0ceb1072"
+sha256_transcripcion: "703fe9cd7376d7810fe549012579d1ab2ccb6ce61f401153cb99168b3c117fd0"
 ---
 
 # La cultura en Venezuela. Siglo XX. Cap 1.
@@ -44,7 +44,7 @@ Y todos se rebelan ante el magisterio de Herrera Toro por sus métodos convencio
 
 "El sucederse de férreas dictaduras mantenía a los venezolanos encerrados en una apatía y un desaliento tan grandes que se requerían mucho amor por el arte, muchos sacrificios, para decidirse a consagrarse por entero a su ejercicio".
 
-Esto dice López Méndez, y la denominación Círculo de Bellas Artes se le atribuye al humorista y caricaturista Leóncio Martínez. Lo cierto es que alrededor de 1912 comienza a identificarse este grupo de pintores como el Círculo de Bellas Artes. Y sobre este círculo dice Juan Calzadilla, el crítico e historiador también del arte venezolano, dice Calzadilla: "Pintar directamente la naturaleza, obedecer al impulso artístico natural y no someterse a ninguna fórmula o precepto académico eran postulados de los revoltosos principios que animarán la práctica pictórica de varias generaciones en adelante".
+Esto dice López Méndez, y la denominación Círculo de Bellas Artes se le atribuye al humorista y caricaturista Leoncio Martínez. Lo cierto es que alrededor de 1912 comienza a identificarse este grupo de pintores como el Círculo de Bellas Artes. Y sobre este círculo dice Juan Calzadilla, el crítico e historiador también del arte venezolano, dice Calzadilla: "Pintar directamente la naturaleza, obedecer al impulso artístico natural y no someterse a ninguna fórmula o precepto académico eran postulados de los revoltosos principios que animarán la práctica pictórica de varias generaciones en adelante".
 
 Desde entonces, la historia de la pintura venezolana se hace fuera de la academia y tiene por protagonista el paisaje al aire libre, a extramuros o los rincones de las ciudades. Desaparecen el retrato de encargo, la pintura anecdótica, la historia y los tonos sombríos de la paleta; se asumen riesgos más francos y directos con la realidad. Se hace doctrina vital del arte. Así concluye Calzadilla.
 
@@ -114,7 +114,7 @@ Y el año de 1929 va a ser un año estelar para la literatura venezolana porque 
 
 Y por su parte Amábilis Cordero, en Barquisimeto, en el mismo año de la revuelta estudiantil, concluía su primera película que se titula Los milagros de la Divina Pastora. Y se entusiasmaba con la construcción de unos estudios cinematográficos con los que había soñado muchas veces; entonces el cine comenzaba a tener importancia para las esferas del poder pero aún no se le respaldaban fehacientemente. Las iniciativas culturales individuales tenían poco respaldo de las instituciones.
 
-Quizá por ello, las empresas colectivas emergían con más a raudales. El Ateneo de Caracas es fundado en el año de 1931 por un grupo mayoritariamente femenino que se resistía a ver pasar sus días bajo la sombra de un samán. Allí estaban Elisa Elvira Suluaga y Ana Julia Rojas, entre otras, que fueron las que donaron sus fuerzas a la creación del Ateneo; después entra María Teresa Castillo, que fue un motor extraordinario, ¿verdad?
+Quizá por ello, las empresas colectivas emergían con más a raudales. El Ateneo de Caracas es fundado en el año de 1931 por un grupo mayoritariamente femenino que se resistía a ver pasar sus días bajo la sombra de un samán. Allí estaban Elisa Elvira Zuloaga y Ana Julia Rojas, entre otras, que fueron las que donaron sus fuerzas a la creación del Ateneo; después entra María Teresa Castillo, que fue un motor extraordinario, ¿verdad?
 
 Y bueno, durante el gomecismo también se publicaba El Nuevo Diario. También fue fundado por el poeta Andrés Mata el diario El Universal, en 1909, y las revistas en su mayoría de intereses literarios habían durado algunos años: la revista Actualidades entre 1917 y 1922, Cultura Venezolana duró más, entre 1918 y 1932. Fantoches duró 10 años, entre el año 23 y 33.
 
@@ -122,7 +122,7 @@ Válvula, que mencioné antes, un solo año en 1928. Y Élite fue fundada en 192
 
 Y a él pertenecían jóvenes que luego fueron protagonistas de la vida cultural. ¿Quiénes estaban en el GOT? Inocente Palacios, María Teresa Castillo, Antonia Palacios, Miguel Acosta Saignes y otros. Y publicaban una revista valiosa llamada Gaceta de América.
 
-Bueno... También estaba otra revista, El Ingenioso Hidalgo, que la publicaban Arturo Uslar Pietri, Alfredo Vulton, Pedro Sotillo y Julián Padrón. Y en la próxima parte del programa vamos a ver cómo la asunción de poder por parte del general López Contreras representó un clima propicio para el surgimiento de grupos culturales de distinta naturaleza.
+Bueno... También estaba otra revista, El Ingenioso Hidalgo, que la publicaban Arturo Uslar Pietri, Alfredo Boulton, Pedro Sotillo y Julián Padrón. Y en la próxima parte del programa vamos a ver cómo la asunción de poder por parte del general López Contreras representó un clima propicio para el surgimiento de grupos culturales de distinta naturaleza.
 
 ¡Ya regresamos! En breve continúa ¡Venezolanos! Somos Unión Radio Cultural. ¿Estás escuchando? Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com.
 
@@ -152,7 +152,7 @@ Las ideas comunistas que tenían, y en aquellos tiempos la Constitución de Vene
 
 Miguel Otero Silva publicó Fiebre en el año 1939, y en ese gobierno de López Contreras se crean distintas instituciones que vienen a modernizar al Estado venezolano. Se funda la Contraloría General de la República con Gumercindo Torres a la cabeza. El movimiento obrero alcanza sus primeras conquistas. En 1939 se crea el Banco Central de Venezuela para la política monetaria, se promulga la Ley del Seguro Social Obligatorio y se crea el Ministerio de Sanidad, y López Contreras nombra al eminente médico Enrique Tejera Guevara.
 
-Bueno, son años de modernización y en las artes plásticas, bueno, se nutren con la aparición de nuevos pintores ya distintos a los del Círculo de Bellas Artes. A esta nueva promoción Enrique Planchart la llamó la Escuela de Caracas. Y en todo caso lo cierto es que a ella formaban parte o de ella formaban parte Pedro Ángel González, Elisa Elvira Suluaga, Marcos Castillo, Antonio Alcántara, Alberto Ejea López, Rafael Ramón González y Armando Lyra.
+Bueno, son años de modernización y en las artes plásticas, bueno, se nutren con la aparición de nuevos pintores ya distintos a los del Círculo de Bellas Artes. A esta nueva promoción Enrique Planchart la llamó la Escuela de Caracas. Y en todo caso lo cierto es que a ella formaban parte o de ella formaban parte Pedro Ángel González, Elisa Elvira Zuloaga, Marcos Castillo, Antonio Alcántara, Alberto Ejea López, Rafael Ramón González y Armando Lyra.
 
 Y dice Calzadilla sobre esta generación: Marcos Castillo y Pedro Ángel González son los de obra más significativa. Pero bueno, no podemos dejar de lado las obras de los demás, y fue común a esta generación el interés por trabajar la espacialidad con esmero, la naturaleza. No ya en su versión realista, sino en su versión sentimental.
 

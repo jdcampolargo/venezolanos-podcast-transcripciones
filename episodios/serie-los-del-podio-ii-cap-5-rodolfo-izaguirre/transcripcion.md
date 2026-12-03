@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-5-rodolfo-izaguirre"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-II--Cap-5--Rodolfo-Izaguirre-e2b2f86"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/77724358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-9-25%2F3c9c06a3-a463-a708-8cf8-21f6d1b98e58.mp3"
-palabras: 5953
-sha256_transcripcion: "d2ab98b74a7ec1b8596fbf82dd6a2d17695569c149166da7ff94a9a50c4e3aaf"
+palabras: 5949
+sha256_transcripcion: "d3eda2f7949f7a2474d86ebe10617ce37a7b2878bb606960dd5c4ae1fe71686c"
 ---
 
 # Serie Los del podio II. Cap 5. Rodolfo Izaguirre
@@ -22,7 +22,7 @@ sha256_transcripcion: "d2ab98b74a7ec1b8596fbf82dd6a2d17695569c149166da7ff94a9a50
 
 Este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. También puedes seguir la transmisión en vivo en mundour.com, es buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos puedes seguir en @MundoURWeb y @RadioEscuelaUR.
 
-Bueno, aquí estamos en Los del Podio, segunda temporada, en casa de Rodolfo y Sagir Retosta, qué alegría y qué honor. Este caraqueño nació el 9 de enero de 1931 en la parroquia San Juan, entre las esquinas de Pescador y Cochera. Yo creo que tú fuiste, y además naciste en una casa, porque en esa época se nacía en casa. No había una clínica todavía. Parece que las clínicas comienzan después de la muerte de Gómez, con López Contreras. Claro.
+Bueno, aquí estamos en Los del Podio, segunda temporada, en casa de Rodolfo Izaguirre, qué alegría y qué honor. Este caraqueño nació el 9 de enero de 1931 en la parroquia San Juan, entre las esquinas de Pescador y Cochera. Yo creo que tú fuiste, y además naciste en una casa, porque en esa época se nacía en casa. No había una clínica todavía. Parece que las clínicas comienzan después de la muerte de Gómez, con López Contreras. Claro.
 
 Creo que la primera clínica era la Clínica Jordova, es posible, y la Concepción Palacios. La maternidad se crea en el año 37, claro, con López Contreras, porque con Gómez no había una clínica: en el hospital había medicaturas. Naciste con una comadrona. El 9 de enero se presentó a mi casa el doctor Osío y una comadrona que era su asistente, su ayudante.
 
@@ -218,7 +218,7 @@ Esa experiencia de vivir allá varios años... La cultura me hizo ser libre. Car
 
 Yo era de los festivales que vivía mucho. Pero vivir, vivir solamente acá... ¿Caraqueño? Porque yo me he mudado como en mi vida, el 90 me ha mudado sin treo o cuatro veces, poquísimo. Ah, no, sí, hubiera un tiempo muy sedentario. Eso es otra cosa que también importante.
 
-Bueno, hemos estado conversando durante esta hora con Rodolfo y Sagir Retosta, nacido el 8 de enero de 1931 típico, ¿no? Eso dicen. Sí. Dicen que su persona es muy difícil de pensar, los acuarianos o las libres, a todos. Todos. Es un humano muy complicado. Muy complejo.
+Bueno, hemos estado conversando durante esta hora con Rodolfo Izaguirre, nacido el 8 de enero de 1931 típico, ¿no? Eso dicen. Sí. Dicen que su persona es muy difícil de pensar, los acuarianos o las libres, a todos. Todos. Es un humano muy complicado. Muy complejo.
 
 Muchas gracias por esta conversación, Rodolfo. Un placer para nosotros. Y también a todos los oyentes también. Muchas gracias y nos despedimos y este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho, Giancarlos Caraballo y todo el equipo de operaciones del MundoUR.
 

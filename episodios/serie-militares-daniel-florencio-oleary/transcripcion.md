@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-daniel-florencio-oleary"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Daniel-Florencio-OLeary-e14q14t"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/37601885/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-07-21%2Fa79e6589a58ff51f4640c3b7f9c4a784.m4a"
-palabras: 5724
-sha256_transcripcion: "52239039b6c3e90b92fc1039a0b279e8fc8df4ce9c859dbdd16a2ee3a4206fb8"
+palabras: 5725
+sha256_transcripcion: "8f69adcdfe74d791d5bbedc693dace56f4c27393e54e89971be9e277d4cd03a4"
 ---
 
 # Serie Militares. Daniel Florencio O'Leary
@@ -126,7 +126,7 @@ De modo que ahí yo creo que Bolívar cargó las tintas sobre la posibilidad de 
 
 Bien, O'Leary va a regresar a Bogotá con la alegría del inminente nacimiento de su primera hija, Soledad, pero está obligado a cumplir una nueva misión asignada por Bolívar: ir a parlamentar al presidente del Perú, José de La Mar, quien parece decidido a declararle la guerra a Colombia, hecho que finalmente ocurre y que conduce a la batalla del Portete de Tarqui, cerca de Cuenca.
 
-Siempre estamos hablando dentro del proceso de disolución de Colombia, al que Bolívar se resistía y estaba tratando de apagar fuegos por aquí y por allá. Y en mi libro Venezuela 1728-1830 y Puzcoana independencia describo esta situación y la batalla también; voy a leerles: "La oposición a Bolívar continuó en el sur de Colombia. José María Obando se alzó en Popayán y se le sumó Osorio López, y ambos estimularon a De La Mar al frente de Perú para que la emprendiera en contra de Bolívar. Este, por su parte, se mueve de Bogotá hacia el sur a parlamentar con Obando y lo convence de que depongan las armas; llegan a un acuerdo.
+Siempre estamos hablando dentro del proceso de disolución de Colombia, al que Bolívar se resistía y estaba tratando de apagar fuegos por aquí y por allá. Y en mi libro Venezuela 1728-1830: Guipuzcoana e independencia describo esta situación y la batalla también; voy a leerles: "La oposición a Bolívar continuó en el sur de Colombia. José María Obando se alzó en Popayán y se le sumó José Hilario López, y ambos estimularon a De La Mar al frente de Perú para que la emprendiera en contra de Bolívar. Este, por su parte, se mueve de Bogotá hacia el sur a parlamentar con Obando y lo convence de que depongan las armas; llegan a un acuerdo.
 
 Mientras tanto, el 27 de febrero de 1829, el mariscal Sucre y Juan José Flores, el nativo de Puerto Cabello, derrotan a La Mar y Gamarra en el Portete de Tarquí, cerca de Cuenca. Hoy en día eso es Ecuador, entonces era Colombia. ¿Y los peruanos habían invadido a Colombia en oposición al Bolívar?".
 
@@ -174,4 +174,4 @@ Y en abril de 1843 entrega el cargo a Belford Hinton Wilson, quien lo viene a su
 
 Regresan a Bogotá en diciembre de 1853 y el 23 de febrero del año siguiente, 1854, en la noche le da un ataque de apoplejía. Y muere en la madrugada del 24. Antonio Guzmán Blanco, en 1881, decreta que sus restos sean traídos desde Bogotá para que descansen en el Panteón Nacional al lado del Libertador. Eso ocurre en 1882; hasta aquí la vida y obra de Daniel Florencio O'Leary Burke, y para mí ha sido un gusto este programa.
 
-Habló para ustedes Rafael Arráiz Lucca, esto es Venezolanos. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la dirección técnica Giancarlo Caravaggio. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba rafaelarraiz. Ha sido, como siempre, un gusto hablar para ustedes.
+Habló para ustedes Rafael Arráiz Lucca, esto es Venezolanos. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la dirección técnica Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba rafaelarraiz. Ha sido, como siempre, un gusto hablar para ustedes.

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-jose-tadeo-monagas"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Jos-Tadeo-Monagas-e10kqf9"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/33236905/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-05-10%2Ff44bcfbc563defd4307865a2cdc1ce58.m4a"
-palabras: 5957
-sha256_transcripcion: "37b39552d177c7600b6ffb9d73a230f240800999b803a2f5e26e1181ae07d096"
+palabras: 5958
+sha256_transcripcion: "43bb09d486a71c55a0d83ce4645a9b1a59fbcc14cba1cd472b11e956b98bd6a3"
 ---
 
 # Serie Militares. José Tadeo Monagas
@@ -60,7 +60,7 @@ La del general Santiago Mariño, respaldada por José Tadeo Monagas y otros caud
 
 Muy pronto Vargas entra en diatriba con el Congreso de la República cuando en este último se propone una ley de impuestos subsidiarios del 1 por ciento, recaudado en las aduanas con destino a la hacienda pública. El presidente Vargas objeta el proyecto de ley, pero las cámaras lo aprueban y Vargas responde invocando la violación de la Constitución por parte del Senado. Aquí se da una prueba de fuerza que condujo a que el doctor Vargas presentara su renuncia el 29 de abril de 1835, pero no le fue aceptada, aunque alegaba no disponer de la suficiente fuerza como para mantener la paz en la república entre las fracciones en pugna.
 
-La renuncia de Vargas fue interpretada por sus adversarios como una muestra de debilidad, aunque no le hubiese sido aceptada. Y así fue como se estructuró una conjura en su contra que se denominó la Revolución de las Reformas; quienes integraban: Mariño, Diego Ibarra, Luis Perú de la Croix, Pedro Briceño Méndez, José Tadeo Monagas, Stanislao Rendón, Andrés Level Devoda y Pedro Carujo. Y esta asonada se expresó el 8 de julio en Caracas, cuando Carujo penetró en casa del doctor Vargas para detenerlo y se produjo un intercambio de palabras que la historia ha recogido insistentemente.
+La renuncia de Vargas fue interpretada por sus adversarios como una muestra de debilidad, aunque no le hubiese sido aceptada. Y así fue como se estructuró una conjura en su contra que se denominó la Revolución de las Reformas; quienes integraban: Mariño, Diego Ibarra, Luis Perú de la Croix, Pedro Briceño Méndez, José Tadeo Monagas, Stanislao Rendón, Andrés Level de Goda y Pedro Carujo. Y esta asonada se expresó el 8 de julio en Caracas, cuando Carujo penetró en casa del doctor Vargas para detenerlo y se produjo un intercambio de palabras que la historia ha recogido insistentemente.
 
 Al parecer dijo Carujo: «Doctor Vargas, el mundo es de los valientes». Y Vargas le respondió: «¡El mundo es del hombre justo!». Y después de la detención del presidente Vargas y del vicepresidente Andrés Narvarte, los montaron en un barco y los enviaron rumbo a Santo Tomás esa misma tarde.
 

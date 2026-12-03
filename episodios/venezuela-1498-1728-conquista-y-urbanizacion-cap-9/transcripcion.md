@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1498-1728-conquista-y-urbanizacion-cap-9"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1498-1728--Conquista-y-Urbanizacin--Cap-9-e6n039"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6045225/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fd7bdd0736bddfbbbbc5f512ac467e821.m4a"
-palabras: 5066
-sha256_transcripcion: "279ae9d3cda41d7f4bb50f02c313239779efb0c375e15a7c769525ad09573d7a"
+palabras: 5065
+sha256_transcripcion: "34ea485df1e98b54144dd64e848b67614c43bec4313c216bed93ea451c40245a"
 ---
 
 # Venezuela: 1498-1728. Conquista y Urbanización. Cap 9
@@ -100,7 +100,7 @@ En sustitución, proveniente de Villacastín, en España, Fray Mauro de Tobar, u
 
 Aquí tocamos fondo en los problemas que va a enfrentar el gobernador Fernández de Fuenmayor y el obispo. El origen de esos problemas es que el obispo está permanentemente extralimitándose en sus funciones, su jurisdicción y tomando decisiones que el gobernador considera que son suyas. ¿De dónde viene esta molestia tan particular de Fray Mauro hacia Ruy Fernández de Fuenmayor? Es algo que no hemos podido averiguar, pero hay una especie según la cual a Fray Mauro le había molestado mucho la fama que había quedado después del matrimonio de Fernández de Fuenmayor con una caraqueña llamada Leonor Jacín Tabasques de Rojas.
 
-¿Por qué le molestaba tanto a Fray Mauro? Porque Fray Mauro era un hombre muy severo y muy austero y parece que el fasto, que la fiesta que monta el gobernador en su matrimonio fue un motivo de gran molestia para Fray Mauro. Lo curioso es que Fray Mauro todavía no ha llegado a Caracas cuando esa fiesta ocurre, lo que ocurre es que le llega el rumor de la fiesta y por allí comienzan sus animadas versiones en contra de Ruy Fernández de Fuenmayor. Y esto fue creciendo; ya Fray Mauro enconado llega a burlarse públicamente, al gobernador lo descalifica, llega a momentos en los que lo insulta incluso y amenaza con excomulgarlo.
+¿Por qué le molestaba tanto a Fray Mauro? Porque Fray Mauro era un hombre muy severo y muy austero y parece que el fasto, que la fiesta que monta el gobernador en su matrimonio fue un motivo de gran molestia para Fray Mauro. Lo curioso es que Fray Mauro todavía no ha llegado a Caracas cuando esa fiesta ocurre, lo que ocurre es que le llega el rumor de la fiesta y por allí comienzan sus animadversiones en contra de Ruy Fernández de Fuenmayor. Y esto fue creciendo; ya Fray Mauro enconado llega a burlarse públicamente, al gobernador lo descalifica, llega a momentos en los que lo insulta incluso y amenaza con excomulgarlo.
 
 Excomulgarlo no solo al gobernador sino a los suyos. Este enfrentamiento se fue poniendo francamente virulento, muy agresivo, y el gobernador tampoco era mocho y le respondía, de modo que vamos a tener por primera vez en este período de Fray Mauro, entre 1640 y 1654, unos enfrentamientos muy duros entre el poder eclesiástico y el poder político.
 

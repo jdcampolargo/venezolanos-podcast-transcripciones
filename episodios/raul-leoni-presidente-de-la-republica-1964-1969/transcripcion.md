@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos", "politica-y-democraci
 url_canonica: "https://www.venezolanospodcast.com/episodios/raul-leoni-presidente-de-la-republica-1964-1969"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Ral-Leoni--Presidente-de-la-Repblica-1964-1969-e631c8"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5391176/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F78e8410a7058e6e41df4160b8a93ff36.m4a"
-palabras: 5233
-sha256_transcripcion: "3742cc578b38482e852573568a778cede8d8d145da0ca05b76b0d16376fe4752"
+palabras: 5234
+sha256_transcripcion: "79cb03715f153347f628e3ec7a7d73f3eac111905dfe39ca9fbcd64815d24ef7"
 ---
 
 # Raúl Leoni. Presidente de la República (1964-1969)
@@ -30,7 +30,7 @@ Dejemos ser el propio Gallegos quien refiera estos paisajes: "Aire luminoso y su
 
 Allí hace referencia Gallegos. Uno se pregunta: ¿habrá en esta descripción de Canaima algún viso de edulcorar el paisaje upatense, era tan bello como aquí lo refiere Gallegos? Bueno, pues no tenemos por qué dudar de la visión galleguiana de Upata. Sorprende, eso sí, cuando uno visita a Upata hoy en día, pues es fácil ver este recuerdo que tiene Gallegos en Canaima.
 
-Los primeros años y las primeras letras de los hermanos Leoni Otero tuvieron lugar en la escuela que regentaba Pedro Andrés Coba Álvarez, justo en la acera de enfrente de la casa El Bazar donde don Clemente Leoni batallaba con el balatá. El balatá era el producto del caucho que se usaba para las suelas en los zapatos, entre otros usos, y ahí veía ir venir a la gente como refiere Gallegos: una suerte de pueblo de paso, Upata hacia otras regiones. Leoni siempre tuvo el recuerdo de su infancia upatense en estas primeras letras y de aquel primer profesor, hasta que los Leoni Otero se mudan a Caracas en 1918. ¿Por qué?
+Los primeros años y las primeras letras de los hermanos Leoni Otero tuvieron lugar en la escuela que regentaba Pedro Andrés Coba Álvarez, justo en la acera de enfrente de la casa El Bazar donde don Clemente Leoni batallaba con el balatá. El balatá era el producto del caucho que se usaba para las suelas en los zapatos, entre otros usos, y ahí veía ir y venir a la gente como refiere Gallegos: una suerte de pueblo de paso, Upata hacia otras regiones. Leoni siempre tuvo el recuerdo de su infancia upatense en estas primeras letras y de aquel primer profesor, hasta que los Leoni Otero se mudan a Caracas en 1918. ¿Por qué?
 
 Bueno, entre otras razones porque Raúl ya tenía 13 años y se necesitaba que hiciera un bachillerato lo mejor posible. Y la familia tenía recursos como para mudarse de Upata a Caracas sin abandonar las tareas económicas que desarrollaban en Upata. Cuando la pareja de Clemente y Carmen Otero decide mudarse a Caracas ya no son cinco los hijos que tienen, sino tres, porque los otros dos han muerto por el camino. Estas muertes eran muy frecuentes en la Venezuela de entonces y la mortalidad infantil era bastante alta... ¿De modo que?
 
@@ -124,7 +124,7 @@ Pasado un tiempo, menos de un año, a solicitud de Villalba y de Uslar Pietri ha
 
 Así comienza el gobierno de Leoni con los desafíos que enfrentó, sobre todo el desafío en la lucha armada, pero también el desafío del desarrollo infraestructural y económico de Venezuela, y veamos las cifras en el Producto Territorial Bruto. El primer año de Leoni es del 7,8 por ciento, muy alto; en el año 65 es de 6,7, baja un poquito; en el año 66 baja a 3,1; en el año 67 asciende a 5,0 y el año 68 vuelve a ascender a 5,5. El promedio del Producto Territorial Bruto con el gobierno de Leoni fue del 6,0%, es muy alto; Venezuela soñaría hoy día con tener la mitad del crecimiento que tuvo durante el quinquenio en que gobernó Raúl Leoni.
 
-Vamos a dar, en la última parte del programa, otras cifras que son elocuentes con los resultados del gobierno de Leoni. Ya regresamos. Decidimos en la parte anterior que revelaríamos algunas otras cifras. Bueno, el ingreso per cápita venezolano tuvo un aumento sustancial del 2,0% durante el quinquenio de Leoni y alcanzó los 4.100 bolívares por habitante en 1968, que al cambio de 4,50 bolívares por dólar era impresionante; el ingreso per cápita incomparable con lo que ocurre en los tiempos recientes.
+Vamos a dar, en la última parte del programa, otras cifras que son elocuentes con los resultados del gobierno de Leoni. Ya regresamos. Decíamos en la parte anterior que revelaríamos algunas otras cifras. Bueno, el ingreso per cápita venezolano tuvo un aumento sustancial del 2,0% durante el quinquenio de Leoni y alcanzó los 4.100 bolívares por habitante en 1968, que al cambio de 4,50 bolívares por dólar era impresionante; el ingreso per cápita incomparable con lo que ocurre en los tiempos recientes.
 
 El desempleo descendió del 14,2% cuando él comienza el gobierno a 6,4% en 1968, lo redujo más de la mitad. Imposible no señalar que si algo era Leoni, era un abogado laboralista. Y el tema del movimiento sindical y los obreros para él fue el tema principal en prácticamente toda su vida política. En el área de la vivienda hubo un crecimiento grande del sector público y el sector privado.
 

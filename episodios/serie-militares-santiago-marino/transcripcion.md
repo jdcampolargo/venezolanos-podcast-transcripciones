@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-sant
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Santiago-Mario-e11muip"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/34355225/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-05-27%2Fd0ee063222096f2398392bac4c58cc60.m4a"
 palabras: 5458
-sha256_transcripcion: "3be0d42038c697f43dea28b796d75439eebadfb242f44ffaea45a0336ce1250f"
+sha256_transcripcion: "08a43774c89a082d20be01dab706ccd703572224bf8563b45166a9495a778e7b"
 ---
 
 # Serie Militares. Santiago Mariño
@@ -56,7 +56,7 @@ Bolívar y su ejército llegan el 15 de junio de 1814 cuando la batalla ha comen
 
 Bolívar huye hacia Villa de Cura y Mariño hacia San Sebastián. Boves vence en menos de una hora, muere el secretario de Bolívar, Antonio Muñoz Tébar, Aldao García, Decena, Reites y Pedro Sucre. El valiente Diego Jalón es hecho preso y decapitado por órdenes expresas de Boves, después de arrancarle confesiones por tortura acerca de la magnitud del ejército patriota. Aquí la catástrofe fue completa.
 
-Boves toma Valencia el 8 de julio y el 10 llegan Cajigal y de la Calzada, mientras Bolívar y Mariño, que están en Caracas y saben de las cercanías de Boves, deciden la llamada emigración a Oriente el 6 de julio de 1814. El horizonte no puede ser menos provisorio: va a iniciarse otra tragedia y ante el avance indetenible de Boves, quien ya estaba con sus fuerzas desde el 29 de junio en Puerto Cabello y se dirigía hacia Caracas, una Junta de Notables deliberó acerca de qué opciones tomar. Bolívar impuso su criterio, evacuar la ciudad y huir a Oriente, hacia donde ya había partido el general Mariño y los patriotas conservaban alguna fuerza bélica.
+Boves toma Valencia el 8 de julio y el 10 llegan Cajigal y de la Calzada, mientras Bolívar y Mariño, que están en Caracas y saben de las cercanías de Boves, deciden la llamada emigración a Oriente el 6 de julio de 1814. El horizonte no puede ser menos promisorio: va a iniciarse otra tragedia y ante el avance indetenible de Boves, quien ya estaba con sus fuerzas desde el 29 de junio en Puerto Cabello y se dirigía hacia Caracas, una Junta de Notables deliberó acerca de qué opciones tomar. Bolívar impuso su criterio, evacuar la ciudad y huir a Oriente, hacia donde ya había partido el general Mariño y los patriotas conservaban alguna fuerza bélica.
 
 El 7 de julio, afirma Francisco Javier Llanes, el historiador, que abandonaron la ciudad cerca de 20 mil personas. Unos fueron a La Guaira a buscar embarcarse hacia algún destino, otros hacia el oriente del país. También afirma Llanes que perecieron las tres cuartas partes a fuerza de hambre, cansancio y desnudez. Y el 16 de julio entró Boves en una Caracas desolada.
 
@@ -66,7 +66,7 @@ Bolívar propone un plan que Bermúdez considera que expone peligrosamente a los
 
 Mientras Bolívar, Bermúdez, Sedeño y Sucre logran escapar de la carnicería, las cifras de los muertos oscilan entre 3000 y 4000, dados de baja, incluida la población civil. Muchos de los caraqueños que habían emigrado a Oriente a instancias de Bolívar, huyendo de Boves, fueron víctimas. Un desastre. Los jirones del ejército y los civiles emigrantes logran llegar a Cumaná el 20 de agosto con Bolívar a la cabeza.
 
-Por su parte Bermúdez, herido de bala en el brazo, Armaño, Sucre y Monagas llegan a Maturín. De inmediato comienzan a moverse las fuerzas más oscuras, las que buscan un culpable de la derrota. Mariño y Bolívar serán los señalados por los jefes sobrevivientes, Rivas y Piar. La secuencia fue así: Bolívar y Mariño embarcan en Cumaná el 25 de agosto rumbo a Margarita con el tesoro de la plata labrada de las iglesias de Caracas, que vienen encargando desde que salen de la capital para salvarlo de la tropelía saqueadora realista que quería dueñarse de la plata labrada.
+Por su parte Bermúdez, herido de bala en el brazo, Armaño, Sucre y Monagas llegan a Maturín. De inmediato comienzan a moverse las fuerzas más oscuras, las que buscan un culpable de la derrota. Mariño y Bolívar serán los señalados por los jefes sobrevivientes, Rivas y Piar. La secuencia fue así: Bolívar y Mariño embarcan en Cumaná el 25 de agosto rumbo a Margarita con el tesoro de la plata labrada de las iglesias de Caracas, que vienen encargando desde que salen de la capital para salvarlo de la tropelía saqueadora realista que quería adueñarse de la plata labrada.
 
 El viaje lo hacen en embarcaciones de un italiano aventurero, que participaba en estas luchas esperando recompensa pecuniaria, llamado Giovanni Bianchi, quien aprovecha la coyuntura para presionar el pago de sus acreencias. Al llegar a Pampatar, Piar impide que bajen del barco, los acusa de traición y desconoce la autoridad de ambos. Les toca regresar a Carúpano. El 2 de septiembre, en Cariaco, enterado de los pormenores de la derrota y de los movimientos de los jefes, es designado jefe de Occidente, mientras Piar lo es de Oriente, en sustitución tanto de Bolívar como de Mariño.
 

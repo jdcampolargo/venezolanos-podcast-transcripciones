@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-2-presidentes-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-2-presidentes--Carlos-Andrs-Prez--Cap-1-e1gnsu0"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/50114944/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F50114944%2F1a58e04549c8b330f9deaaeb40450ac3.m4a"
 palabras: 5189
-sha256_transcripcion: "1a023486213972b9e3301472890cc4d82b3793ff616d5819028fcdad80bf9511"
+sha256_transcripcion: "acb20c56401d9baa95cdf21db6c946caffa31d4c7e4546fa43f85362db8adc11"
 ---
 
 # Serie 2 Presidentes. Carlos Andrés Pérez. Cap 1.
@@ -142,4 +142,4 @@ De modo que hubo una caída de los ingresos petroleros sustanciales que condujo 
 
 Para quienes no habían leído el plan de gobierno presentado por Pérez en campaña, es decir la mayoría de los venezolanos, el llamado paquete económico fue una sorpresa. Sobre todo para aquellos que votaron por Pérez creyendo que por arte de magia volverían las vacas gordas de su primer mandato y no lo que estaba por ocurrir era apretarse el cinturón, pero esto lo veremos en nuestro próximo programa. Este ha sido el primer capítulo de la vida y obra de Carlos Andrés Pérez, en nuestro próximo programa será el capítulo 2 y último y habremos entonces concluido esta serie breve sobre dos históricos presidentes venezolanos.
 
-Como siempre habló para ustedes Rafael Arráiz Lucca, me acompaña en la producción Inmaculada Sebastiano y en el control técnico está Giancarlo Caravaggio. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba rafaelarraiz. Hasta nuestro próximo encuentro.
+Como siempre habló para ustedes Rafael Arráiz Lucca, me acompaña en la producción Inmaculada Sebastiano y en el control técnico está Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba rafaelarraiz. Hasta nuestro próximo encuentro.

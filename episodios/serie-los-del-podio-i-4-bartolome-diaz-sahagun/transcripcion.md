@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-4-bartolome-diaz-sahagun"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-los-del-podio-4--Bartolom-Daz-Sahagn-e3o3i3k"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/124945972/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-30%2F430832926-44100-2-97db72904fc1f.m4a"
-palabras: 7674
-sha256_transcripcion: "818c81c2019ac1c5cd2987c78e890988e84e14bd55e63135e31e5e073460698e"
+palabras: 7673
+sha256_transcripcion: "49da8f769b5ed087871a79c5b46d3aeb04183d1a114298b2a3e0ef7bfbbd3573"
 ---
 
 # Serie Los del Podio I 4. Bartolomé Díaz Sahagún
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.MundoVR.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia, en esta cuarta temporada de la serie Los del Podio.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.MundoVR.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia, en esta cuarta temporada de la serie Los del Podio.
 
 Hoy vamos a conversar con un músico venezolano muy importante que, además de ser ejecutante de la guitarra clásica, es compositor y director de orquesta. Además, desde hace muchos años es el director de Cultura de la Universidad Metropolitana. Me refiero a Bartolomé Díaz Sahagún. Bienvenido, Bartolomé.
 
@@ -272,7 +272,7 @@ En otras palabras, era punto de honor para Vicente Emilio Sojo: “Usted es comp
 
 Ahora, lo que tú me preguntabas antes, el porqué del Taller de los Juglares. Yo, para cuando eso empezó, no sabía; realmente no me había percatado de la fuerza que eso tenía. El inicio del grupo es mucho más pragmático y muchísimo más sencillo de explicar.
 
-Los músicos que estábamos allí, todos miembros de la Camerata de Caracas, de la Camerata de momento, tope, tope, estábamos ya casados, todos teníamos hijos pequeños y todos dijimos: “Conchale, ¿por qué no podemos tener nosotros algo para nosotros, para nuestros propios hijos?”. Y entonces decimos: “Bueno, ¿y con qué música lo vamos a hacer?”.
+Los músicos que estábamos allí, todos miembros de la Camerata de Caracas, de la Camerata de momento, tope, tope, estábamos ya casados, todos teníamos hijos pequeños y todos dijimos: “Cónchale, ¿por qué no podemos tener nosotros algo para nosotros, para nuestros propios hijos?”. Y entonces decimos: “Bueno, ¿y con qué música lo vamos a hacer?”.
 
 Bueno, con música de nuestro país. Y por ahí fue que empezamos. Claro, quizá el que tenía como más vehemencia era yo, porque la cantilena de Antonio Lauro, de Sojo, y la música infantil yo la tenía taladrada en mi cabeza.
 
@@ -320,7 +320,7 @@ Absolutamente, absolutamente. Lauro se sentía orgullosísimo de esa pieza. Era 
 
 Yo tuve la suerte de escuchar el estreno en el Paraninfo de la Universidad Simón Bolívar. Eso fue una experiencia extraordinaria. Y luego, cuando llegó el momento de que la obra se quería estrenar en Europa, Lauro le preguntó a Abraham, le dijo: “Bueno, hay que hacer algo. Yo quisiera ver si Bartolomé se interesa en hacer ese proyecto”.
 
-Yo estaba en ese momento estudiando en Uruguay. Y, bueno, el caso es que me contactaron y yo, por supuesto, en una avanzada a Venezuela, me llevé el manuscrito para Montevideo. Carla Ebarola vio la pieza, me dijo: “La pieza es extraordinariamente buena”.
+Yo estaba en ese momento estudiando en Uruguay. Y, bueno, el caso es que me contactaron y yo, por supuesto, en una avanzada a Venezuela, me llevé el manuscrito para Montevideo. Carlevaro vio la pieza, me dijo: “La pieza es extraordinariamente buena”.
 
 Justamente comencé a estudiarla y, luego de eso, ya que una vez que llegamos aquí, bueno, la Embajada de Venezuela en Bruselas en ese momento organizó una gira por diferentes países, entre los cuales, entre los conciertos, estaba la Casa Natal de Beethoven, en Bonn, y muchos otros conciertos de gran, gran importancia.
 

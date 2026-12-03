@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/4-historiadores-parr
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/4-historiadores--Parra-Prez--Carrera-Damas--Caballero-y-Polanco-Alcntara-e7sa25"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7267845/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Ff9115b7798c8504f60b603947630607d.m4a"
 palabras: 4529
-sha256_transcripcion: "fb17d7d5df05dffda2bb99185cc21ea6abe8b460df559421e5f7194ce57cbd48"
+sha256_transcripcion: "92f2ee617fd0576538a691ce6a5014e94ece7e243d3e7dbb73a1739cc9548250"
 ---
 
 # 4 historiadores. Parra Pérez, Carrera Damas, Caballero y Polanco Alcántara.
@@ -108,7 +108,7 @@ Decíamos en la parte anterior del programa que Tomás Polanco Alcántara va pub
 
 Y esta nómina que les acabo de referir cubre los personajes centrales de la venezolanidad entre finales del siglo XVIII y todo el XIX, porque allí estaban Miranda, Bolívar, Páez y Guzmán Blanco. Allí está, ahí está, a finales del XVIII y todo el siglo XIX, falta algo sobre la dinastía de los Monagas, creo intuir por qué el profesor Polanco no lo hizo pero no me atrevo a decirlo. Y también tenemos la primera mitad del siglo XX, ahí están Juan Vicente Gómez y López Contreras.
 
-Así se cumple un arco de investigación histórica biográfica pocas veces abarcado por un investigador venezolano. Y, como les dije antes, como ríos tributarios de este curso principal, Polanco fue entregando otros trabajos y su beta jurídica se expresó en siete publicaciones de índole doctrinaria sobre la naturaleza del derecho, las relaciones entre el derecho y la banca. Y también hay un estudio publicado en 1985 sobre Augusto Mijares, que era un personaje por el que Polanco sentía la mayor admiración.
+Así se cumple un arco de investigación histórica biográfica pocas veces abarcado por un investigador venezolano. Y, como les dije antes, como ríos tributarios de este curso principal, Polanco fue entregando otros trabajos y su veta jurídica se expresó en siete publicaciones de índole doctrinaria sobre la naturaleza del derecho, las relaciones entre el derecho y la banca. Y también hay un estudio publicado en 1985 sobre Augusto Mijares, que era un personaje por el que Polanco sentía la mayor admiración.
 
 No lo incluí dentro de las grandes biografías porque no lo es, pero es un estudio interesante, y hay otro más reciente del año 2002 que se centra exclusivamente en la obra literaria de Arturo Uslar Pietri, y esto casualmente porque a Polanco le tocó suceder a Uslar Pietri en el sillón correspondiente de la Academia Venezolana de la Lengua. Y se ve que se dedicó a estudiarlo y convirtió las notas de su discurso de incorporación en un trabajo más vasto y es esa biografía literaria o esa aproximación a la obra literaria de Uslar Pietri.
 

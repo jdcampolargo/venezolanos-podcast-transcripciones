@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/arturo-uslar-pietri-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arturo-Uslar-Pietri-ajuste-de-cuentas--Cap-1-ecpvjj"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/12434483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-04-15%2F34167b823ba9d07071b89477d5867556.m4a"
 palabras: 5794
-sha256_transcripcion: "d5022b06a87afdb1605512b08b9a40903d7a5711352f032d3b07ce36d328d6c6"
+sha256_transcripcion: "6840ddd655050127bc4ed6b92ee752d0b2e10a98bc6f201c2872af0604383e6a"
 ---
 
 # Arturo Uslar Pietri: ajuste de cuentas. Cap 1.
@@ -100,7 +100,7 @@ Los años de la infancia y la adolescencia, digo yo, que suelen ser los de la pr
 
 Le pregunto: ¿algún maestro además del bachiller Rodríguez López en la ciencia le enseñó el camino de la literatura? “No. En verdad mi educación fue muy mala y fallé toda en colegios públicos”. De modo que usted se educó a sí mismo. “Bueno, sí, gracias a la vida y la curiosidad, por mi cuenta”.
 
-Y ahora digo yo: pero el joven Uslar no va a terminar el bachillerato en Maracay. Primero pasa seis meses estudiando en Valencia, en el colegio salesiano interno. Luego se muda a Los Teques con su familia en 1923 y estudia en el Colegio San José. ¿Y él va a explicar por qué?
+Y ahora digo yo: pero el joven Uslar no va a terminar el bachillerato en Maracay. Primero pasa seis meses estudiando en Valencia, en el colegio salesiano interno. Luego se muda a Los Teques con su familia en 1923 y estudia en el Colegio San José. Y él va a explicar por qué.
 
 “Yo viví en Los Teques un tiempo porque sufría un paludismo pernicioso que me iba matando y el médico recomendó aquel clima. Mis padres se mudaron para allá. Tuve una gran suerte, mi padre y mi madre se ocuparon mucho de mí, fueron excelentes conmigo”.
 
@@ -178,7 +178,7 @@ Sobre esto me dice lo siguiente, Uslar: “Yo fui el que introdujo los estudios 
 
 Para entonces, digo yo, ya el general López ha advertido que este colaborador puede enfrentar destinos mayores y a comienzos de 1939 Uslar es nombrado director del Instituto de Inmigración y Colonización, recientemente creado. Y él dice:
 
-“Cuando me nombraron director de este instituto me encontré con una cosa horrible, un disparate. Estaban trayendo daneses para que trabajaran en haciendas venezolanas. Entonces traté de organizar aquello. En una oportunidad convencí al general López Contreras de traer a un grupo de casi 300 vascos y me cayeron encima porque yo había traído una manada de comunistas. Así. El diario El Esfera al día siguiente editorializó que los vascos habían colocado una ofrenda floral en frente de la estatua ecuestre de Bolívar y cantaron una canción de su folclore”.
+“Cuando me nombraron director de este instituto me encontré con una cosa horrible, un disparate. Estaban trayendo daneses para que trabajaran en haciendas venezolanas. Entonces traté de organizar aquello. En una oportunidad convencí al general López Contreras de traer a un grupo de casi 300 vascos y me cayeron encima porque yo había traído una manada de comunistas. Así. El diario La Esfera al día siguiente editorializó que los vascos habían colocado una ofrenda floral en frente de la estatua ecuestre de Bolívar y cantaron una canción de su folclore”.
 
 Interesante esta anécdota. Y hacia mediados de año, nombrado ministro de Educación —tiene 33 años Uslar—, él acepta el reto que le ofrece el general tachirense y él va a referirnos lo siguiente:
 
@@ -198,7 +198,7 @@ Entonces le ofrece la Secretaría de la Presidencia al joven Uslar, quien ya se 
 
 Él decía, y lo repetía muchas veces: “Yo nací militar”, porque él entró a la escuela militar y toda la vida estuvo en las Fuerzas Armadas de Venezuela, y decía también: “Y me moriré militar, pero nunca seré militarista”.
 
-Yo le pregunto a Uslar: ¿y usted nunca pensó en ser militar? “No, no”, me dice. “En aquella época hacer militar era un castigo; cuando un joven era muy revoltoso y molesto, intranquilo, lo amenazaban con meterlo en un barco de guerra”.
+Yo le pregunto a Uslar: ¿y usted nunca pensó en ser militar? “No, no”, me dice. “En aquella época ser militar era un castigo; cuando un joven era muy revoltoso y molesto, intranquilo, lo amenazaban con meterlo en un barco de guerra”.
 
 Esa circunstancia, obviamente, le digo yo, pesó mucho en el futuro político de Uslar. Era difícil que alguien ajeno a la estirpe tachirense y además civil llegara al poder. El mismo Uslar relata la línea de sucesión. Dice Uslar: “Gómez designó a López su sucesor en el año 30 y todavía le duró cinco años. Era evidente que era el sucesor, tenía todo el mando militar. Yo les digo: un hijo de Gómez aspiraba también. Decían que José Vicente, pero eso no tuvo ninguna base. Cierto día en que se presentó José Vicente en su rutina diaria de vicepresidente de la República, el general Gómez estaba resuelto a apartarlo y le dijo: ‘Vicente, antes que salgamos vete a tu casa y quítate el uniforme y vuelve’. Y este le obedeció y regresó para salir con su padre en blusa”.
 

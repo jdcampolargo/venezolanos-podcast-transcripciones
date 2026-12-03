@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-deporte-en-venezuela-cap-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Deporte-en-Venezuela--Cap-1-e7srj6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7285798/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F995d157437a11feff4415ed802345755.m4a"
-palabras: 4662
-sha256_transcripcion: "e85f04a4c0a59501bd0834d5107705eff7ffea2d8c30922ef6f36aed81628230"
+palabras: 4663
+sha256_transcripcion: "780e55e580930229c63fb67eeaee5440ba4688a65cbfac50b75192b4036df819"
 ---
 
 # Historia del Deporte en Venezuela. Cap 1
@@ -26,7 +26,7 @@ Llega a la conclusión de que forma parte de la naturaleza humana, el juego, y e
 
 ¿Dónde vamos entonces a hallar las huellas de prácticas deportivas más antiguas? En Egipto, porque allí quedaron esas escenas fijadas, estampadas en gráficos. No ocurrió lo mismo en Mesopotamia, donde no quedan registros gráficos de actividades deportivas, sospechamos que las había, pero al no quedar huellas gráficas no tenemos cómo saberlo. En cambio, hay frescos en tumbas de faraones que datan del año 2000 a. C. aproximadamente; por lo general son imágenes de luchas individuales, no de luchas colectivas. También sobreviven imágenes de nadadores en el Nilo, entre otras del mundo egipcio.
 
-El deporte formal como tal, de alguna manera, como lo conocemos hoy en día, lo vamos a hallar en la Grecia preclásica, cantado y criticado por los poetas. Y las primeras olimpíadas registradas son del siglo VIII a. C., el año 776 a. C., por supuesto, en la ciudad de Olimpia, y también tuvieron lugar allí hasta el año 393 d. C., lo que hace evidente que se concitaron durante varios siglos, antes de ensombrecerse e entrar en un cono de sombra inexplicable. Estamos hablando de olimpiadas a lo largo de casi ocho siglos y de pronto desaparecieron. La pregunta es: ¿bueno qué pasó?
+El deporte formal como tal, de alguna manera, como lo conocemos hoy en día, lo vamos a hallar en la Grecia preclásica, cantado y criticado por los poetas. Y las primeras olimpíadas registradas son del siglo VIII a. C., el año 776 a. C., por supuesto, en la ciudad de Olimpia, y también tuvieron lugar allí hasta el año 393 d. C., lo que hace evidente que se concitaron durante varios siglos, antes de ensombrecerse y entrar en un cono de sombra inexplicable. Estamos hablando de olimpiadas a lo largo de casi ocho siglos y de pronto desaparecieron. La pregunta es: ¿bueno qué pasó?
 
 ¿Por qué la humanidad esperó hasta los siglos XVII y XVIII para recuperar el fervor por los deportes y volver a practicarlos decididamente? Bueno, responder esta pregunta nos llevaría por caminos que superan las dimensiones de este programa porque son ya investigaciones históricas de largo aliento. Responder eso, ¿por qué? Tantos siglos en los que los deportes olímpicos o desaparecieron o se practicaban muy al margen de las actividades sociales.
 
@@ -52,7 +52,7 @@ Es que ni el cine, ni siquiera las series televisadas concitan mayor número de 
 
 En la próxima parte del programa vamos a continuar con estas reflexiones iniciales del deporte en Venezuela. Ya regresamos. Decíamos en la parte anterior del programa que ahora entraría el tema venezolano. ¿Quiénes comienzan a practicar deportes en Venezuela? La gente organizada en centros educativos y en clubes. Y luego, a partir del gobierno de facto de Carlos Delgado Chalbaud, se crea el Instituto Nacional de Deportes; la creación del IND ocurre el 22 de junio en 1949.
 
-Y es entonces cuando el Estado comienza a ocuparse de los temas deportivos. El Comité Olímpico Venezolano, el COV, comenzó a organizarse en 1934 y fue admitido por el Comité Olímpico Internacional el 23 de diciembre de 1935. ¿Hay otro detalle que es interesante? ¿Y cómo medimos la significación de cada deporte que se practica en Venezuela?
+Y es entonces cuando el Estado comienza a ocuparse de los temas deportivos. El Comité Olímpico Venezolano, el COV, comenzó a organizarse en 1934 y fue admitido por el Comité Olímpico Internacional el 23 de diciembre de 1935. Hay otro detalle que es interesante. ¿Y cómo medimos la significación de cada deporte que se practica en Venezuela?
 
 Hay un instrumento de medición importante, y me refiero a las competencias internacionales, bien sea las olimpiadas o los campeonatos mundiales o los campeonatos regionales de cada especialidad. En este sentido, Venezuela ha ganado 15 medallas en Juegos Olímpicos. Su primera participación ocurrió en las Olimpiadas de Londres, en 1948, y la más reciente fue el encuentro de Río de Janeiro en el año 2016.
 
@@ -114,7 +114,7 @@ Veamos ahora las modalidades de la apnea, que son varias, y algunas de ellas Cos
 
 Y este es Carlos Coste, una de las glorias del deporte en Venezuela, practicante de la apnea. En la próxima parte del programa comenzaremos a trabajar el atletismo. Ya regresamos.
 
-En esta última parte del programa comenzaremos a hacer la relación del atletismo, pero no nos dará tiempo determinarla en los minutos de los que disponemos y continuaremos en nuestro próximo programa, por supuesto. Comencemos por señalar las referencias más antiguas de prácticas atléticas: provienen también de Egipto, donde no cabe duda de que se organizaban carreras. Esto lo certifica la inscripción hallada en la tumba de Amenotep II, que alude a una competencia a pie; y este faraón vivió entre 1438-1412 a. C.
+En esta última parte del programa comenzaremos a hacer la relación del atletismo, pero no nos dará tiempo de terminarla en los minutos de los que disponemos y continuaremos en nuestro próximo programa, por supuesto. Comencemos por señalar las referencias más antiguas de prácticas atléticas: provienen también de Egipto, donde no cabe duda de que se organizaban carreras. Esto lo certifica la inscripción hallada en la tumba de Amenotep II, que alude a una competencia a pie; y este faraón vivió entre 1438-1412 a. C.
 
 Los primeros juegos olímpicos reglamentados se ubican en Grecia, en el siglo VIII a. C. Y de hecho fue entonces cuando quedó establecida la prueba Stadion, que consistía en una carrera de 197,72 metros. Esta extraña cifra correspondía al equivalente 200 veces el pie de Heracles. Y luego se diseñó la prueba del pentatlón, que ya entonces reunía a la combinación de carrera, salto, lanzamiento y lucha.
 

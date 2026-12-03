@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-III--Efran-Carrera-Saud--Cap-7-e2jgl76"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/86577830/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-4-10%2F377207258-44100-2-c8e2a7a30efc.m4a"
 palabras: 5369
-sha256_transcripcion: "e5505d9642f4286dc87349efb10ee66b67db7ec13a7634f33ad18e7b29ea3faa"
+sha256_transcripcion: "91792d5b7af87d8cdacc452adcbdc33f032b6589b128fa9b2a47850bf92c4947"
 ---
 
 # Serie Los del podio III. Efraín Carrera Saud. Cap 7.
@@ -38,7 +38,7 @@ Allí hice toda la primaria fundamentalmente. ¿Recuerdas algún profesor o algu
 
 Y maestro Cova, que era el director de la escuela, y en el sexto grado, un señor bastante interesante en su personalidad.
 
-Bueno, ¿y cuando te graduas allí, en la escuela primaria, te vas al Liceo Antonio José de Sucre en Cumaná? Eso supuso mudarte a los trece o doce años, de Marigüitar a Cumaná. Era la metrópoli. Ciertamente, por suerte teníamos un tío que vivía en Cumaná y ahí nos quedamos.
+Bueno, ¿y cuando te gradúas allí, en la escuela primaria, te vas al Liceo Antonio José de Sucre en Cumaná? Eso supuso mudarte a los trece o doce años, de Marigüitar a Cumaná. Era la metrópoli. Ciertamente, por suerte teníamos un tío que vivía en Cumaná y ahí nos quedamos.
 
 ¿Cuando hablas en plural lo dices porque te fuiste con algunos de tus hermanos? No, no, hablé en plural mayestático. Muy bien, el plural de la humildad. Ah, muy bien.
 
@@ -100,7 +100,7 @@ No, las turbinas venían del Japón, los generadores venían del Japón y los tr
 
 Que en ese momento era mucho dinero. Era bastante dinero. Bastante dinero.
 
-O sea, ¿que tú viste la creación de Guri desde que inundaron aquel pueblito y Renio Tolina sacó los animales antes? Ya estábamos ahí, ya estaban ustedes allí. Y estaba aquel señor legendario de Guayana, Mendoza.
+O sea, ¿que tú viste la creación de Guri desde que inundaron aquel pueblito y Renny Ottolina sacó los animales antes? Ya estábamos ahí, ya estaban ustedes allí. Y estaba aquel señor legendario de Guayana, Mendoza.
 
 Rafael Mendoza, la leyenda de Guayana. La leyenda de Guayana, lo conocí, un hombre entrañable de verdad, un amor por esos parques extraordinarios, ¿no? La verdad es que Rafael fue un hacedor extraordinario y su amor por todo lo que tenía que ver con naturaleza, le dimos a Rafael la posibilidad de crear ese parque.
 
@@ -146,7 +146,7 @@ Claro, aquí está concluido y funcionando. Que se alimentan fundamentalmente de
 
 Baja muchísimo, entonces el lago de Guri lo que es un gran reservorio para regular el río. Ok, ¿que siempre tenga una corriente estable? El lago de Guri almacena útil una cantidad inmensa de agua, unos 136 mil millones de metros cúbicos de agua. Imagina, que es lo que permite usar esa agua apropiadamente en el verano para mantener alimentadas todas las plantas de aguas abajo.
 
-Ok, hay identificados tres proyectos más en el Alto Caroní: el Octogarismo, Aripequín y Tayucay, y uno más en el Paraguá. Pero a la velocidad que están cambiando los precios de la energía eso va a haber que re-evaluarlo, así hay potencial en el Caura, pero no es tan grande como siempre se pensó.
+Ok, hay identificados tres proyectos más en el Alto Caroní: el Octogarismo, Aripequín y Tayucay, y uno más en el Paraguá. Pero a la velocidad que están cambiando los precios de la energía eso va a haber que reevaluarlo, así hay potencial en el Caura, pero no es tan grande como siempre se pensó.
 
 En el Caura. Pero hay un potencial en el Caura y hay otro río como el Cuchivero, el Parguaza, que tienen el potencial hidroeléctrico que se puede decir entre pito y flauta Venezuela podría obtener unos 45 mil megavatios de energía hidráulica. Y hoy en día está en 17.000, 16.000, o sea el potencial es casi el triple.
 
@@ -228,7 +228,7 @@ Claro, una torre cuadrada diseñada por Juan Andrés Vega. Ah, el arquitecto. Mi
 
 Leopoldo, un ser inteligente, claro, y si tú no lo haces de una u otra manera era muy exigente, era exigente pero también era un ser humano que claro, entendía, no entendía completamente, y además le puso el alma al desarrollo de esa zona, él es de Tumeremo además, ¿no? Había razones familiares. Sí, sí, sí, era de Tumeremo.
 
-Y ahí se formó además una playa de gerentes públicos importantes alrededor de Edelca, de CVG, o sea que hubo gente valiosísima. El plantel de profesionales que se crearon en Guayana y que se dedicaban durante mucho tiempo a Guayana, inmensa, muy grande, ¿no?
+Y ahí se formó además una pléyade de gerentes públicos importantes alrededor de Edelca, de CVG, o sea que hubo gente valiosísima. El plantel de profesionales que se crearon en Guayana y que se dedicaban durante mucho tiempo a Guayana, inmensa, muy grande, ¿no?
 
 Incluso desde la planificación de la ciudad, donde Juan Andrés Vega tuvo que ver con el joint venture de MIT y Harvard para planificar la ciudad, ¿no? Tú sabes que los inicios cuando se está planificando están hablando de los primeros. Sí, el año 60-61.
 

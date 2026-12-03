@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-14-y-ltimo-Alberto-Barrera-Tyszka-e23evn5"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/69745829/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F69745829%2F4e0209ee40d30d12065005287398e0e5.m4a"
 palabras: 6734
-sha256_transcripcion: "9738a67e1dbbb95f3b731d52b1926f395522dc0177a02f249b0458ee84cb6c89"
+sha256_transcripcion: "d6e7746eb590d2bbbad051642936d12ef9b2e42a08068fd926262a3197153d6a"
 ---
 
 # Serie Los del podio I. Cap 14 (y último) Alberto Barrera Tyszka.
@@ -64,7 +64,7 @@ Pues fíjate que el colegio no sé si tanto, yo después estudié con los jesuit
 
 Claro, que hay estudiantes de filosofía, psicología... Pero también estudiamos historia y la cultura, y con una profesora que además empezó a darnos las tres materias. ¿Pero quién? María Gracia Gamarra. Esa es una profesora que nos cambió la vida, yo creo, a muchísimos. Ah, mira, que fue fundamental porque nos daba literatura, arte, historia de la cultura y ponía todo eso en relación.
 
-De manera muy activa, es decir, podía poner a los alumnos a discutir entre, por ejemplo, dividirlos en dos grupos y hablar de Vallejo e Neruda porque cada uno viera las poéticas diferentes. A defenderlo o atacarlo. Es decir, organizaba seminarios, debates muy activos a propósito de autores, de Kafka, de momentos. La humanidad fue muy importante en mi formación y esta profesora María Gracia en particular.
+De manera muy activa, es decir, podía poner a los alumnos a discutir entre, por ejemplo, dividirlos en dos grupos y hablar de Vallejo y Neruda porque cada uno viera las poéticas diferentes. A defenderlo o atacarlo. Es decir, organizaba seminarios, debates muy activos a propósito de autores, de Kafka, de momentos. La humanidad fue muy importante en mi formación y esta profesora María Gracia en particular.
 
 Interesante, ¿le perdiste la pista a ella? No, cómo no, yo la veo todavía, la estoy viendo estos días, sí, sí, sí. Ah, qué maravilloso.
 
@@ -92,7 +92,7 @@ Después Edición de lujo, que es prosa y poesía, que es un libro de 1990, y de
 
 "Sí, de manera como fortuita, digamos. Yo también en 1985 nací mi primera hija, claro, digamos, Paula. Yo estaba casado y nace Paula, necesito trabajar y empiezo a buscar trabajo y trabajo en lo que sea.
 
-Había trabajado en el censo del 81, había trabajado en una publicidad, en Corpa Publicidad, como creativo con Pablo Antillano y Néstor Francia. Néstor Francia era mi jefe y estaba Pablo Antillano. Esa es una sección cultural... Vox y Visión, que era sobre todo imagen corporativa, y ahí había como un grupo. Había trabajado también en el Diario de Caracas y terminé trabajando en el archivo del Diario de Caracas.
+Había trabajado en el censo del 81, había trabajado en una publicidad, en Corpa Publicidad, como creativo con Pablo Antillano y Néstor Francia. Néstor Francia era mi jefe y estaba Pablo Antillano. Esa es una sección cultural... Voz y Visión, que era sobre todo imagen corporativa, y ahí había como un grupo. Había trabajado también en el Diario de Caracas y terminé trabajando en el archivo del Diario de Caracas.
 
 Y hacías un trabajo que a mí me parecía interesante y que me gustaba, es que llegaba muy temprano, leía todos los periódicos. Llegaba como a las 5 o 6 de la mañana y me leía todos los periódicos y hacía un informe para el director de cómo había salido el Diario de Caracas con respecto a todos los demás periódicos, pero también hacía como una especie de evaluación en la redacción de las noticias del diario, etcétera. Pero era un trabajo sofisticado, en esa época eso muy poca gente lo hacía...
 
@@ -102,11 +102,11 @@ Dice, ¿tú no quieres trabajar en televisión? Y a partir de ahí empezamos con
 
 Entonces empecé y entré como dialoguista de Amanda Sabater. Eso ha debido ser... a finales del 1989, algo así, 89, 88. Más o menos empecé yo ahí a trabajar, y en ese equipo o en esas oficinas estaba Salvador Garmendia. Después, fíjate tú, para mí fue una experiencia maravillosa porque mira lo que pasó con esta novela que se llama Amanda Sabater.
 
-Ibsen la abandonó en un momento, es bastante natural, pero se va porque el canal le pide preparar otra cosa. Se va y deja ahí a Salvador Garmendia y Salvador Garmendia pues vivía más cerca de mi casa, nos hicimos muy amigos y empezamos a trabajar Salvador y yo. Pero ojo, en ese equipo también estaba Millo Vestrini, amiga de Salvador, y entonces vecina, vecina de Salvador.
+Ibsen la abandonó en un momento, es bastante natural, pero se va porque el canal le pide preparar otra cosa. Se va y deja ahí a Salvador Garmendia y Salvador Garmendia pues vivía más cerca de mi casa, nos hicimos muy amigos y empezamos a trabajar Salvador y yo. Pero ojo, en ese equipo también estaba Miyó Vestrini, amiga de Salvador, y entonces vecina, vecina de Salvador.
 
-Entonces también Millo estaba incorporada ahí cuando esa novela, que era larga pues, dura 200 capítulos. Yo me tengo que ir porque se me llama para la nueva novela que está haciendo y cuando yo me voy también en Radio Caracas. Sí, también Radio Caracas. Yo llamo a Leonardo Padrón y lo dejo en ese equipo y Leonardo no había entrado, no hubiera estudiado el novio.
+Entonces también Miyó estaba incorporada ahí cuando esa novela, que era larga pues, dura 200 capítulos. Yo me tengo que ir porque se me llama para la nueva novela que está haciendo y cuando yo me voy también en Radio Caracas. Sí, también Radio Caracas. Yo llamo a Leonardo Padrón y lo dejo en ese equipo y Leonardo no había entrado, no hubiera estudiado el novio.
 
-Un día llamo a Leonardo, le digo más o menos lo mismo que me dijo Ibsen. Leonardo trabaja en producción. ¿En? ¡¿En! En Benevisión. Y le dije a Leonardo, por qué no te metes a escribir, entiendes, telenovelas. En esto yo fui un sábado a su casa, él vivía en Los Ruices, les expliqué cómo era la dinámica. Digo, mira, vas a trabajar con Salvador, yo me voy para C, no sé qué, y ahí entró, o sea que un poco en esa telenovela coincidimos todos de manera distinta, todos amigos, digo.
+Un día llamo a Leonardo, le digo más o menos lo mismo que me dijo Ibsen. Leonardo trabaja en producción. ¿En? ¡¿En! En Venevisión. Y le dije a Leonardo, por qué no te metes a escribir, entiendes, telenovelas. En esto yo fui un sábado a su casa, él vivía en Los Ruices, les expliqué cómo era la dinámica. Digo, mira, vas a trabajar con Salvador, yo me voy para C, no sé qué, y ahí entró, o sea que un poco en esa telenovela coincidimos todos de manera distinta, todos amigos, digo.
 
 ¿Y qué hacía Leonardo en producción? ¿A qué se dedicaba? Él trabajaba en la producción, si mi memoria no cojea demasiado, de un programa de Denilson Bocarranda que tenía en la noche, a última hora de la noche, y él trabajaba como en la producción. Hacía medio el guion pero también se cargaba de todo lo que era producción.
 
@@ -178,7 +178,7 @@ Probablemente a ti te pasaba algo parecido. Sí, no porque estuviera harto, sino
 
 Y a eso le daba prioridad, no por razones obvias, y si trabajaba en general desde las 4 y media de la mañana hasta que me lo exigiera, así podía estar al mediodía y en las tardes podría trabajar mi obra literaria, por ejemplo.
 
-Ok, pero le dedicabas la mañana a las telenovelas y si tenía que usar la tarde por alguna razón, por una emergencia, pues también, claro, sí. Ahora, el guionista de telenovelas está solo en su casa escribiendo o tú tienes relación con los productores, ¿hay consultas? Eso varía mucho y ha variado muchísimo en los años, digamos, muy distinto cuando yo empecé. Había, trabajábamos como en cuartos de escritores, escribimos todos juntos en los canales, no había internet y nos reuníamos en una oficina a meses trabajo, y una oficina, teníamos cuatro máquinas, escribíamos todo. Salvador, Millo, Leonardo, es decir, estamos juntos. Eso después cambió con el, digamos, con la llegada del internet y ha ido como variando por el tiempo, ¿no?
+Ok, pero le dedicabas la mañana a las telenovelas y si tenía que usar la tarde por alguna razón, por una emergencia, pues también, claro, sí. Ahora, el guionista de telenovelas está solo en su casa escribiendo o tú tienes relación con los productores, ¿hay consultas? Eso varía mucho y ha variado muchísimo en los años, digamos, muy distinto cuando yo empecé. Había, trabajábamos como en cuartos de escritores, escribimos todos juntos en los canales, no había internet y nos reuníamos en una oficina a meses trabajo, y una oficina, teníamos cuatro máquinas, escribíamos todo. Salvador, Miyó, Leonardo, es decir, estamos juntos. Eso después cambió con el, digamos, con la llegada del internet y ha ido como variando por el tiempo, ¿no?
 
 Vale. Bueno, en la próxima parte del programa, la última, continuaremos hablando de la obra literaria y de guionista de televisión de Alberto Barrera Tyszka. Ya regresamos. En breve continúa Venezolanos. Somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Y en Twitter, arroba rafaelarraiz. Somos Unión Radio Cultural.
 

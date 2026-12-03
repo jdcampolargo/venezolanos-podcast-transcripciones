@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-4--Mara-Isabel-Guinand-e3n2fvs"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/123862460/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-6%2F429345171-44100-2-b401b63920f2c.m4a"
 palabras: 5547
-sha256_transcripcion: "0bb411b6e0d2f15a6abfcac547158be578add7b956d6ba03c1213808d523bdf4"
+sha256_transcripcion: "1d4980c657420e8725c5c511e9a2eb7cc82a08009aa06a1c6a27e9308025e769"
 ---
 
 # Serie Los del Podio I 4. María Isabel Guinand
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com.
 
 Bienvenidos todos a Venezolanos, en esta serie Los del Podio, cuarta temporada. Hoy vamos a conversar con María Isabel Guinand de Patiño. Bienvenida, rectora.
 
@@ -346,7 +346,7 @@ Yo creo que nosotros siempre debemos mirar un poquito más allá del beneficio p
 
 Yo diría que ese es mi mensaje final: que siempre hagamos esa reflexión, todos, en donde estemos. No importa dónde, porque apuntar siempre a ese bien mayor va a ser positivo para la vida personal de cada quien y, por supuesto, para las familias de uno y para donde uno se desenvuelve.
 
-Muchísimas gracias por esta entrevista y nosotros llegamos al final del programa. Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Yudjenis Castillo, Carlos Javier Virgüez y Giancarlo Caravaggio.
+Muchísimas gracias por esta entrevista y nosotros llegamos al final del programa. Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Yudjenis Castillo, Carlos Javier Virgüez y Giancarlos Caraballo.
 
 También pueden seguir la transmisión en vivo por MundoVR.com. Recuerda que nos puedes seguir en @_lacultural y @RafaelArraíz, en Instagram y en X.
 

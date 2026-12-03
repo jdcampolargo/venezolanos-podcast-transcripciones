@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-deporte-en-venezuela-cap-9"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Deporte-en-Venezuela--Cap-9-e7tdiv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7304223/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F9e43050423bde68ceea26990eea09b25.m4a"
-palabras: 4505
-sha256_transcripcion: "8b6866d698e02a0a7b0bf04da8d640cd45706cbb41e423031fc5a1b9850aebba"
+palabras: 4504
+sha256_transcripcion: "b761721a4430646ac2e2e8d20aa114c96920a3c916a9a3965f28df8c9d745119"
 ---
 
 # Historia del Deporte en Venezuela. Cap 9
@@ -30,7 +30,7 @@ Y además del encuentro olímpico cada cuatro años, la FINA, Federación Intern
 
 Lo primero es que una piscina olímpica tiene 50 metros de largo por 21 metros de ancho. Y estas piscinas tienen una profundidad de 1,80 metros y se dividen en ocho carriles. Cada carril tiene 2,5 metros, dos metros y medio. Hay algo que quizás la gente no sepa y es que la temperatura del agua tiene que ser una temperatura determinada. Es decir, no puede ser inferior a los 24 grados centígrados, que todas estas piscinas cuando son olímpicas y de competencia están perfectamente temperadas en los 24 grados centígrados porque si es menor la competencia no puede darse.
 
-¿Cuáles son las categorías que comprende la natación? La categoría libre, espalda, brasa, mariposa y estilo. Y cada una de estas categorías tiene distintas modalidades en relación con la distancia. ¿Y qué tenemos en el mundo de los saltos? Pues hay dos, el salto del trampolín y el salto de plataforma.
+¿Cuáles son las categorías que comprende la natación? La categoría libre, espalda, braza, mariposa y estilo. Y cada una de estas categorías tiene distintas modalidades en relación con la distancia. ¿Y qué tenemos en el mundo de los saltos? Pues hay dos, el salto del trampolín y el salto de plataforma.
 
 ¿Y cómo puede ser la natación sincronizada? Puede ser en solo, dúo, equipo y rutina libre combinada. Y el water polo, que es otra modalidad, es uno solo ahí, no hay distinciones. Y la natación en la categoría de aguas abiertas puede ser de 5 kilómetros, 10 kilómetros, 25 kilómetros. Por cierto, esta categoría de aguas abiertas fue admitida a partir de las Olimpíadas de Pekín en el año 2008. Y ahora veamos el tema de Venezuela.
 
@@ -68,7 +68,7 @@ Esta es la natación en Venezuela. Veamos ahora otro deporte también en el agua
 
 La Asociación Internacional de Pesca Deportiva se va a crear en 1939, en el estado de Florida, en los Estados Unidos de América. Y allí, gracias a esta asociación, se estandarizaron las reglamentaciones mundiales. Además, esta asociación es la encargada de llevar al día los registros sobre el peso de los peces extraídos en su ambiente natural. Aquí está el meollo de este deporte: el peso de los animales que se extraen desde su medio natural, bien sea el mar o los ríos, y la pesca en agua salada es la que por excelencia se llama pesca de altura.
 
-Esto se hace desde embarcaciones donde el pescador ha ido con una caña de pescar, combate durante horas y horas con un pez que ha mordido el anzuelo, pero se resiste y se resiste con toda su fuerza. De modo que en Venezuela, la práctica de la pesca deportiva de mar está ligada lógicamente a la creación de los clubes de playa. Eso va a ocurrir en el país en las décadas del 50, en el Litoral Varguense, también van a surgir estos clubes de playa, o los Cústres, en Maracaibo, en Puerto La Cruz, en Margarita y luego en Ciudad Guayana, a partir de la fundación de Ciudad Guayana en 1961.
+Esto se hace desde embarcaciones donde el pescador ha ido con una caña de pescar, combate durante horas y horas con un pez que ha mordido el anzuelo, pero se resiste y se resiste con toda su fuerza. De modo que en Venezuela, la práctica de la pesca deportiva de mar está ligada lógicamente a la creación de los clubes de playa. Eso va a ocurrir en el país en las décadas del 50, en el Litoral Varguense, también van a surgir estos clubes de playa, o lacustres, en Maracaibo, en Puerto La Cruz, en Margarita y luego en Ciudad Guayana, a partir de la fundación de Ciudad Guayana en 1961.
 
 Esta ciudad, diseñada por el MIT y Harvard, y fundada por el presidente Rómulo Betancourt, y el gerente de ese proyecto, que fue el general Rafael Alfonzo Ravard. Bueno... el primer pescador destacado a nivel mundial, me refiero por supuesto el primer pescador destacado a nivel mundial venezolano, fue el cirujano cardiovascular Rubén Jaén Centeno. El doctor Jaén ostentó durante muchos años varios récords caribeños y mundiales. Bueno, también es importante recordarles que el llamado Placer de La Guaira está considerado entre los tres mejores lugares del mundo para la pesca de altura. ¿Por qué?
 
@@ -94,7 +94,7 @@ Pero eso está pasando en India, pero ¿dónde se inició el polo? Lo que hemos 
 
 Y va a ser en el año 1871 cuando ocurra la primera reseña de juego de polo en Inglaterra y vamos a tener que dos años después, en 1873, se conforma el primer club en Gran Bretaña, las Islas Británicas. Y bueno, es obvio que por su naturaleza no es un deporte popular y de allí que no sea jugado en muchos países del mundo. En América Latina destacan notablemente, pero notablemente, los argentinos, a quienes con sobradas razones se les considera los mejores jugadores de polo del mundo.
 
-¿En Venezuela qué tenemos? Hay rastros de un primer juego de polo en la finca de café de los hermanos Faulmer. Eso donde quedaba, en lo que es hoy en día la urbanización San Bernardino. Cuando tuvo lugar ese primer juego de polo, en el año 1902, aquí en Caracas. Recuerden que esa finca de San Bernardino, que después los Faulmer urbanizaron, tenía un lago y alrededor de este lago había una pista improvisada de carreras de caballos, bueno, pues allí se jugó polo por primera vez en Venezuela.
+¿En Venezuela qué tenemos? Hay rastros de un primer juego de polo en la finca de café de los hermanos Follmer. ¿Eso dónde quedaba? En lo que es hoy en día la urbanización San Bernardino. ¿Cuándo tuvo lugar ese primer juego de polo? En el año 1902, aquí en Caracas. Recuerden que esa finca de San Bernardino, que después los Follmer urbanizaron, tenía un lago y alrededor de este lago había una pista improvisada de carreras de caballos, bueno, pues allí se jugó polo por primera vez en Venezuela.
 
 Pero se jugó muy poco tiempo y cayó en el olvido, con sus dificultades o sus exigencias, digámoslo así. Vamos a tener que reaparece en Maracay en 1930 y allí va a crecer bajo la égida del general Gómez, que se entusiasmó con el juego. Y lo hizo práctico en Maracay y luego va a regresar a Caracas, en la zona de La Quebradita. Hoy en día eso es Artigas, eso es Vista Alegre. Y allí, animados por Herbert Jordan Stabler, se convocó un equipo de polo y se entusiasmaron los hermanos Mendoza Goiticoa, me refiero a Pedro Eugenio, Eduardo, Carlos.
 

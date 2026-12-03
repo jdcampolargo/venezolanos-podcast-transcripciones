@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela", "independ
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-francisco-de-miranda-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Francisco-de-Miranda--Cap-2-esobf6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/29158310/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-03-16%2F5590f029a2595ef4f6d3c656d8f9d59a.m4a"
-palabras: 5568
-sha256_transcripcion: "ceaa41cbbec1a98615f30b1d27190b0c8230ca64d6bdff386e88c3047bb5a4d1"
+palabras: 5569
+sha256_transcripcion: "972e5ddaacc0c7d135928b8f5928a704b80199e114a850e0561cc14fefd450f4"
 ---
 
 # Serie Militares. Francisco de Miranda. Cap 2.
@@ -46,7 +46,7 @@ Los prisioneros suman 60 hombres, de los que van a hacer condenados a muerte 10,
 
 Y de Granada viajan embarcados a reunirse nada menos que con el almirante Alexander Cochrane en junio de 1806. El 20 de junio zarpan con destino a Trinidad. En el convoy vienen el Leander, la goleta Trimmer fletada y dos embarcaciones de guerra inglesas, la Express y la Lily.
 
-Llegan el 23 de junio a Trinidad y reciben apoyo del gobernador de la isla. Se le suman al escuadrón la Attentive y la Provost. Ahora Miranda va en la Lily con el capitán Campbell al mando de las naves inglesas. Suman 300 hombres. El 1 de agosto de 1806 está cerca de la costa de Coro y se le agrega otro buque inglés, la fragata Vacante.
+Llegan el 23 de junio a Trinidad y reciben apoyo del gobernador de la isla. Se le suman al escuadrón la Attentive y la Provost. Ahora Miranda va en la Lily con el capitán Campbell al mando de las naves inglesas. Suman 300 hombres. El 1 de agosto de 1806 está cerca de la costa de Coro y se le agrega otro buque inglés, la fragata Bacchante.
 
 Ahora son 11 las naves de la expedición. Desembarcan el 3 de agosto y toman el fortín de La Vela de Coro y también ocupan el pueblo. Izan la bandera tricolor que antes ha ondeado en Haití; luego Miranda, al frente de su pequeño ejército, cabalga hacia Coro. Y al entrar a la ciudad encuentra una ciudad fantasma: todas las poblaciones se han ido.
 
@@ -54,7 +54,7 @@ El caraqueño espera la llegada de los criollos que vienen a sumarse a la causa 
 
 Todo ha fracasado. El 2 de agosto, antes, por supuesto, Miranda ha puesto fecha a su proclama de La Vela de Coro. No voy a leerla completa, pero sí algunos fragmentos. Allí, en referencia a los integrantes de su ejército, Miranda va a decir lo siguiente: "¿Y cuántas personas componen este ejército? Son amigos o compatriotas vuestros, todos resueltos a dar la vida, si fuese necesario, por nuestra libertad e independencia, bajo los auspicios y protección de la marina británica".
 
-Y uno se pregunta, ¿había criollos en la expedición? Hay una hipótesis según la cual en la expedición iba el entonces muy joven Manuel Carlos Piarra, pero esto no está plenamente comprobado, al menos yo no lo tengo plenamente comprobado, de modo que demasiados criollos seguro no los había.
+Y uno se pregunta, ¿había criollos en la expedición? Hay una hipótesis según la cual en la expedición iba el entonces muy joven Manuel Carlos Piar, pero esto no está plenamente comprobado, al menos yo no lo tengo plenamente comprobado, de modo que demasiados criollos seguro no los había.
 
 Otra pregunta, ¿estaba la expedición bajo los auspicios y protección de la marina británica? Yo creo que sí, y no. Es decir, las autoridades inglesas en Trinidad y Barbados lo apoyaron y no hay duda de eso, y lo acompañan con la Lily, con otros buques. Recordemos que la expedición llegó a tener 11 barcos, pero lo hacen sin consultar a Londres.
 
@@ -72,7 +72,7 @@ En la proclama de lo que vengo hablando viene de anexo la carta de Viscardo. Bue
 
 ¿Cuál es su solicitud? Más apoyo. Esta regresa a Trinidad y allí estuvo durante un año esperando respuestas de Londres que no llegaron, esperando un refuerzo británico que no llegó; en cambio sí llovieron reclamos por parte de los marineros que no recibieron nada de lo ofrecido. Y Miranda tuvo que lidiar con una cantidad de reclamos, por otra parte completamente comprensibles.
 
-Y en 1807 Miranda, ya desengañado de lo que puede ocurrir, decide no esperar más. Sin unidad suficiente, vende el barco Leander y regresa a Inglaterra el 24 de octubre. El 1 de enero de 1808 llega a su casa, donde le espera un hijo que no conoce, que es Francisco. Le espera también su ama de llaves y su mujer, que es la misma persona, Sara Andrius.
+Y en 1807 Miranda, ya desengañado de lo que puede ocurrir, decide no esperar más. Sin unidad suficiente, vende el barco Leander y regresa a Inglaterra el 24 de octubre. El 1 de enero de 1808 llega a su casa, donde le espera un hijo que no conoce, que es Francisco. Le espera también su ama de llaves y su mujer, que es la misma persona, Sarah Andrews.
 
 Y le espera a su hijo primogénito Leandro. Como vemos, todo ha fracasado, pero inmediatamente este tenaz caraqueño vuelve con su empeño y vuelve a buscar apoyo inglés para su sueño americano. Aquí vienen unos dos años en Londres, 1808-1810. Y los sucesos de Bayona que han ocurrido en 1808, es decir, la asunción por parte de Napoleón Bonaparte de la Corona española que coloca en la cabeza de su hermano, de José Bonaparte.
 
@@ -116,7 +116,7 @@ Escucharon bien, indígenas que se suman al Ejército realista, no están con el
 
 No solo en Caracas los estragos fueron mayores, también en Barquisimeto. Allí estaban acantonadas las fuerzas para enfrentar a la reacción de Monteverde y se sufrieron bajas considerables, ya que el cuartel donde dormían, donde estaban concentradas las tropas, se vino abajo y falleció un número importante de soldados. Bien, Miranda fija cuartel general en Maracay. El avance de Monteverde va a galope.
 
-El 3 de mayo está en Valencia, el 12 de junio está en Huayca y el 18 llega a Maracay y los patriotas se repliegan la victoria. El 29 tuvo lugar el encontronazo del que salió derrotado Monteverde, muy curioso, quedando maltrecho con apenas 500 hombres, pero Miranda no se sabe por qué no dio la orden de perseguir a Monteverde y a su tropa. Si lo hubiera hecho, quizás otro gallo hubiese cantado, quizás los dejó ir hacia Puerto Cabello.
+El 3 de mayo está en Valencia, el 12 de junio está en Huayca y el 18 llega a Maracay y los patriotas se repliegan a La Victoria. El 29 tuvo lugar el encontronazo del que salió derrotado Monteverde, muy curioso, quedando maltrecho con apenas 500 hombres, pero Miranda no se sabe por qué no dio la orden de perseguir a Monteverde y a su tropa. Si lo hubiera hecho, quizás otro gallo hubiese cantado, quizás los dejó ir hacia Puerto Cabello.
 
 Y este es un tema importante en las discusiones de los conocedores de estrategias militares, por qué Miranda hizo eso, etcétera. El 30 de junio los presidiarios españoles realistas del Castillo de Puerto Cabello se han apoderado del castillo. El jefe de la plaza es el coronel Bolívar y Bolívar le escribe desesperado a Miranda. Bolívar y su plana mayor se embarcan en el bergantín Celoso, con rumbo de La Guaira, para salvarse.
 
@@ -128,7 +128,7 @@ Y Miranda se va a La Guaira. El capitán de la embarcación con la que seguiría
 
 Allí señala el gran historiador que Miranda llegó a La Guaira el 30 de julio a las 7 de la noche y se hospedó en la casa del comandante militar de la zona, que era Manuel María de las Casas. Allí se juntaron en secreto de las Casas, Miguel Peña, Tomás Montilla, Rafael Chatillón, José Landaeta, Juan José Valdez y los coroneles Juan Paz del Castillo, José Mirés, Manuel Cortés Campo Mánez y Simón Bolívar. Y todos juzgaban muy severamente a Miranda.
 
-Incluso Bolívar propuso que lo fusilaran de inmediato, por traidor, porque no aceptaba la firma de las capitulaciones. Y en la madrugada del 31 de julio, estando dormido Miranda, irrumpen en su habitación quienes le hacen preso: Bolívar, Chatillón y Montilla. Y entonces Miranda pide la linterna a su asistente. El de su asistencia era un muchacho que era nada menos que Carlos Zublete y, entonces, iluminó los rostros de sus captores.
+Incluso Bolívar propuso que lo fusilaran de inmediato, por traidor, porque no aceptaba la firma de las capitulaciones. Y en la madrugada del 31 de julio, estando dormido Miranda, irrumpen en su habitación quienes le hacen preso: Bolívar, Chatillón y Montilla. Y entonces Miranda pide la linterna a su asistente. El de su asistencia era un muchacho que era nada menos que Carlos Soublette y, entonces, iluminó los rostros de sus captores.
 
 Y entonces viene esa leyenda, esa anécdota en la que dijo su famosa frase: "Bochinche, bochinche, esta gente no sabe hacer sino bochinche". Y de las Casas, siguiendo instrucciones de Monteverde, se lo entrega a Cerveris, el español y al realista. Allí va a estar la cárcel de La Guaira en enero de 1813, trasladado al castillo de San Felipe, luego es San Felipe en Puerto Cabello, después ha enviado al Castillo del Morro en Puerto Rico y llega en diciembre de 1814 a la cárcel de La Carraca, al arsenal de La Carraca en Cádiz.
 

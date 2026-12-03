@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-los-del-podio-4--Sunil-Daryanani-e3o3i6u"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/124946078/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-30%2F430833072-44100-2-ad02894d63783.m4a"
 palabras: 5796
-sha256_transcripcion: "ff21cd236203875b88f5563729361494ba8930548264601bd1c3ac75bbe56c90"
+sha256_transcripcion: "9fae9a7bd92a1ca2b333450356d2020485ecb17f1a943d11a6987094e06cf523"
 ---
 
 # Serie Los del Podio I 4. Sunil Daryanani
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com.
 
 Bienvenidos todos a Venezolanos, un programa sobre el país y su historia, en esta nueva temporada de Los del Podio. Hoy vamos a conversar con el doctor Sunil Daryanani, un eminente oncólogo venezolano formado en Venezuela y en Inglaterra, y que, a pesar de ese nombre que tiene, es más venezolano que la arepa, aunque ustedes no lo crean. Bienvenido, doctor Daryanani.
 
@@ -36,7 +36,7 @@ Ah, tu abuelo.
 
 Sí.
 
-Pero el padre de Mohamed o de Padma.
+¿Pero el padre de Mohamed o de Padma?
 
 Sí, el papá de mi papá, Mohamed. Mi abuelo Larchand vino a Venezuela a buscar fortuna. Él venía de Curazao como joyero y cruzó pensando que tenía todo un continente delante. «¿Qué hago yo en una islita?». Y vino a Venezuela, bajó hasta Bolívar y, creo que con dos o tres ataques de paludismo, dijo: «Suficiente». Y estamos hablando de los años 40.
 
@@ -90,7 +90,7 @@ No, nunca el hindi. Mis padres hablaban sindhi, que es el dialecto de ellos, y e
 
 Cuando no querían que ustedes se enteraran de algo.
 
-Y en casa se hablaba inglés y se hablaba español, siempre con el énfasis en el español. Yo siempre admiro que mi mamá, sin haber hablado una palabra de español, pudo hablar español con una nativa.
+Y en casa se hablaba inglés y se hablaba español, siempre con el énfasis en el español. Yo siempre admiro que mi mamá, sin haber hablado una palabra de español, pudo hablar español como una nativa.
 
 Totalmente. La conocí, fue mi alumna, una mujer extraordinaria, Padma Daryanani, además campeona latinoamericana de bridge.
 

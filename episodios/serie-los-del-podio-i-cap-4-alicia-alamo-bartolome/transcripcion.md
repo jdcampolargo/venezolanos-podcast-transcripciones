@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-4-alicia-alamo-bartolome"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-4--Alicia-Alamo-Bartolom-e1uv16f"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/65028751/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F65028751%2F42d3dfd8f23cb3cead226e48b5f9798a.m4a"
-palabras: 7036
-sha256_transcripcion: "3f7a54287dad4515e3171d1512b56c5b167f8dcb8dbb1fc3f17d5f6e7e40ed7f"
+palabras: 7034
+sha256_transcripcion: "93dbefb4c92306db2b6dceb079eda0b566137d9f72d496de718ba221567a21c0"
 ---
 
 # Serie Los del podio I. Cap 4. Alicia Alamo Bartolomé
@@ -204,7 +204,7 @@ Sí, hasta ni me acuerdo lo que escribía. Claro, son muchos años escribiendo c
 
 Ahora tengo don Fija, El Impulso de aquí tiene más de 20 años, tienen no sé cuánto. Yo creo que tienen bastante más, bastante más, yo creo eso por los años 80 que yo empecé.
 
-Cuarenta años puede tener esa columna fácilmente y es una herencia del papá, bueno, si le le pusieron el mismo nombre que tenía papá. Él me escribía de aquí a El Impulso y se llamaba El Guay del Turbio, correcto. Y yo agarré en la misma... ¿en la misma nombre?
+Cuarenta años puede tener esa columna fácilmente y es una herencia del papá, bueno, si le pusieron el mismo nombre que tenía papá. Él me escribía de aquí a El Impulso y se llamaba El Guay del Turbio, correcto. Y yo agarré en la misma... ¿en la misma nombre?
 
 Exactamente, El Guay del Turbio se llama la columna. ¿Qué tal?, ¿qué tal?
 
@@ -234,7 +234,7 @@ Bueno, hubiera sido difícil si no hubieras sido justo rica, porque inmediatamen
 
 En cambio el contraste cuando llegué aquí fue al revés, embarguecimiento no muy bien, pero ahí primero la primera que estudié con Marones, claro, porque el liceador a un mixi, sí, y después con al Consejo de Tarbe, sí, fue muy duro porque ahí conseguí con un grupo de muchachas que son amigísimas.
 
-Fueron amiguisimas mía, me queda una, creo que todos se han muerto entonces. Pero al principio sentí como, no como, me rechazaba, ¿por qué? Porque el caraqueño es muy levantado el arige. Ah, mira tú, mira tú. Entonces me llegaban a pasar cosas, por ejemplo, había una que celebraba sus 15 años con una fiesta y delante de mí invitó a todas menos a mí, como si hubiera pintado en la pared.
+Fueron amiguísimas mía, me queda una, creo que todos se han muerto entonces. Pero al principio sentí como, no como, me rechazaba, ¿por qué? Porque el caraqueño es muy levantado el arige. Ah, mira tú, mira tú. Entonces me llegaban a pasar cosas, por ejemplo, había una que celebraba sus 15 años con una fiesta y delante de mí invitó a todas menos a mí, como si hubiera pintado en la pared.
 
 Y después no me gustaban tampoco que eran como muy niñas, yo estaba acostumbrada a ser muy madura ya, todo lo que me haya pasado, claro, no entiendes, algo que fue una cosa seria para nosotros todos. Yo era como madura, entonces me sentía con ellas y hacía una cantidad entérica de la muchacha.
 
@@ -384,6 +384,6 @@ Así es. Fanatismo religioso, político, bueno, lo que sea... no me gusta. Depor
 
 Y la doy poco con la pandemia, por el lado de él. Bueno, muchísimas gracias y Alicia Álamo está en El Podio con medalla de oro seguramente.
 
-Ay, qué bueno, es la primera que gano. Despedimos nuestro programa Venezolanos en esta serie titulada Los del podio. Recordemos que este programa es posible gracias al equipo conformado por Isabela y Turrisa, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo, quien está aquí en la dirección técnica.
+Ay, qué bueno, es la primera que gano. Despedimos nuestro programa Venezolanos en esta serie titulada Los del podio. Recordemos que este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo, quien está aquí en la dirección técnica.
 
-Nos pueden seguir en la transmisión en vivo en la página MundoUR.com y además nos pueden seguir en arroba mundourweb, arroba Radio Escuela UR y arroba Rafaela Rice en Twitter. Recuerden que Venezolanos ya está disponible en el canal de YouTube de Unión Radio Cultural. Hasta nuestro próximo encuentro.
+Nos pueden seguir en la transmisión en vivo en la página MundoUR.com y además nos pueden seguir en arroba mundourweb, arroba Radio Escuela UR y arroba Rafael Arráiz en Twitter. Recuerden que Venezolanos ya está disponible en el canal de YouTube de Unión Radio Cultural. Hasta nuestro próximo encuentro.

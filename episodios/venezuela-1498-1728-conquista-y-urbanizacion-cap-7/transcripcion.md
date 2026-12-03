@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1498-1728-conquista-y-urbanizacion-cap-7"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1498-1728--Conquista-y-Urbanizacin--Cap-7-e6mvro"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6044984/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fa83fc91aa4098fc4dee0d52e6abae077.m4a"
-palabras: 5101
-sha256_transcripcion: "702335997208b4cf80b5238c8d62ae97430a69497bc60ed2315a3f272a24aaf6"
+palabras: 5102
+sha256_transcripcion: "ee7c8b8024189cfe080199b4542aaccf3157e43f18b4afcfcd66f695f145d351"
 ---
 
 # Venezuela: 1498-1728. Conquista y Urbanización. Cap 7
@@ -48,7 +48,7 @@ Que no son pocos años y fueron años en las relaciones entre la gobernación, l
 
 El contraste entre Rojas y Osorio no puede ser mayor. Por cierto, los dos mueren en el mismo año, en el año 1600: cuando muere Rojas es unanimemente odiado por todos, mientras el otro es amado por todos. Incluso se comenta que la muerte de Osorio provocó un llanto multitudinario en los esclavos africanos en Santo Domingo porque llegaron a considerarlo su protector más que su verdugo. Lo amaban, y por todas sus ejecutorias y por la consideración que tuvo con ellos.
 
-Esta gobernación de Osorio, junto con la de Pimentel, va a ser de las más largas que contemos en el siglo XVI que estamos trabajando. Una gobernación de ocho años, porque Osorio fue tan querido; bueno, pues precisamente por lo contrario que fue odiado Rojas. Osorio lo primero que hizo fue respetar y trabajar con el cabildo, respetarlos de la manera más escrupulosa y trabajar con ellos, no los enfrentó. Al revés, el plan de gobierno que desarrolla Osorio lo hace de acuerdo con los cabildantes, en combinación con ellos, en diálogo con los cabildantes, lo que es evidentemente una forma inteligente de hacer las cosas.
+Esta gobernación de Osorio, junto con la de Pimentel, va a ser de las más largas que contemos en el siglo XVI que estamos trabajando. Una gobernación de ocho años. ¿Por qué Osorio fue tan querido? Bueno, pues precisamente por lo contrario que fue odiado Rojas. Osorio lo primero que hizo fue respetar y trabajar con el cabildo, respetarlos de la manera más escrupulosa y trabajar con ellos, no los enfrentó. Al revés, el plan de gobierno que desarrolla Osorio lo hace de acuerdo con los cabildantes, en combinación con ellos, en diálogo con los cabildantes, lo que es evidentemente una forma inteligente de hacer las cosas.
 
 Este hombre hace lo contrario, lleva el camino del diálogo, el camino del entendimiento, la cordialidad, y sus resultados son extraordinarios. Logra organizar las ordenanzas, incluso convoca a un encuentro o un congreso de procuradores de todos los cabildos. Y esta fue la primera vez que eso ocurrió, que se reunieron todos los procuradores de los cabildos, procurándose, valga la redundancia, acciones colectivas para sus provincias. Y sobre todo, fueron reunidos para hacerle peticiones a la corona española, peticiones que fuesen comunes a todos los cabildos de las provincias que en el futuro serían la Capitanía General de Venezuela y después la República de Venezuela.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-los-del-podio-III--Ben-Am-Fihman--Cap-9-e2k3lcq"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/87200602/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-4-25%2F378738128-44100-2-fadc486b4ffb7.m4a"
 palabras: 5072
-sha256_transcripcion: "3115f318263e1fee74212d7a261860045c194bb2d28f6bc79ddb36cf20f63624"
+sha256_transcripcion: "52bf3f9fd2d23d4a6f6a34f2fdb72fca4e7951080ec869fdc389b9184d717bd7"
 ---
 
 # Serie los del podio III. Ben Amí Fihman. Cap 9.
@@ -126,13 +126,13 @@ Yo recuerdo un programa con Alexandra Cariani, también recuerdo o al menos teng
 
 Así es. El siguiente que lo produjo, fíjate que Exceso desde su inicio, porque fue empezando Exceso que creamos el programa con Alexandra Cariani. Ese programa se llamaba Boulevard y en realidad eran semblanzas de grandes personajes del cine, del teatro, inclusive fuera de la farándula también, en fin. Lo que hacen las grandes revistas como New York, etcétera, pero hecho en radio y nos dio muchas satisfacciones sobre todo por la presencia de Alexandra Cariani, que tenía una evidente vocación no explotada por este medio.
 
-El medio de la radio, y ella quedó enganchada en el mundo de la radio. Yo me retiré, ella quedó con el programa un tiempo, siempre producido por Exceso, después se independizó y continuó, no sé si hasta hoy, pero sí. Hasta hoy tiene un programa de radio y ya nació para eso, mira qué bien se reveló ahí. Bueno, ven en la próxima parte del programa que es la última, vamos a que nos refieras los últimos 20 años de tu vida cuando ya vendes Exceso, Cocina y Vino, te vas a vivir a París donde tienes ya muchos años viviendo, y retomas tu veta de escritor.
+El medio de la radio, y ella quedó enganchada en el mundo de la radio. Yo me retiré, ella quedó con el programa un tiempo, siempre producido por Exceso, después se independizó y continuó, no sé si hasta hoy, pero sí. Hasta hoy tiene un programa de radio y ya nació para eso, mira qué bien se reveló ahí. Bueno, Ben, en la próxima parte del programa que es la última, vamos a que nos refieras los últimos 20 años de tu vida cuando ya vendes Exceso, Cocina y Vino, te vas a vivir a París donde tienes ya muchos años viviendo, y retomas tu veta de escritor.
 
 Tu veta literaria, y has estado entregando novelas, libros de crónica, de entrevistas como este Casa Mayor. Estamos conversando con Benamí Fihman. ¡Y ya regresamos! En breve continúa Venezolanos. Somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural.
 
 Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre el espacio pueden escribirnos al correo rafaelarraiz@hotmail.com y en Twitter, arroba RafaelArraiz. Somos Unión Radio Cultural. Estamos de regreso con Venezolanos.
 
-Somos Unión Radio Cultural. Estamos conversando con Benamí Fihman y hemos intentado recorrer su vida, una vida riquísima de muchísimas realizaciones en el mundo cultural, literario y periodístico. Hay un punto de inflexión importante, ¿ven? Y es cuando tú decides irte a París, te instalas allá y retomas tu veta de escritor.
+Somos Unión Radio Cultural. Estamos conversando con Benamí Fihman y hemos intentado recorrer su vida, una vida riquísima de muchísimas realizaciones en el mundo cultural, literario y periodístico. Hay un punto de inflexión importante, ¿Ben? Y es cuando tú decides irte a París, te instalas allá y retomas tu veta de escritor.
 
 ¿Cómo fue ese proceso? Bueno, yo creo que la lucidez en mi casa la tiene mi esposa María Solpe de Schell y ella tiene una innata capacidad de vislumbrar el futuro, solo con los datos que la realidad le ofrece. Ella se dio cuenta de que el medio impreso se estaba aproximando a una suerte de abismo e hizo todo lo posible porque las revistas, la editorial Exceso, pudiera conseguir un comprador, temiendo que no tuviéramos nosotros los riñones necesarios para aguantar lo que se venía encima.
 
@@ -144,7 +144,7 @@ Yo había mantenido, como te digo, una relación desde los años 90, comienzo de
 
 Y bueno, explícame más, le pedí yo cuando regresé a Caracas, me lo contó María Sol y terminé, una vez se vendió Exceso, aceptando la propuesta. Cosa que me permitió irme de Venezuela a Francia con una visa de trabajo, cosa que es muy difícil de obtener, y más cuando yo fui a ver al cónsul y me dijo mira, eso le puede tomar entre dos y cuatro años, y demoró un par de meses. Imagina, yo conseguí esa.
 
-Ahora, ven, no podemos dejar de hablar antes que termine el programa, que nos quedan minutos de, en estos últimos años en Venezuela tuyos, te ocupaste mucho de la Academia Venezolana de Gastronomía, fuiste presidente, grave error, pero fuiste, ¿lo disfrutabas mucho? Sí, pero contrariamente a la costumbre venezolana, una costumbre que nos viene por lo menos del siglo XIX, yo renuncié una vez reelecto.
+Ahora, Ben, no podemos dejar de hablar antes que termine el programa, que nos quedan minutos de, en estos últimos años en Venezuela tuyos, te ocupaste mucho de la Academia Venezolana de Gastronomía, fuiste presidente, grave error, pero fuiste, ¿lo disfrutabas mucho? Sí, pero contrariamente a la costumbre venezolana, una costumbre que nos viene por lo menos del siglo XIX, yo renuncié una vez reelecto.
 
 Es decir, en el segundo período acepté, con mucha presión de ser candidato a mi reelección, me reeligieron y yo renuncié. Renuncié por muchas razones y terminé entre otros porque ya tenía la idea de venta de la revista y que entre las posibilidades que existían era abandonar el país por un tiempo. Bueno, sí, tuve esa experiencia y no sé si lo hice bien o mal.
 
@@ -160,6 +160,6 @@ No fue fácil porque hubo personas que se identificaron con los personajes de la
 
 Esa persona obstaculizó esa publicación y tuvo realmente Todman que a través... Carsten Totman, el editor, yo creo en parte por la influencia de Alfredo Chacón, que como que pertenecía al comité editorial de Totman y que le gustó, a quien le gustó la novela y empujó. Venció los miedos que podía a lo mejor haber inspirado las lecturas en el editor y terminó saliendo afortunadamente acá en Venezuela y luego el reto fuera, en Miami.
 
-Y ahora después de Casa Mayor ¿qué viene? Ven, un minuto que nos queda del programa, que se nos ha hecho cortísimo... Yo no soy brujo, pero estás trabajando en el horno. Tengo como tres cosas, no en el horno porque eso es demasiado avanzado, tengo en la mesa de trabajo, cortado ya en pedacitos los ingredientes para volver a metáfora gastronómica o culinaria. Varias cosas, una de ellas sería el segundo volumen de Casa Mayor y tengo un título provisional para empaparme, lo podría citar, que es Las 15 letras.
+Y ahora después de Casa Mayor ¿qué viene? Ben, un minuto que nos queda del programa, que se nos ha hecho cortísimo... Yo no soy brujo, pero estás trabajando en el horno. Tengo como tres cosas, no en el horno porque eso es demasiado avanzado, tengo en la mesa de trabajo, cortado ya en pedacitos los ingredientes para volver a metáfora gastronómica o culinaria. Varias cosas, una de ellas sería el segundo volumen de Casa Mayor y tengo un título provisional para empaparme, lo podría citar, que es Las 15 letras.
 
 Ah, ¿el hotel de allá de Macuto? No, no, es el título del libro, no tiene nada que ver con el Hotel de Macuto. Bueno, muchísimas gracias, Benamí Fihman, ha sido un gusto, un placer que en esta visita a Venezuela hayas accedido a conversar con nosotros. En este programa Los del Podio 3, en esta tercera temporada, muchas gracias Benamí y nosotros nos despedimos hasta nuestro próximo encuentro.

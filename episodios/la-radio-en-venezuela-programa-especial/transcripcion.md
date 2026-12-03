@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/la-radio-en-venezuel
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-radio-en-Venezuela--Programa-especial-e2v41pv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/98747647/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-19%2F395188471-44100-2-6ad0df1684157.m4a"
 palabras: 8107
-sha256_transcripcion: "d9ea82ddcbda6e1d33190fdde4f9b30cf0d2fe7c47e252e65b75ace1ed8b37b6"
+sha256_transcripcion: "5a10675b634bb8859d30a98bf871b6de8ddde5bb173fbad1dbe54de9550297fc"
 ---
 
 # La radio en Venezuela. Programa especial
@@ -38,9 +38,9 @@ Yo digo: "Porque quiero que el señor que hace el programa no pierda el puesto",
 
 Después de grabarlo, afortunadamente regresó. Yo lo seguí escribiendo y regresó a manos de Rafael Guillermo como locutor, pero parecía que alguien escuchó lo que yo hice y les pareció que no estaba mal. Entonces me ofrecieron grabar unos micros y arranqué grabando micros del Libertador. Muy bien.
 
-Bueno, también recordemos algo que puede ser interesante para la audiencia. La primera radio que hubo en Venezuela se llamó Aire, en tiempos del general Gómez. Y con una modalidad muy extraña que la llevó a un fracaso inmediato. Duró al aire año y medio. La modalidad era que tú pagabas una suscripción.
+Bueno, también recordemos algo que puede ser interesante para la audiencia. La primera radio que hubo en Venezuela se llamó AYRE, en tiempos del general Gómez. Y con una modalidad muy extraña que la llevó a un fracaso inmediato. Duró al aire año y medio. La modalidad era que tú pagabas una suscripción.
 
-Por supuesto, casi nadie pagó la suscripción de Aire y esa estación desapareció. No voy a decir que tienes recuerdo de eso, Gustavo, pero tienes referencias. Sí, sí, tengo referencia... Quizás Enrique sí tiene un recuerdo más claro, ¿no?
+Por supuesto, casi nadie pagó la suscripción de AYRE y esa estación desapareció. No voy a decir que tienes recuerdo de eso, Gustavo, pero tienes referencias. Sí, sí, tengo referencia... Quizás Enrique sí tiene un recuerdo más claro, ¿no?
 
 Yo recuerdo gente desde tanto tiempo. Yo tengo un amigo que fue gran locutor, José Sánchez, y a veces me da cosas para llamar a alguien porque ya se han muerto todos. Es terrible. Yo, por ejemplo, en estos días estaba haciendo un micro que sale por esta emisora sobre el rey del cuatro, Jacinto Pérez, y es tan interesante. Yo recuerdo con Radio Rumbos, Silencio, cuando yo estaba jovencito en Rumbos, en el acto de entregar los premios y tal, y había un señor de frac con cuatro y ese era Jacinto Pérez.
 
@@ -166,7 +166,7 @@ Entonces toman aquello y levantan además con el apoyo del jefe en producción y
 
 No, es la mañana, a las 8 de la mañana. Entonces arrancaba con Renny a las ocho de la mañana con apenas una hora y aquello definitivamente le sintonizaba una locura. Renny no era hacer muchos comerciales en la radio, no lo necesitaba, él tenía otros comerciales que hacía o otro recurso. Otros ingresos... Sí, ya tenía otros ingresos que no necesitaban eso, pero sí le dejaba a la radio una altísima sintonía y un interés muy grande a las agencias de publicidad ahí, a los productores y a las casas que manejaban la venta y distribución de comerciales que compraran en esa emisora porque ese emisor era importante.
 
-Bueno, vamos a hacer una pausa, vamos a la última parte del programa. Acabas de nombrar un hombre importante en la radio como fue Renny Otolina, aunque venía de la televisión realmente, aunque sus inicios fueron en la radio también. Sí, mucha gente dice que él no era un hombre, vamos a decir, completamente de radio, pero terminó gustándole mucho. Sí, y antes de la televisión hizo radio. Él comenzó siendo un muchacho en los comerciales que yo lo oí. Yo no, ya les antele un producto por pelo cobrado en 12 minutos y yo lo escuchaba, la manera de decir cómo subía, una maravilla o una cosa maravillosa era. Bueno...
+Bueno, vamos a hacer una pausa, vamos a la última parte del programa. Acabas de nombrar un hombre importante en la radio como fue Renny Ottolina, aunque venía de la televisión realmente, aunque sus inicios fueron en la radio también. Sí, mucha gente dice que él no era un hombre, vamos a decir, completamente de radio, pero terminó gustándole mucho. Sí, y antes de la televisión hizo radio. Él comenzó siendo un muchacho en los comerciales que yo lo oí. Yo no, ya les antele un producto por pelo cobrado en 12 minutos y yo lo escuchaba, la manera de decir cómo subía, una maravilla o una cosa maravillosa era. Bueno...
 
 Ya regresamos con esta conversa sobre la radio en el mundo y en Venezuela. En breve continúa, Venezolanos, somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para algunas sugerencias sobre este espacio, pueden escribirnos al correo rafaelarraiz@hotmail.com. Somos Unión Radio Cultural. Estamos de regreso con Venezolanos, somos Unión Radio Cultural.
 

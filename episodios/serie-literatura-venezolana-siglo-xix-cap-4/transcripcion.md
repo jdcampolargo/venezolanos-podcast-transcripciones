@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "literatura-venezolana"
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-literatura-venezolana-siglo-xix-cap-4"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Literatura-Venezolana-Siglo-XIX--Cap-4-e1q59o9"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/59991241/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F59991241%2Fa65847786ce7e9b73e38c272ad6b0bcc.m4a"
-palabras: 5385
-sha256_transcripcion: "05f0e8008a9f6cfebca01e250f365415ed0661f8451058fd3f141000833eb62e"
+palabras: 5384
+sha256_transcripcion: "3c53c1f03af31ddb03689441a6826ab7f46eee7e4a347074414bf1202e7d6c03"
 ---
 
 # Serie Literatura Venezolana Siglo XIX. Cap 4.
 
 ## Transcripción
 
-Rafael Arráiz Lucca. Transmisión en vivo en www.mundour.com, debes buscar la pestaña de Radio en Vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos puedes seguir en arroba MundoURWeb, en arroba RadioEscuelaUR y en arroba Rafaela Rice en Twitter. Mi número de productor nacional independiente 30.720. En esta serie que venimos desarrollando este es el cuarto capítulo.
+Rafael Arráiz Lucca. Transmisión en vivo en www.mundour.com, debes buscar la pestaña de Radio en Vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos puedes seguir en arroba MundoURWeb, en arroba RadioEscuelaUR y en arroba Rafael Arraiz en Twitter. Mi número de productor nacional independiente 30.720. En esta serie que venimos desarrollando este es el cuarto capítulo.
 
 En el anterior estábamos revisando el primer romanticismo venezolano como corriente literaria, por supuesto, y estuvimos viendo la poesía de Francisco Guaicaipuro Capardo. Y ahora vamos a verla de Domingo Ramón Hernández, que vive entre 1829 y 1893; se le tiene como al poeta más popular del siglo XIX después de Abigail Lozano. A diferencia de muchos de sus compañeros de ruta, su vida no dibujó un arco romántico en lo que a epopeya se refiere. Recuerdan que en programas anteriores hemos dado señas, anécdotas de las vidas de estos personajes, que también tuvieron vidas románticas y probablemente allí estuvo su comunión con las mayorías.
 
@@ -44,7 +44,7 @@ Si Bello en su tarea fundacional abraza el discurso neoclásico, Pérez Bonalde 
 
 Pero antes de entrar de lleno en esta polémica vamos a examinar el trayecto de Pérez Bonalde. Nace en 1846 y muere en 1892 en Caracas, en el seno de una familia liberal, me refiero al Partido Liberal venezolano del siglo XIX, y por eso experimenta un primer destierro en 1861, cuando su familia se ve impelida, necesitada de emigrar a Puerto Rico. Para entonces las primeras nociones de la lengua alemana ya las ha tenido Pérez Bonalde gracias a la amistad de sus padres con Carlos Sape. De modo que entre sus 15 y sus 18 años Pérez Bonalde vive en Puerto Rico y luego se mudan a Santo Tomás, y regresa a Caracas cuando las condiciones cambian en 1864, pero esto vamos a verlo en la próxima parte del programa.
 
-Ya regresamos. En breve continúa Venezolanos. Somos Unión Radio Cultural. ¿Estás escuchando Unión Radio Cultural? Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaela rice arroba hotmail punto com. Y en Twitter, arroba Rafaela Rice. Somos Unión Radio Cultural.
+Ya regresamos. En breve continúa Venezolanos. Somos Unión Radio Cultural. ¿Estás escuchando Unión Radio Cultural? Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz arroba hotmail punto com. Y en Twitter, arroba Rafael Arraiz. Somos Unión Radio Cultural.
 
 Estamos de regreso con Venezolanos. Somos Unión Radio Cultural. Bien, les decía en la parte anterior del programa que la vena poética comienza a manifestarse con un poema que se titula Una lágrima más, que fue escrito en 1864, el mismo año en que comienza a ayudarse económicamente impartiendo clases de piano. Tocaba muy bien el piano. Luego anualmente va publicando uno o más poemas en los periódicos de su tiempo, aunque en 1870 de nuevo sale al exilio y esta vez la causa del exilio es la llegada al poder de Guzmán Blanco.
 
@@ -62,7 +62,7 @@ Pero además ocurre un diálogo entre el hijo que vuelve y se confiesa, y la mad
 
 Y lejos, muy lejos de haber llevado una vida menesterosa o una vida de un clochard que hubiese calzado dentro del espíritu romántico, realmente Pérez Bonalde consigue un trabajo que supo mantener a lo largo de toda su vida en Nueva York. Trabajo muy particular: era comisionista, es decir, representante viajero de una firma que vendía perfumes, esa firma se llamaba Laman and Kemp. El sueldo que él devengaba y las comisiones que obtenía le permitieron llevar una vida más que digna en Manhattan. Pero le dieron algo todavía más precioso.
 
-Le entregaron el mundo porque gracias a la firma Pérez Bonalde tenía que hacerse un trotamundos vendiendo los perfumes, y fue así como se enriqueció con todo tipo de aventuras y vicisitudes en África, Europa e Asia. Hasta un naufragio abandonando un puerto ruso lo detuvo por semanas en Escandinavia. La verdad es que ha debido pasarle de todo en años viajando por todas partes vendiendo perfumes. Han debido ocurrir desde aquellos amores del marinero que toca un puerto y se va hasta la relación amistosa con los escritores de su tiempo.
+Le entregaron el mundo porque gracias a la firma Pérez Bonalde tenía que hacerse un trotamundos vendiendo los perfumes, y fue así como se enriqueció con todo tipo de aventuras y vicisitudes en África, Europa y Asia. Hasta un naufragio abandonando un puerto ruso lo detuvo por semanas en Escandinavia. La verdad es que ha debido pasarle de todo en años viajando por todas partes vendiendo perfumes. Han debido ocurrir desde aquellos amores del marinero que toca un puerto y se va hasta la relación amistosa con los escritores de su tiempo.
 
 Además, en la profundización de su cultura musical, que llegó a ser francamente asombrosa. Y si el cosmopolitismo del modernismo en muchos casos iba a ser un proyecto, en Pérez Bonalde era una realidad, porque si alguien era cosmopolita en la vida que llevaba, era el propio Pérez Bonalde. Y volvamos a Vuelta a la patria, que no es fruto de un destierro relámpago. Es el fruto de largos años haciendo alma lejos de la tierra, de la tierra donde nació.
 
@@ -112,7 +112,7 @@ Y ambas son una contundente elección para Tejera: una severa instrucción acerc
 
 Por favor, la modernidad de Pérez Bonalde precisamente es la que Tejera no comprende. Afirma Tejera: "Revelaba el poeta en sus primeros ensayos aquellas hermosas creencias cristianas que aprendió de sus padres y su imaginación parecía abrirse como flor de ricos aromas y de colores más durables. Empero parece que la lectura de cierta literatura moderna desesperada le robó poco a poco la nativa fragancia y desvaneció las bellas tintas de su cáliz". Bueno, esto es inaceptable.
 
-Está haciendo una lectura moral católica de la poesía de Pérez Bonalde, algo que verdaderamente no puede hacerse. Y lo cito para que veamos cómo puede confundirse un tema con otro y como no se deslinda propiamente la obra artística de la religión que, según Tejera, es la que debe profesar, la que debe cultivar Pérez Bonalde. En la última parte del programa veremos el final de la vida de este gran poeta. Para alguna sugerencia sobre este espacio, pueden escribirnos al correo rafaelarraiz@hotmail.com y en Twitter, arroba Rafaela Rice. Somos Unión Radio Cultural.
+Está haciendo una lectura moral católica de la poesía de Pérez Bonalde, algo que verdaderamente no puede hacerse. Y lo cito para que veamos cómo puede confundirse un tema con otro y como no se deslinda propiamente la obra artística de la religión que, según Tejera, es la que debe profesar, la que debe cultivar Pérez Bonalde. En la última parte del programa veremos el final de la vida de este gran poeta. Para alguna sugerencia sobre este espacio, pueden escribirnos al correo rafaelarraiz@hotmail.com y en Twitter, arroba Rafael Arraiz. Somos Unión Radio Cultural.
 
 Bien, y entonces de pronto la familia de Pérez Bonalde deja de tener noticias del poeta. Y se sospecha lo peor, pero finalmente se sabe que está recluido en un sanatorio en Nueva York, un sanatorio para morfinómanos; su hermana Elodia, a quien está dedicado el poema Vuelta a la patria, viaja hasta Manhattan y puede verlo. La intención que tiene es traerlo de vuelta a casa, pero los médicos determinan que la terapia indicada es permanecer en una larga cuarentena. Y allí está un año hasta que zarpa hacia sus costas queridas en 1889, aparentemente restablecido y ya preservado de su adicción.
 
@@ -140,6 +140,6 @@ Algunos críticos e historiadores que le ponen mucha atención a las luchas de p
 
 Dice: "Para el parnaciano la poesía es el arte de versificar con propiedad, delicadeza y corrección". ¡La propia definición está diciendo que no es más que una de las calidades en la poesía! Pero el parnaciano no piensa gran cosa en conmover, en impulsar la meditación o desatar las lágrimas, o regocijar el espíritu con su rasgo de ingenio. Su ahínco lo pone en deslumbrar y causar admiración por la belleza del verso y de la rima, la armonía del ritmo y la viveza, el brillo del colorido.
 
-Terminamos este programa con estas palabras de Julio Calcaño. En nuestro próximo encuentro, en el quinto capítulo de esta historia de la literatura venezolana del siglo XIX, nos encontraremos. Y este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaquiblada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. También puedes seguir la transmisión en vivo en www.mundour.com, debes buscar la pestaña de Radio en Vivo, bajar y darle clic en Unión Radio 90.3.
+Terminamos este programa con estas palabras de Julio Calcaño. En nuestro próximo encuentro, en el quinto capítulo de esta historia de la literatura venezolana del siglo XIX, nos encontraremos. Y este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. También puedes seguir la transmisión en vivo en www.mundour.com, debes buscar la pestaña de Radio en Vivo, bajar y darle clic en Unión Radio 90.3.
 
-Recuerda que nos puedes seguir en arroba MundoURWeb, en arroba RadioEscuelaUR y en arroba Rafaela Rice en Twitter. Mi número de productor nacional independiente 30.720.
+Recuerda que nos puedes seguir en arroba MundoURWeb, en arroba RadioEscuelaUR y en arroba Rafael Arraiz en Twitter. Mi número de productor nacional independiente 30.720.

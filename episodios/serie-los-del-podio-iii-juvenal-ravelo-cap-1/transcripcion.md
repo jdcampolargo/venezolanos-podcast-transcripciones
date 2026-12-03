@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-III--Juvenal-Ravelo--Cap-1-e2ha9tm"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/84272502/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-20%2F371525311-44100-2-00efd788bec57.m4a"
 palabras: 5433
-sha256_transcripcion: "e330c38f40b2e98ab5eb65da314df28ca43cd7c00aa948aa1da9dc671074b896"
+sha256_transcripcion: "b69504d83d10def2ab122b0552c2e2f8ef93c0608c2f77c1d6b34def8bbde9cb"
 ---
 
 # Serie Los del podio III. Juvenal Ravelo. Cap 1.
@@ -40,7 +40,7 @@ De esa manera, en 1953, hice un primer viaje para buscar a mi tía y logré cons
 
 ¿Y llegaba allá a Caripito? A Caripito, y mi padre la recibía porque trabajaba con la empresa petrolera, hacía toda la publicidad que necesitaban en la empresa, la hacía y allí salía mucha información. Y Carlos Cruz-Diez trabajaba en las revistas también, era el diseñador gráfico de las revistas, claro, cómo no, por eso yo empecé a conocer muchos artistas porque se publicaban muchos trabajos sobre los artistas, sobre el Reverón, sobre Héctor Poleo y sobre todas esas generaciones.
 
-Bueno, ¿y la página de arte nacional que creó Miguel Otero Silva? La página de artes allí publicaba todo lo que tenía que ver con las artes plásticas y la pintura venezolana, pues las pinturas que estaban desarrollándose. Y cuando yo logro ingresar, ese mismo año, a la escuela producto del encuentro con mi tía Lila, Lila Perfetti en el apellido de mi padre, ¿no? Yo tengo el apellido de mi madre, es Ravelo, pero mi padre, mi abuelo era Corso, mi abuelo paterno, mi padre tenía el apellido Perfetti.
+Bueno, ¿y la página de arte nacional que creó Miguel Otero Silva? La página de artes allí publicaba todo lo que tenía que ver con las artes plásticas y la pintura venezolana, pues las pinturas que estaban desarrollándose. Y cuando yo logro ingresar, ese mismo año, a la escuela producto del encuentro con mi tía Lila, Lila Perfetti es el apellido de mi padre, ¿no? Yo tengo el apellido de mi madre, es Ravelo, pero mi padre, mi abuelo era Corso, mi abuelo paterno, mi padre tenía el apellido Perfetti.
 
 Claro. Ese nombre italiano viene porque la isla de Córcega era italiana originalmente y pasó a manos de Francia. A manos de Francia y mis bisabuelos... No, bisabuelo no, es mi abuela. Era ya allá, pues, Corso carupanero, probablemente. En la isla de Córcega, sí. ¿Entró por Carúpano o por Río Caribe? Entró por el Golfo de Paria, en Yaguaraparo, y allá nació mi padre y mi madre nació en Yaguaraparo.
 
@@ -62,7 +62,7 @@ Bueno, por razones económicas. Resulta que yo hago este primer año y también 
 
 Ese es Juvenal, yo dije contra nadie, y me llama a mí por el nombre: aquí este tiene que ser de Caripito. Exactamente, era uno de los compañeros de estudio que se había venido con su padre. Sí, habían venido para Caracas. Bueno, nos conseguimos, Simón Miranda se llamaba él, bueno, y me dice: oye, ¿qué estás haciendo en Caracas? Le cuento todo.
 
-Me dice, vamos, como era sábado tenía el tiempo, pues yo le dije sí, sí, dispongo de tiempo. Él me dijo: yo quiero que vayamos para que mi mamá te vea porque éramos muy amigos nosotros ahí en Caripito. Bueno, y fuimos allá, y cuando yo he hecho el cuento que tengo que viajar todos los días a Caracas, La Guaira-Caracas, me dieron: mire, vamos a hacer lo siguiente. Su mamá me dijo: usted se va a venir a dormir para acá.
+Me dice, vamos, como era sábado tenía el tiempo, pues yo le dije sí, sí, dispongo de tiempo. Él me dijo: yo quiero que vayamos para que mi mamá te vea porque éramos muy amigos nosotros ahí en Caripito. Bueno, y fuimos allá, y cuando yo he hecho el cuento que tengo que viajar todos los días a Caracas, La Guaira-Caracas, me dijeron: mire, vamos a hacer lo siguiente. Su mamá me dijo: usted se va a venir a dormir para acá.
 
 Para acá, ellos vivían en urbanización Urdaneta, en Catia. Claro, Lomas de Urdaneta. Sí, bueno, así lo hicimos y los viernes yo me iba a La Guaira y estaba desde el viernes en la tarde que salía, estaba sábado y domingo. Y el lunes muy temprano regresaba a la escuela y después me iba a dormir allá, y bueno, así se dio ese primer año, en esa circunstancia, pero fuerte, muy difícil, y entonces decides irte a Barquisimeto.
 

@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-rep
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-5-e3hq6nm"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/118347958/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-12%2Fafde87cb-338c-2c5c-9100-c21164badea6.mp3"
 palabras: 4464
-sha256_transcripcion: "844a2e016432e6a53b12d078cc8a6932ca1b4ce13231578879e370b29d24e608"
+sha256_transcripcion: "c96069e9c6319508db5cabd2cdfbda1b26c12479011e519cae150a0cb77fe2ca"
 ---
 
 # Serie Cronología republicana 1810-2010. Cap 5.
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como arroba pisolacultural y también puedes seguir la transmisión en vivo en www.mundour.com. Bienvenidos todos a este quinto capítulo de esta cronología republicana que venimos desarrollando, una cronología de la República de Venezuela.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como arroba pisolacultural y también puedes seguir la transmisión en vivo en www.mundour.com. Bienvenidos todos a este quinto capítulo de esta cronología republicana que venimos desarrollando, una cronología de la República de Venezuela.
 
 En 1848 comenzamos hoy con el 24 de enero, el fatídico asalto al Congreso Nacional. Pero eso va a ocurrir el 24 de enero, como les decía. Antes, el año 1847 transcurrió con el empeño de José Tadeo Monagas de ir copando todos los espacios de poder ante el desconcierto general del general Páez, como dijimos en el programa anterior.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-la-democracia-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-La-democracia-en-Venezuela--Cap-1-e23qmos"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/70129884/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F70129884%2Fcbf1b42d3a8a384f759c85ea84c9c651.m4a"
 palabras: 5179
-sha256_transcripcion: "a3e717960ff62c2fc1cdbbbf9d1237815207076da5bc45d227bc8d58618042bc"
+sha256_transcripcion: "31020f1d3656d1bf2a4d0721f8f1dbac6dfb6477a4f2ba9915fd1cd953c89b5e"
 ---
 
 # Serie La Democracia en Venezuela. Cap 1.
@@ -110,7 +110,7 @@ El Congreso le encarga al doctor Juan Germán Roscio la redacción del acta de i
 
 Fin de la cita. Lo primero: este sesgo confesional en la creación de la República de Venezuela fue corregido luego en la Constitución Nacional de 1830, la de Valencia bajo la égida de José Antonio Páez, cuando el constituyente no expresó su credo acorde con el principio laico que comporta el republicanismo liberal.
 
-Entonces el constituyente no invocó a Cristo como sí lo hace Roscio tanto en el acta de la independencia, como en la primera Constitución Nacional de la República, la aprobada por el Congreso Nacional el 21 de diciembre del 1811, redactada por Francisco Javier Ustariz y Francisco Isnardi. Lo segundo que debo observar es la expresión provincias unidas de Venezuela, es claramente federal. No podía ser de otra manera, ya que las provincias gozaban de una notable autonomía entre ellas.
+Entonces el constituyente no invocó a Cristo como sí lo hace Roscio tanto en el acta de la independencia, como en la primera Constitución Nacional de la República, la aprobada por el Congreso Nacional el 21 de diciembre del 1811, redactada por Francisco Javier Ustáriz y Francisco Isnardi. Lo segundo que debo observar es la expresión provincias unidas de Venezuela, es claramente federal. No podía ser de otra manera, ya que las provincias gozaban de una notable autonomía entre ellas.
 
 Más allá de que a partir de 1777, con la creación de la Capitanía General de Venezuela, se fundara una instancia superior e integradora para cada una de ellas, entre ellas no podía haber preeminencia alguna. De tal modo que el federalismo, como bien lo apuntó el gran historiador caraqueño, Loparra Pérez, forma parte de nuestra tradición histórica provincial y no, como algunos han creído, que el centralismo autoritario es el único sol de nuestro pasado hispánico, el federalismo también.
 
@@ -118,7 +118,7 @@ Es fácil inferir que siendo una monarquía el sistema de gobierno que tuvimos d
 
 Encima, el gobernador tenía sobre su cuello la espada de Damocles del juicio de residencia que con toda seguridad se instauraría al final de su mandato y determinaría su presente y futuro. De tal modo, aun gozando de autonomía el gobernador respondería por sus actos ante la corona. Este es un tema central, ya que la argumentación que se va a esgrimir en adelante y hasta nuestros días apunta al centralismo autoritario del esquema monárquico-colonial cuando fue, por decirlo menos, muy distinto a eso.
 
-Siempre se ha dicho que Roscio y Ustariz se inspiraron en la Constitución de los Estados Unidos, pero suele olvidarse que la Federación de nuestra primera constitución recoge nuestra tradición histórica provincial como ya hemos dicho, de modo que no solo el texto constitucional norteamericano lo inspira sino la atención a nuestra propia realidad provincial. Volvamos al acta de la independencia. Al párrafo siguiente, donde se especificó todavía más el carácter federal que se está creando.
+Siempre se ha dicho que Roscio y Ustáriz se inspiraron en la Constitución de los Estados Unidos, pero suele olvidarse que la Federación de nuestra primera constitución recoge nuestra tradición histórica provincial como ya hemos dicho, de modo que no solo el texto constitucional norteamericano lo inspira sino la atención a nuestra propia realidad provincial. Volvamos al acta de la independencia. Al párrafo siguiente, donde se especificó todavía más el carácter federal que se está creando.
 
 Voy a leerles: "Declaramos solemnemente al mundo que sus provincias unidas son y deben ser, de hoy más, de hecho y de derecho, estados libres, soberanos e independientes. Y están absueltos de toda sumisión y dependencia de la corona de España, o de los que se dicen o dijeren sus apoderados o representantes, y que como tal Estado libre e independiente tiene pleno poder para darse la forma del gobierno que sea conforme a la voluntad general de sus pueblos." Hasta allí, la cita.
 
@@ -170,7 +170,7 @@ Bueno, mientras mayores sean los trámites dialogales, las negociaciones para la
 
 Es una paradoja elocuente que la República de Venezuela naciera abrazando el federalismo y creciera sumada al centralismo. La explicación del semejante cambio la emblematiza el apellido Bolívar, pero no estaba solo en esto. El Libertador, muchos pensaron entonces y ahora incluso, que el centralismo es preferible al federalismo.
 
-Incluso cuando terminó de imponerse la descentralización política y administrativa en 1989 gracias a un acuerdo pactado entre Carlos Andrés Pérez y Eduardo Fernández, alrededor de la COPRE, Comisión para la Reforma del Estado, se hizo en contra del estatus quo que formaban los partidos políticos imperantes. Tanto para el federalismo rociano como para el centralismo bolivariano, el odre, el nido, la nuez es el pensamiento liberal.
+Incluso cuando terminó de imponerse la descentralización política y administrativa en 1989 gracias a un acuerdo pactado entre Carlos Andrés Pérez y Eduardo Fernández, alrededor de la COPRE, Comisión para la Reforma del Estado, se hizo en contra del estatus quo que formaban los partidos políticos imperantes. Tanto para el federalismo rosciano como para el centralismo bolivariano, el odre, el nido, la nuez es el pensamiento liberal.
 
 En el caso de Roscio, imantado por el catolicismo. En el caso de Bolívar, por el rousseaunianismo y bonapartismo en alguna medida también. La verdad es que se acude a pensar que en buena medida estas dicotomías están vivas entre nosotros y que el desacuerdo ha sido el signo del crecimiento de la República desde su fundación.
 

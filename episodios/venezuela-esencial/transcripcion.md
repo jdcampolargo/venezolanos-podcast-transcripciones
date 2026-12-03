@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-esencial"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-esencial-e3s73b6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/129256230/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485548-44100-2-fb9afc3344442.m4a"
 palabras: 5120
-sha256_transcripcion: "3195bd02cdb5a7d86f918ec3aed11391bab82a74edda36182f83a81d657f0ec6"
+sha256_transcripcion: "c98cd700fd72b8b3cbd6602e13c112c07a144248ecc6db202751e034faa1b7df"
 ---
 
 # Venezuela esencial
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com. Bienvenidos todos a "Venezolanos", un programa sobre el país y su historia.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com. Bienvenidos todos a "Venezolanos", un programa sobre el país y su historia.
 
 Este programa de hoy no forma parte de una serie; es un programa solitario que se titula "Venezuela, actividad económica esencial" y el programa es, en cierto sentido, pretencioso, porque estoy tratando de resumir el devenir de la actividad económica de 528 años en Venezuela. ¿Desde cuándo? Desde el momento en que Cristóbal Colón se detuvo en el delta del Orinoco en 1498 y hasta nuestros días, en 2026.
 
@@ -108,7 +108,7 @@ En el siglo XVIII el cacao fue nuestro petróleo. También algodón, añil y ca�
 
 Y hacia finales del siglo XVIII, cuando se deshace la Compañía Guipuzcoana en 1784, la exportación de cacao era predominante. Esta compañía, como es sabido, fue creada en 1728 por el rey de España. Este tenía el 51 % de las acciones; los vizcaínos tenían el 49 % de las acciones y la empresa tuvo un monopolio comercial hasta 1784, cuando se deshace la empresa.
 
-Bueno, este monopolio fue fuente de muchos malestares para los criollos, quienes se veían en la necesidad de vender sus productos a los precios fijados por la compañía y a ejercer el contrabando también para poder compensar la situación desventajosa. Va a hacer la Compañía Guipuzcoana una singularidad venezolana en el concierto americano español, fundada sobre la necesidad de garantizarle a la Corona los suministros de cacao y entregar el corso marítimo a los vizcaínos, además de designar como gobernador de la provincia de Venezuela, con sede en Caracas, a algún factor de la compañía.
+Bueno, este monopolio fue fuente de muchos malestares para los criollos, quienes se veían en la necesidad de vender sus productos a los precios fijados por la compañía y a ejercer el contrabando también para poder compensar la situación desventajosa. Va a ser la Compañía Guipuzcoana una singularidad venezolana en el concierto americano español, fundada sobre la necesidad de garantizarle a la Corona los suministros de cacao y entregar el corso marítimo a los vizcaínos, además de designar como gobernador de la provincia de Venezuela, con sede en Caracas, a algún factor de la compañía.
 
 En la tercera parte del programa entraremos en su majestad, el café. Ya regresamos.
 

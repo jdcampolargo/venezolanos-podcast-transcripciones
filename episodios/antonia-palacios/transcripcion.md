@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/antonia-palacios"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Antonia-Palacios-e5rnsr"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5152091/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F44e8d940cec6dc1f798f1bb11dbf7199.m4a"
 palabras: 4785
-sha256_transcripcion: "2bbb551b5b2ef4d2f43260e2d90c82ef780b1403999157288010195942d76b13"
+sha256_transcripcion: "68274da952fe78a731216babdb422886f01346baaee56a8c4b260c90d5e37ce4"
 ---
 
 # Antonia Palacios
@@ -82,7 +82,7 @@ Y es por eso que se van a París. De este período de cuatro años, ellas dos re
 
 El epistolario de Antonia Palacios y Osvaldo Trejo es como para publicarlo, porque allí no solo se tratan temas personales del grupo de amigos o del grupo de París con el que Antonia compartía allá, en su mayoría escritores y pintores venezolanos que vivían en París y la frecuentaban con regularidad, sino que también se tocan temas literarios y temas de la interioridad de las personas.
 
-Es un tesoro epistolar que, por cierto, lo trabaja muy bien el autor de la biografía de Antonia Palacios, la biografía más completa que se ha escrito, creo que es la única, que se titula Tiempo endido, un acercamiento a la vida y obra de Antonia Palacios. Me refiero al autor Roberto Martínez Bachrich, un extraordinario profesor de la Escuela de Letras de la Universidad Central de Venezuela, y además un escritor de primer orden en Venezuela. Esta biografía que ha escrito Roberto sobre Antonia es verdaderamente una indagación acuciosa en el personaje, en su vida familiar, en sus viajes, en la vida de amigos. Antonia fue una mujer de grandes amigas y amigos. Es realmente una biografía que recomiendo enfáticamente.
+Es un tesoro epistolar que, por cierto, lo trabaja muy bien el autor de la biografía de Antonia Palacios, la biografía más completa que se ha escrito, creo que es la única, que se titula Tiempo hendido, un acercamiento a la vida y obra de Antonia Palacios. Me refiero al autor Roberto Martínez Bachrich, un extraordinario profesor de la Escuela de Letras de la Universidad Central de Venezuela, y además un escritor de primer orden en Venezuela. Esta biografía que ha escrito Roberto sobre Antonia es verdaderamente una indagación acuciosa en el personaje, en su vida familiar, en sus viajes, en la vida de amigos. Antonia fue una mujer de grandes amigas y amigos. Es realmente una biografía que recomiendo enfáticamente.
 
 Vamos a tener en 1960 el regreso de Antonia y María Antonia Frías de París a Caracas. María Antonia, su hija, a su vez padecía una diabetes tipo 1, que es la más severa, y en aquel entonces había muy pocos tratamientos cuando la diabetes se presentaba de esta manera tan agresiva. Lamentablemente va a morir en 1963, cuando apenas tiene 22 años. Esto va a ser un golpe devastador para Antonia. Toda su vida estuvo añorando a su hija, que murió a tan temprana edad y que representó una herida muy grande para Antonia. Estamos hablando de muchos años, porque la hija muere en 1963 y Antonia muere en el 2001, de modo que estamos hablando de 38 años de ausencia de la hija.
 

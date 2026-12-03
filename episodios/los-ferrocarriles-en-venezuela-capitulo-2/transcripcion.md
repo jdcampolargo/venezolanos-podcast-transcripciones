@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/los-ferrocarriles-en
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-ferrocarriles-en-Venezuela--Captulo-2-e5rqnj"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5154995/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F23b6a9b6aad602f418ecd10475b1f8af.m4a"
 palabras: 5054
-sha256_transcripcion: "434012118fbeba4939b3ef7f95dd13e36f774f0df9226858996cea58aeafea1b"
+sha256_transcripcion: "713349a1f54c4f2d641e7e387d5bc4f7147c415c751718eaf06f4fe3436c34ba"
 ---
 
 # Los Ferrocarriles en Venezuela. Capítulo 2
@@ -30,7 +30,7 @@ Esa compañía estaba colocando en Venezuela su capital para construir el ferroc
 
 También ocurre, de acuerdo con las investigaciones de María Elena González De Luca en su libro Negocios y Política en tiempos de Guzmán Blanco, que Guzmán tenía intereses en los ferrocarriles. Yo les voy a leer un párrafo bastante explicativo, dice la profesora González: "Para Guzmán Blanco el establecimiento de los ferrocarriles en Venezuela significó no solo un triunfo político, sino también una ampliación del espectro de sus negocios en Venezuela. Sus inversiones en cuatro líneas ferrocarrileras sumaban en 1891 896.124 bolívares".
 
-Claro está que estas inversiones eran relativamente pequeñas si se considera que en 1891 el capital de Guzmán Blanco, ya retirado de la política y residenciado en París, ascendía, escuchen bien, a 27.407.823 bolívares, propiedades, empresas, acciones, bonos, títulos y negocios financieros en diversos países de Europa y Estados Unidos. Sin embargo, en el ámbito de los negocios en Venezuela se trataba de una operación de considerable envergadura, sin duda. Bueno, estas cifras que seguramente la profesora González De Luca constató y acentó con su seriedad característica son asombrosas.
+Claro está que estas inversiones eran relativamente pequeñas si se considera que en 1891 el capital de Guzmán Blanco, ya retirado de la política y residenciado en París, ascendía, escuchen bien, a 27.407.823 bolívares, propiedades, empresas, acciones, bonos, títulos y negocios financieros en diversos países de Europa y Estados Unidos. Sin embargo, en el ámbito de los negocios en Venezuela se trataba de una operación de considerable envergadura, sin duda. Bueno, estas cifras que seguramente la profesora González De Luca constató y asentó con su seriedad característica son asombrosas.
 
 Estamos hablando de un hombre que para 1891 tiene una fortuna de esa magnitud en un país como Venezuela, y el origen de esa fortuna sin la menor duda tuvo relación con ese ejercicio del poder. No hay ninguna otra posibilidad de que Guzmán Blanco hubiese amasado semejante fortuna en una presidencia de la República. De hecho, cláusulas explícitas en los contratos de los ferrocarriles certificaban el porcentaje, de modo que aquí estamos frente a un caso difícil de dilucidar, evidentemente un caso, digamos, de enriquecimiento ilícito, pero por otro lado innegable es que Guzmán Blanco fue modernizador del país también y que buena parte de la red ferrocarrilera se debe a sus empeños.
 

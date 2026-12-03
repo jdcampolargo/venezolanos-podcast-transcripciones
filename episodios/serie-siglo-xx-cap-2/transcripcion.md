@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-siglo-xx-cap-2
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Siglo-XX--Cap-2-e1dd2op"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/46614745/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F46614745%2F80373d92696537bc2bb145cdf12f0279.m4a"
 palabras: 4940
-sha256_transcripcion: "8af537ff27f4aaf4b83adcb2607a2da07078bd5e9a0ea9c1dd26fd39ae69f3d9"
+sha256_transcripcion: "e5c84d52e2caa996ffded386b945a4d590809eee682800c560ad909ba2cba12a"
 ---
 
 # Serie Siglo XX. Cap 2.
@@ -82,7 +82,7 @@ O sea, que intentan, pero infructuosamente el movimiento es develado y el genera
 
 De modo que esta fue la primera crisis importante que experimentó el gobierno de Gómez, ya no se trataba de la expresión de un descontento o de sector armado de la sociedad sino jóvenes estudiantes que recibían el apoyo de mucha gente inconforme con la vida que se llevaba en Venezuela. Es decir, el descontento no era de caudillos con sus huestes, sus seguidores, sino gente joven que contaba con la solidaridad de sus familias. Lo que hacía la revuelta un hecho de significación sociológica más que de significación militar, que no la tenía, no era de ninguna significación militar.
 
-Muchos de estos estudiantes logran escapar, otros se van al exilio, otros no y permanecen siete años presos en la cárcel de La Rotunda, en el Castillo del Puerto Cabello. Algunos que logran irse, como Rómulo Betancourt, Raúl Leoni, Miguel Otero Silva, José Tomás Jiménez Arráiz, llegan a Curazao y desde allí se mueven hacia otros destinos. El destino más importante para esta promoción, esta camada de estudiantes venezolanos, va a ser Barranquilla porque allá van a redactar el Plan de Barranquilla que se firma en 1931, después de un debate personal de los que estaban allá y epistolar a los que no estaban en Barranquilla e discutían con los que estaban en Barranquilla cuál era el proyecto.
+Muchos de estos estudiantes logran escapar, otros se van al exilio, otros no y permanecen siete años presos en la cárcel de La Rotunda, en el Castillo del Puerto Cabello. Algunos que logran irse, como Rómulo Betancourt, Raúl Leoni, Miguel Otero Silva, José Tomás Jiménez Arráiz, llegan a Curazao y desde allí se mueven hacia otros destinos. El destino más importante para esta promoción, esta camada de estudiantes venezolanos, va a ser Barranquilla porque allá van a redactar el Plan de Barranquilla que se firma en 1931, después de un debate personal de los que estaban allá y epistolar a los que no estaban en Barranquilla y discutían con los que estaban en Barranquilla cuál era el proyecto.
 
 De modo que esto va a ocurrir el 22 de marzo de 1931, cuando se firme el Plan de Barranquilla en la ciudad colombiana costeña. Como les decía, es un documento que ha sido fruto de muchísimas horas de discusiones y trabajos. Se trata del diagnóstico de las causas de la situación de Venezuela entonces y de un plan de acción. Eso se llama Plan de Barranquilla porque no solo diagnostica la situación sino que se propone un plan de actividades, ¿verdad?
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1728-1830-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1728-1830--Guipuzcoana-e-Independencia--Cap-2-e6oprv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6104383/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F0a3375fbcd429c901ae8474420c2365c.m4a"
 palabras: 5250
-sha256_transcripcion: "2608ee3f90e8e3872e9db86a6797b6abd772efe433480a62096528e9c82a9167"
+sha256_transcripcion: "27121189a304067a9fcba729e90df8a18af96483d5d1fd5d4441afe24ee99f37"
 ---
 
 # Venezuela: 1728-1830. Guipuzcoana e Independencia. Cap 2
@@ -64,7 +64,7 @@ Eso no lo ponemos en duda, lo que ponemos es la conveniencia para los criollos d
 
 La primera es que desempeña un papel histórico sin la menor duda en la medida en que acentúa la capitalidad caraqueña al establecerse en La Guaira y en Caracas, y el gobernador establecerse en Caracas. Se acentúa la capitalidad caraqueña de la futura República de Venezuela, de eso no hay duda. Si está en discusión o si trajo beneficios económicos para la provincia de Venezuela, que haya traído beneficios económicos para la corona y los vizcaínos no hay duda, pero en líneas generales el balance es positivo para ellos.
 
-¿Será positivo para los criollos? Bueno, pues no del todo, por todas las circunstancias que hemos señalado: un monopolio fija el precio de entrada de los productos y salida de lo que se produce y no deja margen al libre mercado, lo que termina perjudicando a los productores. Obviamente esta situación es la que va a explicar la rebelión de Juan Francisco de León, que la veremos más adelante, que bueno, que se revela absolutamente frente al monopolio comercial de la Compañía Guipuzcoana. Hay un punto intermedio en el que sí hay que convenir que fue positiva en el sentido de que la producción se incrementó gracias al financiamiento de la compañía. Eso es cierto, eso es cierto.
+¿Será positivo para los criollos? Bueno, pues no del todo, por todas las circunstancias que hemos señalado: un monopolio fija el precio de entrada de los productos y salida de lo que se produce y no deja margen al libre mercado, lo que termina perjudicando a los productores. Obviamente esta situación es la que va a explicar la rebelión de Juan Francisco de León, que la veremos más adelante, que bueno, que se rebela absolutamente frente al monopolio comercial de la Compañía Guipuzcoana. Hay un punto intermedio en el que sí hay que convenir que fue positiva en el sentido de que la producción se incrementó gracias al financiamiento de la compañía. Eso es cierto, eso es cierto.
 
 Y con la desaparición de las compañías, quien terminó beneficiándose en ese incremento de la producción fue la futura nación venezolana porque el crecimiento de la agricultura había sido ostensible, al punto tal que ya ha entrado el siglo XIX Venezuela era, de las provincias españolas en América, la tercera en productividad, pero con una circunstancia muy importante. La primera México, la segunda Perú y la tercera Venezuela. Pero México y Perú eran productores, si cabe la palabra, extractores de minerales, más bien extractores minerales de oro y plata, mientras Venezuela era productora agrícola con qué potencia, con qué fuerza.
 

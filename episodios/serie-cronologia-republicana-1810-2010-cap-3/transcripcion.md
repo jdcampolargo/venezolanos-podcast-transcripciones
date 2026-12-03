@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-rep
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana--1810-2010--Cap-3-e3hq6k0"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/118347840/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-12%2F0673b773-6abf-5f3f-090b-f3129ee291ea.mp3"
 palabras: 5227
-sha256_transcripcion: "ca4ce8d7c64408b4275ddcc47905a9d5710f2abf5d1b2213b2d162686f823325"
+sha256_transcripcion: "084b646607b4bb48c84ccfe98645b64c5a610223835363aa63976da67da7b975"
 ---
 
 # Serie Cronología republicana. 1810-2010. Cap 3
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundour.com.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundour.com.
 
 Tercer capítulo de esta nueva serie que venimos desarrollando en Venezolanos, haciendo un recorrido cronológico por la historia de Venezuela, contemplando distintas facetas, no solo la faceta política, sino la cultural, la económica, la deportiva, etcétera. Bien, y estamos en el 17 de diciembre, cuando se funda la República de Colombia, es decir, el 17 de diciembre de 1819. Y, al no más llegar Bolívar triunfador a Angostura, después de las victorias de Pantano de Vargas, el 25 de julio de 1819, y Boyacá, el 7 de agosto de 1819, pone en marcha el proyecto que mantuvo in pectore en sus detalles durante meses.
 

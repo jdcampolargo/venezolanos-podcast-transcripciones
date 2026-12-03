@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "economia-en-venezuela", "petroleo-y-energia-en
 url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venezuela-cap-8"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Petrleo-en-Venezuela--Cap-8-e7kviu"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7027742/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F284d0188dda210ba41443bf05491ce82.m4a"
-palabras: 5150
-sha256_transcripcion: "b20c920610e4faf145312fbf75993938e45e62809c936cb97f61d461e0051f73"
+palabras: 5151
+sha256_transcripcion: "6e7dcb0d6f31f9b1d5dd99997330a96b6a347d709646a9617f0c2a3304268f5a"
 ---
 
 # El Petróleo en Venezuela. Cap 8
@@ -76,7 +76,7 @@ Los efectos de la Gran Depresión también habían llegado hasta la península a
 
 Philby entonces sirve de puente en las negociaciones entre la Standard Oil of California, SoCal, y el rey, y se firma un acuerdo en 1933, el 29 de mayo. El jeque concedía una extensión de seis mil hectáreas por un lapso de 60 años y recibía una suma por adelantado que lo sacaba del atolladero en el que estaba metido. Luego entran otros: en el año 36 la Anglo-Persian y la Irak Petroleum Company obtuvieron otras concesiones de menor extensión, pero las obtuvieron. Y en marzo de 1938 se halla petróleo en el pozo Dammam número 7.
 
-Las prospecciones eran más que alentadoras; un año después el oleoducto entre el campo petrolero y el puerto Ras Tanura fue inaugurado. En ese momento en que Ibn Sa'ud gira la válvula del petróleo ignoraba que su país iba a ser el mayor productor de petróleo en el mundo durante muchos años. De inmediato, el emir de Kuwait, su vecino, empieza a escuchar ofertas para buscar petróleo en sus territorios y se le acerca Frank Holmes de la mano del Golfo. Y finalmente se asocian la Anglo-Persian y la Gulf, 50% cada uno, y crean una empresa, la Kuwait Oil Company.
+Las prospecciones eran más que alentadoras; un año después el oleoducto entre el campo petrolero y el puerto Ras Tanura fue inaugurado. En ese momento en que Ibn Sa'ud gira la válvula del petróleo ignoraba que su país iba a ser el mayor productor de petróleo en el mundo durante muchos años. De inmediato, el emir de Kuwait, su vecino, empieza a escuchar ofertas para buscar petróleo en sus territorios y se le acerca Frank Holmes de la mano de la Gulf. Y finalmente se asocian la Anglo-Persian y la Gulf, 50% cada uno, y crean una empresa, la Kuwait Oil Company.
 
 Esta empresa firma con el emir Ahmad el 23 de diciembre de 1934. Los trabajos de sísmica exploratoria comienzan en 1936 y se halla petróleo en grandes cantidades el 23 de febrero de 1938 en el campo Burgan, al sureste de Kuwait. Bueno, las celebraciones en Arabia Saudita y Kuwait fueron ruidosas ya que comenzaba otra era para ambos estados. Sin embargo, había que esperar porque la guerra mundial estaba tocando las puertas y vino a detener el desarrollo de la península arábiga.
 
@@ -106,7 +106,7 @@ Cosa muy significativa porque se trataba del gobernante escogido dentro de las f
 
 La ley y los cometidos en política petrolera de aquella época tenían como uno de los asuntos centrales lograr que las concesionarias refinaran en Venezuela. De allí se negocian con las concesionarias grandes y pequeños estímulos tributarios, a cambio del compromiso de ampliar y construir nuevas refinerías en el país. Estas negociaciones ya no las lleva Manrique Pacanins como procurador, sino directamente el ministro de Fomento, Eugenio Mendoza, y el resultado es positivo. Recordemos que la Refinería de Puerto La Cruz comenzó a levantarse en 1945 y fue inaugurada en 1950, construida por la Venezuela Gulf Refining.
 
-La refinería de Cardón, obra del AYEL, comenzó a operar el 1º de febrero de 1949. Y la refinería de Amuay, construida por la Creole o la Standard Oil, comienza a operar el 3 de enero de 1950. Como vemos, las tres grandes refinerías petroleras que aún funcionan en Venezuela fueron consecuencia directa de las disposiciones tributarias favorables que otorgó la Ley de Hidrocarburos de 1943. En el proceso de discusión de la ley con las concesionarias, Medina buscó tres asesores norteamericanos que trabajaran a favor del texto legal en sus aspectos técnicos y en el convencimiento de las compañías.
+La refinería de Cardón, obra de Shell, comenzó a operar el 1º de febrero de 1949. Y la refinería de Amuay, construida por la Creole o la Standard Oil, comienza a operar el 3 de enero de 1950. Como vemos, las tres grandes refinerías petroleras que aún funcionan en Venezuela fueron consecuencia directa de las disposiciones tributarias favorables que otorgó la Ley de Hidrocarburos de 1943. En el proceso de discusión de la ley con las concesionarias, Medina buscó tres asesores norteamericanos que trabajaran a favor del texto legal en sus aspectos técnicos y en el convencimiento de las compañías.
 
 Esta asesoría no era del conocimiento público, pero cuando Juan Pablo Pérez Alfonso fue designado ministro de Fomento en el gobierno de Rómulo Betancourt, a partir del 18 de octubre del 45, halló la documentación escrita en la contratación de los asesores y no se guardó la información. Era de importancia, por supuesto. Por eso sabemos que el Departamento de Estado de los Estados Unidos designó a Max Thornburg como asesor para la negociación y el borrador del texto legal tuvo mucha influencia de Thornburg. Es decir, los lineamientos de este experto petrolero y abogado en estos temas fueron tomados muy en cuenta para el momento en que se prepara el borrador.
 

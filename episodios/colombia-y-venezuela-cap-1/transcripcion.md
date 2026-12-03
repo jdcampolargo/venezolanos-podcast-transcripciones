@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "venezuela-e-hispanoamerica"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/colombia-y-venezuela-cap-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Colombia-y-Venezuela--Cap-1-e7s133"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7258659/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F55b918d3457125f2c3a180072d6616e0.m4a"
-palabras: 4975
-sha256_transcripcion: "3173f3eabbc5a305e5d99be0d3bb9cc5c0d903b490d0511a5fbbdc76e83f7bc3"
+palabras: 4974
+sha256_transcripcion: "fbd17c5b150587030ac77f27f78677dd99f81cb85f749c32f446f653f4018773"
 ---
 
 # Colombia y Venezuela. Cap 1
@@ -74,7 +74,7 @@ Además de que hay que añadir que muchos de los colombianos que están recibien
 
 El otro factor de estas pinceladas sociológicas impresionistas, y digamos que un poco a la ligera que vengo haciendo aquí, es el tema también de la combinatoria social colonial. No tengo cifras en las manos, pero creo que la presencia africana en Venezuela fue proporcionalmente mayor que la presencia africana en Colombia. ¿Qué quiero decir con proporcionalmente mayor? Bueno, que los pobladores originarios de Colombia eran muchísimos más que los pobladores originales de Venezuela, entre otras cosas porque las sociedades originarias, el poblador originario colombiano o neogranadino como quieran llamarlo, ya había instaurado una sociedad agrícola.
 
-En cambio, la mayoría de las etnias originarias venezolanas se dedicaban a la caza, la pesca y la recolección. De modo que en las sociedades agrícolas, como ya se sabe, una vez establecidas, además, su crecimiento poblacional se hace más intensivo, y eso fue lo que ocurrió en esa región de América Latina, en el América del sur. Cuando los españoles llegan en Colombia, había muchos más pobladores que en Venezuela; quizás eso explique que la necesidad de mano de obra africana fue más urgente en Venezuela que en Colombia. En todo caso, sin cifras en las manos, me atrevo a sugerir que en la combinatoria social colombiana la presencia africana es menor que en Venezuela.
+En cambio, la mayoría de las etnias originarias venezolanas se dedicaban a la caza, la pesca y la recolección. De modo que en las sociedades agrícolas, como ya se sabe, una vez establecidas, además, su crecimiento poblacional se hace más intensivo, y eso fue lo que ocurrió en esa región de América Latina, en América del Sur. Cuando los españoles llegan en Colombia, había muchos más pobladores que en Venezuela; quizás eso explique que la necesidad de mano de obra africana fue más urgente en Venezuela que en Colombia. En todo caso, sin cifras en las manos, me atrevo a sugerir que en la combinatoria social colombiana la presencia africana es menor que en Venezuela.
 
 En cambio, la presencia indígena originaria es mayor en Colombia que en Venezuela en términos proporcionales; creo que esto hay que tomarlo en cuenta para entender un poco las diferencias entre un país y otro. Bueno, también en Colombia esa sociedad colonial que llegó a su importancia, al tener un virreinato, esa sociedad colonial es, en comparación con la venezolana, más sólida, más estable e instituida, vamos a decirlo así. En Venezuela, dadas sus circunstancias, tuvo una institucionalidad colonial distinta a la colombiana. En la próxima parte del programa seguiremos con estas disquisiciones, estas comparaciones entre Colombia y Venezuela. Ya regresamos.
 

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "arte-y-musica-en-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-el-sistema-50-anos-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-El-Sistema--Cap-2-e31oe4r"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/101512795/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-20%2F398681687-44100-2-8cec861d5d776.m4a"
-palabras: 5273
-sha256_transcripcion: "512dc3aad84e24678daf00a7e12011bc0cc50b393f8750664b4b5feb827a64ce"
+palabras: 5274
+sha256_transcripcion: "1d85c390a4c034d22b6ec2a357621da7b2c788d4fda41dbb705cfc6ac1362448"
 ---
 
 # Serie El Sistema, 50 años. Cap 2.
@@ -176,7 +176,7 @@ Bueno, muy bien lo que dice Dudamel. Bueno, a este resumen de esta voz autorizad
 
 Y en la última parte del programa seguiremos viendo estas reflexiones de Eduardo Méndez sobre la metodología musical del sistema. Ya regresamos.
 
-En breve continúa Venezolanos. Somos Unión Radio Cultural. ¿Estás escuchando Unión Radio Cultural? Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio, pueden escribirnos al correo rafaelarraiz@hotmail.com.
+En breve continúa Venezolanos. Somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio, pueden escribirnos al correo rafaelarraiz@hotmail.com.
 
 Estamos de regreso con Venezolanos. Somos Unión Radio Cultural.
 
@@ -206,7 +206,7 @@ Entre los venezolanos se cuentan Fedor Alemán, Judith Haimes, Alirio Díaz, Jos
 
 Y entre los solistas extranjeros se cuentan Moriza André, Mstislav Rostropovich, Jean-Pierre Rampal, Montserrat Caballé, Renata Scotto, Claudio Arrau, Pinchas Zukerman, Luciano Pavarotti, Plácido Domingo, Henryk Szeryng, Moriz Rosenthal y una lista muy larga de virtuosos.
 
-En 1990, Arturus Larpietri escribe lo siguiente: "Si alguien dudara, si alguien vacilara y pensara que esta tierra es yerma, no tendría más que venir a la sala para escuchar a la Orquesta Sinfónica Nacional de la Juventud Venezolana, para salir con el corazón lleno de esperanzas".
+En 1990, Arturo Uslar Pietri escribe lo siguiente: "Si alguien dudara, si alguien vacilara y pensara que esta tierra es yerma, no tendría más que venir a la sala para escuchar a la Orquesta Sinfónica Nacional de la Juventud Venezolana, para salir con el corazón lleno de esperanzas".
 
 Bueno, y en la celebración de esos primeros quince años ya el repertorio de las orquestas del sistema era vasto y variado. Entre compositores latinoamericanos y universales se tocaban piezas de Beethoven, Bach, Berlioz, Bartók, Brahms, Bernstein, Bruckner, Bloch, Borodin, Boccherini, Britten, Brüg, Bellini, Corelli, Copland, Chopin, Donizetti, Debussy, Wozniak, Dukas, Elgar, Gluck, Händel, Haydn e Hindemith.
 

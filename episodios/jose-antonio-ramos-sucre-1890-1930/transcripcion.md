@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/jose-antonio-ramos-s
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Jos-Antonio-Ramos-Sucre-1890-1930-ef71tg"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/14959984/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-01-30%2F3a82675937030b46a0f75d39b98c3c9a.m4a"
 palabras: 5194
-sha256_transcripcion: "798fce6bf701e444d2e76c973f173e418d7818f4c70ae68481f80fe6d5fae62e"
+sha256_transcripcion: "e98cd0919779a19008127a96a2c9f39ba854460e6a021783cbdd8926497377d3"
 ---
 
 # José Antonio Ramos Sucre (1890-1930)
@@ -108,7 +108,7 @@ De modo que el tema a él le preocupaba porque se había creado la leyenda de qu
 
 Finalmente el insomnio comienza ya a tomar su personalidad, pasa días sin dormir y decide tomar cartas en este asunto. ¿Cómo lo hace? Pues logra ser designado cónsul en Ginebra, de tal manera que allí, de Ginebra, puede moverse a Hamburgo, y no es que esté muy cerca, pero por supuesto mucho más cerca de Caracas para tratarse en el Instituto Tropical de Hamburgo, donde cree él que puede conseguir algún remedio al insomnio.
 
-Él dice en una de sus cartas en relación con esto: "El equilibrio de mis nervios es un horror y solo el miedo me ha detenido ante el umbral del suicidio. Uno no hace lo que quiere sino lo que le permiten las circunstancias de herencia, educación, salud o enfermedad corporal". Realmente dramático, terrible. Lo que él comenzaba a avisorar que iba a ser su destino, pero recalquemos esto: toma medidas, acepta el cargo de cónsul en Ginebra y para allá ya se dirige.
+Él dice en una de sus cartas en relación con esto: "El equilibrio de mis nervios es un horror y solo el miedo me ha detenido ante el umbral del suicidio. Uno no hace lo que quiere sino lo que le permiten las circunstancias de herencia, educación, salud o enfermedad corporal". Realmente dramático, terrible. Lo que él comenzaba a avizorar que iba a ser su destino, pero recalquemos esto: toma medidas, acepta el cargo de cónsul en Ginebra y para allá ya se dirige.
 
 Antes ha publicado El cielo de esmalte y Las formas del fuego, que son sus dos grandes libros. Eso va a ocurrir en 1929, los publica los dos. El 1 de diciembre de ese año se embarca rumbo a Italia, llega a mediados de mes a Italia, suponemos que a Génova, inmediatamente se traslada en tren hasta Ginebra y de inmediato se dirige a Hamburgo. Allá se interna en el Instituto Tropical de Hamburgo y hacia febrero de 1930 le dan de alta. Le dicen que la miasis ha sido curada y que deben comenzar a mejorar su situación psicológica.
 

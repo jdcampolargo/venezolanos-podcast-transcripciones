@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-4-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales--Cap-4--Carlos-Cruz-Diez-2-ea3lt6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/9606502/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-10%2F4eb1c3b653552ec0dfcd81331dee4e98.m4a"
 palabras: 5781
-sha256_transcripcion: "801f29dfaceab8515799f832c1529958e937514e607872d8add325225a21206e"
+sha256_transcripcion: "787f0de07351dd4d6c49a95159ea8c19af2a0c348f88d030a6b979af641cf6a4"
 ---
 
 # Excepcionales. Cap 4. Carlos Cruz-Diez (2)
@@ -52,7 +52,7 @@ A pesar de ser un soporte permanente, lo que se crea es lo que yo llamo inestabl
 
 Después de improntas de claridad como esta, solo queda el silencio. Esta vez se oyen a lo lejos los remedos de un loro y el roce metálico de las cucharitas en las tazas del café. Pedimos agua, coloco sobre la mesa una carta de menor cuantía. Una obviedad.
 
-Les recuerdo que estamos conversando en Caracas, en el taller de Carlos Cruz Díez, en el Barrio Chapellín y en el Pedregal del Contriclub. Ese taller es un palomar, es un edificio angosto de unos cuatro pisos por donde el maestro Cruz Díez va moviéndose piso a piso resolviendo problemas con las obras que está concibiendo. Y allá hay una terraza desde donde se ve el Ávila, ese prodigio caraqueño, y el verdor de esta ciudad extraordinariamente verde.
+Les recuerdo que estamos conversando en Caracas, en el taller de Carlos Cruz Díez, en el Barrio Chapellín y en el Pedregal del Country Club. Ese taller es un palomar, es un edificio angosto de unos cuatro pisos por donde el maestro Cruz Díez va moviéndose piso a piso resolviendo problemas con las obras que está concibiendo. Y allá hay una terraza desde donde se ve el Ávila, ese prodigio caraqueño, y el verdor de esta ciudad extraordinariamente verde.
 
 Y los loros en 2001, no habían guacamayas en Caracas, pero habían loros... y había café, como siempre. Yo le pregunto: la Francia de hoy no es la Francia del 58 cuando usted llegó allá. Y él dice: París es un centro muy particular como fue Roma. Hay grandes ciudades y grandes centros en el planeta por donde pasan las coordenadas de la historia y hay lugares del planeta por donde no pasan las coordenadas de la historia. Este es uno. Por eso me fui, se refiere a Caracas.
 
@@ -156,7 +156,7 @@ Sin embargo ya perdí la huella de algunas. Le vendía una obra a un banco en Pa
 
 Le pregunto: ¿hay algunas obras que por razones afectivas o porque abren una puerta en su camino usted las recuerda particularmente? Como no, me dice: las que traen el descubrimiento de una nueva posibilidad cuando ha habido cambios en la tecnología. ¿Qué es la obra de un artista?, se pregunta a él y dice: es un discurso. Mientras más coherente, más fuerte, es más comprensible y más llega a comunicar. La gente pregunta: ¿por qué tú haces lo mismo todo el tiempo? Lo mismo. Figúrate la vida no me dará tiempo de hacer todo lo que podría.
 
-Si yo quisiera trabajar nada más una forma rectangular y simplemente cambiarle el color como hizo Albers, eso sería trabajo hasta el infinito. Y caso: no inventó sino una sola cosa. Van Gogh no inventó sino una sola cosa. ¿Por qué no le dijeron a Van Gogh que cambiara? Si tú coges los cuadros de Van Gogh y los pones todos juntos es lo mismo. Rembrandt es lo mismo. Es un discurso.
+Si yo quisiera trabajar nada más una forma rectangular y simplemente cambiarle el color como hizo Albers, eso sería trabajo hasta el infinito. Picasso: no inventó sino una sola cosa. Van Gogh no inventó sino una sola cosa. ¿Por qué no le dijeron a Van Gogh que cambiara? Si tú coges los cuadros de Van Gogh y los pones todos juntos es lo mismo. Rembrandt es lo mismo. Es un discurso.
 
 ¿Cómo vas a estar cambiando si el esfuerzo de una vida para hacer algo es descomunal? No te da tiempo la vida para estar cambiando y además no tiene sentido. La obra es igual que la poesía: mientras más profundizas, más soluciones te da. Uno llega hasta un punto. El arte es producto de análisis y reflexión. Es el deseo de dar lo mejor de sí mismo y esto se logra mediante la investigación. El único valor del arte es abrir puertas, dar nociones, revelar horizontes.
 
@@ -172,4 +172,4 @@ La obra del padre, hace poco en Venezuela vino, se organizó una semana Cruz Dí
 
 Y ojalá esta fundación, yo estoy seguro de que así va a ser, contribuya para recuperar la obra pública de Cruz Díez. Ya comenzó con el paso peatonal en la plaza Isabel la Católica, que es la plaza de la Castellana. Ya se recuperó y ahí está. Y también tiene que recuperarse los daños que tiene el piso del aeropuerto de Maiquetía, el Aeropuerto Internacional de Maiquetía, Simón Bolívar.
 
-Bien, este ha sido el cuarto programa de esta serie de Venezolanos excepcionales. El primero y el segundo dedicado a la vida y obra de Ramón J. Velásquez, el tercero y cuarto dedicado a la vida y obra de Carlos Cruz Díez. Como siempre, ha sido un placer hablar para ustedes. Me acompañan en la producción Inmaculada Sebastián, hoy Fernando Camacho, y en la dirección técnica Fernando Camacho y Giancarlo Caravaggio. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter, arroba Rafael Arráiz. Hasta nuestro próximo encuentro.
+Bien, este ha sido el cuarto programa de esta serie de Venezolanos excepcionales. El primero y el segundo dedicado a la vida y obra de Ramón J. Velásquez, el tercero y cuarto dedicado a la vida y obra de Carlos Cruz Díez. Como siempre, ha sido un placer hablar para ustedes. Me acompañan en la producción Inmaculada Sebastián, hoy Fernando Camacho, y en la dirección técnica Fernando Camacho y Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter, arroba Rafael Arráiz. Hasta nuestro próximo encuentro.

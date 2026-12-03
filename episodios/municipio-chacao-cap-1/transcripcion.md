@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "historia-de-caracas"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/municipio-chacao-cap-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Municipio-Chacao--Cap-1-e7sqmc"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7284876/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F5868de78d7a44524b61aecd708756ae4.m4a"
-palabras: 4605
-sha256_transcripcion: "03a11e7609fed065e1ab684cfe1fdba85dd584e939ee06bacf8d73ae936c6389"
+palabras: 4604
+sha256_transcripcion: "89780cce96d35e64a752a9119ebecff3886e8a3ca873f58d41532164e5b2010f"
 ---
 
 # Municipio Chacao. Cap 1
@@ -104,7 +104,7 @@ Y bueno, ya después cuando se construyeron las otras autopistas, la que siguió
 
 También comenté que entre 1915 y 1944 la plaza mayor pasó a llamarse Plaza Moedano en homenaje al sacerdote, hasta que los habitantes de las zonas decidieron que se llamara Plaza Bolívar. Y entonces se erigió una estatua ecuestre del Libertador, esa estatua es obra del escultor Arturo Ruz Aguilera y hoy en día está situada la estatua en el flanco norte de la plaza, lo que colinda con la iglesia. Y al mover a la estatua hacia el flanco norte quedó un espacio vacío muy grande, muy útil para que allí ocurran los actos culturales y los actos patronales en el municipio de Chacao.
 
-La última remodelación que se le hizo a la plaza tuvo lugar en 2011 y, a decir verdad, la limpió mucho sustancialmente. A esa plaza le habían hecho unas columnas con una espérgola, una cosa que no tenía ningún sentido, que eso estuviese ahí. ¿Saben qué? La mayor parte de las veces lo mejor es quitar y no agregar, porque quitando devolvemos a los espacios su limpieza esencial. Donde está la belleza, realmente se arregla más quitando que añadiendo.
+La última remodelación que se le hizo a la plaza tuvo lugar en 2011 y, a decir verdad, la limpió mucho sustancialmente. A esa plaza le habían hecho unas columnas con una pérgola, una cosa que no tenía ningún sentido, que eso estuviese ahí. ¿Saben qué? La mayor parte de las veces lo mejor es quitar y no agregar, porque quitando devolvemos a los espacios su limpieza esencial. Donde está la belleza, realmente se arregla más quitando que añadiendo.
 
 Bueno, y desde esta plaza se accede a la iglesia de San José de Chacao. Y cerca de la escultura ecuestre de Arturo Ruz Aguilera uno puede leer una placa donde el cronista de Chacao, se llamaba Rafael Castillo Gil, redacta unos párrafos explicativos de la transformación jurídico-política del pueblo de Chacao hecho municipio. Ahí está la placa, muy cerca de la estatua, vale la pena leerla, y los árboles que sombrean esta plaza son verdaderamente hermosos, algunos árboles ya muy grandes, me estoy refiriendo a unas ceibas que hay allí. Hay jobos, hay mangos, hay palmas, hay almendrones y la verdad es que es un placer caminar por esa plaza que tiene, bueno, ya 250 años de existencia y tiene una magnitud de 2.523 metros cuadrados.
 
@@ -112,4 +112,4 @@ Esa es una plaza con su significación, con un tamaño interesante. Muy cerca de
 
 Ese edificio es obra de Alessandro Famiglietti y Florbella Díaz, realmente es un edificio muy bien integrado a la plaza y un edificio de una gran belleza. La plaza tiene 349 metros cuadrados. Bien, hoy llegamos hasta aquí en nuestro programa sobre el municipio Chacao. En nuestro próximo programa seguiremos viendo las plazas Juan Pablo II, El Inmigrante, que está en construcción, el Parque Justicia y Paz, etcétera. Y también entraremos en las urbanizaciones del municipio.
 
-Bueno, les habla Rafael Arráiz Lucca, esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastián o Fernando Camacho y en la Dirección Técnica Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba Rafael Arráiz. Ha sido un gusto, como siempre, hablar para ustedes.
+Bueno, les habla Rafael Arráiz Lucca, esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano, Fernando Camacho y en la Dirección Técnica Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba Rafael Arráiz. Ha sido un gusto, como siempre, hablar para ustedes.

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/las-constituciones-d
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Las-Constituciones-de-Venezuela--Cap-5-e7s06g"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7257744/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fac2140ec309600fb17f5cc61033dac86.m4a"
 palabras: 4629
-sha256_transcripcion: "74da1af32e53ed215c3520491d50b3f925452628161afbdee3c27933a0f484b8"
+sha256_transcripcion: "927fb683b978e5bc5bb5b8997fda00bb3a3653893f69ab1e844ee5579ff467cb"
 ---
 
 # Las Constituciones de Venezuela. Cap 5
@@ -86,7 +86,7 @@ Son años de muchos cambios porque también en 1912 el gobierno interviene la Un
 
 Y entonces el doctor y el historiador José Gil Fortoul, quien en aquel entonces era presidente del Consejo de Gobierno, queda encargado de la presidencia de la República, y muchos de quienes acompañaban a Gómez en ese consejo de gobierno se molestan, rompen con el régimen y salen del gobierno; me estoy refiriendo a los generales Leopoldo Baptista y Ramón Ayala. Y este fue el primer sisma que tuvo el gomecismo cuando Baptista y Ayala dicen: no seguimos por este camino. Ocurre entonces que el Congreso Nacional, totalmente controlado por Gómez, aprueba un estatuto constitucional provisorio de los Estados Unidos de Venezuela, que va a ser previo a la Constitución de 1914.
 
-Y esta Constitución va a fijar la elección del presidente de la República como tarea de las cámaras legislativas, y es entonces cuando se elige un presidente provisional de la República. Ese presidente provisional va a ser el doctor Víctorino Márquez Bustillos. ¿Por qué? Bueno, porque Gómez se había aclimatado muy bien en Maracay, no quería dejar de vivir en Maracay, no le gustaba Caracas. Y la Constitución ordenaba que el presidente de la República tenía que vivir en Caracas. Entonces, ¿cómo se hace?
+Y esta Constitución va a fijar la elección del presidente de la República como tarea de las cámaras legislativas, y es entonces cuando se elige un presidente provisional de la República. Ese presidente provisional va a ser el doctor Victorino Márquez Bustillos. ¿Por qué? Bueno, porque Gómez se había aclimatado muy bien en Maracay, no quería dejar de vivir en Maracay, no le gustaba Caracas. Y la Constitución ordenaba que el presidente de la República tenía que vivir en Caracas. Entonces, ¿cómo se hace?
 
 Y se llega a esta decisión curiosa: que Márquez Bustillos es electo presidente provisional. Pero esa provisionalidad del doctor Márquez Bustillos se prolonga por siete años. Bueno, son realmente insólitos. Y las disposiciones generales de ese texto constitucional de 1914 son tan particulares que queda claro que el general Gómez hizo una carta magna de acuerdo con la lista de mercado de sus necesidades personales. Para los constitucionalistas, esta reforma es uno de los capítulos más tristes de la República.
 
@@ -106,7 +106,7 @@ Cosa distinta ocurre con un cargo de mayor poder: entonces el jefe de las fuerza
 
 Y además este artículo limitó muchísimo la libertad de expresión porque esa limitación estaba en la Constitución y se prestaba a interpretaciones, es decir, ¿dónde estaba el comunismo y dónde no? De pronto alguien hacía una reflexión ensayística o un artículo de prensa sobre determinado tópico que a los censores o quienes buscaban dónde estaba el comunismo y la anarquía podía parecerles que era comunista. Y esa persona entraba en graves problemas. De modo que en este sentido fue una limitación de la libertad de expresión.
 
-Recordemos que en estas reformas los períodos constitucionales se fijaron en siete años, el septenio a partir de 1914, y ese período de siete años se mantuvo en las reformas del 22, del 25, del 28, del 29, del 31. Y no se permitía la reelección inmediata; sin embargo, Gómez gobernó por interpuestas personas durante 27 años, de 1908 a 1935. Recordemos que durante siete años fue presidente provisional Víctorino Márquez Bustillos, el pueblo entonces decía en relación con la casa de Márquez Bustillos en Caracas: aquí vive el presidente, el que manda vive en Maracay.
+Recordemos que en estas reformas los períodos constitucionales se fijaron en siete años, el septenio a partir de 1914, y ese período de siete años se mantuvo en las reformas del 22, del 25, del 28, del 29, del 31. Y no se permitía la reelección inmediata; sin embargo, Gómez gobernó por interpuestas personas durante 27 años, de 1908 a 1935. Recordemos que durante siete años fue presidente provisional Victorino Márquez Bustillos, el pueblo entonces decía en relación con la casa de Márquez Bustillos en Caracas: aquí vive el presidente, el que manda vive en Maracay.
 
 También fue presidente Juan Bautista Pérez, como dijimos antes, y por un período también muy breve fue presidente el gran historiador José Gil Fortoul. La organización político territorial va a variar muy poco en estas siete reformas gomecistas. Advertimos antes que, en 1909, Barcelona pasa a denominarse Anzoátegui, por José Antonio Anzoátegui, el héroe de la batalla de Pantano de Vargas y, sobre todo, de Boyacá en Nueva Granada, hoy la República de Colombia. Y también en la Constitución de 1909 Maturín desaparece y pasa a ser el estado Monagas, en homenaje a José Tadeo y presumimos que a José Gregorio Monagas también.
 

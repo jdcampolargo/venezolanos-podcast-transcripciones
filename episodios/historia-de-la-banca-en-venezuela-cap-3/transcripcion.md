@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-la-banca
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-la-Banca-en-Venezuela--Cap-3-e6em6i"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5772946/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2F96f47b30b7182b32e64be034995301ab.m4a"
 palabras: 5328
-sha256_transcripcion: "5b4777e01e10cc3b6c0523cb10315f8fd4c98c7ceb1d0128dc03622e308e023a"
+sha256_transcripcion: "ac5f1b21eef0a8b211d11d4ab90ee50edde79cee363d3b4f486f3bc05918a1b8"
 ---
 
 # Historia de la Banca en Venezuela. Cap 3
@@ -58,7 +58,7 @@ Fallece en París en 1929, retirado de los avatares bancarios a los que estuvo e
 
 Supone un desembarco paulatino de la banca extranjera en el país, y en particular después, en 1922, cuando estalla el pozo Los Barrosos 2 en Cabimas, que confirma que las reservas petroleras venezolanas para ese momento eran las más grandes del mundo. Recuerden que estamos en 1922. El Medio Oriente y Arabia Saudita todavía no estaban sobre el mapa de productores de petróleo en el mundo; por esa época eran Rusia con Bakú y los Estados Unidos. De modo que el hecho de que Venezuela se convierte en un país petrolero con grandes potencialidades trae como consecuencia que la banca extranjera se anime a desembarcar en Venezuela.
 
-Esto trae varias consecuencias, una positiva y otras difíciles para la banca nacional. Para los bancos nacionales lo difícil era competir con una banca que tenía mejor tecnología, mayor experiencia, más años de rodaje. Y lo positivo para los venezolanos es que esta competencia de la banca extranjera suponía una apuesta al día de la banca nacional para competir con estos bancos extranjeros que iban a instalarse en Venezuela. Los bancos venezolanos que no pudieron reformarse y readaptarse para esta competencia tan acérrima desaparecieron, y los bancos extranjeros comenzaron a competir con los bancos venezolanos que sí superaron la circunstancia.
+Esto trae varias consecuencias, una positiva y otras difíciles para la banca nacional. Para los bancos nacionales lo difícil era competir con una banca que tenía mejor tecnología, mayor experiencia, más años de rodaje. Y lo positivo para los venezolanos es que esta competencia de la banca extranjera suponía una puesta al día de la banca nacional para competir con estos bancos extranjeros que iban a instalarse en Venezuela. Los bancos venezolanos que no pudieron reformarse y readaptarse para esta competencia tan acérrima desaparecieron, y los bancos extranjeros comenzaron a competir con los bancos venezolanos que sí superaron la circunstancia.
 
 La economía venezolana por su parte ya crecía a la sombra del petróleo de manera robusta porque el petróleo cada vez significaba más en la exportación venezolana. Recordemos que en 1928 el petróleo supera al café como principal producto de exportación y desde entonces, hasta nuestros días, ningún otro producto ha superado al petróleo como principal producto de exportación. ¿De qué bancos extranjeros estamos hablando? Hablamos del Royal Bank of Canada que se establece en 1916.
 

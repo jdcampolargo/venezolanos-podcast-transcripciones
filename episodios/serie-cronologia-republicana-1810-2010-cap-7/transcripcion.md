@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-rep
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-7-e3iop6f"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/119349903/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-1%2F41907df9-b976-6a86-ca02-96221e108e66.mp3"
 palabras: 5435
-sha256_transcripcion: "1100e929c1ef0f689305605dd66c11cac166cfb5be4d08c00db241dbbb9e6b03"
+sha256_transcripcion: "44ae378514fd47436a95efee6d83f55761aab4c80087bcd59e5603932e05f6a2"
 ---
 
 # Serie Cronología republicana 1810-2010. Cap 7.
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia.
 
 En el capítulo 6 comenzamos a ver, en esta cronología histórica republicana que estamos haciendo del año 1810 al 2010, los trabajos de Manuel Antonio Matos cuando funda el Banco de Venezuela el 18 de agosto de 1890. Ahora decimos, en continuidad con lo que dejamos en el aire en el capítulo 6, que la empresa tuvo 160 acciones y que puede decirse que el Banco Comercial de Venezuela cambió su denominación por Banco de Venezuela y absorbió al Banco Comercial de Venezuela anterior. La lista de los accionistas de este banco es elocuente: Matos, Santana, Eraso, Boulton, Montauban, Lecuna, Roemer, Olavarría, Revenga, además de Raimundo Andueza Palacio y Juan Pablo Rojas Paúl.
 
@@ -36,7 +36,7 @@ La reanudación de relaciones en 1881 se basa en la aceptación de un tratado de
 
 Sin embargo, el laudo arbitral estaba allí y vino a agravar la situación de Venezuela con Colombia, su proceso diplomático de controversia acerca de los límites territoriales. Venezuela finalmente objetó el laudo y no lo aceptó, postergándose el tema para 1917, cuando las partes convinieron en un nuevo laudo arbitrado por Suiza, que veremos en su momento cuando lleguemos a 1917.
 
-Estamos en 1891 y el 11 de septiembre se crea, durante la presidencia de Raimundo Andueza Palacio, la Universidad del Zulia, que va a ser cerrada en 1904 por orden del gobierno de Cipriano Castro y su ministro de Educación, Eduardo Blanco, aludiendo a que entonces era innecesaria. Fue reabierta el 15 de junio de 1946, durante el primer gobierno de Rómulo Betancur. El primer rector de la LUZ, la Universidad del Zulia reabierta, fue Jesús Enrique Lossada.
+Estamos en 1891 y el 11 de septiembre se crea, durante la presidencia de Raimundo Andueza Palacio, la Universidad del Zulia, que va a ser cerrada en 1904 por orden del gobierno de Cipriano Castro y su ministro de Educación, Eduardo Blanco, aludiendo a que entonces era innecesaria. Fue reabierta el 15 de junio de 1946, durante el primer gobierno de Rómulo Betancourt. El primer rector de la LUZ, la Universidad del Zulia reabierta, fue Jesús Enrique Lossada.
 
 Y llegamos a 1892, 6 de octubre, cuando entra triunfante a Caracas Joaquín Crespo. A partir de la decisión de Andueza Palacio de imponer la reforma constitucional al margen del Congreso Nacional y con la sola aprobación de las legislaturas estadales, el general Crespo inicia su Revolución Legalista para oponerse a lo pautado por Andueza. Y triunfa.
 
@@ -112,7 +112,7 @@ Eso va a ocurrir, como dijimos al principio, el 22 de octubre, después de haber
 
 Y es así como llegamos al siglo XX, en esta cronología que venimos desarrollando. Esta centuria comienza con uno de los nudos centrales del siglo XIX en su apogeo, me refiero al caudillismo. No obstante, es cierto que este fenómeno pernicioso desaparece a sangre y fuego bajo la bota inclemente del general Gómez, cuando bajo las órdenes de Cipriano Castro derrota a los ejércitos de Manuel Antonio Matos y Nicolás Rolando. A partir de entonces y hasta 1945, el Ejército Nacional se torna en la institución epicéntrica venezolana y dedo elector de los primeros magistrados.
 
-El siglo XX será también el período donde se funde la democracia liberal representativa, de la mano de Acción Democrática y su líder esencial, Rómulo Betancur. Entonces se incorporarán las mujeres a la vida política y la ciudadanía completará el elenco de sus factores. Será el siglo XX el siglo del petróleo, desde que en 1914 se diera con el yacimiento de Mene Grande y en 1922 con el de Cabimas.
+El siglo XX será también el período donde se funde la democracia liberal representativa, de la mano de Acción Democrática y su líder esencial, Rómulo Betancourt. Entonces se incorporarán las mujeres a la vida política y la ciudadanía completará el elenco de sus factores. Será el siglo XX el siglo del petróleo, desde que en 1914 se diera con el yacimiento de Mene Grande y en 1922 con el de Cabimas.
 
 La vida venezolana girará en todas sus aristas alrededor del oro negro, desde aquellos años iniciales y hasta nuestros días, al día de hoy en el que estoy hablando. Será el siglo donde el Estado venezolano, como consecuencia de la renta petrolera, crecerá hasta niveles inimaginables, copando casi todas las escenas de la vida nacional. Será el siglo del bipartidismo y de la antipolítica, de las dictaduras militares, del Pacto de Puntofijo y del sueño de crear un sistema democrático.
 

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-13-klaus-jaffe-carbonell"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-13--Klaus-Jaffe-Carbonell-e22r66o"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/69097112/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F69097112%2F841337db8603d2d9fc4eec9f21bbc44f.m4a"
-palabras: 6839
-sha256_transcripcion: "862f4e1d3141c0b9b8054d134a04418b1fca02ddcf41a8601394b5cdfe9868ee"
+palabras: 6837
+sha256_transcripcion: "b4fc0ace02272a7844626faa041a13f85453ce06f2995e5d09d215c00e63117c"
 ---
 
 # Serie Los del podio I. Cap 13. Klaus Jaffe Carbonell
@@ -60,7 +60,7 @@ Esa ciencia básica te abre el mundo. ¿Y tu formación en química en la Simón
 
 Los universitarios muy buenos, muchos extranjeros. Había ingleses, rusos, argentinos, muchos. Eran buenos. No le dediqué a los estudios en la universidad, me dediqué más al escultismo y a las excursiones de salida, no lo tomo muy en serio.
 
-No fui demasiado bueno, pasé bien, no fui el mejor de la clase. Al graduarme ahí me fui al IBIC, la maestría; ahí sí creo que fue el mejor sitio que estudié en mi vida y había por lo menos cinco profesores míos que fueron después premios Nobel, ya que los profesores eran de calidad. En el IBIC, invitados de afuera daban un curso de una semana o dos semanas y se atraía lo mejor que había, impresionante: cinco profesores míos fueron premio Nobel y daban clases allí, un ambiente de primer mundo, los laboratorios.
+No fui demasiado bueno, pasé bien, no fui el mejor de la clase. Al graduarme ahí me fui al IVIC, la maestría; ahí sí creo que fue el mejor sitio que estudié en mi vida y había por lo menos cinco profesores míos que fueron después premios Nobel, ya que los profesores eran de calidad. En el IVIC, invitados de afuera daban un curso de una semana o dos semanas y se atraía lo mejor que había, impresionante: cinco profesores míos fueron premio Nobel y daban clases allí, un ambiente de primer mundo, los laboratorios.
 
 Es una experiencia realmente muy buena. Ahí estuve dos años en PICO trabajando en memoria bioquímica, la memoria, y me comencé a hacer bioquímica. Explícale a la audiencia qué puede ser bioquímica de la memoria. ¿Estás investigando en insectos, no?
 
@@ -70,7 +70,7 @@ Entonces se sospecha mucho del cerebro, pero dónde en el cerebro no sabemos. No
 
 Claro, entonces les enseñaba algún aprendizaje, ver: no atacar una mosca, por ejemplo, se habituaban a eso. Les sacábamos el cerebro y hacíamos la bioquímica, ver qué compuestos químicos cambiaron.
 
-Entonces, en función de esto se descubre que una vía metabólica tiene que ver con la producción de arginina. Que hoy en día sabemos esa vía metabólica lleva a la producción de óxido nítrico. Se lo ganó, por cierto, un premio Nobel, un alemán en Nueva York, identificando ese mismo compuesto humano como neurotransmisor. Y bueno, cuando pasa eso, que ya los americanos pues tienen más equipos que nosotros en el IBIC, yo decidí cambiar de línea.
+Entonces, en función de esto se descubre que una vía metabólica tiene que ver con la producción de arginina. Que hoy en día sabemos esa vía metabólica lleva a la producción de óxido nítrico. Se lo ganó, por cierto, un premio Nobel, un alemán en Nueva York, identificando ese mismo compuesto humano como neurotransmisor. Y bueno, cuando pasa eso, que ya los americanos pues tienen más equipos que nosotros en el IVIC, yo decidí cambiar de línea.
 
 Ok, entonces era poco probable que tú llegaras por ese camino a unos resultados óptimos, necesitaba equipamiento que no había capacidad, claro. Mandé unas muestras una vez a California y se perdieron. Y había gente que estaba trabajando ya en ese mismo tema, entonces decidí buscar una forma de ser competitivo.
 
@@ -218,7 +218,7 @@ Formato podcast a través de anchor.fm, para algunas sugerencias sobre este espa
 
 Hay un mito que la inteligencia artificial no es tan inteligente ya y no está ni artificial; la inteligencia natural sigue siendo en muchos casos mucho más poderosa. Entonces hay un miedo entre algunos profesores que el chat, este pues, por ejemplo, entonces los estudiantes se copian. Entonces esos son miedos de una vocación que ya no tiene ningún sentido: la vocación clásica es conocimiento, tenías que aprender todos los nombres en los huesos y los nombres del músculo; hoy en día te metes en Google y lo consigues en segundos.
 
-No tiene ningún sentido perder tiempo en aprender de esas cosas, porque tienes que aprender cómo buscar la información y cómo manejarla. Y el chat GTP te ayuda a enseñarle al agente que no todo lo que sale es verdad, que tienen que ser críticos, que tienen que reconfirmar lo que consiguen. O sea, no es prohibirlo, es enseñarle a la gente a usar estas herramientas nuevas. Claro, pero son herramientas.
+No tiene ningún sentido perder tiempo en aprender de esas cosas, porque tienes que aprender cómo buscar la información y cómo manejarla. Y el ChatGPT te ayuda a enseñarle al agente que no todo lo que sale es verdad, que tienen que ser críticos, que tienen que reconfirmar lo que consiguen. O sea, no es prohibirlo, es enseñarle a la gente a usar estas herramientas nuevas. Claro, pero son herramientas.
 
 Son herramientas. Acabas de hablar del pensamiento crítico. ¿La inteligencia artificial pudiera desarrollar pensamiento crítico? Está haciendo, y no tengo ninguna duda que algún día nos superará en muchas cosas, pero eso es tontería: por ejemplo, hay un vídeo que desgraciadamente no puedo pasar aquí por radio.
 
@@ -272,4 +272,4 @@ Bueno, pero si trasladamos esa experiencia, no sé si estas cosas se pueden hace
 
 De acuerdo, bueno, esto ha sido una conversación extraordinaria con el doctor Klaus Jaffé Carbonell, un extraordinario científico venezolano que aquí está y aquí está trabajando. Y se ha especializado en este mundo que yo estoy seguro de los oyentes les han sorprendido notablemente. Por mi parte, muchas gracias, doctor Jaffé. Fue un placer, gracias.
 
-Y despedimos nuestro programa Venezolanos en esta serie titulada Los del podio. Recordemos que este programa es posible gracias al equipo conformado por Isabela y Turrisa Inmaculadas, Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo, quien está aquí en la dirección técnica. Nos pueden seguir en la transmisión en vivo en la página MundoUR.com y además nos pueden seguir en ArrobaMundoURWeb, ArrobaRadioEscuelaUR y arrobaRafaelArraiz en Twitter. Recuerden que Venezolanos ya está disponible en el canal de YouTube de Unión Radio Cultural hasta nuestro próximo encuentro.
+Y despedimos nuestro programa Venezolanos en esta serie titulada Los del podio. Recordemos que este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo, quien está aquí en la dirección técnica. Nos pueden seguir en la transmisión en vivo en la página MundoUR.com y además nos pueden seguir en ArrobaMundoURWeb, ArrobaRadioEscuelaUR y arrobaRafaelArraiz en Twitter. Recuerden que Venezolanos ya está disponible en el canal de YouTube de Unión Radio Cultural hasta nuestro próximo encuentro.

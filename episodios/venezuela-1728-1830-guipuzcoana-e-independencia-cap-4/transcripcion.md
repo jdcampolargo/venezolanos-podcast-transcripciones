@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1728-1830-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1728-1830--Guipuzcoana-e-Independencia--Cap-4-e6oqbk"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6104884/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F73d1b58584f3c002cda9ff747c334b10.m4a"
 palabras: 5366
-sha256_transcripcion: "5369008970d9396ff3f64245bbdac7a76a01d991621d0a55cfa74a0d5f8f3553"
+sha256_transcripcion: "335f7f9ea55a1a7105c273be0d2678b24b2303b797260984727d96d45a5ecb56"
 ---
 
 # Venezuela: 1728-1830. Guipuzcoana e Independencia. Cap 4
@@ -68,7 +68,7 @@ Fíjense en lo siguiente: el 28 de abril de 1779 la corona cobró 88 mil 102 pes
 
 El estanco del tabaco va a terminarse en Venezuela en 1833 cuando ya está gobernando el general José Antonio Páez; por cierto, su padre, el padre José Antonio Páez, fue funcionario del estanco del tabaco en tiempos coloniales, pero bueno, ya en 1833 la República le parecía que no era ese el camino y desaparece el estanco. Y desaparece un cobro importante para la República que estaba comenzando a funcionar.
 
-El maestro Barcila Farías dice que no hubo impuesto más exitoso para la corona en Venezuela que el del tabaco; fue implementado por el intendente Ávalos, de modo que esta vez al rey Ávalos le sonó la flauta porque recogieron unos ingresos tributarios que antes no tenían. Bueno, como decíamos antes, la articulación y la instrumentación del estanco de tabaco fueron una piedra en el zapato para la Compañía Guipuzcoana y una nueva oportunidad para Ávalos para señalar por escrito al rey las deficiencias de la Compañía Guipuzcoana.
+El maestro Arcila Farías dice que no hubo impuesto más exitoso para la corona en Venezuela que el del tabaco; fue implementado por el intendente Ávalos, de modo que esta vez al rey Ávalos le sonó la flauta porque recogieron unos ingresos tributarios que antes no tenían. Bueno, como decíamos antes, la articulación y la instrumentación del estanco de tabaco fueron una piedra en el zapato para la Compañía Guipuzcoana y una nueva oportunidad para Ávalos para señalar por escrito al rey las deficiencias de la Compañía Guipuzcoana.
 
 El otro momento estelar que vamos a tener en estos años es el de la real cédula de creación de la Capitanía General de Venezuela, un momento fundamental para la vida de los venezolanos de ayer, de hoy y del mañana. ¿Por qué? Ya veremos por qué. En todo caso el proceso de consolidación institucional se había iniciado con la creación de la Intendencia, como dijimos antes, y ahora con la Capitanía General el 10 de septiembre de 1777.
 

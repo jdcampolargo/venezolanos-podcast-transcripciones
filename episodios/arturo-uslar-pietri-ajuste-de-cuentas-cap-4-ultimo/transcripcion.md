@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/arturo-uslar-pietri-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arturo-Uslar-Pietri-ajuste-de-cuentas--Cap-4-ltimo-erb2lt"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/27674749/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-03-02%2F649ccf01cca739233b1be4c36b1d9fb9.m4a"
 palabras: 6247
-sha256_transcripcion: "b3090e218ab9889ccaec87d0e8efb86b748d6c6429159a4208ed2f14654d09d9"
+sha256_transcripcion: "3be9754349be7e2d529e840657d424ced120420ae446394c2a07c8837eee0106"
 ---
 
 # Arturo Uslar Pietri: ajuste de cuentas. Cap 4 (último)
@@ -68,9 +68,9 @@ Eso que la gente llama hobbies, distracciones, usted los ha tenido, doctor Uslar
 
 Y le digo yo: ¿y a qué se dedicaba cuando se iba para su casa de la playa allá en La Costanera, en Caraballeda? "Llevaba libros. Me dedicaba al aire y aprovechaba la orilla del mar para llevar una vida más sana. Yo nunca he sido fiestero. Entre otras cosas, porque no tomo, o tomo muy poco".
 
-Tampoco ha sido fumador. Le pregunto. "Sí, eso sí. En mi juventud fui fumador, pero lo dejé ya hace muchísimos años".
+¿Tampoco ha sido fumador?, le pregunto. "Sí, eso sí. En mi juventud fui fumador, pero lo dejé ya hace muchísimos años".
 
-Y ha sido de buen dormir, doctor Uslar. Y me dice: "De muy buen dormir. Nunca he tomado una pastilla para dormir, nunca en mi vida. Además, toda mi vida he dormido siesta; por lo general duermo una hora y media después del almuerzo".
+¿Y ha sido de buen dormir, doctor Uslar? Y me dice: "De muy buen dormir. Nunca he tomado una pastilla para dormir, nunca en mi vida. Además, toda mi vida he dormido siesta; por lo general duermo una hora y media después del almuerzo".
 
 Bueno, esto es típico de esos personajes venezolanos de aquel tiempo. Hoy en día dormir la siesta es muy difícil, pero es común encontrar que casi todos ellos dormían siesta.
 
@@ -120,7 +120,7 @@ Claro, ese libro se lo ayudó a publicar su padre. El padre pagó la edición, p
 
 Le pregunto: ¿hay algunas obras que le hubiera gustado escribir y no lo hizo? "¡Ah, bueno! Eso, sin duda alguna... Una vez me metí en política, eso me perturbó mucho, y después cuando hacía programas de televisión pues ya se me hacía muy difícil estar investigando".
 
-Se estableció una disciplina para la escritura. Y él dice: "¿Una disciplina en particular? No. Siempre he sido disciplinado por naturaleza. Prefería escribir en la mañana o tarde. En la mañana era más fácil porque había menos compromisos... En las tardes siempre había invitaciones, reuniones y visitas".
+¿Se estableció una disciplina para la escritura? Y él dice: "¿Una disciplina en particular? No. Siempre he sido disciplinado por naturaleza. Prefería escribir en la mañana o tarde. En la mañana era más fácil porque había menos compromisos... En las tardes siempre había invitaciones, reuniones y visitas".
 
 Le pregunto: cuando escribió novela, ¿se hacía un plan general de obra previo, o estas se iban dando de acuerdo con la navegación? Y aquí él me responde algo verdaderamente asombroso. Él dice: "En general las novelas mías no son novelas. En realidad son reconstrucciones históricas. Así es El camino del Dorado y Las lanzas coloradas".
 
@@ -236,4 +236,4 @@ Y le hago una última pregunta: dentro de las ideologías actuales, donde todo t
 
 Bien, concluimos entonces el cuarto y último capítulo de Arturo Uslar Pietri: ajuste de cuentas.
 
-Habla para ustedes Rafael Arráiz Lucca desde Unión Radio. Me acompañan en la producción Inmaculada Sebastiano y Giancarlo Caraballo. A mí me consiguen por mi correo electrónico rafaelarraiz arroba hotmail.com y por Twitter arroba rafaelarraiz. Ha sido un gusto hablar para ustedes como siempre en esta reanudación de los programas.
+Habla para ustedes Rafael Arráiz Lucca desde Unión Radio. Me acompañan en la producción Inmaculada Sebastiano y Giancarlos Caraballo. A mí me consiguen por mi correo electrónico rafaelarraiz arroba hotmail.com y por Twitter arroba rafaelarraiz. Ha sido un gusto hablar para ustedes como siempre en esta reanudación de los programas.

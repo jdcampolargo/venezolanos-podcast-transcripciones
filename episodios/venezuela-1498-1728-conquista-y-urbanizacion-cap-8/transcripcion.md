@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1498-1728-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1498-1728--Conquista-y-Urbanizacin--Cap-8-e6mvvs"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6045116/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F55c6849624e484613ed342e4dca25a76.m4a"
 palabras: 5237
-sha256_transcripcion: "959b43b102ca048b1e23ec5800c6f86b66030838dc5f5bcd1cce4816f66fd296"
+sha256_transcripcion: "60fc3a8ce47e3f65f59b08ea2251e6161371aafd65dd73f8bfb40fa143945815"
 ---
 
 # Venezuela: 1498-1728. Conquista y Urbanización. Cap 8
@@ -46,7 +46,7 @@ También en este siglo XVI vamos a ver aparecer las primeras instituciones espa�
 
 Es el caso de la Casa de Contratación de Sevilla, fundada en 1503, encargada de todos los asuntos económicos y comerciales entre España y América. Es el caso del Consejo de Indias, fundado en 1523, un consejo que como su nombre lo indica reunía a peninsulares con experiencia americana y se dedicaba a asesorar al rey en asuntos de América. Para integrarlo era indispensable haber tenido una experiencia indiana o americana, como más precisamente debe decirse. Es el siglo también que se fundan los dos primeros virreinatos en América: el de Nueva España en México, en 1535, y el virreinato del Perú en 1542.
 
-Los otros dos virreinatos americanos serán de siglos posteriores, que es el caso de Nueva Granada, fundado primero en 1717 y luego en 1739, porque el primer intento de 1717 duró unos pocos años, se retira la voluntad de crear el virreinato y vuelve a instaurarse el virreinato en 1739, y ahí sí hasta al final del período colonial. ¿Y el otro o último que se creó fue el virreinato del Río de la Plata? En 1776. Las reales audiencias comenzaron temprano, me refiero a las cabezas de los sistemas judiciales.
+Los otros dos virreinatos americanos serán de siglos posteriores, que es el caso de Nueva Granada, fundado primero en 1717 y luego en 1739, porque el primer intento de 1717 duró unos pocos años, se retira la voluntad de crear el virreinato y vuelve a instaurarse el virreinato en 1739, y ahí sí hasta al final del período colonial. Y el otro o último que se creó fue el virreinato del Río de la Plata, en 1776. Las reales audiencias comenzaron temprano, me refiero a las cabezas de los sistemas judiciales.
 
 En Santo Domingo en 1511, en México en 1527, Panamá 1538, Guatemala 1542, Lima 1542, Guadalajara 1548, Bogotá 1548, Quito 1563, Chile 1563, y las últimas audiencias fueron las de Buenos Aires en 1661 y la más tardía de todas, la de Caracas en 1783. Vamos a ver luego, ¿verdad?, la figura de las reformas borbónicas, pero eso será tema de otros programas, más adelante, cuando avancemos en esta relación histórica que venimos haciendo. Ya regresamos.
 

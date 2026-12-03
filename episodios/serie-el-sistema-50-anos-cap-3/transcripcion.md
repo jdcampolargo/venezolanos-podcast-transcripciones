@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "arte-y-musica-en-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-el-sistema-50-anos-cap-3"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-El-Sistema--50-aos--Cap-3-e32ec4d"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/102231629/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-5%2F399670736-44100-2-9e2266e64cabe.m4a"
-palabras: 4800
-sha256_transcripcion: "c429add6f5d2ed41565bf8c76f04edda94b31a3d94133d9af1122f39b4287844"
+palabras: 4798
+sha256_transcripcion: "a0caaaf595ab6f58e8621e740d106d37ef6694ea85f91f57619354e39b116270"
 ---
 
 # Serie El Sistema, 50 años. Cap 3.
@@ -32,7 +32,7 @@ Y eso dijo Zubin Mehta. Más adelante, en el año 2004, tuvo lugar un hito dentr
 
 Y a este concierto Rattle lo llamó la resurrección de la música sinfónica.
 
-Acerca de la venida de grandes directores a conducir la orquesta, el maestro Abreu señaló lo siguiente. En este caso, refiriéndose a Rattle y Claudio Abbado, dijo Abreu: "Con estos insignes directores orquestales se logra el nivel de aprendizaje de los alumnos, conocimientos en una semana que tardarían un año en lograrse en sus clases regulares. Estos individuos hacen descubrir al muchacho la música; es una vivencia muy especial ver cómo se construye y se desarrolla una partitura. Estos maestros son científicos de lo orquestal e incluyo aquí al maestro Laurent Marcel; ellos le dan al niño la capacidad de desarrollarse plenamente.
+Acerca de la venida de grandes directores a conducir la orquesta, el maestro Abreu señaló lo siguiente. En este caso, refiriéndose a Rattle y Claudio Abbado, dijo Abreu: "Con estos insignes directores orquestales se logra el nivel de aprendizaje de los alumnos, conocimientos en una semana que tardarían un año en lograrse en sus clases regulares. Estos individuos hacen descubrir al muchacho la música; es una vivencia muy especial ver cómo se construye y se desarrolla una partitura. Estos maestros son científicos de lo orquestal e incluyo aquí al maestro Lorin Maazel; ellos le dan al niño la capacidad de desarrollarse plenamente.
 
 Son músicos de una experiencia, liderazgo, conocimiento y oído sinfónico excepcional".
 
@@ -62,7 +62,7 @@ Estamos de regreso con Venezolanos. Somos Unión Radio Cultural.
 
 Bien, como vemos, de acuerdo con lo dicho en la parte anterior del programa, la estrella de Gustavo Dudamel estaba ascendiendo ya en el año 2002. Entonces era director de la Orquesta Sinfónica Simón Bolívar de Venezuela y era fruto enteramente de la pedagogía del Sistema. Recordemos que Dudamel comenzó a los siete años a estudiar violín en Barquisimeto y a los 10 años entró en el Conservatorio Jacinto Lara.
 
-Allí integró la orquesta en la fila de los violines hasta que, en 1999, a los 18 años, por su herencia del maestro Abreu, se concentró en la dirección orquestal. Para entonces ya había escrito varias obras, saciando su veta de compositor; quizás mucha gente ignore que Dudamel compone música también. Y en las giras de la orquesta en Alemania en el año 2000 y 2002 fue visto dirigir por Claudio Abbado, quien le auguró un futuro excepcional.
+Allí integró la orquesta en la fila de los violines hasta que, en 1999, a los 18 años, por sugerencia del maestro Abreu, se concentró en la dirección orquestal. Para entonces ya había escrito varias obras, saciando su veta de compositor; quizás mucha gente ignore que Dudamel compone música también. Y en las giras de la orquesta en Alemania en el año 2000 y 2002 fue visto dirigir por Claudio Abbado, quien le auguró un futuro excepcional.
 
 Bueno, la verdad es que Abbado en el 2002 no se equivocó y en el 2004 se presentó Dudamel en el primer concurso de directores Gustav Mahler. Esto fue en Bamberg, Alemania, y ganó frente a una quincena de jóvenes directores aspirantes al premio. Habían seleccionado entre 299 directores iniciales. De esos 299 eligieron a 15 y, de entre esos 15, él ganó.
 
@@ -112,9 +112,9 @@ Venezuela lo ha ganado cuatro veces. La primera vez lo ganó en 1984, cuando el 
 
 Luego, en 1990, se le otorgó el premio en el rubro de Letras al gran escritor venezolano Arturo Uslar Pietri. Y, por último, en 2008 se le confirió al Sistema Nacional de Orquestas Infantiles y Juveniles de Venezuela en el área de las artes. En el veredicto uno lee lo siguiente: "por combinar en un mismo proyecto la máxima calidad artística y una profunda convicción ética para mejorar la realidad social de miles de niños y jóvenes".
 
-Bueno, no es la única distinción, por supuesto, que recibió el Sistema o el maestro Abreu a título personal como su creador. Fueron muchas, pero este Premio Príncipe de Asturias es particularmente significativo por la importancia que tiene el galardón en el planeta. Fue un reconocimiento de altos quilates que ubicó en el mundo entero la obra del Sistema, fundado y desarrollada por Abreu, miles de venezolanos articulados por la gerencia del maestro. Le siguió un Grammy honorífico en 2009, otorgado por el Consejo Directivo de la Academia Latina de Artes y Ciencias de la Grabación en Las Vegas, y luego le fue conferido el Premio de Música Polar, otorgado por la Academia Sueca de Música y entregado por el rey Carlos Gustavo de Suecia personalmente.
+Bueno, no es la única distinción, por supuesto, que recibió el Sistema o el maestro Abreu a título personal como su creador. Fueron muchas, pero este Premio Príncipe de Asturias es particularmente significativo por la importancia que tiene el galardón en el planeta. Fue un reconocimiento de altos quilates que ubicó en el mundo entero la obra del Sistema, fundada y desarrollada por Abreu, miles de venezolanos articulados por la gerencia del maestro. Le siguió un Grammy honorífico en 2009, otorgado por el Consejo Directivo de la Academia Latina de Artes y Ciencias de la Grabación en Las Vegas, y luego le fue conferido el Premio de Música Polar, otorgado por la Academia Sueca de Música y entregado por el rey Carlos Gustavo de Suecia personalmente.
 
-En 2010, el Premio Erasmus, dado en sus manos por la reina Beatriz de los Países Bajos y el príncipe Guillermo en Ámsterdam. Allí, cuando entregan ese premio, la reina y el príncipe dicen: "por consagrarse al rescate pedagógico-ocupacional y ético de la infancia y la juventud". Y más recientemente, en 2023, el Sistema recibió el Grammy Latino al mejor álbum de música clásica por un disco titulado Four Elements in Merseves Symphony for Orchestra and Chorus, compuesto por el flautista venezolano Huáscar Barradas y grabado por la Orquesta Sinfónica Simón Bolívar de Venezuela y la Coral Nacional Simón Bolívar, con la dirección de Ollantay Velázquez.
+En 2010, el Premio Erasmus, dado en sus manos por la reina Beatriz de los Países Bajos y el príncipe Guillermo en Ámsterdam. Allí, cuando entregan ese premio, la reina y el príncipe dicen: "por consagrarse al rescate pedagógico-ocupacional y ético de la infancia y la juventud". Y más recientemente, en 2023, el Sistema recibió el Grammy Latino al mejor álbum de música clásica por un disco titulado Four Elements Immersive Symphony for Orchestra and Chorus, compuesto por el flautista venezolano Huáscar Barradas y grabado por la Orquesta Sinfónica Simón Bolívar de Venezuela y la Coral Nacional Simón Bolívar, con la dirección de Ollantay Velázquez.
 
 Bueno, la lista de premios y reconocimientos, así como de doctorados honoris causa conferidos al maestro Abreu, es muy larga. No podemos señalarlo todo, pero ya hemos mencionado probablemente los más importantes. Quizás nos falta decir que la reina Sofía entregó el Premio Yehudi Menuhin al maestro Abreu por la integración de las artes y la educación, que Abreu recibió el Premio de la Paz de Seúl por sus logros en la orientación de los jóvenes hacia la música. Bueno, son muchísimas las distinciones.
 

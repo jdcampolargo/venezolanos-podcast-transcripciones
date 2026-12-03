@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-4-isabel-palacios"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-II--Cap-4--Isabel-Palacios-e2an9qb"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/77358347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-9-17%2F34e19d5e-9e86-df0e-dcf1-85355c4ed817.mp3"
-palabras: 8096
-sha256_transcripcion: "032fbc6f187e6c510b798e1ddc9bc1241f92fd9358a3719d47e10cf23acdf66d"
+palabras: 8095
+sha256_transcripcion: "9582637f8062174afcc9ecd517d004a83ca0654191aba3aa2c391da089592ee6"
 ---
 
 # Serie Los del podio II. Cap 4. Isabel Palacios
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Gian Carlos Caravaggio. También puedes seguir la transmisión en vivo en mundour.com, debes buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos puedes seguir en arroba Mundo UR Web y arroba Radio Escuela UR.
+Este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. También puedes seguir la transmisión en vivo en mundour.com, debes buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos puedes seguir en arroba Mundo UR Web y arroba Radio Escuela UR.
 
 Los del Podio, segunda temporada. Hoy tenemos el gusto, el honor de contar con Isabel Palacios en el estudio. Te saludamos Isabel, un gusto que estés aquí.
 
@@ -100,7 +100,7 @@ Y me gustó muchísimo y además para una venezolana, pienso yo, un canto de tra
 
 Terminé siendo cantante definitivamente, pero yo sentí que el canto era como una cosa complementaria al principio, pues me agarró y me agarró, porque la maravilla que hay en el canto es que nada más la poesía está metida ahí. Entonces lo que estás diciendo, cómo lo dices, y Monteverdi, eso me empezó a mí, primero la parola, luego la música, todas esas cosas. Pero la dirección me interesaba mucho, muchísimo, entonces empecé a estudiar, claro, con cuidado, primero en dirección coral. Obviamente no había mujeres directoras.
 
-Entonces no era muy fácil aquí en Venezuela meterse en ese campo, te veían feo, ¿no? Tú puedes hacer directora de coro, ¿directora de orquesta?, ¿qué es eso? No. Y bueno, poco a poco fue Elías Pérez Borjas el que una vez me dio dirigiendo en Mesías de Händel con la Camerata y me dijo: “no, chica, tú tienes un aguante impresionante en esas piernas”. Me mandó a montar una ópera y me puso a dirigir Lucía y ahí pa’lante empecé a dirigir. Fue la primera mujer que dirigió ópera en Venezuela, imagínate. Claro, por qué lucha. Qué interesante esa expresión, que necesitas piernas para dirigir porque estás de pie tres, cuatro horas, señor.
+Entonces no era muy fácil aquí en Venezuela meterse en ese campo, te veían feo, ¿no? Tú puedes hacer directora de coro, ¿directora de orquesta?, ¿qué es eso? No. Y bueno, poco a poco fue Elías Pérez Borjas el que una vez me vio dirigiendo en Mesías de Händel con la Camerata y me dijo: “no, chica, tú tienes un aguante impresionante en esas piernas”. Me mandó a montar una ópera y me puso a dirigir Lucía y ahí pa’lante empecé a dirigir. Fue la primera mujer que dirigió ópera en Venezuela, imagínate. Claro, por qué lucha. Qué interesante esa expresión, que necesitas piernas para dirigir porque estás de pie tres, cuatro horas, señor.
 
 Y además con una situación de tensión importante y no puedes pedir un banquito, “denme un banquito para sentarme”. A veces le ponen a uno un banquito, yo lo dice, aquí te me lo pongo a la tumba. No puedo con banquito, no puedo. Hay que tener resistencia, resistencia de brazos, resistencia espiritual, resistencia del estómago, porque no es sencillo. ¿Y memoria, seguir las partituras? Sí sigo en la partitura, pero claro al mismo tiempo uno no la ve, eso es mentira.
 
@@ -122,7 +122,7 @@ Y bueno, por ahí entre clases de historia de la música y algunas clases de can
 
 ¿Y tu hijo mayor, Gonzalo Grau, es músico también? Sí, ambos son músicos. Gonzalo es músico y Diego también. ¿Háblanos de Gonzalo primero o a qué se ha dedicado como músico? Gonzalo fue un músico integral, empezó como chelista de los Jóvenes Arcos en la orquesta del Friedmann, en la juvenil. Gonzalo tocaba chelo.
 
-Pero un buen día fue entrándole al piano, yo creo por su admiración con Chick Corea y con Irán Chester, los tocaba, los imitaban. Y poco a poco el piano se empezó a convertir en el instrumento de él. Pasó el chelo a ser el segundo, entonces el piano principal. Empezó a hacer arreglos, tú le dices peines con papelito y tocas.
+Pero un buen día fue entrándole al piano, yo creo por su admiración con Chick Corea y con Ilan Chester, los tocaba, los imitaban. Y poco a poco el piano se empezó a convertir en el instrumento de él. Pasó el chelo a ser el segundo, entonces el piano principal. Empezó a hacer arreglos, tú le dices peines con papelito y tocas.
 
 Gonzalo canta, tiene una voz muy linda, muy afinado, compositor, arreglista. ¿Dónde vive Gonzalo? Ahorita está en Boston, tiene muchos años en los Estados Unidos, 30 años. Estuvo un tiempo, pasó cuatro años en España y entre todo el tiempo en Estados Unidos desde que fue a Berklee hasta ahorita, es decir, allí ha desarrollado toda su carrera musical. Estamos conversando con Isabel Palacios, y vamos a una pausa y seguiremos conversando con Isabel.
 
@@ -132,7 +132,7 @@ Diego al principio pensé que podía ser pintor, le encantaba dibujar, pensé qu
 
 Y Diego vive en Venezuela. Vive conmigo. Ah, qué bien. ¿Forma parte de algún grupo? Sí, es el baterista de la Orquesta de Rock Sinfónico del Sistema. Ah, qué bien, la he escuchado, por cierto, esa orquesta, no sabía que era Diego. Vamos a recorrer tus aportes al país en distintas instituciones. Comencemos porque fuiste directora del Museo del Teclado.
 
-Exactamente, directora del Museo del Teclado supuestamente mientras crecía un poco Gonzalo y me volvía a ir a Londres, pero nunca me fui. Fue un reto que me puso Díaz Pérez Borjas en Fundarte, él me dijo: yo pedí una beca para volverme allá, pero la verdad es que mi hijo estaba muy chiquito, tenía seis años apenas, y no quería tener a Gonzalo encerrado en un internado. Entonces él me dice: dirige esta cosa aquí, estos pianos de estas cosas. Yo me puse a dirigir esa cosa pero le dije: eso sí, pero esos pianos están todos muy viejos, pónme una tarima con un piano nuevo para que sea divertido. Eso se transformó con el tiempo en la Dirección de Música de la Gobernación y fue una experiencia divertida.
+Exactamente, directora del Museo del Teclado supuestamente mientras crecía un poco Gonzalo y me volvía a ir a Londres, pero nunca me fui. Fue un reto que me puso Elías Pérez Borjas en Fundarte, él me dijo: yo pedí una beca para volverme allá, pero la verdad es que mi hijo estaba muy chiquito, tenía seis años apenas, y no quería tener a Gonzalo encerrado en un internado. Entonces él me dice: dirige esta cosa aquí, estos pianos de estas cosas. Yo me puse a dirigir esa cosa pero le dije: eso sí, pero esos pianos están todos muy viejos, pónme una tarima con un piano nuevo para que sea divertido. Eso se transformó con el tiempo en la Dirección de Música de la Gobernación y fue una experiencia divertida.
 
 Buenísimo, buenísima. El Museo del Teclado para mí fue un gran realizaje y de producción y de gerencia. Yo agarro recursos en Liesa porque me di cuenta que ese músico no nada más nos servía a creer, aquí está cometido otras cosas. Eso fue el Museo del Teclado y la Fundación Schola Cantorum de Caracas también, fuiste la coordinadora en un momento dado. Sí, bueno, yo canté en la escuela, era mi coro, y preparé los discos de las giras de la Schola de aquel entonces, incluido el famoso Premio Barretto.
 
@@ -172,7 +172,7 @@ Mira, y tus dos esposos han tenido que ver con tus vocaciones profesionales. Alb
 
 Y yo le decía: maestro Cabruja, maestro Cabruja, señora Palacio. ¿Cómo es eso, Isabel? Bueno, el asunto es que no conocí a José Ignacio, fue la única razón por la cual yo le metí una gran mentira a mi mamá para escaparme de la escuela de música. Por ejemplo, él estaba haciendo La lección de Ionesco en la hora de teatro y yo le inventé a mi mamá que tenía un ensayo especial porque yo lo quería ir a ver actuar. Yo lo admiraba muchísimo y metí una gran mentira.
 
-Me fui con un amigo mío, con Chego Weisman, y no fuimos a ver a José Ignacio, pero no lo conocía. Mi amigo Chego sí lo conocía, pero yo no. Entonces, de un tiempo pasamos muchos años en que Chego le hablaba de la señora Palacios para mí al maestro Cabruja, ¿no? Claro.
+Me fui con un amigo mío, con Chego Weisman, y nos fuimos a ver a José Ignacio, pero no lo conocía. Mi amigo Chego sí lo conocía, pero yo no. Entonces, de un tiempo pasamos muchos años en que Chego le hablaba de la señora Palacios para mí al maestro Cabruja, ¿no? Claro.
 
 Nos conocemos cuando yo canto el Orfeo del Gluck, que me dirige Hugo Livi. Este Hugo no le gustaba la ópera y siempre, durante todo el tiempo del montaje, él me decía: “esto ha debido dirigirlo Cabruja”. Yo le decía: maestro Livi, sin duda alguna, pues yo me daba cuenta que Livi no era muy enterado por la ópera. El día de estreno me presentan por fin a Cabrujas, señora Palacio, maestro Cabrujas, y yo le digo: ¿qué vamos a hacer después? El Orfeo de Gluck, otra ópera barroca, José Ignacio iba a dirigirla escénicamente.
 

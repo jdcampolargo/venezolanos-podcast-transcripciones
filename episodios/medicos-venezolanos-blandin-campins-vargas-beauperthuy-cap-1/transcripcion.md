@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Mdicos-venezolanos--Blandn--Campns--Vargas--Beauperthuy--Cap-1-e7vett"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7371133/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F50fb3a9141918391086d22b60aa52e9f.m4a"
 palabras: 4411
-sha256_transcripcion: "e99aac9cc553a9115792fd2b311a90496a8c2c6d9a4ca8201c0bbfb4f9b004dc"
+sha256_transcripcion: "edc00c791927a67076d910e2b5461e11882ca243d87e57a0cd447a3e44a8ec36"
 ---
 
 # Médicos Venezolanos. Blandín, Campíns, Vargas, Beauperthuy. Cap 1
@@ -94,7 +94,7 @@ De modo que allá va a estar, y es en esa época cuando se convierte en una verd
 
 Iba consolidando su prestigio de médico y del gran científico que lo va a reconocer inmediatamente el libertador Simón Bolívar cuando en enero de 1827, en su última visita a Caracas, modifica los estatutos universitarios por un decreto presidencial del presidente de la República de Colombia, que es lo que era Simón Bolívar, y ese decreto permitió que un galeno pudiera ejercer el rectorado de la casa de estudios. De modo que eso es muy interesante y el primer rector de la Universidad Republicana va a ser, como sabemos, el Dr. Vargas. Por cierto, el decreto en el artículo 1 le dice lo siguiente.
 
-"César, desde hoy la prohibición que imponen los antiguos estatutos de la Universidad de Caracas de elegir para el rectorado de la universidad a los doctores en medicina y al del estado regular".
+"Cesa desde hoy la prohibición que imponen los antiguos estatutos de la Universidad de Caracas de elegir para el rectorado de la universidad a los doctores en medicina y al del estado regular".
 
 ¿Por qué? Bueno, porque la universidad era una institución de la Iglesia católica y para ser rector de su universidad se necesitaba ser presbítero. Y en la Universidad Republicana, por supuesto, esto era inviable, inconcebible, y por eso Bolívar decreta esa abolición y es lo que allana el camino para que el claustro universitario elija al doctor Vargas y obtiene 21 de los 35 votos del claustro, la gran mayoría.
 

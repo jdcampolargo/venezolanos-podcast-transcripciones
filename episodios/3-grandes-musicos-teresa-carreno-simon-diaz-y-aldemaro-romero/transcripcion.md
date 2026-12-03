@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "arte-y-musica-en-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/3-grandes-musicos-teresa-carreno-simon-diaz-y-aldemaro-romero"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/3-grandes-msicos--Teresa-Carreo--Simn-Daz-y-Aldemaro-Romero-e7safq"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7268282/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F9362cdcedf393c2c5e08a512aca24b23.m4a"
-palabras: 4744
-sha256_transcripcion: "00d95ef1ceb27daa106d1c726b7ccf9e9576218a32b88186fc4a40bcea8e97b3"
+palabras: 4745
+sha256_transcripcion: "04be0f9c240ccfa3b2bff189d73a71449fd3cbd3b16d8820a6e026c2fb7e0612"
 ---
 
 # 3 grandes músicos. Teresa Carreño, Simón Díaz y Aldemaro Romero.
@@ -36,7 +36,7 @@ Muchos dedicados a la poesía y a la literatura; quizás los Carreño estuvieron
 
 No, no es una vida fácil, por más que la gente equivocadamente crea que es una vida glamorosa de viaje, etcétera; sí, pero eso con el tiempo pesa mucho. Es una vida compleja, difícil, y se necesita mucho centro psicológico y espiritual para que las calles del mundo no se confundan unas con otras. Y para que los baños de los hoteles no se amontonen en la memoria como un solitario y absurdo y exclusivo baño.
 
-De modo que esta es una vida compleja que la sociedad caraqueña del siglo XIX no la contempló, no la toleró o no la metabolizó para Teresa Carreño. Además le recriminaban sotoboche sus múltiples matrimonios y, bueno, realmente eran críticas que no tenían nada que ver con su arte, con la ejecución de su arte, sino más bien con su vida íntima, su vida amorosa. Finalmente es un asunto para cada quien; forma parte del ámbito privado de las personas.
+De modo que esta es una vida compleja que la sociedad caraqueña del siglo XIX no la contempló, no la toleró o no la metabolizó para Teresa Carreño. Además le recriminaban sotto voce sus múltiples matrimonios y, bueno, realmente eran críticas que no tenían nada que ver con su arte, con la ejecución de su arte, sino más bien con su vida íntima, su vida amorosa. Finalmente es un asunto para cada quien; forma parte del ámbito privado de las personas.
 
 De modo que no se puede juzgar el desempeño artístico sobre la base de la conducta. Son dos universos diferentes, aunque a veces cuesta trabajo separar uno del otro; de modo que esto se confundió en el juicio sobre Teresa Carreño y confundió la moral con la valía de Teresa como músico, que es finalmente lo que importa. Realmente Teresa vivió muy pocos años en Venezuela y, sin embargo, es una gloria caraqueña; de hecho, el complejo cultural más importante de la capital lleva su nombre, el Complejo Cultural Teresa Carreño.
 
@@ -80,7 +80,7 @@ Ningún aporte de esta magnitud es fácil, pero ahí están los frutos. En la pr
 
 Decíamos, en la parte anterior del programa, que Simón Díaz, nacido en Barbacoas en 1928, se vino a Caracas y estudió en la Escuela Superior de Música con el legendario maestro Vicente Emilio Sojo. Y bueno, también conviene saber que detrás de las docenas de canciones excepcionales, quizás más de doce, por supuesto, que compuso Simón Díaz, detrás de esas que son las más conocidas, las más celebradas, hay un repertorio de 200 obras escritas, aproximadamente. De modo que la excelencia una vez más exige de quien ha tocado infinidad de veces la puerta buscando que le sonara la flauta, y la flauta sonó.
 
-Y bueno, no se cuenta con una discografía de alrededor de 70 discos sin trabajarlo; eso es imposible. Detrás de toda esta obra, me atrevo a calificar, monumental, de Simón Díaz, pues está el trabajo y el trabajo. En lo personal, yo habré conversado con Simón Díaz un par de veces, o no conozco más que a su hija, por supuesto, a Betsy Mardías, la poeta, pero sin embargo yo puedo decir que Simón Díaz es mi amigo, mi compañero de viaje; he pasado la vida escuchando algunas de sus obras, como para hacerlas mis compañeras de viaje.
+Y bueno, no se cuenta con una discografía de alrededor de 70 discos sin trabajarlo; eso es imposible. Detrás de toda esta obra, me atrevo a calificar, monumental, de Simón Díaz, pues está el trabajo y el trabajo. En lo personal, yo habré conversado con Simón Díaz un par de veces, o no conozco más que a su hija, por supuesto, a Bettsimar Díaz, la poeta, pero sin embargo yo puedo decir que Simón Díaz es mi amigo, mi compañero de viaje; he pasado la vida escuchando algunas de sus obras, como para hacerlas mis compañeras de viaje.
 
 Si sus canciones me vienen a la mente en los momentos más disímiles; comencé señalándoles que, recordando los nacimientos que construía mi mamá allá en El Paraíso, Caracas, me venían a la mente "La vaca mariposa" de Simón Díaz. De modo que es alguien que lo acompaña a uno siempre, toda la vida lo ha acompañado a uno la música de Simón Díaz. Y bueno, hay que decirlo: sus piezas son una gran alegría para nuestros corazones, también podemos decir que nosotros somos la garza mora que le da combate al río y que la venezolanidad se expresa en ese valiosísimo rescate que ha hecho Simón Díaz de la tonada; allí es donde han alcanzado las cotas líricas más altas que se recuerden.
 
@@ -98,7 +98,7 @@ Por su parte, los recuerdos que tiene Aldemaro y los juicios que tiene Aldemaro 
 
 "Alfredo, cántate uno que el perro no se sepa", porque cada vez que Alfredo Sadel comenzaba a cantar en aquella plaza al aire libre el perro aullaba. Es una de las anécdotas que refiere Aldemaro en este libro simpaticísimo, se titula "Encuentros con la gente" y cuya nómina de personajes, como les dije, no solo hablan de la variedad de gente que conoció Aldemaro Romero a lo largo de su dilatada existencia, sino de los sitios por los que pasó un trotamundos; realmente, Aldemaro estuvo en muchos lugares trabajando como músico.
 
-Y bueno, y por supuesto, es el creador de la Onda Nueva, que venezolano lo ignora, y el compositor de obras de primer orden, pero les advertí al comienzo que no nos íbamos a centrar en su obra musical, sino en esta faceta de cronista, de escritor, de Aldemaro Romero, que es tan interesante retratando la vida de los personajes que él fue conociendo a lo largo de su historia, de su vida, y lo hace, como les dije, con antipatía y simpatía.
+Y bueno, y por supuesto, es el creador de la Onda Nueva, ¿qué venezolano lo ignora?, y el compositor de obras de primer orden, pero les advertí al comienzo que no nos íbamos a centrar en su obra musical, sino en esta faceta de cronista, de escritor, de Aldemaro Romero, que es tan interesante retratando la vida de los personajes que él fue conociendo a lo largo de su historia, de su vida, y lo hace, como les dije, con antipatía y simpatía.
 
 Muchas veces la antipatía la compartimos, por ejemplo, porque es antipatía por Don King, la verdad, no es fácil tenerle simpatía, me refiero al empresario de boxeo. Sí, no entiendo la antipatía por Muhammad Ali y por Cassius Clay, pero entiendo que lo que le molesta es el narcisismo de Muhammad Ali, y realmente eso ocurría allí. También entiendo las simpatías por Billo Frómeta, o por Simón Díaz, ¿quién no?, o por Alfredo Sadel, el Tenor favorito de Venezuela, como se les llamaba, y esta anécdota en Maracaibo que recién acabo de referirles.
 

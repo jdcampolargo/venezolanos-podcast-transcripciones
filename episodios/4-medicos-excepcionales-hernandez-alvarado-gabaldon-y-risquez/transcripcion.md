@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "ciencia-medicina-y-educacion-en-venezuela", "p
 url_canonica: "https://www.venezolanospodcast.com/episodios/4-medicos-excepcionales-hernandez-alvarado-gabaldon-y-risquez"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/4-mdicos-excepcionales--Hernndez--Alvarado--Gabaldn-y-Rsquez-e7s928"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7266824/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F42c7d7b6837be28a70ac9d4b7e18e6f2.m4a"
-palabras: 4518
-sha256_transcripcion: "1bcd9f2dfb9134c6ef4fe8b4d8e08f6d09caaa7949d240531210bc2247bbc67d"
+palabras: 4519
+sha256_transcripcion: "f2570e47658db1037e1aa443a73b816b76ec1a53211a8110e56121420ffe6056"
 ---
 
 # 4 médicos excepcionales. Hernández, Alvarado, Gabaldón y Rísquez
@@ -70,11 +70,11 @@ Bueno, imagínense. Por otra parte, los historiadores siempre han valorado muy b
 
 De modo que se detuvo, hasta allí llegó la dromomanía y, para ese entonces, vivía en Caracas, con una situación económica compleja, y desempeñaba un cargo tan absurdo para él, que era director de política comercial en la Cancillería. Y después de la hemiplejia, sus amigos hicieron lo que en criollo llamamos una vaca y lo enviaron a París para que la ciencia médica se pronunciara sobre sus dolencias, pero no había mayor cosa que hacer. Se estableció en Valencia sin mayores perspectivas; se establece allá.
 
-Y allá va a morir. ¿Y entonces ocurre un hecho que hoy en día creo no ocurriría? La Iglesia católica de la ciudad se negó a velar los restos en un recinto sagrado, ya que durante toda su vida Lisandro Alvarado había confesado ser masón. Y, bueno, como era masón confeso, la Iglesia dijo: "Aquí no puede entrar". Entonces fue velado al pie de la estatua del Libertador en la plaza Bolívar de Valencia. Todo un caso.
+Y allá va a morir. Y entonces ocurre un hecho que hoy en día creo no ocurriría. La Iglesia católica de la ciudad se negó a velar los restos en un recinto sagrado, ya que durante toda su vida Lisandro Alvarado había confesado ser masón. Y, bueno, como era masón confeso, la Iglesia dijo: "Aquí no puede entrar". Entonces fue velado al pie de la estatua del Libertador en la plaza Bolívar de Valencia. Todo un caso.
 
 Luego, muchos años después, cuando Luis Herrera Campins fue presidente de la República entre 1979 y 1984, llevó los restos de Lisandro Alvarado al Panteón Nacional y allí están desde 1980. Su obra completa se consigue fácilmente porque fue publicada por la Casa de Bello en 1984, cuando la Casa de Bello la dirigía ese extraordinario venezolano que fue Óscar Sambrano Urdaneta. Allí se publicó la obra completa de don Lisandro Alvarado; que yo sepa, no se ha escrito una biografía completa del personaje, tampoco se ha filmado un documental, mucho menos un largometraje.
 
-Y la verdad es que este es un personaje que es un bocado cardenal para los biógrafos y para el cine, al igual que otro personaje venezolano que es insólito no se haya llevado a la pantalla, que es Rufino Blanco Fombona. Por cierto, un personaje muy distinto a Lisandro Alvarado, pero un hombre del mayor interés, sin la menor duda. De modo que Alvarado formó parte de esa generación de positivistas venezolanos, alimentados o alentados sobre todo por la cátedra que regentaba Adolfo Ernst en la Universidad Central de Venezuela.
+Y la verdad es que este es un personaje que es un bocado de cardenal para los biógrafos y para el cine, al igual que otro personaje venezolano que es insólito no se haya llevado a la pantalla, que es Rufino Blanco Fombona. Por cierto, un personaje muy distinto a Lisandro Alvarado, pero un hombre del mayor interés, sin la menor duda. De modo que Alvarado formó parte de esa generación de positivistas venezolanos, alimentados o alentados sobre todo por la cátedra que regentaba Adolfo Ernst en la Universidad Central de Venezuela.
 
 Ernst es un venezolano de origen alemán que se había formado en Alemania y que conocía bastante bien este tema. Y lo mismo Rafael Villavicencio, que era venezolano de origen y que también abrazó el positivismo. Esa generación de positivistas es fundamental: no solo Lisandro Alvarado, José Gil Fortoul, Laureano Vallenilla Lanz, César Zumeta y Pedro Manuel Arcaya, la gran mayoría de ellos integrantes en cargos muy destacados durante la dictadura del general Gómez. No fue el caso de Lisandro Alvarado, quien más bien se concentró en su trabajo de médico en todos estos pueblos en los que vivió; se concentró en su trabajo de lexicógrafo, de lingüista y de historiador.
 

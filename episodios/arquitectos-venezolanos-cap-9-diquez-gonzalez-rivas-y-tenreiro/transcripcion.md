@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/arquitectos-venezola
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arquitectos-venezolanos--Cap-9--Dquez--Gonzlez--Rivas-y-Tenreiro-e9fpjn"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/8954935/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-04%2F3e98dc84d222d6b512d61f0d1bce36ba.m4a"
 palabras: 4584
-sha256_transcripcion: "693f55abf67908703ae9cdc8ef7c71f4d577bba97f2a0dfbac6e92d0f2e7735d"
+sha256_transcripcion: "43703058cddc31ba8761aa60200bdca3616e9fb1f56b1836cf5f3e07501f49ce"
 ---
 
 # Arquitectos Venezolanos. Cap 9. Díquez, González, Rivas y Tenreiro.
@@ -66,7 +66,7 @@ Y ese año 1950 ingresa a la Facultad de Arquitectura y Urbanismo de la Universi
 
 Esto es interesante e importante y, también vinculado con esa universidad, años después se desempeñó como consultor del Centro de Estudios Urbanos que formaron entre el MIT y Harvard. Y también se desempeñó como consultor en vivienda y desarrollo urbano de la Organización de Estados Americanos, de la OEA, en Washington. Y, bueno, ya hemos señalado antes, forma parte de la firma Díquez González y Rivas desde su fundación en 1961.
 
-Vamos a ver ahora —no podemos señalar todos los edificios, sería imposible; un solo programa no se puede—. De modo que voy a hacer una selección de lo esencial. Comenzamos por 1961, el primer trabajo que tienen estos muchachos. Entonces, es la casa de Carlos Armando Figueredo en Lomas del Mirador. Ahí está esa casa que ha envejecido muy bien, una casa, bueno, desde el año 61 ya tiene 58 años: la Casa en Pied, con sus rasgos de modernidad.
+Vamos a ver ahora —no podemos señalar todos los edificios, sería imposible; un solo programa no se puede—. De modo que voy a hacer una selección de lo esencial. Comenzamos por 1961, el primer trabajo que tienen estos muchachos. Entonces, es la casa de Carlos Armando Figueredo en Lomas del Mirador. Ahí está esa casa que ha envejecido muy bien, una casa, bueno, desde el año 61 ya tiene 58 años: la casa en pie, con sus rasgos de modernidad.
 
 Decíamos en la parte anterior del programa que ese año se ganan el proyecto para el Pabellón de Venezuela en la Feria de Nueva York. Y se va construyendo en los años siguientes y en 1964 tiene lugar el pabellón de esa feria. Alguna vez le he escuchado a Edmundo Díquez las características de este pabellón y la alegría con la que él habla de esa primera hechura, ese primer logro, porque se ganan un concurso, pues, y tiene un recuerdo muy hermoso del pabellón.
 

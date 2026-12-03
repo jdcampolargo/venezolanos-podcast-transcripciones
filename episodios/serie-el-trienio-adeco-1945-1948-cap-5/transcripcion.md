@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-el-trienio-ade
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-El-Trienio-adeco-1945-1948--Cap-5-e35985j"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/105209459/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-8%2F403537485-44100-2-bbecc8e03f116.m4a"
 palabras: 5960
-sha256_transcripcion: "b067f983bcb4d941c3c98ca580fe68d04c3b7edc23d970b3a8c55c9208f549fc"
+sha256_transcripcion: "b533bef4617142d1d8ca43467dff689bf8c7ed6920b8567f8093d65755d82e70"
 ---
 
 # Serie El Trienio Adeco (1945-1948). Cap 5.
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como arroba Piso La Cultural y también puedes seguir la transmisión.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como arroba Piso La Cultural y también puedes seguir la transmisión.
 
 Bienvenidos todos a este capítulo cinco de esta serie sobre el trienio 1945-1948. En el capítulo cuatro hablamos de la Ley Orgánica de Educación Nacional que presentó al Congreso Nacional Luis Beltrán Prieto Figueroa. Allí hay algo interesante en la exposición de motivos: se acuña el concepto del humanismo democrático que animaba al gobierno en materia educativa, al gobierno de Gallegos.
 
@@ -52,7 +52,7 @@ La especie apuntaba a las relaciones entre Betancourt y Gallegos, advirtiendo qu
 
 Aunque antes del presidente Gallegos hablaron Betancourt y Pedro Bernardo Pérez Salinas, la locución más esperada fue la de Gallegos, ya que la población buscaba despejar incógnitas. No fueron aclaradas del todo y los testimonios indican que la gente intuyó lo que estaba pasando. Por otra parte, un sector de las Fuerzas Armadas, según se desprende de un informe del embajador en los Estados Unidos de entonces, le hicieron saber a Gallegos que no querían su participación en el acto mientras su partido consideraba su concurrencia indispensable.
 
-Gallegos optó por lo segundo, como era de esperarse, y análisis posteriores al evento indican que la participación de Gallegos en el acto fue tomada por un sector de las Fuerzas Armadas como la prueba de que el presidente optaba por Acción Democrática antes que por ellos. Bueno, estos reduccionismos aunque parezcan irreales no lo eran y, según la versión posterior del sector de los militares que dieron el golpe de Estado, este fue un punto de inflexión. En todo caso, la atención estaba allí manifestándose, como veremos en detalle.
+Gallegos optó por lo segundo, como era de esperarse, y análisis posteriores al evento indican que la participación de Gallegos en el acto fue tomada por un sector de las Fuerzas Armadas como la prueba de que el presidente optaba por Acción Democrática antes que por ellos. Bueno, estos reduccionismos aunque parezcan irreales no lo eran y, según la versión posterior del sector de los militares que dieron el golpe de Estado, este fue un punto de inflexión. En todo caso, la tensión estaba allí manifestándose, como veremos en detalle.
 
 El gobierno de Gallegos se acercaba a su final, ¿es probable que el maestro lo intuyera? Es posible. Es seguro que advertía la vulnerabilidad de su gobierno en medio de tan diversas diatribas y con las espadas de Damocles de las fuerzas militares históricamente acostumbradas a mandar, al menos durante el largo período de la hegemonía militar tachirense.
 

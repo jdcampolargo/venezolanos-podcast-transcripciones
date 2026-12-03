@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-la-democracia-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-La-democracia-en-Venezuela--Cap-4--Los-Monagas--La-Guerra-Federal-y-el-Federalismo-e2502iq"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/71354394/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F71354394%2F4c868463e9e3269e28a7ddedfd3780fb.m4a"
 palabras: 5618
-sha256_transcripcion: "a8578a43a904cccd698781f2c9406e89d0b155ffeee6da09c40a0390e5915ad2"
+sha256_transcripcion: "02e985d5cbb417a78d8cf0d7382251092604df3e3e912e8385c5562bbb78ae42"
 ---
 
 # Serie La Democracia en Venezuela. Cap 4. Los Monagas. La Guerra Federal y el Federalismo.
@@ -32,7 +32,7 @@ De tal modo que la fuerza del Partido Conservador comenzó a imponerse en el gab
 
 Como vemos, no le dejaba a esta fuerza otro camino que la guerra. A la misma vez que estos hechos ocurrían el gobierno convocaba una convención nacional en Valencia. ¿Qué iba a hacer esa convención? Redactar una nueva Constitución. Los diputados a esta convención fueron electos por primera vez en nuestra historia de manera directa; el voto no fue de segundo grado y resultó escogida una mayoría conservadora.
 
-La convención se instala el 5 de julio de 1858 y la preside nada menos que Fermín Toro, y estaba integrada por 137 diputados. El 9 de julio la Convención elige al general Julián Castro como jefe provisorio de la República con 92 votos a su favor y se designó un Consejo de Estado. Quienes lo integraban: Manuel Felipe de Tobar, Pedro José Rojas, Miguel Herrera, Juan de Dios Ponte y Jesús María Guevara.
+La convención se instala el 5 de julio de 1858 y la preside nada menos que Fermín Toro, y estaba integrada por 137 diputados. El 9 de julio la Convención elige al general Julián Castro como jefe provisorio de la República con 92 votos a su favor y se designó un Consejo de Estado. ¿Quiénes lo integraban? Manuel Felipe de Tobar, Pedro José Rojas, Miguel Herrera, Juan de Dios Ponte y Jesús María Guevara.
 
 Finalmente, la convención designa una comisión para redactar el proyecto de texto constitucional que le será sometido a su consideración. El 24 de diciembre de 1858 la Convención Nacional de Valencia sanciona el texto constitucional y el jefe provisional del Estado, general Castro, la promulga el 31 del mes. Fue un paso importante en el camino democrático de Venezuela. ¿Por qué? Porque se instituyó el voto directo; no fue universal, pero sí directo tanto para presidente de la república y el vicepresidente como para los diputados.
 
@@ -64,7 +64,7 @@ Castro, por su parte, buscando encabezar la gesta de los liberales, convocó a u
 
 El 1 de agosto de 1859 Castro es hecho preso por órdenes del comandante Manuel Vicente de las Casas. La soberanía condujo a que se llamara al designado, el segundo vicepresidente Pedro Gual, a dialogar con Castro preso en la Casa de Gobierno. ¿Por qué Gual y no Tobar? Porque Tobar no estaba en Caracas.
 
-La prisión de Castro por traición se alegó y hacía innecesaria su renuncia, ya que no ejercía la autoridad, con lo que esta encarnaba en la figura del doctor Gual. Sin embargo, Gual insistió en la necesidad de la renuncia de Castro, que no quería firmar la renuncia porque eso lo indignaba. La intercesión del general Sublet surtió efecto y Castro redactó y firmó su renuncia enviándosela al Congreso Nacional.
+La prisión de Castro por traición se alegó y hacía innecesaria su renuncia, ya que no ejercía la autoridad, con lo que esta encarnaba en la figura del doctor Gual. Sin embargo, Gual insistió en la necesidad de la renuncia de Castro, que no quería firmar la renuncia porque eso lo indignaba. La intercesión del general Soublette surtió efecto y Castro redactó y firmó su renuncia enviándosela al Congreso Nacional.
 
 La discusión se trasladó al poder legislativo, mientras en las calles de Caracas se significaba un combate entre la Fuerza Empúgna. El 2 de agosto de 1859 el designado Pedro Gual asumía interinamente la presidencia de la República. Julián Castro es juzgado por delito de traición entre abril y julio de 1860 y finalmente es desterrado en ese mismo mes de julio. Pasará una década antes de que vuelva a aparecer en escena, un caso curiosísimo, el del general Julián Castro.
 
@@ -114,7 +114,7 @@ No obstante, es imposible obviar que la Constitución de 1858 estableció el vot
 
 Y, bueno, las primeras medidas de Falcón señalaron a un hombre verdaderamente magnánimo porque le prodigaba un extraordinario trato al vencido, que es el general Páez: lo invita a quedarse en el país, pero Páez decide que quiere irse a vivir a Nueva York de nuevo. Falcón le dio una delicadísima y atenta despedida, le otorgó viáticos, ordenó que se le pagara su sueldo de general en jefe del ejército en el lugar del mundo en que estuviese; por supuesto, esto después no se hizo realidad, pero esa fue la intención de Falcón.
 
-Al general Sublet, Falcón le otorgó el rango de general en jefe por su condición de prócer de la independencia, a los soldados que hubiesen servido al ejército independentista entre 1816 y 1824 les reconoció el sueldo de su grado militar. A José Tadeo Monagas lo sacó de los ostracismos y le reconoció sus méritos. De modo que ese prestigio histórico de Falcón como un hombre generoso, magnánimo, no es un invento: aquí están los hechos.
+Al general Soublette, Falcón le otorgó el rango de general en jefe por su condición de prócer de la independencia, a los soldados que hubiesen servido al ejército independentista entre 1816 y 1824 les reconoció el sueldo de su grado militar. A José Tadeo Monagas lo sacó de los ostracismos y le reconoció sus méritos. De modo que ese prestigio histórico de Falcón como un hombre generoso, magnánimo, no es un invento: aquí están los hechos.
 
 El 12 de agosto pidió Falcón un decreto fundamental y que convoca elecciones de diputados para una asamblea constituyente en 10 de diciembre. En los meses siguientes comenzó a manifestarse lo que viene después de la guerra: son cada quien sus opiniones y diferencias. Era evidente que durante los años de la Guerra Federal no hubo espacio para hacer pedagogía política efectiva; el fondo filosófico de las banderas de la Federación se conocía poco. Así fue como se fueron sumando paulatinamente focos de descontento entre los propios federales que no entendían muy bien de qué se trataba aquello.
 

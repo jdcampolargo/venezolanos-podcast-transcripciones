@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "historia-de-caracas"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/municipio-chacao-cap-3"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Municipio-Chacao--Cap-3-e7sr0g"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7285200/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F101443e4126e335e8ec508ffb4a26011.m4a"
-palabras: 4683
-sha256_transcripcion: "cbb03020b296441ae002a132b0363ac264857f5e1da7eab1b748f28cf87988d1"
+palabras: 4684
+sha256_transcripcion: "99f7667602decaeb1231619be94fdffa8e7377cf20389ba78863e2d33f8f92a4"
 ---
 
 # Municipio Chacao. Cap 3
@@ -58,7 +58,7 @@ A la natación se suman otros deportes en canchas de pequeño tamaño, así como
 
 Estamos hablando del Centro Deportivo Grande de 3.918 metros cuadrados, y la verdad que es un modelo de buen mantenimiento y de uso intensivo. Cualquiera que pase por allí una tarde va a encontrar a muchísimos niños, adolescentes o jóvenes practicando deportes. Y enfrente de ese centro deportivo también está el Parque Infantil Eugenio A. Mendoza; eso está en la esquina entre la avenida principal de La Castellana y la Segunda Transversal.
 
-Este sí es un parque de vocación infantil, no es un parque deportivo; tiene, sin embargo, una cancha de usos múltiples y espacios adecuados para piñatas, y hay un damero que permite un juego de damas o de ajedrez con fichas gigantes. Y cuenta como infraestructura para nivel preescolar; es un parquecito muy arbolado, tiene bancos, tiene dos entradas. Una queda acceso al parque y otra al preescolar que está allí. Y el usuario dispone de una pista de trote o una miniciclovía para los niños; hay un espacio para ejercicios físicos y otra para la contemplación realmente.
+Este sí es un parque de vocación infantil, no es un parque deportivo; tiene, sin embargo, una cancha de usos múltiples y espacios adecuados para piñatas, y hay un damero que permite un juego de damas o de ajedrez con fichas gigantes. Y cuenta como infraestructura para nivel preescolar; es un parquecito muy arbolado, tiene bancos, tiene dos entradas. Una que da acceso al parque y otra al preescolar que está allí. Y el usuario dispone de una pista de trote o una miniciclovía para los niños; hay un espacio para ejercicios físicos y otra para la contemplación realmente.
 
 Allí además hay un vivero escolar, y bueno, el parque está muy bien integrado con el preescolar que está allí. Estamos hablando de un terreno en el que se comparten estas dos vocaciones, parque y centro educativo, unos 3.732 metros cuadrados. Y también el sitio para los ejercicios físicos está pensado para la práctica de la yoga o del yoga y la bailoterapia, que también es muy común hoy en día.
 

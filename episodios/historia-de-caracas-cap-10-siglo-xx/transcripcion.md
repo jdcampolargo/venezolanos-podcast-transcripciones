@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-10--Siglo-XX-e2s40dv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/95600511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-9%2F391268574-44100-2-5658507e50ceb.m4a"
 palabras: 4926
-sha256_transcripcion: "66866c83e9c1946e3d30ba7a0a7ca08ea000d3da941efcbbc10fb0df2073f774"
+sha256_transcripcion: "00aacd001ce7433c333f66ee468e70113e0797179579fc2975d258fd47042782"
 ---
 
 # Historia de Caracas. Cap 10. Siglo XX.
@@ -48,7 +48,7 @@ El casco urbano de Caracas se había extendido por lo menos cerca de un 30% sobr
 
 Antiguamente eso se llamaba Los Teques, el Estado Zamora, más tarde convertido en la parroquia San José. Hacia el este alcanzaban ya a los linderos del apretado Campo Santo, vecino al actual Paseo Los Caobos, y hacia el sur la ciudad había saltado por sobre el Guaire y comenzaba a extenderse en la orilla opuesta. No podemos olvidar también que Guzmán inició el culto bolivariano erigiendo la Estatua Limeña del Libertador en la Plaza Mayor de Caracas.
 
-Nació además el Bolívar como moneda, decretó la canción Gloria al Bravo Pueblo como himno nacional. Transformó la Iglesia de la Trinidad en el Panteón Nacional y le encargó a Martín Tovar y Tovar la iconografía procera y los murales de las batallas en el Capitolio Federal, en el Palacio Federal Legislativo. En la próxima parte del programa seguiremos viendo el desarrollo de Caracas a finales del siglo XIX.
+Nació además el Bolívar como moneda, decretó la canción Gloria al Bravo Pueblo como himno nacional. Transformó la Iglesia de la Trinidad en el Panteón Nacional y le encargó a Martín Tovar y Tovar la iconografía prócer y los murales de las batallas en el Capitolio Federal, en el Palacio Federal Legislativo. En la próxima parte del programa seguiremos viendo el desarrollo de Caracas a finales del siglo XIX.
 
 En breve continúa ¡Venezolanos! ¿Estás escuchando? Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Somos Unión Radio Cultural. Estamos de regreso con Venezolanos, somos Unión Radio Cultural.
 
@@ -96,7 +96,7 @@ Con El Paraíso se pasó la página de la retícula urbana caraqueña que se hab
 
 En 1897 la empresa comenzó a prestar servicio eléctrico, que no sólo alumbró las casas y calles sino que posibilitó el desarrollo de algunas industrias en la ciudad. ¿Cómo lo hizo en aquella época cuando no existía la energía termoeléctrica? Bueno, aprovechando las aguas del río Guaire en la región de El Encantado, donde el río Guaire pasa por un cañón muy estrecho y tiene una fuerza caudal muy particular.
 
-Allí estableció las primeras turbinas Ricardo Zuluaga que generaron electricidad para una parte de la ciudad. Después puso otras allí mismo, después en otro sitio que se llamaba La Lira, y después comenzó a aprovechar las aguas del río Mamo en el litoral, donde llegó a construir el dique Petaquire, etcétera. Es toda una aventura hidroeléctrica porque la tecnología termoeléctrica en estos años no existía, de modo que esta es una epopeya verdaderamente fuera de serie.
+Allí estableció las primeras turbinas Ricardo Suluaga que generaron electricidad para una parte de la ciudad. Después puso otras allí mismo, después en otro sitio que se llamaba La Lira, y después comenzó a aprovechar las aguas del río Mamo en el litoral, donde llegó a construir el dique Petaquire, etcétera. Es toda una aventura hidroeléctrica porque la tecnología termoeléctrica en estos años no existía, de modo que esta es una epopeya verdaderamente fuera de serie.
 
 Recordemos además que todavía no había llegado el automóvil, ni los autobuses ni las motocicletas. Era una ciudad que escuchaba el pito de los ferrocarriles y los cascos de los caballos sobre las calles de piedra. Claro, tenía telégrafos, tenía teléfonos, ya encendía bombillos gracias a Suluaga y pronto las casas iban a contar con una gran alegría: la nevera para poder preservar los alimentos.
 
@@ -112,7 +112,7 @@ Aquí lo importante es saber que esta era una residencia personal, esto no es co
 
 De modo que así es como empieza a construirse. Crespo muere por el camino y su viuda, doña Jacinta, pareja de Crespo, que tampoco lo vive, le alquila el Palacio de Miraflores a Cipriano Castro justo después del terremoto del año 1900. Cipriano Castro estaba durante el terremoto en la Casa Amarilla y se lanzó por una ventana con paraguas, y tuvo un accidente y se quebró una pierna.
 
-A partir de allí quiso vivir en un sitio antisísmico, ese sitio era el Palacio de Miraflores. Le alquila el palacio a doña Jacinta. Algunos años después, en 1913, ya el palacio lo ocupa el presidente encargado de la República también, que fue José Gil Fortul. Después allí ocupó como oficina Victorino Márquez Bustillos.
+A partir de allí quiso vivir en un sitio antisísmico, ese sitio era el Palacio de Miraflores. Le alquila el palacio a doña Jacinta. Algunos años después, en 1913, ya el palacio lo ocupa el presidente encargado de la República también, que fue José Gil Fortoul. Después allí ocupó como oficina Victorino Márquez Bustillos.
 
 Recordemos que el general Gómez vivía en Maracay. Bueno, pero ya después el Palacio fue comprado por el Estado venezolano y desde entonces ha sido la oficina de todos los presidentes, desde Medina Angarita. Desde Medina Angarita no, desde Eleazar López Contreras fue el primero del presidente de la era democrática moderna y después todos los demás.
 
@@ -140,7 +140,7 @@ Bien, entonces volvamos al Jockey Club de Venezuela, que venía del fracaso del 
 
 Se pagaron 22 mil bolívares por 10 hectáreas y una vez reunidos entre muchos aficionados e integrantes de Venezuela, el gobernador de inmediato ordenó el traslado de la tribuna inglesa que estaba en Sabana Grande a los nuevos terrenos de El Paraíso. Bueno, de modo que el Hipódromo del Paraíso fue animado desde la gobernación del Distrito Federal por Gustavo Sanabria y por el Jockey Club y porque los hermanos García Prín decidieron vender el terreno. Se inauguró el 8 de febrero de 1908 con la presencia del presidente de la República, Cipriano Castro, y la primera dama, doña Zoila Rosa de Castro.
 
-Lo acompañaba el factor esencial para aquel acontecimiento, Gustavo Sanabria, así como el entonces vicepresidente de la República, Juan Vicente Gómez. Quienes formaban la junta directiva del Jockey Club: José Gil Fortul, Manuel Vicente Lander Gallegos, Celestino Martínez, Diego Guzmán Blanco, Eduardo Sucre, Germán Stelling, Félix Galaviz y Manuel Corao. Bueno, ahí empieza esa gran aventura.
+Lo acompañaba el factor esencial para aquel acontecimiento, Gustavo Sanabria, así como el entonces vicepresidente de la República, Juan Vicente Gómez. Quienes formaban la junta directiva del Jockey Club: José Gil Fortoul, Manuel Vicente Lander Gallegos, Celestino Martínez, Diego Guzmán Blanco, Eduardo Sucre, Germán Stelling, Félix Galaviz y Manuel Corao. Bueno, ahí empieza esa gran aventura.
 
 El Hipódromo del Paraíso estuvo en funciones hasta el año 1959, cuando se inauguró el Hipódromo de La Rinconada y el Hipódromo del Paraíso. Sus instalaciones pasaron a ser la sede del Liceo de Aplicación y luego, años después, se construyó el Parque Naciones Unidas. Pero volvamos a 1908, cuando Alejandro y Barrea abre las puertas del Club Paraíso, un club urbano que estaba situado en el Monte de Elena.
 

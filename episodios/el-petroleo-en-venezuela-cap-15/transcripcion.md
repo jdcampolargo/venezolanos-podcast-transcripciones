@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venez
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-petrleo-en-Venezuela--Cap-15-e7mb6v"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7072415/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F2fe399aead3cde59d793c6de5286c162.m4a"
 palabras: 5135
-sha256_transcripcion: "09c9adecc5fed8fdf87f781e9e46e7a091445be78c89df962f69114db6c1fc02"
+sha256_transcripcion: "8e7eaf2d459cacfc73a48a9be405e9adb94535700a079c1d943e349b89bfc29b"
 ---
 
 # El Petróleo en Venezuela. Cap 15
@@ -124,7 +124,7 @@ La cumbre anterior había tenido lugar en Argel el año 1975, de modo que había
 
 Muchos de estos países pasaron a formar parte del acuerdo de Petrocaribe en 2005, pero otros no, y otros siguen bajo los parámetros de este acuerdo del año 2000, como es el caso de Bolivia, Paraguay y Uruguay. Entonces el financiamiento establecido era no mayor que 15 años, dos años de gracia y 2 por ciento de interés, evidentemente muy favorable para estos países que se hicieron entonces beneficiarios de la generosidad de las condiciones fijadas por PDVSA.
 
-En octubre del año 2000 el presidente Chávez da otra vuelta a tuerca, en su empeño por controlar los resortes de PDVSA al designar un general como su presidente. Nos referimos a Guaicaipuro Lameda, quien estará al frente de la empresa desde este mes de octubre del año 2000 y hasta febrero del año 2002. Lameda, militar graduado en primer lugar de su promoción, era dueño de un sólido prestigio gerencial en las Fuerzas Armadas.
+En octubre del año 2000 el presidente Chávez da otra vuelta de tuerca, en su empeño por controlar los resortes de PDVSA al designar un general como su presidente. Nos referimos a Guaicaipuro Lameda, quien estará al frente de la empresa desde este mes de octubre del año 2000 y hasta febrero del año 2002. Lameda, militar graduado en primer lugar de su promoción, era dueño de un sólido prestigio gerencial en las Fuerzas Armadas.
 
 Sin embargo, no provenía de la industria petrolera. No obstante, los 16 meses que estuvo al frente de la casa matriz son recordados porque respetó a los profesionales y técnicos petroleros y por la sensatez en medio de las presiones que recibía para desmontar la meritocracia petrolera.
 

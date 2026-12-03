@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/arturo-uslar-pietri-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arturo-Uslar-Pietri--Parte-1-e5rk6j"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5148307/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Ff8c7b5ae3fde1a9180b85a7ac5fe72a3.m4a"
 palabras: 5293
-sha256_transcripcion: "0f8813a9c755f56ffda0d4f3bb3c7dbdf36175058964df9e7842f45205002622"
+sha256_transcripcion: "da8f5e4204e1f88ea024036c13451389e06d31000db53922420ad30e7be4ea2c"
 ---
 
 # Arturo Uslar Pietri. Parte 1
@@ -116,7 +116,7 @@ El tercer factor que revisaremos hoy es el hombre de la prensa, editorialista y 
 
 Pero esa no fue su primera incursión en la prensa. Uslar, de muchacho, publica algunos artículos en Maracay y en el Diario del Comercio y, una curiosidad también deportiva, firma en Caracas algunos artículos con seudónimo como comentarista taurino. Le gustaban los toros, pero son incursiones breves, de muy pocas entregas. Cuando comienza a escucharse su nombre con insistencia en los periódicos, ya era un escritor conocido, pero esto va a ocurrir en el diario Ahora, porque en el diario Ahora va a escribir Uslar, el 14 de julio de 1936, aquel famosísimo editorial que proponía “sembrar el petróleo”.
 
-Aclaro lo siguiente: Uslar escribe el editorial, pero el editorial del periódico no vio afirmado. Lo que ocurre es que los lectores que ya conocían el estilo de Uslar advirtieron los rasgos de su escritura y él después reconoció haber sido el autor de aquel editorial que tuvo una fortuna como poquísimos editoriales en la historia del periodismo venezolano. Yo me atrevería a decir que es probablemente el más destacado, el más comentado de los editoriales del periodismo venezolano: este de Sembrar el petróleo, el 14 de julio de 1936, en el diario Ahora.
+Aclaro lo siguiente: Uslar escribe el editorial, pero el editorial del periódico no iba firmado. Lo que ocurre es que los lectores que ya conocían el estilo de Uslar advirtieron los rasgos de su escritura y él después reconoció haber sido el autor de aquel editorial que tuvo una fortuna como poquísimos editoriales en la historia del periodismo venezolano. Yo me atrevería a decir que es probablemente el más destacado, el más comentado de los editoriales del periodismo venezolano: este de Sembrar el petróleo, el 14 de julio de 1936, en el diario Ahora.
 
 Después, como les decía, lo vamos a hallar como articulista en el diario El Nacional a partir de 1948, pero en el 48 Uslar está en el exilio. Cuando regresa en 1950, lo vamos a hallar designado director del Papel Literario del diario El Nacional. Allí va a estar unos dos años desempeñando esa tarea muy grata para él de director del Papel Literario.
 

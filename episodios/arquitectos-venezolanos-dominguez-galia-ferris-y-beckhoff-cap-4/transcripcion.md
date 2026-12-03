@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/arquitectos-venezola
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arquitectos-venezolanos--Domnguez--Galia--Ferris-y-Beckhoff--Cap-4-e8mrmb"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/8137867/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2Fd243c49796e5175c289fa574afe69ea1.m4a"
 palabras: 4505
-sha256_transcripcion: "37a55b99186f89463522ac0fcbc5997d5b54982a963963d62464d191a0e25425"
+sha256_transcripcion: "0460d871022e5a30b126d15026f7f7ad51809051a315280fc1a1b23b2607b7cf"
 ---
 
 # Arquitectos Venezolanos. Domínguez, Galia, Ferris y Beckhoff. Cap 4.
@@ -100,7 +100,7 @@ En 1956 lo tenemos como el diseñador urbanista del Club Playa Grande en la urba
 
 También es el arquitecto del Centro de Servicio del Parque del Este y la Clínica Maternidad Leopoldo Aguerrevere en Caracas; esto queda en la urbanización Club Hípico, detrás del Concreta. En esa maternidad han nacido muchísimos venezolanos, muchísimos venezolanos, entre ellos mis dos hijos y los dos hijos de Fernando Camacho, a quien tengo enfrente. También hizo el urbanismo y arquitectura para los edificios del Instituto Tecnológico de la Universidad de Oriente, el urbanismo y la arquitectura para el Centro de Servicios Administrativos de las Fuerzas Armadas de Cooperación en Ramo Verde, en Los Teques.
 
-Y también hizo el urbanismo y la arquitectura para un conjunto residencial de edificios muy altos, yo creo que tienen 20 pisos, en El Paraíso, en lo que fueron terrenos de la sucesión Machado Gómez. Esos edificios y ese urbanismo los hizo Julián Ferris. También hizo el Palacio de Justicia, la Corte Suprema de Justicia de Caracas, que se inició en 1978. Es el autor también, el arquitecto del edificio CEDE para IBM en Chuao.
+Y también hizo el urbanismo y la arquitectura para un conjunto residencial de edificios muy altos, yo creo que tienen 20 pisos, en El Paraíso, en lo que fueron terrenos de la sucesión Machado Gómez. Esos edificios y ese urbanismo los hizo Julián Ferris. También hizo el Palacio de Justicia, la Corte Suprema de Justicia de Caracas, que se inició en 1978. Es el autor también, el arquitecto del edificio sede para IBM en Chuao.
 
 Este está al lado del legendario edificio de la GE, que hoy es una universidad, pero lo digo para que le ubiquen, que está al lado, y es un edificio muy bueno que se construyó como sede de IBM. Es de Julián Ferris. Y el Ministerio de la Defensa en los terrenos de Fuerte Tiuna, eso que parece una pagoda, ese edificio es de Julián Ferris, un edificio muy interesante; claro, muy poco visitado porque eso es un fuerte, zona militar a la que tienen acceso muy pocas personas, pero alguna vez estuve allí y noté el trabajo del arquitecto sin la menor duda.
 
@@ -110,7 +110,7 @@ También tuvo una participación importante en la creación del grupo que creó 
 
 En la próxima parte y última del programa hablaremos de Federico Guillermo Beckhoff. Ya regresamos. Bueno, hablemos ahora de Federico Guillermo Beckhoff, que nace en Lage, Alemania, el 12 de abril de 1919 y fallece en Caracas en 1982, a los 63 años. Va a llegar a Venezuela a los 32 años, después de un periplo curioso, porque él recibe el título de bachiller en ciencias en 1937, cumple dos años de servicio militar obligatorio y en 1939 se inscribió en la Facultad de Biología.
 
-En 1939 comienza la Segunda Guerra Mundial y suspende sus estudios. Durante los años 1939 y 1945, todos los años de la guerra, fue capitán de artillería montada y va a estudiar arquitectura en la Universidad Carolo Wilhelmina de la ciudad de Brunswick. Allí se graduó de arquitecto con mención summa cum laude en 1950, de modo que se va a formar como arquitecto desde el fin de la guerra, en el 45, hasta el 50. Y por qué se viene a Venezuela y cuándo llega a Caracas en 1951, contratado para trabajar en la oficina de arquitectura de Malaussena.
+En 1939 comienza la Segunda Guerra Mundial y suspende sus estudios. Durante los años 1939 y 1945, todos los años de la guerra, fue capitán de artillería montada y va a estudiar arquitectura en la Universidad Carolo Wilhelmina de la ciudad de Brunswick. Allí se graduó de arquitecto con mención summa cum laude en 1950, de modo que se va a formar como arquitecto desde el fin de la guerra, en el 45, hasta el 50. ¿Y por qué se viene a Venezuela y cuándo? Llega a Caracas en 1951, contratado para trabajar en la oficina de arquitectura de Malaussena.
 
 Participa con Malaussena, no con Antonio que es el padre sino con el hijo, Luis. Él participa del diseño del Círculo Militar, también participa en el diseño de la base aérea de Palo Negro, y está un año con Malaussena. Ve grandes oportunidades en Venezuela y en 1952 decide quedarse a vivir aquí y ejercer su profesión de forma independiente. Va a ser el diseñador y constructor de una larga lista de edificios.
 

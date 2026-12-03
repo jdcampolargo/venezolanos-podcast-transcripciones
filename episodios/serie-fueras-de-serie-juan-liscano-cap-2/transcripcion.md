@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-fueras-de-serie-juan-liscano-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Fueras-de-Serie--Juan-Liscano--Cap-2-e2f5kmh"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/82022545/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-31%2F7f72263b-c4a5-2916-3060-f5f73e273ae2.mp3"
-palabras: 5428
-sha256_transcripcion: "ed5d0dc11bc30ffba76367b91c1ec42dd7c11d6fcfddcb1a5cdfa0e55b5033b6"
+palabras: 5430
+sha256_transcripcion: "c44d0ebd4f8bde8496fbc1817c4bbaf3fc0405d00dec01bd3f476b98ca6e10b2"
 ---
 
 # Serie Fueras de Serie. Juan Liscano. Cap 2.
@@ -108,9 +108,9 @@ Este chispazo junto con un segundo divorcio lo condujo a una revisión general d
 
 Se le inflamó el nervio facial del trigémino, produciéndole agudos dolores que lo llevaron al quirófano y a la convalecencia. Años después, el poeta consideró esta experiencia como una típica resurrección personal o una suerte del renacimiento personal. Esta crisis espiritual y psicosomática coincide en la publicación de Nombrar contra el tiempo, una extraña antología publicada por Monte Ávila Editores que se acababa de crear en el año 68.
 
-En la que Liscano procedió a seleccionar de la totalidad de su obra unos cuantos poemas y a estructurar un libro como si no hubiera publicado ninguno antes, una suerte de reducción, de poda severa, ¿no? Y en paralelo va a estar escribiendo los poemas de Edad oscura que se van a publicar al año siguiente, en 1969, y la cópula no es exorcismo y resurrección, salida de la historia e alianza con el cosmos, sino algo menos sublime. Por su parte, Liscano va a padecer una depresión.
+En la que Liscano procedió a seleccionar de la totalidad de su obra unos cuantos poemas y a estructurar un libro como si no hubiera publicado ninguno antes, una suerte de reducción, de poda severa, ¿no? Y en paralelo va a estar escribiendo los poemas de Edad oscura que se van a publicar al año siguiente, en 1969, y la cópula no es exorcismo y resurrección, salida de la historia y alianza con el cosmos, sino algo menos sublime. Por su parte, Liscano va a padecer una depresión.
 
-En el corazón de su psique habían causado efecto la negación de sus contemporáneos, la crítica cerrada a sus posiciones políticas, así como los fracasos en las relaciones afectivas, y Edad oscura entonces será un primer poema radicalmente autobiográfico donde Liscano se veía asimismo como un hombre que habitaba en un zaguán entre la casa y la calle, impermanente disyuntiva. Y ya en 1970, superada la crisis psicosomática, el editor inicia una nueva etapa de Zona Franca con el poeta Rafael José Muñoz en la redacción. Y de esa crisis, ese cataclismo krishnamurtiano, emerge un libro muy hermoso que se titula Los nuevos días, publicado en 1971, dedicado a Emira Rodríguez.
+En el corazón de su psique habían causado efecto la negación de sus contemporáneos, la crítica cerrada a sus posiciones políticas, así como los fracasos en las relaciones afectivas, y Edad oscura entonces será un primer poema radicalmente autobiográfico donde Liscano se veía a sí mismo como un hombre que habitaba en un zaguán entre la casa y la calle, impermanente disyuntiva. Y ya en 1970, superada la crisis psicosomática, el editor inicia una nueva etapa de Zona Franca con el poeta Rafael José Muñoz en la redacción. Y de esa crisis, ese cataclismo krishnamurtiano, emerge un libro muy hermoso que se titula Los nuevos días, publicado en 1971, dedicado a Emira Rodríguez.
 
 Allí ya uno ve la influencia oriental. Voy a leerles siete versos que dicen así: "Debe haber un lugar en nosotros mismos donde cesa el combate de los contrarios y no se juega más a cara o cruz, donde las cosas brillan con su propia lumbre y la mirada resplandece en el silencio, dominios del doble blanco, donde se unen el agua y el fuego sin violencia". Hermosísimo poema.
 
@@ -136,7 +136,7 @@ Para algunas sugerencias sobre este espacio, pueden escribirnos al correo rafael
 
 Bueno, Liscano va a sustituir a don Benito Milla en la Dirección General de Monte Ávila Editores a partir de 1979. Así lo decide el gobierno que comienza, el de Luis Herrera Campins, y allí va a estar Liscano hasta 1984, cuando le entrega el cargo a Néstor Leal. En esos años, en el año 1980, el Ateneo de Caracas va a publicar un libro valiente de posiciones a contracorriente con la izquierda cultural de la época, se titula El horror por la historia, y allí vemos ya el tono apocalíptico de Liscano que va creciendo en su espíritu.
 
-Ese título proviene de un ensayo que se titula Experiencia borgiana, y El horror por la historia es un libro polémico, ahí está un ensayo importante sobre el Che Guevara y lo que él significa. Y bueno, va avanzando en sus posiciones, se van afinando y vuelve con un poemario de 1981 que se titula Fundaciones y es un poemario que comienza con un epígrafe de Claude Lévi-Strauss: "El mundo comenzó sin el hombre y terminará sin él". Ya la beta apocalíptica de Liscano está establecida hasta sus anchas.
+Ese título proviene de un ensayo que se titula Experiencia borgiana, y El horror por la historia es un libro polémico, ahí está un ensayo importante sobre el Che Guevara y lo que él significa. Y bueno, va avanzando en sus posiciones, se van afinando y vuelve con un poemario de 1981 que se titula Fundaciones y es un poemario que comienza con un epígrafe de Claude Lévi-Strauss: "El mundo comenzó sin el hombre y terminará sin él". Ya la veta apocalíptica de Liscano está establecida hasta sus anchas.
 
 Liscano ve al mundo al borde del apocalipsis desde la desaparición. Y sigue avanzando, quedan ya muy pocos años para que termine Zona Franca; ese año 81 la Galería de Arte Nacional recoge los trabajos sobre artes visuales de Liscano y se titula Testimonio sobre artes plásticas. Ahí está un lúcido ensayo sobre Reverón, publicado antes en la revista Zona Franca.
 

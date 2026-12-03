@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-11
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales--Cap-11--Jos-Balza-eatked"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/10456973/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-18%2Fb9658c0e91335176506617f71dfc3f5f.m4a"
 palabras: 5621
-sha256_transcripcion: "5593f1d832cf3c92945083009352b72c481928e920729c978771ea260bcffe42"
+sha256_transcripcion: "f20dc468c0ca0ff933e02f0986445b44db8fcc0b60d1e978c633af290dd40ad0"
 ---
 
 # Excepcionales. Cap 11. José Balza.
@@ -126,7 +126,7 @@ Esa es la parte que hace que casi no haya críticos. Ahí empiezas a ver cómo, 
 
 Aristóteles sistematizó un conocimiento teórico anterior que le dio pauta para apreciar críticamente las obras. Quizás los renacentistas, en su extraña unión entre el cielo y la tierra, también tuvieron la confluencia de un sistema creado por ellos mismos... En el siglo XX la única figura excepcional que he conseguido es Roland Barthes, se propone una posición crítica inventada por él. Seguramente los románticos, no los grandes románticos sino los antecesores, también fueron proporcionando una manera de hacer crítica.
 
-Admiro a los críticos que proponen un sistema propio. Te quiero decir algo respecto a Aristóteles que siempre me ha llamado la atención, a pesar de que él es admirado en la historia de la literatura porque hizo La Poética, y La poética exigencia de cómo debe ser una obra, qué debe tener una obra de teatro para hacer obra de arte. Unidad de acción, unidad temporal, todo lo que se dice que inventó Aristóteles lo tomó de otros. Observó minuciosamente a los grandes trágicos hidramaturgos anteriores, Sófocles, Esquilo, Eurípides.
+Admiro a los críticos que proponen un sistema propio. Te quiero decir algo respecto a Aristóteles que siempre me ha llamado la atención, a pesar de que él es admirado en la historia de la literatura porque hizo La Poética, y La poética exigencia de cómo debe ser una obra, qué debe tener una obra de teatro para hacer obra de arte. Unidad de acción, unidad temporal, todo lo que se dice que inventó Aristóteles lo tomó de otros. Observó minuciosamente a los grandes trágicos dramaturgos anteriores, Sófocles, Esquilo, Eurípides.
 
 Él se dio cuenta de lo que aquellos habían hecho de manera intuitiva o intelectual, no sé cómo, y esas exigencias que ellos hicieron a sus propias obras son las exigencias que Aristóteles vuelve cánones, normas, y de ahí parte La Poética. Inteligentemente, Aristóteles tomó lo precedente, no inventó nada, pero lo convirtió en un libro que aún sigue vigente". Esa es una observación muy interesante... muy, muy interesante, y aparece el crítico que nos va a revelar un sesgo distinto sobre Aristóteles.
 

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "literatura-venezolana"
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-literatura-venezolana-siglo-xix-cap-5"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Literatura-Venezolana-Siglo-XIX--Cap-5-e1qd9fj"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/60253107/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F60253107%2F4ce65fc875279ed9232a70390d92c570.m4a"
-palabras: 5076
-sha256_transcripcion: "6c67b56b49c03db7ad5e0850443c2d00d7802eff86629b0fd130402a2e2d034d"
+palabras: 5075
+sha256_transcripcion: "2beded02454a6b2b1d32999cabd6f488b644338d252209aa901fe5cb238cf1cd"
 ---
 
 # Serie Literatura Venezolana Siglo XIX. Cap 5.
@@ -26,7 +26,7 @@ Recuerde que nos puede seguir en arrobaMundoURWeb, arrobaradioscuelaur y arrobar
 
 Ese movimiento literario se inicia en Francia con Jacques-Marie Leconte de Lisle, José María Heredia, Sully Prudhomme y Théophile Gautier. Y que Venezuela tiene expresión también. En el programa anterior, en el capítulo 4, hablamos de ello y tratamos de hacer un retrato en qué consistió el parnacianismo o el parnasismo en Venezuela.
 
-Hablábamos del crítico Julio Calcaño, que en el prólogo a las Obras literarias de Heráclio Martín de la Guardia entrega una definición del parnasismo. Voy a leerla de nuevo: para el parnasismo la poesía es el arte de versificar con propiedad, delicadeza y corrección. La propia definición está diciendo que no es más que una de las calidades de la poesía, pero el parnasiano no piensa gran cosa en conmover, en impulsar la meditación o desatar las lágrimas, o regocijar el espíritu con rasgos de ingenio.
+Hablábamos del crítico Julio Calcaño, que en el prólogo a las Obras literarias de Heraclio Martín de la Guardia entrega una definición del parnasismo. Voy a leerla de nuevo: para el parnasismo la poesía es el arte de versificar con propiedad, delicadeza y corrección. La propia definición está diciendo que no es más que una de las calidades de la poesía, pero el parnasiano no piensa gran cosa en conmover, en impulsar la meditación o desatar las lágrimas, o regocijar el espíritu con rasgos de ingenio.
 
 Su ahínco lo pone en deslumbrar, en causar admiración con la belleza del verso y de la rima, la armonía del ritmo, la viveza, la imagen y el brillo del color. Fin de la cita. Y en el fondo de lo que habla Calcaño es de la devoción griega de los escultores, del parnasismo.
 
@@ -70,7 +70,7 @@ Culminó sus días de abogado en Madrid, donde finalmente halló la muerte. Ha d
 
 Padeció, al igual que Pérez Bonalde, de la incomprensión de los críticos. Para ello basta leer las semblanzas que Tejera le extendió y toparse con un ejemplo clarísimo de juicio moral agazapado detrás de la autoridad literaria.
 
-En la próxima parte del programa seguimos viendo la poesía de Miguel Sánchez Pesquera. En breve continúa Venezolanos. Somos Unión Radio Cultural. ¿Estás escuchando Unión Radio Cultural? Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Estamos de regreso con Venezolanos. Somos Unión Radio Cultural.
+En la próxima parte del programa seguimos viendo la poesía de Miguel Sánchez Pesquera. En breve continúa Venezolanos. Somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Estamos de regreso con Venezolanos. Somos Unión Radio Cultural.
 
 En la parte anterior del programa veníamos hablando de la obra de Miguel Sánchez Pesquera, y decíamos que había similitudes con la vida de Pérez Bonalde. Y al igual que Pérez Bonalde, la mayor parte de la vida de Sánchez Pesquera transcurrió en otro país, lejos de la vida literaria caraqueña. Quizás por esta razón vivió de cerca el clima, la actitud de su tiempo en territorios, digamos, más centrales que lo que podía representar Venezuela en aquella época.
 
@@ -130,7 +130,7 @@ Y no cabe la menor duda: para la literatura hispanoamericana el modernismo vino 
 
 Adiós a las prescripciones autoritarias del neoclasicismo, adiós a la amoralidad implícita en los interminables cantos patrióticos. Adiós a la subordinación del arte a una cartilla de preceptos moralizantes. En la próxima parte del programa seguiremos viendo qué significó el modernismo para la literatura hispanoamericana y venezolana, ya regresamos.
 
-En breve continúa Venezolanos, somos Unión Radio Cultural. ¿Estás escuchando Unión Radio Cultural? Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Y en Twitter, arroba rafaelarraiz. Somos Unión Radio Cultural. Estamos de regreso con Venezolanos, somos Unión Radio Cultural.
+En breve continúa Venezolanos, somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Y en Twitter, arroba rafaelarraiz. Somos Unión Radio Cultural. Estamos de regreso con Venezolanos, somos Unión Radio Cultural.
 
 Veníamos viendo en la parte anterior del programa la naturaleza del modernismo y veníamos diciendo que se despide, adiós al pasado y bienvenido el porvenir, de allí la denominación de modernistas. En esa denominación va la expresión de una apuesta por el futuro que se vislumbra asignado con los aportes en la ciencia y tecnología. De modo que la aventura modernista es personal, pero también lo fue para los románticos europeos y para los mejores del romanticismo hispanoamericano; fueron aventuras personales.
 
@@ -160,6 +160,6 @@ No querían dejar que el futuro pasara a su lado y los dejara en el andén, de m
 
 En su libro indispensable Breve historia del modernismo, de Max Henríquez Ureña, del que hemos hablado antes, él establece dos momentos del desarrollo modernismo y, al hacerlo, lo define. Pero ello lo vamos a dejar para nuestro próximo programa, porque se trata de dos definiciones que merecen ser analizadas, hacer la exégesis.
 
-La exégesis de estos dos momentos que advierte Henríquez Ureña en el modernismo. En este quinto capítulo de nuestra literatura venezolana del siglo XIX llegamos hasta aquí, hasta este momento en el que el modernismo está asomando en el mundo hispanoamericano y en Venezuela en particular. Y este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastián, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Llancar Los Caraballos.
+La exégesis de estos dos momentos que advierte Henríquez Ureña en el modernismo. En este quinto capítulo de nuestra literatura venezolana del siglo XIX llegamos hasta aquí, hasta este momento en el que el modernismo está asomando en el mundo hispanoamericano y en Venezuela en particular. Y este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo.
 
 También puede seguir la transmisión en vivo en www.mundourr.com, debe buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos puedes seguir en arrobaMundoURWeb, arrobaradioscuelaur y en arrobarrafaelarraiz en Twitter. Mi número de productor nacional independiente 30.720.

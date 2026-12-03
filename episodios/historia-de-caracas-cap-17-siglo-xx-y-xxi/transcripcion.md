@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-17--Siglo-XX-y-XXI-e2uh969"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/98132617/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-6%2F394422022-44100-2-694345b8134d7.m4a"
 palabras: 4867
-sha256_transcripcion: "e71f28c49fd84646c1ce64e98893e775558c4ae88c39323efd24581bed32d215"
+sha256_transcripcion: "32cb4ec7e2ca6a1765a3ce2a514f71cb44fed1c079298147d853a1d503c7cfd4"
 ---
 
 # Historia de Caracas. Cap 17. Siglo XX y XXI
@@ -72,7 +72,7 @@ La estación Plaza Venezuela, de allí sale la línea 3 hacia la Ciudad Universi
 
 Del año 1995 es el programa de la primera dama Alicia Pietri de Caldera, Un cariño para mi ciudad. En el segundo gobierno de Rafael Caldera la primera dama diseñó el programa Un cariño para mi ciudad y se basaba en lo siguiente: en la colaboración entre el gobierno central y las empresas privadas para recuperar los espacios públicos muy deteriorados entonces de la ciudad. Se recuperaron cerca de 300 espacios, entre el año 1995-1999.
 
-Uno de ellos se ha convertido en emblema de la ciudad de Caracas: me refiero al distribuidor Santa Cecilia, porque allí se erigió la esfera donada por el gran artista venezolano Jesús Soto. Y hoy en día es un lugar de peregrinaje de novios, de bachilleres graduados, de turistas nacionales e extranjeros; las parejas se toman una foto. Sin duda este fue un programa acertado porque las empresas privadas se comprometían a mantener estos espacios o jardines en buen estado, sembrados y podados. Lamentablemente este programa no tuvo continuidad.
+Uno de ellos se ha convertido en emblema de la ciudad de Caracas: me refiero al distribuidor Santa Cecilia, porque allí se erigió la esfera donada por el gran artista venezolano Jesús Soto. Y hoy en día es un lugar de peregrinaje de novios, de bachilleres graduados, de turistas nacionales y extranjeros; las parejas se toman una foto. Sin duda este fue un programa acertado porque las empresas privadas se comprometían a mantener estos espacios o jardines en buen estado, sembrados y podados. Lamentablemente este programa no tuvo continuidad.
 
 Y del año 97 es la inauguración del Museo de la Estampa y del Diseño Carlos Cruz-Diez, inaugurado por el presidente Caldera en un espacio diseñado del arquitecto Horacio Corsetti. Cuenta con 2.406 metros de construcción y una selecta colección que formó parte del Parque Vargas porque está allí, a la vera del Parque Vargas, al que aludimos antes. Y desde el año 1998 es el Terminal de autobuses de La Bandera; fue pensado para servir las rutas al centro y occidente del país. Era alcalde del municipio Libertador entonces Antonio Ledesma cuando se inauguró.
 

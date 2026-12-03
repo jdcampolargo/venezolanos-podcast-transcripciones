@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-III--Pedro-Palma--Cap-2-e2hm7gf"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/84663247/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-28%2F372486962-44100-2-2cbac06fdec5a.m4a"
 palabras: 6454
-sha256_transcripcion: "c3ea48823c05ded0ad6e22413823a1c0ed523b7ee94d0e2f46c1753d94e834d7"
+sha256_transcripcion: "462cf6c0b0b5cceb4bc26ab9330bdbe30e30aeafcea354a70e227517ba48bd11"
 ---
 
 # Serie Los del podio III. Pedro Palma. Cap 2.
@@ -56,7 +56,7 @@ Sin embargo, cuando yo terminé el primer año, que terminé muy bien, me conven
 
 Yo no voy a perder un año, déjame ver y déjame estudiar. Y así me gradué, convencido de que yo muy bien hubiera inclinado a hacer ingeniero en una profesión un poco más cuantitativa. Pero así me gradué; después me enamoré de mi profesión de una manera total y fui uno de los pocos economistas que se dedicó realmente cien por ciento en su ejercicio profesional a la economía.
 
-Claro, y tú te gradúas en el 67 y te vas a hacer posgrados inmediatamente o trabajas antes? No, yo trabajé dos años acá. De hecho, durante mi época de estudiante yo trabajé como asistente en el Instituto de Investigaciones Económicas que recién estaba abriendo; eso fue en el año 66 o 65. Ahí funcionaba, al frente de la universidad, en las esquinas del edificio de Mijares.
+Claro, ¿y tú te gradúas en el 67 y te vas a hacer posgrados inmediatamente o trabajas antes? No, yo trabajé dos años acá. De hecho, durante mi época de estudiante yo trabajé como asistente en el Instituto de Investigaciones Económicas que recién estaba abriendo; eso fue en el año 66 o 65. Ahí funcionaba, al frente de la universidad, en las esquinas del edificio de Mijares.
 
 Ahí funcionaba y yo fui asistente de los profesores míos que fueron los primeros investigadores en el Instituto de Investigación Económica. Pero después cuando yo me gradué me fui a trabajar en Procter & Gamble y yo trabajé en el departamento de mercadeo durante casi dos años, estuve allí. Y en el año 69 me fui a hacer un máster en administración, MBA o una maestría en administración de negocios en la escuela de Wharton de la Universidad de Pensilvania.
 

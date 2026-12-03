@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-5-e8cac6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7792454/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F6ff1f166018392e54a983919eb44f8e8.m4a"
 palabras: 5087
-sha256_transcripcion: "4d357c3eeb2cd87300fcdef7d26c1c0b00df8c7137d0e2f4fab88731269dfc01"
+sha256_transcripcion: "40453079bcc4a4048685c92713f15e465652180c9afffb2e605a76597e77b593"
 ---
 
 # Siglo XIX Venezolano. Cap 5.
@@ -24,7 +24,7 @@ José Tomás Boves en La Puerta, el 15 de junio de 1814. Y ese día, a la median
 
 El enemigo ha variado de divisa y hace uso de la blanca, lo que comunico a vuestra excelencia para que lo haga saber al público. Bien dramático el parte, porque eso fue finalmente lo que ocurrió. Boves toma Valencia el 8 de julio, el 10 llegan Cajigal y Calzada, y Bolívar y Mariño, que están en Caracas y saben ya de la cercanía de Boves, deciden la célebre emigración a Oriente o huida a Oriente, el 6 de julio de 1814.
 
-De modo que el horizonte no puede ser menos pronisorio. Va a iniciarse una tragedia y, ante el avance indetenible de Boves, quien ya estaba con sus fuerzas el 29 de junio en Puerto Cabello y se dirigía hacia Caracas, una asamblea notable deliberó acerca de qué opciones tomar. Bolívar impuso su criterio: evacuar la ciudad y huir a Oriente, hacia donde ya había partido el general Mariño y los patriotas conservaban alguna fuerza bélica en Oriente.
+De modo que el horizonte no puede ser menos promisorio. Va a iniciarse una tragedia y, ante el avance indetenible de Boves, quien ya estaba con sus fuerzas el 29 de junio en Puerto Cabello y se dirigía hacia Caracas, una asamblea notable deliberó acerca de qué opciones tomar. Bolívar impuso su criterio: evacuar la ciudad y huir a Oriente, hacia donde ya había partido el general Mariño y los patriotas conservaban alguna fuerza bélica en Oriente.
 
 Señala Francisco Javier Yánez que el 7 de julio abandonaron la ciudad cerca de 20 mil personas. Unos fueron a La Guaira a buscar embarcarse hacia algún destino y otros hacia el oriente del país. También señala Yánez que perecieron las tres cuartas partes a fuerza de hambre, cansancio, desnudez y sed.
 
@@ -84,7 +84,7 @@ Allí hay 1.547 oficiales, además de los marinos de guerra. Bueno, yo imagino e
 
 Y de allí va a pasar la Asunción en Margarita y le va a perdonar la vida a Arismendi, que se arrodilla frente a Morillo para salvar su vida y le jura obedecerle. Después sigue hacia Cumaná, donde llega Morillo el 24 de abril, y el 8 de mayo está en La Guaira e inmediato sube a Caracas. Pone orden, designa, sustituye, deja contingentes de soldados en unos sitios, en otros sigue hacia Puerto Cabello.
 
-De donde zarpa el 12 de julio rumbo a Santa Marta, llega el 23, toma la ciudad de Santa Marta y se dirige hacia su objetivo primordial, que es Cartagena, está en manos de los patriotas. Allí le pone sitio a partir del 22 de agosto y hasta el 6 de diciembre de 1815, un sitio largo, son varios meses. Allí resisten durante estos meses Castillo, Lino de Pombo, los hermanos Gutiérrez de Piñeres, el legendario almirante José Prudencio Padilla, Palacio, Pedro León Torres, Diego Ibarra, Carlos Sublette, Antonio José de Sucre.
+De donde zarpa el 12 de julio rumbo a Santa Marta, llega el 23, toma la ciudad de Santa Marta y se dirige hacia su objetivo primordial, que es Cartagena, está en manos de los patriotas. Allí le pone sitio a partir del 22 de agosto y hasta el 6 de diciembre de 1815, un sitio largo, son varios meses. Allí resisten durante estos meses Castillo, Lino de Pombo, los hermanos Gutiérrez de Piñeres, el legendario almirante José Prudencio Padilla, Palacio, Pedro León Torres, Diego Ibarra, Carlos Soublette, Antonio José de Sucre.
 
 Todos esos estaban allí y la cifra se acerca a unos seis mil muertos y los que sobrevivieron murieron en inopia o alguna de las pestes que asoló a la ciudad de Cartagena. Y 2.000 lograron evacuar por vía marítima. La ciudad fortificada, sobrevivieron unos 600 y algunos alcanzan a llegar a Haití, donde fueron acogidos con los brazos abiertos por Alexandre Pétion.
 
@@ -144,13 +144,13 @@ El desdichado Amestoy murió apuñaleado y Bolívar se salvó porque no estaba d
 
 Ahí el número varía de versión a versión, pero las cifras giran alrededor de 200 personas. Una mayoría de venezolanos, alrededor de 30 neogranadinos, 20 franceses, veinte haitianos y algunos de otras nacionalidades. Y la pretensión es temeraria, ya que las fuerzas realistas en Venezuela son muy superiores, pero veamos los hechos.
 
-De esa expedición forman parte Mariño, Piar, Gregor MacGregor. José Francisco Bermúdez pretendió ser de la expedición, y Bolívar impide que se embarque Bermúdez; había unas grandes diferencias entre ellos. También estaba allí Carlos Sublette, Anzoátegui, Bartolomé Salom, Ambrosio Plaza, Pedro Briceño Méndez y el general barón prusiano que terminó siendo un enemigo del Libertador, Ducoudray Holstein.
+De esa expedición forman parte Mariño, Piar, Gregor MacGregor. José Francisco Bermúdez pretendió ser de la expedición, y Bolívar impide que se embarque Bermúdez; había unas grandes diferencias entre ellos. También estaba allí Carlos Soublette, Anzoátegui, Bartolomé Salom, Ambrosio Plaza, Pedro Briceño Méndez y el general barón prusiano que terminó siendo un enemigo del Libertador, Ducoudray Holstein.
 
 También estaba el curazoleño Luis Brión, como dijimos. Eran siete goletas que se hacen a la mar; antes de recalar en Juan Griego, en Margarita, el 3 de mayo, tienen un breve combate naval frente a los islotes de Los Frailes, del que salen bien librados. Esos son los islotes que se ven desde Playa El Agua, Parguito o Acuco, esos tres islotes.
 
 Entre esos islotes y la costa tiene lugar ese breve combate naval del que salen ellos exitosos. La expedición estuvo en Margarita hasta el 31 de mayo, cuando zarpan con destino a Carúpano, al continente propiamente. Desde Carúpano, Mariño es enviado a tomar Güiria, Piar es destinado a Maturín y Bolívar envía mensajes a Monagas, Saraza, Sedeño y Rojas notificándoles su llegada.
 
-En Margarita, Bolívar ha sido reconocido como jefe supremo otra vez el 7 de mayo, y el 1 de julio Bolívar decide moverse hacia Ocumare. A la costa, allí llega el 6 del mismo mes y envía a Sublette a tomar los valles de Aragua, y este es avistado por las tropas de Morales. Y Bolívar recibe esa información en Ocumare, advierte la precariedad de la situación y ante la posibilidad de perder su vida se embarca a toda prisa hacia Bonaire, salvando el 15 de julio.
+En Margarita, Bolívar ha sido reconocido como jefe supremo otra vez el 7 de mayo, y el 1 de julio Bolívar decide moverse hacia Ocumare. A la costa, allí llega el 6 del mismo mes y envía a Soublette a tomar los valles de Aragua, y este es avistado por las tropas de Morales. Y Bolívar recibe esa información en Ocumare, advierte la precariedad de la situación y ante la posibilidad de perder su vida se embarca a toda prisa hacia Bonaire, salvando el 15 de julio.
 
 Allá se reúne con Brión y deciden intentar de nuevo el desembarco y acercarse a Choroní, pero advierten que el puerto está ocupado y se van a la playa del lado, que es Chuao. Pero en Chuao no hay nadie y deciden alzar las velas y se van a Güiria. En Güiria, Bolívar es culpado del fracaso otra vez, esta vez por Mariño, y es expulsado de Oriente.
 
@@ -158,6 +158,6 @@ Recoge sus pasos y se va de nuevo a Haití. Los fracasos del Libertador fueron m
 
 La enemistad entre Bolívar y Bermúdez llegó a este punto. Y bueno, hay una junta que se reúne, decide en la expulsión de Bolívar, y esa junta nombra a Mariño como jefe supremo y a Bermúdez como segundo, una nueva vuelta de tuerca en las rivalidades, en el mando patriota. Y una nueva humillación para Bolívar.
 
-En nuestro próximo programa seguiremos viendo todos estos hechos que nos dan cuenta de lo difícil que fue todo este proceso, que no fue un camino y que a Bolívar le costó mucho trabajo imponerse sobre los otros caudillos, sobre los otros líderes militares de su tiempo, quienes le discutían la supremacía por muchos motivos. Bien, hasta aquí nos trajo el río; hoy me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la dirección técnica, Giancarlo Caravaggio.
+En nuestro próximo programa seguiremos viendo todos estos hechos que nos dan cuenta de lo difícil que fue todo este proceso, que no fue un camino y que a Bolívar le costó mucho trabajo imponerse sobre los otros caudillos, sobre los otros líderes militares de su tiempo, quienes le discutían la supremacía por muchos motivos. Bien, hasta aquí nos trajo el río; hoy me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la dirección técnica, Giancarlos Caraballo.
 
 A mí me consiguen en mi correo electrónico rafaelarraizarrobahotmail.com o en Twitter arroba rafaelarraíz. Ha sido un gusto hablar para ustedes este programa tan movido, tan bélico y tan atravesado de fracasos para los patriotas, pero ya vendrán tiempos mejores, sobre todo en el programa que viene donde se anuncia ya la recuperación. Hasta nuestro próximo encuentro.

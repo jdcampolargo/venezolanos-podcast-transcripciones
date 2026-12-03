@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "independencia-de-venezuela", "personajes-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/jose-cortes-de-madariaga"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Jos-Corts-de-Madariaga-e5rocl"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5152597/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Fa20011be595326e886ed269524599a15.m4a"
-palabras: 5499
-sha256_transcripcion: "62c92ad950afaca8366aee904e1b2994058d110d0acc19579a493776d1966dc8"
+palabras: 5497
+sha256_transcripcion: "9d28917dc82ec04513ac3fa2b0dbe0a4e3dfffe4a2f4a24dc26bc54412ece142"
 ---
 
 # José Cortés de Madariaga
@@ -34,7 +34,7 @@ Ninguna de estas tres hipótesis ha podido confirmarse, de modo que los restos d
 
 Es hijo de un peruano llamado Francisco Cortés Cartabio y de una señorita principal en la sociedad chilena, por supuesto señora una vez casada con Cortés Cartabio, que se llamaba María Mercedes de Madariaga Ilecuna. Esta pareja tuvo 10 hijos, de los cuales cuatro fueron religiosos. De modo que estamos hablando con toda seguridad de un hogar sumamente católico.
 
-José Cortés de Madariaga va a ser el cuarto hijo de esta familia y hay otros sacerdotes, un fraile y una monja. De su infancia se sabe muy poco, más allá de que creció en Santiago de Chile, en la familia de Raygambre y prácticas católicas. Lo vamos a encontrar a los 28 años ya como canónigo en Chile, solicitando que se le entreguen la Cátedra de Moral y o la de Maestro de Sentencias.
+José Cortés de Madariaga va a ser el cuarto hijo de esta familia y hay otros sacerdotes, un fraile y una monja. De su infancia se sabe muy poco, más allá de que creció en Santiago de Chile, en la familia de raigambre y prácticas católicas. Lo vamos a encontrar a los 28 años ya como canónigo en Chile, solicitando que se le entreguen la Cátedra de Moral y o la de Maestro de Sentencias.
 
 Ninguna de las dos cátedras le entregó, y él realmente cuando uno examina este período adolescente y juvenil ya sacerdote, advierte en Cortés de Madariaga que se cerraron muchísimas puertas. Entonces él decide cortar por lo sano e irse a España para que el rey decida personalmente cuál es su destino en Santiago de Chile. Traspone la cordillera de los Andes entre Santiago y Buenos Aires y se embarca en Buenos Aires rumbo a Europa.
 
@@ -88,7 +88,7 @@ Allí dice textualmente: "¡Monteverde presentó a vuestra alteza esos ocho mons
 
 Bueno, comienza la cárcel de nuestro personaje José Cortés de Madariaga. Primero pasa cuatro meses en las masmorras de La Guaira, de allí es enviado a Cádiz, donde pasa siete meses de encierro, y finalmente es destinado a su cárcel definitiva en Ceuta, en el norte de África, donde va a cumplir la condena de estos ocho monstruos. Cortés, Roscio, Paz del Castillo y Ayala logran escapar de Ceuta, burlan a sus carceleros, se montan en una embarcación y llegan a Gibraltar, en territorio peninsular ibérico pero británico.
 
-Allí el gobernador inglés de Gibraltar los apresa de nuevo. Miren qué tragedia, los devuelve a Ceuta. Pero un comerciante inglés llamado Thomas Richards, que iba y venía a Cádiz, presumiblemente era mazón, abogó por ellos en Londres y logró después de mucho trabajo y tiempo el respaldo de las máximas autoridades. Es entonces cuando España recibe, por parte de la corona inglesa, la solicitud de que liberen a estos cuatro personajes en Ceuta, y eso va a ocurrir el 21 de noviembre de 1815, cuando salen en libertad cuatro de los ocho monstruos de Monteverde. Habían estado presos un poco más de tres años.
+Allí el gobernador inglés de Gibraltar los apresa de nuevo. Miren qué tragedia, los devuelve a Ceuta. Pero un comerciante inglés llamado Thomas Richards, que iba y venía a Cádiz, presumiblemente era masón, abogó por ellos en Londres y logró después de mucho trabajo y tiempo el respaldo de las máximas autoridades. Es entonces cuando España recibe, por parte de la corona inglesa, la solicitud de que liberen a estos cuatro personajes en Ceuta, y eso va a ocurrir el 21 de noviembre de 1815, cuando salen en libertad cuatro de los ocho monstruos de Monteverde. Habían estado presos un poco más de tres años.
 
 Cortés se va a Londres, de allí pasa a Santa Tomás y luego llega a Jamaica. Allí está a comienzos de 1816 y recibe una información igual a la que recibe Bolívar. ¿Cuál es la información? Los británicos les han hecho saber a los patriotas que deben constituir un gobierno con las formalidades indispensables para que tenga un reconocimiento internacional, que tienen que constituirlo.
 
@@ -98,7 +98,7 @@ Entonces vamos a tener el Congreso de Cariaco, donde Cortés de Madariaga propon
 
 Cortés de Madariaga y Santiago Mariño deciden organizar el Congreso de Cariaco, entre el 8 y el 9 de mayo de 1817. Y nombran autoridades sobre la base de las instituciones de cinco años antes, están retomando la Constitución Federal de 1811. Se forma un triunvirato integrado por Fernando Rodríguez del Toro, Francisco Javier Maíz y Simón Bolívar. No le consulta a Bolívar, esto lo que es un error.
 
-A su vez, Mariño es designado jefe supremo del Ejército y Luis Brión de la Armada. En ese congreso estuvieron presentes Francisco Antonio Ocea, Diego Bautista Urbaneja, Luis Brión, Manuel Izaba, Diego Vallenilla, Francisco Javier y Diego Alcalá, Manuel Maneiro, Francisco de Paula Navas y, por supuesto, Cortés de Madariaga. Bolívar, que no estaba de acuerdo con la fórmula federal, hace silencio y al no apoyar el Congreso, el Congreso también se va debilitando.
+A su vez, Mariño es designado jefe supremo del Ejército y Luis Brión de la Armada. En ese congreso estuvieron presentes Francisco Antonio Zea, Diego Bautista Urbaneja, Luis Brión, Manuel Izaba, Diego Vallenilla, Francisco Javier y Diego Alcalá, Manuel Maneiro, Francisco de Paula Navas y, por supuesto, Cortés de Madariaga. Bolívar, que no estaba de acuerdo con la fórmula federal, hace silencio y al no apoyar el Congreso, el Congreso también se va debilitando.
 
 Y le escribe a Bolívar una carta a su amigo de infancia de siempre, Martín Tobar Ponte. Le escribe una carta que voy a leerles porque se explica por sí sola en relación con lo que el canónigo Cortés de Madariaga está proponiendo. Dice Bolívar en esta carta: "El canónigo restableció el gobierno que tú deseas, se refiere a Martín Tobar Ponte, y ha durado tanto como casabe en caldo caliente. Nadie lo ha atacado y él se ha disuelto por cinismo.
 
@@ -136,9 +136,9 @@ De 1824 son unas cartas melancólicas que le escribe a José Eugenio Cortés en 
 
 "De Chile todo lo ignoro y estoy reducido a un estado peor que si me hallase en algún presidio de África". Son unas cartas melancólicas y depresivas, pero es que la mala fortuna que ha tenido Cortés ha llegado a fondo. En las últimas partes del programa veremos el desenlace de este personaje trágico y maravilloso, del chileno canónigo José Cortés de Madariaga. Ya regresamos.
 
-Enterado el vicepresidente de la República de entonces, Francisco de Paula Santander, de la situación que tiene el canónigo en Riohacha, y hay que decirlo, Santander sabía que Cortés de Madariaga no era santo de la devoción de Bolívar. Sin embargo, Santander lo designa para ocupar el de anato, lo que constituía un honor que le estaba dispensando Santander a Madariaga. Sin embargo, el canónigo no acepta.
+Enterado el vicepresidente de la República de entonces, Francisco de Paula Santander, de la situación que tiene el canónigo en Riohacha, y hay que decirlo, Santander sabía que Cortés de Madariaga no era santo de la devoción de Bolívar. Sin embargo, Santander lo designa para ocupar el decanato, lo que constituía un honor que le estaba dispensando Santander a Madariaga. Sin embargo, el canónigo no acepta.
 
-En ese momento es un hombre de 58 años en 1824 y le dice que está muy achacoso, el cuerpo no le responde, que él no está buscando un trabajo tan exigente como se puede ser el de anato en Santa Marta, sino que quiere que le devuelvan su canonjía. Es decir, quiere una mínima pensión para no trabajar en la vejez achacosa a que él está padeciendo. Dice que se siente enfermo y cansado.
+En ese momento es un hombre de 58 años en 1824 y le dice que está muy achacoso, el cuerpo no le responde, que él no está buscando un trabajo tan exigente como se puede ser el decanato en Santa Marta, sino que quiere que le devuelvan su canonjía. Es decir, quiere una mínima pensión para no trabajar en la vejez achacosa a que él está padeciendo. Dice que se siente enfermo y cansado.
 
 Entonces Santander entiende la situación y la corrige y le dice: Propongo a vuestra excelencia que se le declare una pensión decente para su subsistencia durante su vida, pagadera del Tesoro Público, y que le corre desde el día en que dejó de ser canónigo por su firmeza republicana. Esa comunicación se la envía Santander al Congreso de Colombia. El Congreso lamentablemente no responde nada, hace silencio, no deciden darle la pensión a Cortés.
 

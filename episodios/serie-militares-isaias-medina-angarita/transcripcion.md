@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-isai
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Isaas-Medina-Angarita-e1ankvo"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/43815352/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-11-23%2Fd3116534dac800f1c3dbd298430f18d9.m4a"
 palabras: 5309
-sha256_transcripcion: "fdfa0713dda30a38ac927fc57240e47d846b37265de57365215f0a8f678a5643"
+sha256_transcripcion: "8b9455bb6dc5958de13adee0822a2432a16618887770e9b00ecfe856fbc06a5b"
 ---
 
 # Serie Militares. Isaías Medina Angarita
@@ -76,7 +76,7 @@ El primer secretario de redacción es Miguel Otero Silva, hijo de Enrique Otero 
 
 Y comienza, pues, el gobierno de Medina; hay otra circunstancia interesante: es un gobierno que en su mayoría no está integrado por andinos. Medina ya tenía muchos años viviendo en Caracas; es un gobierno menos regionalista, más abierto a gente de otros lugares del país, pues el ejemplo clásico es que Uslar Pietri no era andino, era caraqueño, y así muchos otros.
 
-Esto no quiere decir que no hubo tachirenses y andinos en el gobierno, por supuesto que sí, pero el gobierno fue más variopinto, más plural, menos hegemónico tachirense, digámoslo de esa manera. Además se funda un partido desde el gobierno, que es el Partido Democrático Venezolano, el PDB, y allí va a tener un papel importante Uslar Pietri, que era la figura principal de este partido con el que el gobierno apoyaba su acción gubernamental, sus políticas, y desde allí se avanzaba, digamos, en la acción de gobierno, acompañados por un partido nuevo como era el Partido Democrático Venezolano.
+Esto no quiere decir que no hubo tachirenses y andinos en el gobierno, por supuesto que sí, pero el gobierno fue más variopinto, más plural, menos hegemónico tachirense, digámoslo de esa manera. Además se funda un partido desde el gobierno, que es el Partido Democrático Venezolano, el PDV, y allí va a tener un papel importante Uslar Pietri, que era la figura principal de este partido con el que el gobierno apoyaba su acción gubernamental, sus políticas, y desde allí se avanzaba, digamos, en la acción de gobierno, acompañados por un partido nuevo como era el Partido Democrático Venezolano.
 
 Ya su denominación nos señalaba por lo menos un norte con lo que se buscaba para Venezuela, que era la democracia. También estaba en marcha una práctica: vaciar las cárceles de presos políticos, no había ni uno, y propiciar la fundación de nuevos medios y tener una libertad de prensa absoluta. Nadie se le perseguía por sus opiniones.
 
@@ -130,7 +130,7 @@ De modo que allí había un factor importante porque el general López tenía mu
 
 Entonces le concedieron a Medina, el ejército venezolano, que el candidato del gobierno fuese ese Diógenes Escalante a quien había asomado cinco años antes Eleazar López Contreras. Esta vez el ejército lo aceptó. Diógenes Escalante viene de ser embajador en los Estados Unidos y ocurren varios hechos cuando Escalante está allá, en los Estados Unidos, de embajador.
 
-Confiesa Rómulo Betancourt en su libro Venezuela política y petróleo que fueron él y Raúl Leóni, los fundadores de Acción Democrática, a hablar con Escalante y que llegaron a un pacto de caballeros. ¿A un acuerdo? ¿Cuál era el acuerdo? Escalante se comprometía a que una vez asumida la Presidencia de la República iba a trabajar a favor de la reforma constitucional, de manera que se instituyera en Venezuela el voto universal, directo y secreto.
+Confiesa Rómulo Betancourt en su libro Venezuela política y petróleo que fueron él y Raúl Leoni, los fundadores de Acción Democrática, a hablar con Escalante y que llegaron a un pacto de caballeros. ¿A un acuerdo? ¿Cuál era el acuerdo? Escalante se comprometía a que una vez asumida la Presidencia de la República iba a trabajar a favor de la reforma constitucional, de manera que se instituyera en Venezuela el voto universal, directo y secreto.
 
 De modo que se pudieran abrir las puertas de una verdadera democracia de masas, de partidos de masa, donde estuviese incorporada toda la nación venezolana. Ese acuerdo, ese pacto de caballeros fue así; Escalante regresa a Venezuela para comenzar una brevísima campaña electoral porque no habían partidos de masa, no eran necesarias las campañas electorales democráticas que conocemos hoy en día, y pierde sus facultades mentales. Estando residenciado en el Hotel Ávila, su secretario accidental es el doctor Ramón J. Velázquez, un venezolano conocidísimo, personaje histórico, presidente de la República también, y pierde las facultades mentales el doctor Escalante.
 
@@ -148,4 +148,4 @@ También ha tenido un aneurisma en Nueva York y regresa a morir en Venezuela en 
 
 Por esto mismo abogaba Arturo Uslar Pietri en los discursos que daba en el Partido Democrático Venezolano e incluso yo he citado muchas veces un discurso donde dice: "si no hay elecciones universales, directas y secretas, no podemos hablar de democracia". Y en efecto así era, pero lamentablemente el ejército venezolano en esa oportunidad no avaló esas reformas y se articuló esta extraña manera de llegar a la democracia por la vía de las armas y por la vía de un golpe militar encabezado por Rómulo Betancourt, por el sector civil, y por Marcos Pérez Jiménez, por el sector militar.
 
-Bien, esta ha sido la vida y obra de Isaías Medina Angarita, un venezolano del que siempre, siempre hay que hablar, porque su gobierno fue verdaderamente importante por muchos motivos para Venezuela. Como siempre ha sido un placer hablar pa' ustedes, les habla Rafael Arráiz Lucca desde Unión Radio; me consiguen en mi correo electrónico rafaelarays@hotmail.com y en Twitter @RafaelArraiz. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la dirección técnica, Giancarlo Caravaggio. Ha sido como siempre un gusto hablar para ustedes, hasta nuestro próximo encuentro.
+Bien, esta ha sido la vida y obra de Isaías Medina Angarita, un venezolano del que siempre, siempre hay que hablar, porque su gobierno fue verdaderamente importante por muchos motivos para Venezuela. Como siempre ha sido un placer hablar pa' ustedes, les habla Rafael Arráiz Lucca desde Unión Radio; me consiguen en mi correo electrónico rafaelarays@hotmail.com y en Twitter @RafaelArraiz. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la dirección técnica, Giancarlos Caraballo. Ha sido como siempre un gusto hablar para ustedes, hasta nuestro próximo encuentro.

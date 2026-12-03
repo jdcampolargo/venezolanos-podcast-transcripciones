@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "petroleo-y-energia-en-venezuela", "literatura-
 url_canonica: "https://www.venezolanospodcast.com/episodios/francisco-rivera"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Francisco-Rivera-e7pe23"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7173635/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F9dca2b78683fb2ef8de8a7534befa4e5.m4a"
-palabras: 4978
-sha256_transcripcion: "9e8720599c5761e7be2262f073d17f5d591f076dfd368d733a72aa11d1fd7ba2"
+palabras: 4979
+sha256_transcripcion: "d7a6da785f858948ae42073c4e25ad06343317892c8339ff233a126a6505dfcb"
 ---
 
 # Francisco Rivera
 
 ## Transcripción
 
-Les habla Rafael Arráiz Lucca desde Union Radio, y esto es Venezolanos, un programa sobre el pais y su historia. Hoy continuando con nuestra series de personajes venezolanos vamos a trabajar con un ensayista muy conocido en el mundo de los escritores y probablemente muy poco conocido en el mundo en general. Me refiero a Francisco Rivera, nacido en Caracas en 1930, profesor durante muchos años en la Escuela de Letras de la Universidad Central de Venezuela. Vamos a acompañar entonces al ensayista desde la publicación de su primer título hasta el último que publicó. Nos vamos a ocupar de su obra ensayística y tan solo haremos mención a su importantísima labor como traductor y a su incursión en el género de la novela: publicó una novela.
+Les habla Rafael Arráiz Lucca desde Unión Radio, y esto es Venezolanos, un programa sobre el país y su historia. Hoy continuando con nuestra series de personajes venezolanos vamos a trabajar con un ensayista muy conocido en el mundo de los escritores y probablemente muy poco conocido en el mundo en general. Me refiero a Francisco Rivera, nacido en Caracas en 1930, profesor durante muchos años en la Escuela de Letras de la Universidad Central de Venezuela. Vamos a acompañar entonces al ensayista desde la publicación de su primer título hasta el último que publicó. Nos vamos a ocupar de su obra ensayística y tan solo haremos mención a su importantísima labor como traductor y a su incursión en el género de la novela: publicó una novela.
 
 De todas las traducciones que yo he leído de Constantino P. Cavafis, el gran poeta alejandrino, la mejor traducción al español es la de Francisco Rivera. Esto lo hizo Rivera traduciendo directamente del griego al español, sin lenguas intermedias; quizás por eso es que llega a tal excelencia. Esta fascinación de Rivera por el poeta alejandrino empieza hacia 1965 y lo traduce en 1975, diez años después.
 
@@ -142,7 +142,7 @@ En el otro libro, Entre el silencio y la palabra, que es el que le da título al
 
 Por eso el libro se titula Entre el silencio y la palabra. Repito: “el milagro de la palabra salvadora que surge del silencio”.
 
-En ese libro están los dos trabajos más amplios y profundos que Rivera ha escrito: nos referimos a Malcolm Lowry, el eterno adolescente, y Fernando Pessoa y la mirada del otro. Ambos fueron escritos en 1985. De todos hay que decir que van allá del análisis literario. Por eso es que son tan interesantes. En verdad, las conjeturas de orden exclusivamente literarias no son las definitorias del ensayo riveriano. Por lo contrario, uno de los valores más notables de su obra es traer ópticas, instrumentos y puntos de partida de disciplinas distintas a la literatura. En tal sentido se destacan la psicología arquetipal jungiana y el conocimiento profundo de la mitología.
+En ese libro están los dos trabajos más amplios y profundos que Rivera ha escrito: nos referimos a Malcolm Lowry, el eterno adolescente, y Fernando Pessoa y la mirada del otro. Ambos fueron escritos en 1985. De todos hay que decir que van más allá del análisis literario. Por eso es que son tan interesantes. En verdad, las conjeturas de orden exclusivamente literarias no son las definitorias del ensayo riveriano. Por lo contrario, uno de los valores más notables de su obra es traer ópticas, instrumentos y puntos de partida de disciplinas distintas a la literatura. En tal sentido se destacan la psicología arquetipal jungiana y el conocimiento profundo de la mitología.
 
 Y es a partir, entonces, del arquetipo del puer eternus, el niño eterno, el eterno adolescente, desde donde Rivera se acerca a la obra y la vida de Lowry. Se basa en la biografía de Douglas Day y bucea en la personalidad de Malcolm Lowry para afirmar lo siguiente: “Sinceramente no conozco en la literatura de nuestro siglo un caso más triste y más leccionador que el suyo”.
 

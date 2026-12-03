@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-hispanoamerica
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Hispanoamrica--Cap-6-e2muhpa"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/90178794/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-7-7%2F384456466-44100-2-9e2340cadec45.m4a"
 palabras: 4601
-sha256_transcripcion: "594e6f37512f8d918ef25658955300edc594e5c7660424b29e6e5ccc65a874c2"
+sha256_transcripcion: "a25a46d82d0a3019d80963585cf9de36dda5eb81aa5f62b10ab4f5f0f533c8d8"
 ---
 
 # Serie Hispanoamérica. Cap 6.
@@ -32,7 +32,7 @@ Bienvenidos a Venezolanos. En esta serie que venimos desarrollando sobre Hispano
 
 Distingamos el caudillismo del militarismo. Los caudillos militares del siglo XIX lo eran: el componente militar propiamente profesional de esos caudillos militares era reducido en comparación con el componente militar cuando hablamos de militarismo en el siglo XX. Intento todavía esclarecer un poco más lo que estoy señalando.
 
-Buena parte de los caudillos militares del siglo XIX eran caudillos que comandaban ejércitos personales, muchas veces formados por los peones de sus haciendas, por sus seguidores. Muchos de esos soldados, de esos ejércitos personales, no eran soldados profesionales. Eran seguidores que se iban detrás del nombre a caballo, como dice el refrán venezolano. Eso es muy distinto al sistema que podemos calificar militarista cuando quienes ejercen el poder se han formado profesionalmente en academias militares.
+Buena parte de los caudillos militares del siglo XIX eran caudillos que comandaban ejércitos personales, muchas veces formados por los peones de sus haciendas, por sus seguidores. Muchos de esos soldados, de esos ejércitos personales, no eran soldados profesionales. Eran seguidores que se iban detrás del hombre a caballo, como dice el refrán venezolano. Eso es muy distinto al sistema que podemos calificar militarista cuando quienes ejercen el poder se han formado profesionalmente en academias militares.
 
 También hay que distinguir entre militarismo y pretorianismo. Son conceptos difíciles de deslindar. El concepto de pretorianismo viene del pretor romano, alrededor del cual había un primer anillo de seguidores incondicionales. Probablemente un segundo o tercero, pero siempre se iba formando una suerte de camarilla alrededor del pretor. En no pocos casos esa camarilla llegó a sustituir al pretor mismo; es el caso de Calígula, por darles un ejemplo. De allí que se hable del pretorianismo y se haga una diferencia con el militarismo.
 

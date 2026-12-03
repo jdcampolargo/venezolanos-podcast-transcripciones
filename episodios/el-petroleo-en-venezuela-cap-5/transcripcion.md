@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "economia-en-venezuela", "petroleo-y-energia-en
 url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venezuela-cap-5"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Petrleo-en-Venezuela--Cap-5-e7kv3e"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7027246/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fec96f9bb44a6a11bd01f5c0532149910.m4a"
-palabras: 4900
-sha256_transcripcion: "d9b78459fef3f06f5ab23b5b8662bb2a9d49cb17c976e30906e109e0cff915e3"
+palabras: 4901
+sha256_transcripcion: "be955797828d799f6419cc652043e4e1555c4cce193cde602d3c5d146b55268f"
 ---
 
 # El Petróleo en Venezuela. Cap 5
@@ -72,9 +72,9 @@ De modo que el campo de exploración de la Shell era forzosamente el mundo, el p
 
 Recordemos que habían cambiado la fuente de energía, del carbón a las gasolinas. ¡La moraleja que dejó la guerra fue muy clara! Ya que el petróleo pasó a ser la clave del poder bélico y esto va a quedar corroborado hasta la saciedad con la Segunda Guerra Mundial, cuando no solo los barcos y los submarinos se mueven con gasolinas sino los aviones también, que van a ser los nuevos protagonistas de los enfrentamientos bélicos.
 
-No obstante, la suspensión temporal de las exploraciones por causa de la Primera Guerra Mundial, como ya señalamos, la Shell tomó una decisión interesante y es la de construir una pequeña refinería en San Lorenzo, a orillas del lago de Maracaibo. Junto con un puerto de embarque de crudo se construye entonces una pequeña refinería, un puerto de embarque y un oleoducto de 15 kilómetros; ese oleoducto tiene 20 centímetros de diámetro y va a partir del campo de Menegrande hasta la refinería señalada, la de San Lorenzo. En septiembre de 1917, cuando comienzan sus operaciones la refinería de San Lorenzo, se produjo la primera exportación de petróleo venezolano desde la refinería y el terminal de carga de San Lorenzo en el estado Zulia.
+No obstante, la suspensión temporal de las exploraciones por causa de la Primera Guerra Mundial, como ya señalamos, la Shell tomó una decisión interesante y es la de construir una pequeña refinería en San Lorenzo, a orillas del lago de Maracaibo. Junto con un puerto de embarque de crudo se construye entonces una pequeña refinería, un puerto de embarque y un oleoducto de 15 kilómetros; ese oleoducto tiene 20 centímetros de diámetro y va a partir del campo de Menegrande hasta la refinería señalada, la de San Lorenzo. En septiembre de 1917, cuando comienza sus operaciones la refinería de San Lorenzo, se produjo la primera exportación de petróleo venezolano desde la refinería y el terminal de carga de San Lorenzo en el estado Zulia.
 
-Comenzaba la era de productora exportadora del petróleo de la República Venezuela, de modo que ese fue un momento importante. Ahora, la Shell, si bien es cierto que construye la refinería, cuando se ve en la necesidad de construir otra, prefiere construirla en la isla de Curaçao en vez de construirla en territorio venezolano. La dictadura del general Gómez no presiona a la Shell para que construyan la empresa en suelo venezolano y ante la falta de presión la Shell prefiere construirla en Curaçao.
+Comenzaba la era de productora exportadora del petróleo de la República de Venezuela, de modo que ese fue un momento importante. Ahora, la Shell, si bien es cierto que construye la refinería, cuando se ve en la necesidad de construir otra, prefiere construirla en la isla de Curaçao en vez de construirla en territorio venezolano. La dictadura del general Gómez no presiona a la Shell para que construyan la empresa en suelo venezolano y ante la falta de presión la Shell prefiere construirla en Curaçao.
 
 Finalmente, recordemos que los propietarios de la Shell son capitales anglo-holandeses y Curaçao, Aruba y Bonaire eran para entonces territorios holandeses y hoy en día siguen con una figura relativamente similar. De modo que la Shell prefiere construir la refinería en Curaçao y esto comienza a hacerse en 1916. Y la refinería es concluida en 1918.
 
@@ -138,7 +138,7 @@ Esto lo refiere muy bien Lieuwen en su libro. Entonces intentaron que la ley no 
 
 Y el gobierno comenzó a verse afectado, ya hasta desesperado, y entonces cuando se hacen modificaciones de nuevo a la ley, que es finalmente aprobada en 1922. Entonces la ley elimina la necesidad de aprobación por parte del cuerpo legislativo de las concesiones entregadas por el Ejecutivo, tan solo bastaba con la firma del presidente de la República o su ministro.
 
-Se buscaba, como vemos, simplificar y aligerar el trámite, pero en desmedro del poder legislativo. Los contratos de explotación subieron de 30 a 40 años y el general Gómez no le quedó otro camino, si quería atraer la inversión extranjera, que ceder a las presiones de compañías, todas encaminadas a reducir costos para ellas y ampliar los beneficios. Y al ministro Torres no le queda otro destino que renunciar, que salir del ministerio y regresar a las aduanas, aunque en sus memorias no dice que su salida fue por ese motivo sino porque asumió la presidencia de la República Victorino Márquez Bustillos y este quería formar un nuevo gabinete que no lo incluía a él.
+Se buscaba, como vemos, simplificar y aligerar el trámite, pero en desmedro del poder legislativo. Los contratos de explotación subieron de 30 a 40 años y al general Gómez no le quedó otro camino, si quería atraer la inversión extranjera, que ceder a las presiones de compañías, todas encaminadas a reducir costos para ellas y ampliar los beneficios. Y al ministro Torres no le queda otro destino que renunciar, que salir del ministerio y regresar a las aduanas, aunque en sus memorias no dice que su salida fue por ese motivo sino porque asumió la presidencia de la República Victorino Márquez Bustillos y este quería formar un nuevo gabinete que no lo incluía a él.
 
 En cualquier caso, ¿cierto o no? Torres sale del ministerio el 24 de junio de 1922. En nuestro próximo programa continuaremos con todo este proceso, de aquellas concesiones cuando ya se sabía que en Venezuela los yacimientos petroleros eran de grandes proporciones. Esto es Venezolanos, un programa sobre el país y su historia, y les habla Rafael Arráiz Lucca.
 

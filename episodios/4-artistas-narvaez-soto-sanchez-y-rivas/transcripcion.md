@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "arte-y-musica-en-venezuela", "personajes-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/4-artistas-narvaez-soto-sanchez-y-rivas"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/4-artistas--Narvez--Soto--Snchez-y-Rivas-e7s9gv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7267295/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fde7fd322c47b639237a37fe5fe2a8337.m4a"
-palabras: 4612
-sha256_transcripcion: "1b900762e32a5cb7d1466e563970e6f0313f078840cbf3a77df284a4b356ae51"
+palabras: 4613
+sha256_transcripcion: "fce44807165ab81fb0361708234597237788e3a1885a81dcd3678ffe79e12211"
 ---
 
 # 4 artistas. Narváez, Soto, Sánchez y Rivas
@@ -60,7 +60,7 @@ Soto va a estudiar la escuela primaria en Ciudad Bolívar y entonces es becado p
 
 Y al egresar de la Escuela de Bellas Artes de Caracas comienza a buscar un trabajo y es nombrado director de la Escuela de Artes Plásticas de Maracaibo. Allá va a estar Soto, hasta que en el año 1950 se le presenta la posibilidad de pasar un año en París gracias a otra beca que consigue esta vez en Maracaibo. Al terminar ese año de gracia, en París, Soto también toma clases de guitarra para perfeccionar lo que intuitivamente sabe. Y es así como decide quedarse y logra sostenerse por cerca de diez años tocando la guitarra y cantando.
 
-Y eso lo hacía mientras se abría paso en el mundo de las artes visuales. Vamos a tener que los primeros reconocimientos de su obra van a tener lugar en la segunda mitad de la década de los años 50 y ya entrada la década de los años 60. De modo que el artista va a vivir de otra fuente distinta las artes plásticas con la guitarra en la mano hasta que, una vez que comienzan los críticos parisinos a reconocer su validez, Soto comienza ya a vivir de su arte.
+Y eso lo hacía mientras se abría paso en el mundo de las artes visuales. Vamos a tener que los primeros reconocimientos de su obra van a tener lugar en la segunda mitad de la década de los años 50 y ya entrada la década de los años 60. De modo que el artista va a vivir de otra fuente distinta a las artes plásticas con la guitarra en la mano hasta que, una vez que comienzan los críticos parisinos a reconocer su validez, Soto comienza ya a vivir de su arte.
 
 Y vamos a tener que, a partir de los años 60 en Caracas y, sobre todo, por la insistencia de Villanueva, de Alfredo Boulton y de Miguel Otero Silva, la obra de Soto comienza a reconocerse plenamente. Bueno, yo tengo que referirles uno de mis recuerdos de infancia que tiene que ver con su obra: fue en el año 1968 en el Museo de Bellas Artes de Caracas. Ahí estuvo una gran exposición de Soto y había un penetrable en el que los niños entrábamos y aquello era verdaderamente la felicidad, ¿no?
 
@@ -70,7 +70,7 @@ Y bueno, también, una vez que el proyecto de Soto alzó vuelo, su obra comenzó
 
 En el caso de Soto, el cinetismo y el nombre de Jesús Soto son consustanciales, al igual que lo fueron Rubén Darío y el modernismo; pues el cinetismo y Jesús Soto son consustanciales. De hecho, se cuentan con los dedos de la mano los hispanoamericanos que han sido protagonistas de un movimiento artístico de importancia para la historia y el arte del mundo occidental. Rubén Darío, sin duda, y Jesús Soto, sin duda también, de modo que aquel muchacho flaco del pueblo de Soledad está escrito para siempre en la Historia del Arte.
 
-Y conviene recordar que la obra de Soto es fruto de una singular seriedad para encarar los asuntos conceptuales, una seriedad que se ha dado la mano con un sentido poético que se expresó con excelencia en los ámbitos del color y el movimiento. De modo que nadie más alejado que Soto del inspiracionismo: él indagó en la naturaleza el movimiento de manera obsesiva, sistemática y con una gran seriedad. De allí que su cercanía con los laberintos de la ciencia lo acercó a una suerte de gravedad humanística que se aleja a años luz de cualquier obra epidérmica. En Soto lo determinante, insisto, es que el presupuesto con el que abordó el estudio del arte fue una gran seriedad y también, obviamente, la resolución de su obra es de una gran destreza o una gran maestría.
+Y conviene recordar que la obra de Soto es fruto de una singular seriedad para encarar los asuntos conceptuales, una seriedad que se ha dado la mano con un sentido poético que se expresó con excelencia en los ámbitos del color y el movimiento. De modo que nadie más alejado que Soto del inspiracionismo: él indagó en la naturaleza del movimiento de manera obsesiva, sistemática y con una gran seriedad. De allí que su cercanía con los laberintos de la ciencia lo acercó a una suerte de gravedad humanística que se aleja a años luz de cualquier obra epidérmica. En Soto lo determinante, insisto, es que el presupuesto con el que abordó el estudio del arte fue una gran seriedad y también, obviamente, la resolución de su obra es de una gran destreza o una gran maestría.
 
 De modo que vamos a tener este personaje que, siendo un gran creador, también tuvo la música como su gran compañera. Soto estuvo cantando y tocando la guitarra toda la vida; de hecho su hijo es músico, Cristóbal Soto lo es, entre otras cosas, por el amor por la música que vivió en su entorno familiar con su padre. Pero, por supuesto, la obra musical de Soto no tiene importancia: es una tarea que lo acompañó, lo definitivo en su vida son sus aportes al cinetismo en el mundo; de modo que sobre esto no cabe la menor duda.
 

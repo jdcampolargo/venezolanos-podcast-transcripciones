@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/teresa-carreno"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Teresa-Carreo-e5rq28"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5154312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F09217e5bcebcabcd4d62868cc334687a.m4a"
 palabras: 4926
-sha256_transcripcion: "7b0a18aaad29f0376bb648076e546cbea2356a317e0494e4152ec72fdd59c6eb"
+sha256_transcripcion: "c703d07269609a31b9a488f6b1a1a4d7f3ceb57e216e3cee3d4b735efa3ada60"
 ---
 
 # Teresa Carreño
@@ -36,7 +36,7 @@ Estamos hablando de 53 años viviendo fuera del país. Tenía que ser así porqu
 
 Más adelante en el programa iremos detallando cada una de sus etapas. La tercera es cuando vive en Europa y ocurre su primer matrimonio entre 1872 y 1876, esa etapa de cuatro años en que ella vive Europa. Y está moviéndose permanentemente por los conciertos que tiene que dar; es una etapa dura de su vida, como veremos en detalle luego.
 
-Una cuarta etapa es la que va de 1876 a 1885, cuando ocurre su segundo matrimonio con Giovanni Tagliapietra; allí nacen varios hijos: nace Lulú, nace Giovanni y nace Terecita Carreño, su hija. Una quinta etapa, que es la etapa caraqueña, entre 1885 y 1887, cuando viene a Caracas; gobierna Guzmán Blanco, la respalda, se establece muy poco tiempo en Venezuela y regresa a Nueva York en 1887. Entonces comienza su sexta etapa, la que va de 1887 a 1896: vive en Nueva York, vive en Berlín y tiene lugar su tercer matrimonio. Lleva tres con Eugen d'Albert; de ese matrimonio van a ser Eugenia y Herta; se divorcia en 1894.
+Una cuarta etapa es la que va de 1876 a 1885, cuando ocurre su segundo matrimonio con Giovanni Tagliapietra; allí nacen varios hijos: nace Lulú, nace Giovanni y nace Terecita Carreño, su hija. Una quinta etapa, que es la etapa caraqueña, entre 1885 y 1887, cuando viene a Caracas; gobierna Guzmán Blanco, la respalda, se establece muy poco tiempo en Venezuela y regresa a Nueva York en 1887. Entonces comienza su sexta etapa, la que va de 1887 a 1896: vive en Nueva York, vive en Berlín y tiene lugar su tercer matrimonio. Lleva tres con Eugen d'Albert; de ese matrimonio van a nacer Eugenia y Herta; se divorcia en 1894.
 
 Y yo ubico su última etapa entre 1897 y 1917, los últimos 20 años de su vida, de los 44 a los 64, cuando conoce lo que podemos llamar el bienestar, cierta felicidad; ella misma da testimonios de que es una etapa dulce de su vida. Y ocurre su cuarto y último matrimonio con Arturo Tagliapietra, su cuñado. Que a su vez se desempeñaba como su secretario personal, abundan testimonios sobre la felicidad que ella experimentó en estos largos años de pareja con Tagliapietra, el cuñado, no el primer esposo.
 
@@ -88,7 +88,7 @@ Su fuerte es la interpretación pianística, pero la realidad le exige diversifi
 
 La niña va a morir de tres años, nace en 1878 y muere en 1881. Pero no se entristece la pareja; sí se entristece mucho, pero toma voluntad y fuelle y ánimos, y al año siguiente nace Terecita Carreño, por cierto el 24 de diciembre de 1882. Y tres años después ya nace Giovanni, el 7 de enero de 1885.
 
-Aquí hay que señalar que el sostén de la familia era Teresa Carreño; su padre llevaba una vida un poco bohemia. No era exactamente él quien sostenía a la familia, sino que Teresa, trabajando, tocando piano, cantando y componiendo, también lo hizo, y en abundancia levantaba aquella familia y aquella situación. Estamos hablando de una mujer muy joven; Teresa Carreño, para cuando el matrimonio con Tagliapietra se viene abajo en 1885, es una mujer que tiene apenas 32 años. Y, aunque parezca increíble visto a la distancia, suspira diariamente por las Caracas de su infancia.
+Aquí hay que señalar que el sostén de la familia era Teresa Carreño; su padre llevaba una vida un poco bohemia. No era exactamente él quien sostenía a la familia, sino que Teresa, trabajando, tocando piano, cantando y componiendo, también lo hizo, y en abundancia levantaba aquella familia y aquella situación. Estamos hablando de una mujer muy joven; Teresa Carreño, para cuando el matrimonio con Tagliapietra se viene abajo en 1885, es una mujer que tiene apenas 32 años. Y, aunque parezca increíble visto a la distancia, suspira diariamente por la Caracas de su infancia.
 
 Quiere regresar a su ciudad natal, quiere ver a sus parientes y al mundo que dejó atrás, y es por eso que toma la decisión de venirse. Viene a Caracas y llega en un barco a La Guaira en octubre de 1885. La esperaba una multitud en el puerto de La Guaira; era como si llegara una diosa, el ser más amado y más famoso de su tiempo. Y se arregló un vagón especial en el tren para que ella subiera a Caracas.
 
@@ -112,13 +112,13 @@ Guzmán lo recibe con beneplácito, ella rema a favor de la creación del conser
 
 Sin embargo, ella logra entusiasmar a Guzmán con la creación de una compañía de ópera para presentarse en Venezuela. Guzmán le ofrece un subsidio inicial de 100 mil pesos y entonces sale rumbo a Italia para contratar cantantes, gente que hiciese la producción; también va a Nueva York a buscar músicos, vestuarios, director; decide traerse sus hijos y regresa a Caracas en febrero de 1887.
 
-Entonces la compañía que ha creado con el subsidio de Guzmán Blanco tiene 48 artistas, además, por supuesto, de su marido Tag y de ella, Teresa. Pero la historia de esta compañía no va a ser miel sobre hojuelas: los caraqueños vinculan a la compañía con Guzmán, el rechazo a Guzmán va creciendo y lo que termina ocurriendo es que al público no va a las presentaciones en la compañía. La taquilla no es suficiente, hay compromisos por saldar, empiezan las demandas; una cantante la demanda a ella como jefe de la compañía.
+Entonces la compañía que ha creado con el subsidio de Guzmán Blanco tiene 48 artistas, además, por supuesto, de su marido Tag y de ella, Teresa. Pero la historia de esta compañía no va a ser miel sobre hojuelas: los caraqueños vinculan a la compañía con Guzmán, el rechazo a Guzmán va creciendo y lo que termina ocurriendo es que el público no va a las presentaciones de la compañía. La taquilla no es suficiente, hay compromisos por saldar, empiezan las demandas; una cantante la demanda a ella como jefe de la compañía.
 
 Bueno, aquello se enreda de manera notable, al punto que se suspenden las actuaciones porque prácticamente no iba público. Ella le pide a Guzmán que le ayude y que le dé el subsidio que le ha ofrecido. No puede dárselo, no tiene recursos, hasta que finalmente le da un dinero para que ella pague las deudas y pueda irse, porque encima tenía una prohibición de salida del país hasta que no honrara los compromisos con los cantantes.
 
 Como vemos, su aventura caraqueña comenzó en un gran delirio eufórico y terminó en chasco, en una situación muy comprometida. Finalmente puede irse de Venezuela y no regresa sino en cenizas, como dijimos al principio del programa. Se va rumbo a Nueva York y viene otro cambio importante en su vida que veremos en la última parte del programa. Ya regresamos.
 
-Decíamos en la parte anterior del programa que Teresa regresa a Nueva York. El matrimonio con Giovanni está muy mal, se separan y Teresa decide buscar futuro en Berlín, que era una catedral y capital de la música en el siglo XIX europeo. Allá se establece y conoce a quien va a ser su tercer marido, Eugen d'Albert, van a ser sus hijas Eugenia y Herta. Y también se va a divorciar en 1894.
+Decíamos en la parte anterior del programa que Teresa regresa a Nueva York. El matrimonio con Giovanni está muy mal, se separan y Teresa decide buscar futuro en Berlín, que era una catedral y capital de la música en el siglo XIX europeo. Allá se establece y conoce a quien va a ser su tercer marido, Eugen d'Albert, van a nacer sus hijas Eugenia y Herta. Y también se va a divorciar en 1894.
 
 D'Albert, a diferencia de sus dos esposos anteriores, Soré y Tagliapietra, es un personaje musical importante. No es un intérprete secundario, sino es un personaje, si no de la estatura de Teresa, es un hombre muy reconocido como músico y como compositor de ópera. Es un músico reconocido y con él va a casarse, a tener estos hijos; comienzan también las desavenencias.
 

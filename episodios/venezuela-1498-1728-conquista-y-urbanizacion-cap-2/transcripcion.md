@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1498-1728-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1498-1728--Conquista-y-Urbanizacin--Cap-2-e6fnmv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5807263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-9-11%2F27484602-44100-2-116b0bcaffa34.mp3"
 palabras: 5244
-sha256_transcripcion: "604dd2d4553662ea93f722aa7a1eefca3939b42d266be579470ea887aff81446"
+sha256_transcripcion: "3fba8f13ef5425566da353ff300f34b9a665e5a55ac2ea36dfcf2e935093e125"
 ---
 
 # Venezuela: 1498-1728. Conquista y Urbanización. Cap 2
@@ -24,7 +24,7 @@ sha256_transcripcion: "604dd2d4553662ea93f722aa7a1eefca3939b42d266be579470ea887a
 
 Me estoy refiriendo a Carlos Quinto, coronado en 1516 y con largo reinado de 40 años hasta 1556. Carlos V había nacido en el año 1500, de modo que comienza a gobernar y reinar a los 16 años.
 
-Y conviene aclarar qué era Carlos I de España y Carlos V del Sacro Imperio Romano Germánico. Lo aclaro porque hay algunas confusiones por otro Carlos V muy posterior a él. En España han debido llamarlo Carlos I de España, pero en el mundo y en la historia se le conoce normalmente como Carlos Quinto.
+Y conviene aclarar que era Carlos I de España y Carlos V del Sacro Imperio Romano Germánico. Lo aclaro porque hay algunas confusiones por otro Carlos V muy posterior a él. En España han debido llamarlo Carlos I de España, pero en el mundo y en la historia se le conoce normalmente como Carlos Quinto.
 
 Es importante recordar que Carlos Quinto era hijo de Juana la Loca y de Felipe el Hermoso y que eran nietos de Fernando e Isabel. También es importante recordar que Isabel muere en 1504 y que se ciñe la corona su yerno, Felipe el Hermoso.
 

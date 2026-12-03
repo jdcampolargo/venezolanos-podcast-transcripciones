@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-4-sergio-dahbar"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-4--Sergio-Dahbar-e3s72to"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/129255800/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485036-44100-2-7dc71cdfea79a.m4a"
-palabras: 5839
-sha256_transcripcion: "bac7aa18cd290dae64d9239ac2fc6eb33f944dee4590f63d7c5a8cce4ac5b832"
+palabras: 5840
+sha256_transcripcion: "412a66e3814a71933612b53e13d66cf1e9cf3f7e9973d8c346d8daeff4600a17"
 ---
 
 # Serie Los del Podio I 4. Sergio Dahbar
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com. Bienvenidos a Venezolanos, un programa sobre el país y su historia, en esta cuarta temporada que venimos desarrollando, que se titula Los del Podio.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com. Bienvenidos a Venezolanos, un programa sobre el país y su historia, en esta cuarta temporada que venimos desarrollando, que se titula Los del Podio.
 
 Y hoy tenemos de invitado a un extraordinario periodista y editor venezolano, Sergio Dahbar. Bienvenido, Sergio. Muchas gracias, me encanta estar aquí. No sé si tengo, si merezco tener este honor, pero me encanta. No, tú estás montado en el podio; esa es la idea.
 
@@ -84,11 +84,11 @@ Bueno, y en paralelo te vinculas con el taller Calicanto. Claro. O sea, empiezas
 
 Te digo la verdad: puede haber sido Vasco Szinetar o Alejandro Rey. O Alejandro Rey, que era con quien yo me estaba viendo en El Nacional, trabajando en el Papel Literario. Ah, ya habías entrado como pasante.
 
-Y yo iba los lunes al taller de Calicanto, en Altamira. Yo me acuerdo de que tenía una novia; la novia se quedaba en el carro, no entraba conmigo en el taller. Yo me metía en el taller y ahí estaba Barro Arapiano, Vasco, Alejandro, tú; bueno, contábamos todo y fue una época muy rica.
+Y yo iba los lunes al taller de Calicanto, en Altamira. Yo me acuerdo de que tenía una novia; la novia se quedaba en el carro, no entraba conmigo en el taller. Yo me metía en el taller y ahí estaba Bárbara Piano, Vasco, Alejandro, tú; bueno, contábamos todo y fue una época muy rica.
 
 ¿Y esa novia en el carro? Sí, se quedaba en el carro porque ella no quería entrar; no le gustaba, le daba timidez. Y se quedaba en el carro esperándome hasta las once de la noche y yo salía.
 
-Esa fue una época muy extraordinaria porque, además, conocí gente como Eduardo Liendo. Bueno, Antonia Palacios. Antonia era un sol, era una mujer maravillosa allí. Pero además, por ejemplo, Renato Rodríguez, el del sur de Necuanil.
+Esa fue una época muy extraordinaria porque, además, conocí gente como Eduardo Liendo. Bueno, Antonia Palacios. Antonia era un sol, era una mujer maravillosa allí. Pero además, por ejemplo, Renato Rodríguez, el de Al sur del Equanil.
 
 O sea, ahí iba mucha gente, su hermano Inocente. Es decir, teníamos acceso a un mundo, leíamos los textos, conocíamos lo que los demás escribían, nos enamoramos, hicimos... Bueno, fue una época muy particular de juventud alineada con el tema literario, que fue muy interesante y muy grata.
 

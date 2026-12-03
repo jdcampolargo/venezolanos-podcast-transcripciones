@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/las-constituciones-d
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Las-Constituciones-de-Venezuela--Cap-1-e7pebr"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7173947/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fa012460d5019e64d32936e44c919fed5.m4a"
 palabras: 4763
-sha256_transcripcion: "7d598ee40281c7d4255a932447ca1240c5d8c634b8dee49bf624ce1e892d1c73"
+sha256_transcripcion: "e08c3455c9fbb49dc4c147688e6fd720099ead660745bb7e67997d19f2808657"
 ---
 
 # Las Constituciones de Venezuela. Cap 1
@@ -126,4 +126,4 @@ Recordemos que, en perfecta lógica jurídica, esta acta del 5 de julio de 1811 
 
 En nuestro próximo programa, como les dije, continuaremos viendo todos estos hechos e iremos viendo todas y cada una de las 26 constituciones que ha tenido Venezuela. Ha sido un gusto hablar para ustedes. Les habla Rafael Arráiz Lucca y esto es Venezolanos, un programa sobre el país y su historia.
 
-Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la dirección técnica Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarice@hotmail.com, en Twitter arroba rafaelarice. Ha sido como siempre un gusto hablar para ustedes en el comienzo de esta nueva serie sobre las 26 constituciones que ha tenido Venezuela. Hasta nuestro próximo encuentro.
+Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la dirección técnica Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com, en Twitter arroba rafaelarraiz. Ha sido como siempre un gusto hablar para ustedes en el comienzo de esta nueva serie sobre las 26 constituciones que ha tenido Venezuela. Hasta nuestro próximo encuentro.

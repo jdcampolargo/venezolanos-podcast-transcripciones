@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-1-ramon-j-velasquez-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales-Cap-1--Ramn-J--Velsquez-1-ea3lg8"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/9606088/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-10%2Fb071ada2e76bf7c7776af51fe9ae97bc.m4a"
-palabras: 5958
-sha256_transcripcion: "afee1c21e42bdf6ed1ac13e07a91ecbc5748d47584beeecef7d266844b44c145"
+palabras: 5957
+sha256_transcripcion: "dfe9ef9a69beeb9c7c3828bb9846666675519c2c95f654e40f2b0e5375718a00"
 ---
 
 # Excepcionales. Cap 1. Ramón J. Velásquez (1)
@@ -26,7 +26,7 @@ Puede que haya otra; en todo caso es de las más completas, donde él va a repas
 
 De modo que es un personaje además polifacético, enraizado hasta los tuétanos en Venezuela o con conocimiento muy particular del país. Además desde su condición de tachirense, los tachirenses ven el país en sus inicios desde la frontera y después cuando se vienen a Caracas tienen una interpretación de los hechos muy particular. De modo que son distintas y variadas las circunstancias que hacen de Ramón Velásquez un personaje tan interesante para nuestra historia. Él comienza contándome que nació en una casa que era escuela y también imprenta.
 
-Y él sostiene que eso le permite ser distinto, porque aprendió a leer sin saber cómo, y a los nueve años tenía nociones de gramática. Dice: "Y a los diez empecé a hacer corrector de pruebas". Pero cuando pasó al liceo estaba un hombre que se llama Carlos Rangel Lamos, que era, según las noticias, el primero que en el año 1917 había dictado una conferencia al Salón de Lectura de San Cristóbal sobre la gran revolución socialista del triunfo de los bolcheviques y por ello lo llevaron a la cárcel en 1917. Recordemos que Velásquez nace en el año 1916 y él allí se refiere entonces a la influencia de Carlos Rangel Lamos, aquellos muchachos en el liceo Simón Bolívar.
+Y él sostiene que eso le permite ser distinto, porque aprendió a leer sin saber cómo, y a los nueve años tenía nociones de gramática. Dice: "Y a los diez empecé a ser corrector de pruebas". Pero cuando pasó al liceo estaba un hombre que se llama Carlos Rangel Lamos, que era, según las noticias, el primero que en el año 1917 había dictado una conferencia al Salón de Lectura de San Cristóbal sobre la gran revolución socialista del triunfo de los bolcheviques y por ello lo llevaron a la cárcel en 1917. Recordemos que Velásquez nace en el año 1916 y él allí se refiere entonces a la influencia de Carlos Rangel Lamos, aquellos muchachos en el liceo Simón Bolívar.
 
 Y también refiere que él se vino a Caracas con Leonardo Ruiz Pineda y se inscribió en segundo año de bachillerato, en el liceo Andrés Bello. Se vino solo y después se vinieron sus padres. Cuando se vino solo, como era frecuente, todos los venezolanos del interior vivió lo que se conocía como una pensión de andinos. Esa pensión se llamaba Italia; hoy es la esquina de Jaguno y él refiere allí una anécdota con Ruiz Pineda en el año 1934.
 
@@ -44,7 +44,7 @@ Y en ese tiempo, refiere Velásquez, del liceo Andrés Bello a las cinco de la t
 
 Allí daba clases Josef Aviani Ruiz, Fernando Paz Castillo, Prieto Figueroa. Prieto era profesor y estaba estudiando derecho a su vez. Se graduó mucho después del año 1928, él era maestro, una cosa increíble. Logró, bajo Gómez, en los dos últimos años finales, crear una asociación de maestros ahí en el San Pablo, en el colegio San Pablo de los hermanos Martínez Centeno.
 
-Él se graduó allí, según me refiere, y empieza a contarme el día de la muerte de Gómez. Y refiere que en el Colegio San Pablo se reunió la gente del día que se tuvo la certeza de la muerte de Gómez porque nadie lo creía. Y aquella fue una asamblea tumultuosa y se acordó ir a Maracay, a preguntarle a los Pérez Contreras qué iba a hacer él, y el orador, el único orador designado, fue Andrés Eloy Blanco. Yo le pregunto: "¿Y usted fue a Maracay?" "Sí, fueron como 40 carros".
+Él se graduó allí, según me refiere, y empieza a contarme el día de la muerte de Gómez. Y refiere que en el Colegio San Pablo se reunió la gente del día que se tuvo la certeza de la muerte de Gómez porque nadie lo creía. Y aquella fue una asamblea tumultuosa y se acordó ir a Maracay, a preguntarle a López Contreras qué iba a hacer él, y el orador, el único orador designado, fue Andrés Eloy Blanco. Yo le pregunto: "¿Y usted fue a Maracay?" "Sí, fueron como 40 carros".
 
 Y al año siguiente, en 1936, en la universidad no se estudió porque fue tan intenso el terremoto que hubo. La universidad se convirtió en un centro olímpico y en la Federación de Estudiantes, que quedaba de Palma a Miracielos, empezaron a llegar los políticos. Aquellas eran como sus oficinas: primero llegó Jóvito, a quien se le hizo inmediatamente presidente de la asociación. Luego llegaron Leoni, Miguel Otero, Carlos Irazábal; después llegó Rómulo Betancourt.
 
@@ -76,7 +76,7 @@ Eso determina que la gente empiece a inscribirse en Acción Democrática y hay u
 
 Eso había limitado la actividad política, pero ante el espectáculo histórico de ver caer un régimen de 45 años surgen unos jóvenes militares imberbes, cadetes, tenientes, capitanes, mayores, y unos jóvenes políticos que van por la calle. Entonces sí, ciertamente. La importancia histórica definitiva de Betancourt surge el 18 de octubre. ¿Para entonces ya eran amigos?
 
-Le pregunto: "¡Sí!". Cuando él regresó al año 36, Trocónis Guerrero me llevaba a conocer a Betancourt en la esquina del Socarraz y me dijo que iba a ir a la Federación de Estudiantes a la tarde siguiente. ¿Y allá lo esperamos y llegó? Por cierto, en el momento en que llega estaba el Negro Vicente Emilio Oropeza leyendo un libro del APRA, Betancourt le preguntó: "¿Y usted, aprista?" Y después relató lo siguiente, fíjense lo que dijo Betancourt según Velásquez.
+Le pregunto: "¡Sí!". Cuando él regresó al año 36, Trocónis Guerrero me llevaba a conocer a Betancourt en la esquina del Socarraz y me dijo que iba a ir a la Federación de Estudiantes a la tarde siguiente. Y allá lo esperamos y llegó. Por cierto, en el momento en que llega estaba el Negro Vicente Emilio Oropeza leyendo un libro del APRA, Betancourt le preguntó: "¿Y usted, aprista?" Y después relató lo siguiente, fíjense lo que dijo Betancourt según Velásquez.
 
 "Conseguí un cargo en la Biblioteca Nacional de San José de Costa Rica y como no tenía nada que hacer me leí el primer tomo de González Guinán y entonces me impuse con una disciplina a leer los 15 tomos y tomar nota. Eso es más importante que leer El capital de Marx". Esto lo dijo Betancourt muchas veces, él se había leído los 15 tomos de González Guinán de historia de Venezuela; esos deben hacerlo los políticos, por supuesto, quizás ya no González Guinán, pero otros autores. Y luego sigue hablando Velásquez: dijo que nunca leyó ese libro.
 
@@ -86,7 +86,7 @@ El socio-político más cercano de Betancourt era Leoni, le pregunto yo. Sí, re
 
 Le pregunto: "¿Nunca hubo fricciones entre ellos por el liderazgo?" Entre Betancourt y Leoni. Y él responde: "Bueno, en las cartas se ve que polemizaban cuando lo del plan de Barranquilla y donde sí hubo evidentemente distancia fue en lo del año 63 cuando Betancourt no ocultó que no creía que el candidato de su partido debía ser Leoni".
 
-Le pregunto yo: "¿Y quién pensaba Betancourt que debía hacer?" Dice Velásquez: "Se hablaba del que había pensado en Juan Pablo Pérez Alfonso, pero le pregunté y me dijo nunca, que eso no era cierto porque Juan Pablo habría creado muchos conflictos con su carácter". Yo le digo: "Se habló de Dubuque", y él responde: "En efecto, mucho, en quien Betancourt tenía una gran confianza por su capacidad política". Eso es verdad. Cuando fue a instalar el gobierno en el cincuenta y nueve me dijo: "¡Va, Luis Augusto!" Porque confió que sin necesidad de consultarme va a hacer las cosas como hemos discutido tantas veces.
+Le pregunto yo: "¿Y quién pensaba Betancourt que debía ser?" Dice Velásquez: "Se hablaba del que había pensado en Juan Pablo Pérez Alfonso, pero le pregunté y me dijo nunca, que eso no era cierto porque Juan Pablo habría creado muchos conflictos con su carácter". Yo le digo: "Se habló de Dubuque", y él responde: "En efecto, mucho, en quien Betancourt tenía una gran confianza por su capacidad política". Eso es verdad. Cuando fue a instalar el gobierno en el cincuenta y nueve me dijo: "¡Va, Luis Augusto!" Porque confió que sin necesidad de consultarme va a hacer las cosas como hemos discutido tantas veces.
 
 Entonces yo, buscando la respuesta, le preguntó: "¿Y quién sería el otro que tenía en mente distinto a Leoni, por supuesto?" Y dice Velásquez: "¿Podría ser Alejandro Oropeza Castillo?" También hubo una tendencia, no de él sino de Marcos Falcón-Brizeño, de estimular la candidatura entonces de Carlos Andrés Pérez. Yo le pregunto: "Él nunca explicó por qué no le parecía que Leoni fuese el candidato". Y responde Velásquez: "No, que yo sepa".
 

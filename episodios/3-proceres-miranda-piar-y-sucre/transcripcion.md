@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "independencia-de-venezuela", "personajes-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/3-proceres-miranda-piar-y-sucre"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/3-Prceres--Miranda--Piar-y-Sucre-e7sb04"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7268804/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fdb4936d5b344733becaf55439071826d.m4a"
-palabras: 4536
-sha256_transcripcion: "28f61529d0e764c2e5cd8152f92db6d971734599d9123dd6988a6f55478db1d0"
+palabras: 4535
+sha256_transcripcion: "f0852970a4984562ea64481198316b293f67e39c2352d88d1d82beb8358b21a0"
 ---
 
 # 3 Próceres. Miranda, Piar y Sucre
@@ -28,7 +28,7 @@ De modo que no ha habido otro venezolano en ningún otro momento que haya partic
 
 De modo que todo termina en Venezuela para Miranda en aquello que Mariano Picón Salas llamó aquella madrugada triste, cuando a las tres de la mañana es arrestado por Chatillón y Montilla. Allí también estaba el coronel Bolívar, y en la retaguardia Miguel Peña y de las Casas. Fue entonces cuando Miranda afirmó, como se ha repetido mil veces: "¡Bochinche! ¡Bochinche! Esta gente no sabe hacer sino bochinches".
 
-De allí, pues, el destino final fue la prisión de La Carraca, en Cádiz, el arsenal de La Carraca. A Miranda lo inmortalizó en un lienzo de Arturo Michelena. En ese lienzo extraordinario de Miranda en La Carraca, por cierto, quien le sirvió de modelo para pintar la obra fue Eduardo Blanco, nada menos que el autor de Venezuela heroica. Bueno, ahí está Miranda inmortalizado en ese lienzo de Arturo Michelena; además, Miranda fue un lector de Voltaire, Rousseau, Cervantes, Montesquieu, Raynal y Virgilio.
+De allí, pues, el destino final fue la prisión de La Carraca, en Cádiz, el arsenal de La Carraca. A Miranda lo inmortalizó en un lienzo Arturo Michelena. En ese lienzo extraordinario de Miranda en La Carraca, por cierto, quien le sirvió de modelo para pintar la obra fue Eduardo Blanco, nada menos que el autor de Venezuela heroica. Bueno, ahí está Miranda inmortalizado en ese lienzo de Arturo Michelena; además, Miranda fue un lector de Voltaire, Rousseau, Cervantes, Montesquieu, Raynal y Virgilio.
 
 Y en ese gran tour que solían hacer los gentilhombres de su tiempo, Miranda fue tomando notas minuciosas en su diario. Recordemos que ese caballero, a quien se le abrían las puertas de los palacios europeos, era a su vez un amante tenaz y anotaba en el diario cuanto hecho galante y erótico ocurría en su vida, en aquellos palacios por los que pasaba en su periplo viajero.
 
@@ -118,7 +118,7 @@ Dice: "En medio de los partidos que se agitaron quince años y la desolación de
 
 La magnanimidad, dice Sucre: "Creí digno de la generosidad americana conceder algunos honores a los rendidos". Y fíjense que así fue como al ejército español vencido se le devuelven sus pertrechos y se le envía a España con cargo al presupuesto nacional, y a esos derrotados y vencidos se les trata con la mayor consideración, sin la más mínima sed de venganza. Este es el trato que le daba el general Sucre a los vencidos, un gran hombre sin la menor duda.
 
-¿Y eso qué? El trato que recibieron los miembros de su familia en Cumaná durante la guerra fue atroz, atroz, no hay otro adjetivo. Y sin embargo él tiene esta conducta, lo que quiere decir es que en su corazón no ha habido jamás la venganza, el reconcomio, el resquemor, un hombre bueno sin la menor duda. Y pregúntese el lector si todas estas virtudes que puso en práctica el cumanés magnánimo florecen por todas partes hoy en día; pues la verdad es que no, y por eso es que el ejemplo del mariscal Sucre siempre tiene que estar entre nosotros, no sólo por sus enormes facultades de estrategia militar sino por su condición humana. Por su bondad, por su dignidad.
+Y eso que el trato que recibieron los miembros de su familia en Cumaná durante la guerra fue atroz, atroz, no hay otro adjetivo. Y sin embargo él tiene esta conducta, lo que quiere decir es que en su corazón no ha habido jamás la venganza, el reconcomio, el resquemor, un hombre bueno sin la menor duda. Y pregúntese el lector si todas estas virtudes que puso en práctica el cumanés magnánimo florecen por todas partes hoy en día; pues la verdad es que no, y por eso es que el ejemplo del mariscal Sucre siempre tiene que estar entre nosotros, no sólo por sus enormes facultades de estrategia militar sino por su condición humana. Por su bondad, por su dignidad.
 
 Bien, hasta aquí el programa de hoy, donde hemos hablado de tres próceres: Francisco de Miranda, Manuel Carlos Piar, Antonio José de Sucre y Alcalá. Tres próceres con biografías fascinantes, interesantísimas; estos programas son apenas un aperitivo o un breve bocado sobre la vida. Habló para ustedes Rafael Arráiz Lucca, y esto es Venezolanos, su programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano y Francisco Hill; en la dirección técnica, Francisco Hill.
 

@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/los-del-podio-4-adri
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-del-podio-4--Adrin-Pujol-e3pltst"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/126596445/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-1%2F433044763-44100-2-3aaebf6cc5f86.m4a"
 palabras: 2293
-sha256_transcripcion: "b6171931f52163c30328eba436c77bb1ac526673468c170c05c69d78ea4c163c"
+sha256_transcripcion: "dd586b4b17da631beb1447a6fd32e2f9cfee69d2dcba2aa532296c67906d136d"
 ---
 
 # Los del podio 4. Adrián Pujol
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia, en esta cuarta temporada de la serie Los del Podio.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia, en esta cuarta temporada de la serie Los del Podio.
 
 Tenemos el honor, el gusto y el placer de tener con nosotros a un pintor excepcional, Adrián Pujol. Bienvenido, Adrián. Gracias, Rafael, por invitarme y por la posibilidad de comunicar ciertas cosas de uno, ¿no?
 

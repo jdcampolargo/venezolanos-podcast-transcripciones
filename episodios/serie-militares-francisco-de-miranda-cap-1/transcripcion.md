@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-fran
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Francisco-de-Miranda--Cap-1-esoacb"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/29157195/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-03-16%2F66b06dc21447175ecb248a63556dd6d4.m4a"
 palabras: 5177
-sha256_transcripcion: "71396f467bf0abd6a377c04ae895c7bee73f423517b418f7c4e042cd432b86b4"
+sha256_transcripcion: "0fca4c0d32bf95b65a3a7c6963c5ca32709ad634e5d75160efe2ceeda15b1e5c"
 ---
 
 # Serie Militares. Francisco de Miranda. Cap 1.
@@ -124,7 +124,7 @@ Y por supuesto viene una ruptura con la tutela rusa. Le envía una carta al emba
 
 Se trataba evidentemente de una ruptura; Miranda elegantemente trata de justificarla pero la molestia de la emperatriz se hace evidente. Entonces Miranda se suma al Ejército del Norte al mando del general Dumourier. Esto lo relata perfectamente Caracciolo Parra Pérez en su libro Miranda y la Revolución Francesa.
 
-Y vamos a tenerlo ascendido a teniente general de los ejércitos en octubre de ese año. ¿Y el 13 de febrero de 1793? Miranda redacta una proclama donde anuncia la declaración de guerra a Inglaterra y Holanda. Su suerte cambia y, de pronto, es hecho preso por orden de Fouquier en abril. Pero en mayo ya el jurado lo ha declarado inocente.
+Y vamos a tenerlo ascendido a teniente general de los ejércitos en octubre de ese año. Y el 13 de febrero de 1793 Miranda redacta una proclama donde anuncia la declaración de guerra a Inglaterra y Holanda. Su suerte cambia y, de pronto, es hecho preso por orden de Fouquier en abril. Pero en mayo ya el jurado lo ha declarado inocente.
 
 Esto le ha pasado varias veces a Miranda a lo largo de su vida. Es propio de las conspiraciones militares, de los dimes y diretes, los chismes. Lo ponen preso, lo llevan al juicio, demuestran la falsedad de las acusaciones y sale, pero nadie le devuelve los días en la cárcel.
 
@@ -134,7 +134,7 @@ Solo he referido las relaciones amorosas de Miranda públicas y conocidas; han h
 
 Eso no hay duda, pero Napoleón desconfiaba de él, quizás sospechaba que se tratara de un espía español, por supuesto una sospecha totalmente descaminada e infundada. Y en estas vuelve a haber una vuelta, un cambio en la política francesa y Miranda vuelve a caer preso. Esta vez se ordena la deportación de Miranda, pero Miranda logra vivir en la clandestinidad hasta demostrar su inocencia y vuelve a los salones de París.
 
-Y en 1797 vuelve a cambiar negativamente para Miranda y sus amigos la suerte; es perseguido de nuevo y ya esta vez sí decide irse de Francia. El 11 de enero de 1798 llega a Dover, disfrazado con una peluca y unos anteojos verdes, con un pasaporte ruso falso. Y así termina el capítulo francés de la Revolución Francesa en Miranda, imposible más agitado e complejo.
+Y en 1797 vuelve a cambiar negativamente para Miranda y sus amigos la suerte; es perseguido de nuevo y ya esta vez sí decide irse de Francia. El 11 de enero de 1798 llega a Dover, disfrazado con una peluca y unos anteojos verdes, con un pasaporte ruso falso. Y así termina el capítulo francés de la Revolución Francesa en Miranda, imposible más agitado y complejo.
 
 Les he ahorrado las batallas, pero fueron varias exitosas las que dio Miranda; como todos sabemos su nombre está esculpido en el Arco de Triunfo de París, con muy buenas razones. Sus batallas fueron en ese Ejército del Norte al mando del general Dumourier, pero él fue escalando posiciones y terminó siendo un factor principal en esas batallas. Pero, como vemos, la política francesa cambió muchísimo esos años y unas veces estuvo en la cresta de la ola y otras veces en la cárcel, hasta que finalmente desiste del vaivén de la política francesa y regresa a su cuartel general en Londres.
 

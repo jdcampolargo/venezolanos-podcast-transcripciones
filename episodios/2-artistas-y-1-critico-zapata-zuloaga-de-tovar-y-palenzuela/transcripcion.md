@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/2-artistas-y-1-criti
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/2-artistas-y-1-crtico--Zapata--Zuloaga-de-Tovar-y-Palenzuela-e7s9cr"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7267163/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fb1f2426e0d7565155dfe5ab32b15518a.m4a"
 palabras: 4407
-sha256_transcripcion: "4de900ad854cd65ca4f419414233987ca667e9e95da5816b688f17b00a24d585"
+sha256_transcripcion: "a0e3ec8fd5ae2c9414727911b2742802a7d649fac901e82d0feab52396764f4e"
 ---
 
 # 2 artistas y 1 crítico. Zapata, Zuloaga de Tovar y Palenzuela.
 
 ## Transcripción
 
-Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia. Hoy vamos a dedicarle el programa a dos artistas plasticos y a un critico de artes plasticas. Vamos a comenzar por un extraordinario venezolano. Quien quiera escribir la historia de Venezuela en el siglo XX y en el XXI encontrará, en su navegación, varios islotes imposibles de eludir. Uno de ellos, por supuesto, es el petróleo; otro, las reinas de belleza; y otro, el apellido Zapata, con las aes abiertas y sin el travesaño típico de la letra A.
+Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia. Hoy vamos a dedicarle el programa a dos artistas plásticos y a un crítico de artes plásticas. Vamos a comenzar por un extraordinario venezolano. Quien quiera escribir la historia de Venezuela en el siglo XX y en el XXI encontrará, en su navegación, varios islotes imposibles de eludir. Uno de ellos, por supuesto, es el petróleo; otro, las reinas de belleza; y otro, el apellido Zapata, con las aes abiertas y sin el travesaño típico de la letra A.
 
 Es decir, se necesita no haber leído jamás El Nacional como para no haberse topado con una caricatura de Pedro León Zapata. De modo que difícilmente alguien que haya vivido en Venezuela los últimos 60 años no ha abierto la boca con el trazo de sus caricaturas. Son para desternillarse de la risa en muchísimos casos.
 
@@ -52,7 +52,7 @@ Comenzamos señalando algo evidente, y es que la ironía y el humor son dos cara
 
 Y tampoco, en consecuencia, podemos articular un pensamiento crítico. De modo que si no tomamos distancia, esa realidad va a ser vista de manera más chapucera, más mustia, más plana. De allí que estos dos recursos del humor y la ironía que Zapata manejaba con grandes destrezas sean centrales en su trabajo.
 
-Pero hay un paso todavía más difícil, y es cómo articular críticas irónicas y no herir. Esto es todavía más difícil porque la crítica irónica fácilmente cae en la descalificación y allí pierde fuerza: cómo hacer crítica irónica y no herir, cómo hacer humor y no burlarse. Esto no es nada fácil; el precipicio de las críticas irónicas es la herida y el barranco del humor es la burla.
+Pero hay un paso todavía más difícil, y es cómo articular críticas irónicas y no herir. Esto es todavía más difícil porque la crítica irónica fácilmente cae en la descalificación y allí pierde fuerza: ¿cómo hacer crítica irónica y no herir?, ¿cómo hacer humor y no burlarse? Esto no es nada fácil; el precipicio de las críticas irónicas es la herida y el barranco del humor es la burla.
 
 Y, sin embargo, Zapata sorteaba esto todas las mañanas con sus caricaturas porque allí había equilibrio y ponderación sin dejar de ejercer la crítica irónica y el humor. Y también hay algo que se dice con frecuencia en la sabiduría popular y que él encarna con gran pertinencia: esa frase que dice "nadie más serio que un humorista". Y eso es cierto. Es decir, el humorismo bueno, el humorismo de Zapata, no hay que explicar más, es sumamente serio.
 
@@ -78,7 +78,7 @@ En ese libro también hay análisis de Mario Génie a mi heriterán y de Ernesto
 
 En la parte anterior del programa, aludimos a un diálogo o una entrevista entre Yolanda Pantín y la ceramista María Luisa Zuloaga de Tovar. Y en ese diálogo que está recogido en el libro que publicó Gisela Marturet de Tello, María Luisa afirma lo siguiente: "Las únicas salidas que yo hago son para ver las exposiciones. Las veo todas; no es que todas sean buenas, pero para ver una buena tienes que ver 20 malas. Yo sé que soy muy vieja y no pretendo no serlo. Pero tú comprenderás que cuando me llevan y me sientan en una mesa con mujeres extrañas, que solo hablan de dolencias y la falta del servicio, eso es muy fastidioso. Todos sabemos que las cosas están más caras, compren menos cosas".
 
-Bueno, esta respuesta es fabulosa porque en el fondo lo que ella está diciendo es que no la inviten a goberías, a hablar del precio de las cosas. No, ella lo que quiere es trabajar e ir a sus exposiciones y hablar con gente inteligente, porque es lo que queremos todos realmente. De modo que, bueno, pero fíjense, no puede quedar la impresión de que ella estaba ahí encerrada, sola, en su trabajo, aunque esto es en alguna medida cierto. Pero también había gente allí: estaba su esposo, que trabajó al lado de ella, y estaba su familia; había muchas visitas.
+Bueno, esta respuesta es fabulosa porque en el fondo lo que ella está diciendo es que no la inviten a boberías, a hablar del precio de las cosas. No, ella lo que quiere es trabajar e ir a sus exposiciones y hablar con gente inteligente, porque es lo que queremos todos realmente. De modo que, bueno, pero fíjense, no puede quedar la impresión de que ella estaba ahí encerrada, sola, en su trabajo, aunque esto es en alguna medida cierto. Pero también había gente allí: estaba su esposo, que trabajó al lado de ella, y estaba su familia; había muchas visitas.
 
 Y ella se propuso hacer algo muy simpático: toda persona de importancia, escritor, músico, mandatario extranjero o lo que sea que pasaba por Venezuela, ella se acercaba, buscaba la manera de acercarse a donde estuviese esa persona y le pedía que firmara en un sitio. Y esa firma ella después la llevaba a un plato; por ejemplo, el plato de Pablo Picasso tenía su firma porque ella la había recogido. Esa colección de platos de María Luisa Zuloaga es legendaria. ¿Y bueno?
 

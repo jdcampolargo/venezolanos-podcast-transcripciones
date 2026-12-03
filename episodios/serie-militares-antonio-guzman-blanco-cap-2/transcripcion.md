@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-antonio-guzman-blanco-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Antonio-Guzmn-Blanco--Cap-2-e18r910"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/41837024/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-10-15%2F7e7b3fc6a66ce4298034b1ebda27850e.m4a"
-palabras: 5274
-sha256_transcripcion: "0fc20d0bac937b70db74e4095b7a9e2195ce7e605d779dcdc80cd725b92a8744"
+palabras: 5273
+sha256_transcripcion: "1fe673c4ed3aab1fbee87154d5d148147d768f5c931a7caa3ef743883470d171"
 ---
 
 # Serie Militares. Antonio Guzmán Blanco. Cap 2.
@@ -70,7 +70,7 @@ Lo primero que hace es demoler las estatuas de Guzmán Blanco con el beneplácit
 
 Estando en funciones de gobierno el presidente Linares, en La Guaira, enfermó súbitamente de una afección bronquial. Había salido de Caracas el 21 de noviembre de 1878 y falleció en la Casa de la desaparecida Compañía Guipuzcoana el 30 de noviembre de 1878. Por supuesto, la sorpresa fue mayúscula al punto que comenzó a alimentarse una leyenda nunca confirmada, según la cual Linares había sido envenenado mediante un jugo de lechosa por mano de los guzmancistas. Por supuesto, nada de esto pudo comprobarse, pareciera un accidente de salud.
 
-En todo caso Nicanor Bolet Peraza le propone a la Asamblea Constituyente reunida el nombramiento del hermano de Linares, el general José Gregorio Valera, para sustituir a Linares y al general Gregorio Sedeño como segundo designado. Entonces lo que empieza a ocurrir allí es que el general Sedeño se revela ante los hechos y encabeza el 29 de diciembre de 1878 la llamada Revolución Reivindicadora, cuyo objetivo era el regreso de Guzmán Blanco al poder.
+En todo caso Nicanor Bolet Peraza le propone a la Asamblea Constituyente reunida el nombramiento del hermano de Linares, el general José Gregorio Valera, para sustituir a Linares y al general Gregorio Sedeño como segundo designado. Entonces lo que empieza a ocurrir allí es que el general Sedeño se rebela ante los hechos y encabeza el 29 de diciembre de 1878 la llamada Revolución Reivindicadora, cuyo objetivo era el regreso de Guzmán Blanco al poder.
 
 Antes de este pronunciamiento, la Asamblea Nacional Constituyente había ordenado, como les comenté, la demolición de las estatuas que se habían erigido en honor del ilustre americano, cómo se hacía llamar Guzmán Blanco a sí mismo. Y lo que tenemos que decir aquí es que la presidencia de Linares deja muchos interrogantes abiertos. Si no hubiese fallecido, hubiese tenido fuerza suficiente para enfrentar la reacción de Guzmán a su proyecto político, no lo sabremos nunca.
 
@@ -148,7 +148,7 @@ Va a morir el 28 de julio de 1899, entonces tiene el general Guzmán Blanco exac
 
 Bien, hasta aquí la vida y obra de él, se imponen algunas consideraciones. Yo creo que no hay la menor duda de que se trata de un personaje contradictorio, paradójico. Por una parte tenemos que aplaudir con fervor toda su labor modernizadora del Estado venezolano, eso incluye la educación pública gratuita y obligatoria, la reforma urbana, la construcción, las obras de infraestructura del general Guzmán Blanco son extraordinarias en el siglo XIX, nadie hizo algo parecido en Venezuela.
 
-Entre otros es el creador del MOP y de Signe Aginada menos que a Jesús Muñoz Tebar, que es junto con el general Rafael Alfonso Ravar en el siglo XX. Muñoz Tebar, en el siglo XIX, son los dos grandes gerentes públicos de Venezuela. Los grandes constructores junto con otros, por supuesto, junto con José González Landeren, Leopoldo Sucre Figarella como ministro de Obras Públicas y unos cuantos venezolanos más que consagraron sus vidas de ingeniero a la construcción infraestructural del país. De modo que eso no puede negársele a Guzmán Blanco de ninguna manera, también hay que señalar como algo positivo la secularización y la laicización del Estado venezolano, asumiendo atribuciones el Estado que antes desarrollaba la Iglesia.
+Entre otros es el creador del MOP y designa nada menos que a Jesús Muñoz Tébar, que es junto con el general Rafael Alfonzo Ravard en el siglo XX. Muñoz Tébar, en el siglo XIX, son los dos grandes gerentes públicos de Venezuela. Los grandes constructores junto con otros, por supuesto, junto con José González Lander, Leopoldo Sucre Figarella como ministro de Obras Públicas y unos cuantos venezolanos más que consagraron sus vidas de ingeniero a la construcción infraestructural del país. De modo que eso no puede negársele a Guzmán Blanco de ninguna manera, también hay que señalar como algo positivo la secularización y la laicización del Estado venezolano, asumiendo atribuciones el Estado que antes desarrollaba la Iglesia.
 
 De modo que ha completado las pautas del Estado liberal que es esencialmente laico y no puede ser confesional, si es un Estado liberal.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1728-1830-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1728-1830--Guipuzcoana-e-Independencia--Cap-12-e77hrp"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6587705/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F5d50e3505c7482933f6d203773b93b3e.m4a"
 palabras: 5178
-sha256_transcripcion: "34b27c519463a112bfa1c00f8200c87dab79e1fc1d9a122c195f97404dd7ad19"
+sha256_transcripcion: "01397837913690b3254cf1f31d0458abcb24116b41f0d361a528b0d4cf468255"
 ---
 
 # Venezuela: 1728-1830. Guipuzcoana e Independencia. Cap 12
@@ -22,13 +22,13 @@ sha256_transcripcion: "34b27c519463a112bfa1c00f8200c87dab79e1fc1d9a122c195f97404
 
 Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia. Hoy continuamos con nuestra serie, estamos en el programa número 12 de esta serie que abarca del período histórico de 1728 a 1830. En nuestro programa anterior quedamos en enero de 1817, cuando el general Pablo Morillo regresa de Bogotá a Venezuela, alarmado por las victorias que han tenido los patriotas, y lo llama el sentido de la urgencia.
 
-Recordemos que Morillo va a entrar por Guadualito hacia San Fernando de Apure y va a tener un encontronazo con José Antonio Páez el 28 de enero de 1817, cuando Páez y su ejército vencen en Mucuritas. Esta derrota padecida por Morillo va a ser muy significativa porque va a ser la primera que sufre su propio ejército, del que se embarca o encarrupa en 1815. Ese enfrentamiento, por su parte, va a ser muy desigual.
+Recordemos que Morillo va a entrar por Guasdualito hacia San Fernando de Apure y va a tener un encontronazo con José Antonio Páez el 28 de enero de 1817, cuando Páez y su ejército vencen en Mucuritas. Esta derrota padecida por Morillo va a ser muy significativa porque va a ser la primera que sufre su propio ejército, del que se embarca o encarrupa en 1815. Ese enfrentamiento, por su parte, va a ser muy desigual.
 
 Páez cuenta con alrededor de mil lanceros, mientras La Torre y La Calzada cuentan con cinco mil hombres, de modo que la proporción es muy a favor de los españoles. Sin embargo, Páez recurre a una práctica que sorprende a los realistas: prende fuego a la sabana en la retaguardia del ejército realista, impidiendo que este se bata en retirada y los acorrala. Los lancean sin piedad entre el fuego y los mil lanceros de Páez, que les causan unas bajas significativas.
 
 Con lo que logran escapar unos cuantos y se van corriendo a San Fernando de Apure, donde van a entrar en los primeros días de febrero, huyéndole a la fuerza del general Páez que nos ha derrotado en Mucuritas. Por su parte, Bolívar y Mariño se juntan en Barcelona y van a tener sucesivas contiendas entre febrero y marzo hasta que Bolívar decide bajar a Guayana buscando otros derroteros o caminos. En abril, Mariño pierde a Barcelona y aprovecha para desconocer a Bolívar una vez más.
 
-Bolívar se entera, con más razón sigue hacia Guayana a asegurar el sitio. A Bolívar le siguen Bermúdez, Sarasa, Arismendi, Sublett y Francisco de Paula Santander, entre otros. En cambio, Mariño sigue hacia Cariaco y Bolívar va al encuentro de Manuel Carlos Piar, que ha consolidado sus posiciones en las riberas del río Caroní.
+Bolívar se entera, con más razón sigue hacia Guayana a asegurar el sitio. A Bolívar le siguen Bermúdez, Sarasa, Arismendi, Soublette y Francisco de Paula Santander, entre otros. En cambio, Mariño sigue hacia Cariaco y Bolívar va al encuentro de Manuel Carlos Piar, que ha consolidado sus posiciones en las riberas del río Caroní.
 
 Tanto así que el 11 de abril de 1817 vence Piar en la batalla de San Félix. Allí se enfrentan Piar, Anzoátegui y Torres a De la Torre y Ceruti. De los 1.600 hombres del ejército de los primeros, 600 eran indígenas con arco, flechas y lanzas, mientras los realistas contaban con cerca de 2.000 soldados.
 
@@ -46,9 +46,9 @@ Recordemos que allá en Cádiz estuvo preso junto con Juan Germán Roscio, Franc
 
 En verdad, en ese momento Mariño estaba dispuesto a respaldar cualquier proyecto que redujera un poco el poder de Bolívar, que se aferraba a un proyecto centralista, siempre lo hizo así. Entonces, Mariño y Cortés de Madariaga deciden organizar el Congreso que tiene lugar entre 8 y 9 de mayo de 1817 en Cariaco. Y allí se nombran autoridades sobre la base de las instituciones de la Constitución Federal, la Constitución de 1811.
 
-Es así como se forma un triunvirato integrado por Fernando Rodríguez del Toro, Francisco Javier Maíz y Simón Bolívar. Claro, esto no se lo consultan a Bolívar; si se lo consultan, Bolívar hubiese dicho que no, que él no iba a compartir el poder con Fernando Rodríguez del Toro y con Francisco Javier Maíz, por eso lo designan sin consultarlo. En ese esquema de gobierno Mariño es designado jefe supremo del Ejército y Luis Brion jefe supremo de la Armada.
+Es así como se forma un triunvirato integrado por Fernando Rodríguez del Toro, Francisco Javier Mayz y Simón Bolívar. Claro, esto no se lo consultan a Bolívar; si se lo consultan, Bolívar hubiese dicho que no, que él no iba a compartir el poder con Fernando Rodríguez del Toro y con Francisco Javier Mayz, por eso lo designan sin consultarlo. En ese esquema de gobierno Mariño es designado jefe supremo del Ejército y Luis Brión jefe supremo de la Armada.
 
-En la asamblea, el Congreso de Cariaco, van a estar presentes Francisco Antonio Cea, Diego Bautista Urbaneja, Luis Brion, Manuel Izaba, Diego Vallenilla, Francisco Javier y Diego Alcalá. Manuel Manero, Francisco de Paula Navas y, por supuesto, el animador del Congreso, José Cortés de Madariaga. Bolívar, en cuanto se entera de la ocurrencia del Congreso y el proyecto federal que se está reanimando, lo desecha rotundamente, pero en silencio.
+En la asamblea, el Congreso de Cariaco, van a estar presentes Francisco Antonio Zea, Diego Bautista Urbaneja, Luis Brión, Manuel Isaba, Diego Vallenilla, Francisco Javier y Diego Alcalá. Manuel Maneyro, Francisco de Paula Navas y, por supuesto, el animador del Congreso, José Cortés de Madariaga. Bolívar, en cuanto se entera de la ocurrencia del Congreso y el proyecto federal que se está reanimando, lo desecha rotundamente, pero en silencio.
 
 Como era de esperarse y en lo sucesivo, ya apuntalado el caraqueño en Guayana, ya dominando un vasto territorio con el apoyo de una mayoría que no siguió a Mariño en la aventura, el Congreso de Cariaco y sus decisiones van quedando en el olvido. En letra muerta, no tiene los seguidores suficientes. Hay una carta fechada el 6 de agosto de 1817 desde Angostura donde Bolívar se dirige a su entrañable amigo Martín Tovar Ponte y le dice por fin que se cuenta con una Guayana libre e independiente.
 
@@ -70,13 +70,13 @@ Después de horas de contienda, alrededor de siete u ocho horas de batalla, Mori
 
 Pero cuando acaba de llegar a Juan Griego se entera de que los realistas, es decir ellos, han perdido Guayana y que Guayana ahora está en manos de los patriotas. Le parece una noticia alarmante y decide regresar a tierra firme y en agosto lo vamos a encontrar en el puerto de La Guaira, alarmado con la nueva situación. Por su parte, las fuerzas patriotas dan combates importantes en el Orinoco, en Casacoima, en Macareo, en Pagallos.
 
-Con el refuerzo que se ha venido hasta Angostura lo que se busca es liberar el río para facilitar el comercio y la comunicación con los ingleses de Trinidad, para recibir ese apoyo. El 3 de agosto se libra una batalla fluvial y vence Brion en el sitio de Cabrián. Allí se apodera un parque que duplica al de ellos; estamos hablando de 14 buques con 70 cañones, pesos en oro, plata y cobre, así como armamento y municiones.
+Con el refuerzo que se ha venido hasta Angostura lo que se busca es liberar el río para facilitar el comercio y la comunicación con los ingleses de Trinidad, para recibir ese apoyo. El 3 de agosto se libra una batalla fluvial y vence Brión en el sitio de Cabrián. Allí se apodera un parque que duplica al de ellos; estamos hablando de 14 buques con 70 cañones, pesos en oro, plata y cobre, así como armamento y municiones.
 
 A los patriotas, como vemos, les estaba sonando la flauta y la consolidación de Guayana avanzaba. Ya patrullar el Orinoco sin mayores peligros no era una quimera. Entonces Bolívar, muy entusiasmado, reorganiza su ejército y envía a Bermúdez a Cumaná, a Monagas a Barcelona; Cedeño se queda en Guayana, Sarasa se va a San Diego de Cabrutica.
 
 Y Urdaneta es enviado a conversar con José Antonio Páez en Arauca; aquí Bolívar nunca en su vida lo ha visto y quiere conocerlo cuanto antes. En el entretanto, antes de que se conozcan Bolívar y Páez, recordemos que Piar no se ha quedado tranquilo. Y Bolívar decide seguirle un juicio, buscar que se le sancione.
 
-Aquí hay un hecho significativo: Piar ha participado en el Congreso de Cariaco, que fue la gran molestia de Bolívar, y sin embargo Bolívar la emprende contra él. Y lo acusa de insurrección, se forma un juicio, ¿verdad? Primero Piar es hecho preso y se designa un fiscal acusador, que es Carlos Sublett, y un defensor que va a ser Fernando Galindo, y a Piar lo va a juzgar un consejo de guerra presidido por el almirante Brion e integrado por Torres, San Suárez, José Ucros, José María Carreño, Judas Tadeo Piñango, Francisco Conde.
+Aquí hay un hecho significativo: Piar ha participado en el Congreso de Cariaco, que fue la gran molestia de Bolívar, y sin embargo Bolívar la emprende contra él. Y lo acusa de insurrección, se forma un juicio, ¿verdad? Primero Piar es hecho preso y se designa un fiscal acusador, que es Carlos Soublette, y un defensor que va a ser Fernando Galindo, y a Piar lo va a juzgar un consejo de guerra presidido por el almirante Brión e integrado por Torres, San Suárez, José Ucros, José María Carreño, Judas Tadeo Piñango, Francisco Conde.
 
 Este consejo de guerra lo encuentra culpable de los cargos y deciden fusilarlo, dramáticamente fusilado contra la pared de la iglesia Angostura el 16 de octubre de 1817, un hecho lamentable, triste que se haya llegado a esa situación. Clément Thibaud, el estudioso de estos temas que hemos citado en otros programas, encuentra una razón política para el fusilamiento de Piar. Vamos a leer un fragmento del Thibaud, él dice: "A mediados de 1817 casi todos los jefes militares habrían podido ser acusados de insubordinación.
 
@@ -154,7 +154,7 @@ Un tercer grupo simplemente abandona la lucha y regresa a Inglaterra por la falt
 
 También hay otro cuarto grupo que es el que fallece en la batalla propiamente, debe ser alto, muy alto. Y hay un quinto grupo y último que es el que sobrevive a toda esta epopeya y se queda en América donde reconstruyen sus vidas. Hay un ejemplo paradigmático de esto: nada menos que Daniel Florencio O'Leary, como se le dice en Venezuela, pero su apellido era O'Leary.
 
-O'Leary se casa con Soledad Sublet, una hermana de Carlos Sublett, y se queda a vivir en Bogotá y ya muere en 1854. En Bogotá hoy en día hay descendientes de Daniel Florencio O'Leary. Otros que también se distinguen particularmente y se quedan en Venezuela o en Colombia, además de O'Leary, va a ser el caso de Tomás Wright, Francis O'Connor, Walter Davis, Guillermo Smith, que tuvo una destacada actuación en Venezuela, en gobiernos sucesivos.
+O'Leary se casa con Soledad Soublette, una hermana de Carlos Soublette, y se queda a vivir en Bogotá y ya muere en 1854. En Bogotá hoy en día hay descendientes de Daniel Florencio O'Leary. Otros que también se distinguen particularmente y se quedan en Venezuela o en Colombia, además de O'Leary, va a ser el caso de Tomás Wright, Francis O'Connor, Walter Davis, Guillermo Smith, que tuvo una destacada actuación en Venezuela, en gobiernos sucesivos.
 
 Carlos Minchin, Carlos Castellin, italiano, Hugo Blair, todo esto nos lleva a señalar sin la menor duda que el aporte de la Legión Británica a la guerra e independencia no fue menor. Fue un aporte importante e incluso pudiera decirse que decisivo en muchos sentidos y no es justo ni minimizar el aporte ni extrapolarlo diciendo que fue el factor fundamental. No, pero fue un factor importante, de eso no nos queda la menor duda.
 

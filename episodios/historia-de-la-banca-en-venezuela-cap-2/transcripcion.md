@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-la-banca
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-la-Banca-en-Venezuela--Cap-2-e6em43"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5772867/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2F898bfc75f7f868ecea8410fddf002db8.m4a"
 palabras: 4800
-sha256_transcripcion: "06711680571c5b12a828b0331fe62bac5d809179fb431a7119491f6939e77aca"
+sha256_transcripcion: "175ed376a13f75d6ac5b76f75d8fe0bf69d2bc5043cca77a2ab7d081cfb78d4e"
 ---
 
 # Historia de la Banca en Venezuela. Cap 2
@@ -40,7 +40,7 @@ Los accionistas van a ser H. L. Boulton, los hermanos Santana, los hermanos Eraz
 
 En 1877 asume el mando Francisco Linares Alcántara y sabemos que se produce aquella reacción antiguzmanista muy acendrada. Se tumban las estatuas, comienza una reacción contra Guzmán. ¿Dónde está Guzmán? En París, en Europa. Linares Alcántara encabeza este cambio del elenco en las esferas del poder.
 
-El Banco de Caracas entra dentro de los cambios porque apenas asume Linares Alcántara, cuatro meses después el banco es liquidado. Por supuesto, Linares le hace exigencias crediticias al banco y ya el banco no tiene cómo satisfacerla y no le queda otra que cerrar. Pero vamos a tener otro Banco de Caracas que va a ser formado el 31 de agosto de 1877. Allí se aumenta el capital y el número de accionistas, y la lista incluye los comerciantes más otros nuevos comerciantes no solo de Caracas sino de La Guaira y de Puerto Cabello.
+El Banco de Caracas entra dentro de los cambios porque apenas asume Linares Alcántara, cuatro meses después el banco es liquidado. Por supuesto, Linares le hace exigencias crediticias al banco y ya el banco no tiene cómo satisfacerlas y no le queda otra que cerrar. Pero vamos a tener otro Banco de Caracas que va a ser formado el 31 de agosto de 1877. Allí se aumenta el capital y el número de accionistas, y la lista incluye los comerciantes más otros nuevos comerciantes no solo de Caracas sino de La Guaira y de Puerto Cabello.
 
 Y la lista es muy elocuente: van a estar comerciantes en este nuevo Banco de Caracas las casas comerciales Santana, Roel, Boulton, Erazo, Rottes, Churrup, Fleury, Helmhund, Nebet, Gonell, Marturez, Arralde Lecer, Remer, Cirino, Matos Peller, Monsanto, Jesurún y las firmas individuales de Calixto León, Modesto Urbaneja, Luis Elizondo y Eduardo Ortiz. E incluso el propio presidente Linares Alcántara suscribe un conjunto de acciones. Esto le dio alguna seguridad a la gente, a los accionistas, ya que Linares Alcántara estaba poniendo las carnes en el asador. Pero ya sabemos lo que ocurre con Linares Alcántara: él fallece en el ejercicio del poder.
 
@@ -76,7 +76,7 @@ En 1884, apenas un año después de creado el banco, pues las alarmas se habían
 
 Luego Guzmán regresa a la presidencia en 1887, pero vuelve a salir de Europa y deja encargada la Presidencia por largos meses a Hermógenes López. Después viene la sucesión cierta de Guzmán, que la va a realizar Juan Pablo Rojas Paúl entre 1888 y 1890. En esta oportunidad ocurren unos hechos que ya conducen a la ruptura de Guzmán con sus socios venezolanos, pero este asunto interesante y paradigmático del proceder de Antonio Guzmán Blanco lo vamos a ventilar en la próxima parte del programa.
 
-Ya regresamos. Decidimos que en la parte anterior del programa tocaríamos un aspecto peleagudo de las relaciones de Guzmán con Juan Pablo Rojas Paúl, un asunto que entre otros factores condujo al rompimiento entre Rojas Paúl y Guzmán Blanco. Nos referimos a un acuerdo que hace Guzmán en París con el Banco Franco Egipcio. Este acuerdo conduce a la creación de una sucursal de este banco en Caracas y Guzmán, inconsultamente, le atribuye funciones a este banco que ya está desempeñando el Banco Comercial de Venezuela, cuyo capitán es Manuel Antonio Matos, por cierto concuñado de Antonio Guzmán Blanco.
+Ya regresamos. Decíamos que en la parte anterior del programa tocaríamos un aspecto peliagudo de las relaciones de Guzmán con Juan Pablo Rojas Paúl, un asunto que entre otros factores condujo al rompimiento entre Rojas Paúl y Guzmán Blanco. Nos referimos a un acuerdo que hace Guzmán en París con el Banco Franco Egipcio. Este acuerdo conduce a la creación de una sucursal de este banco en Caracas y Guzmán, inconsultamente, le atribuye funciones a este banco que ya está desempeñando el Banco Comercial de Venezuela, cuyo capitán es Manuel Antonio Matos, por cierto concuñado de Antonio Guzmán Blanco.
 
 Por supuesto, Manuel Antonio Matos se opone, va donde Rojas Paúl, le da la razón a Matos porque la tenía, o sea, Guzmán Blanco desde París no podía firmar un acuerdo sin desconocer el acuerdo firmado con el Banco Comercial de Venezuela. La reacción de Guzmán es que entra en cólera, pero entre París y Caracas hay semanas de navegación. Guzmán acude por cartas para que Rojas lo respalde en la pretensión de imponer un nuevo banco desconociendo el anterior y Rojas no lo hace. Rojas Paúl respalda a Manuel Antonio Matos.
 

@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-los-del-podio-III--Carlos-Rasquin--Cap-12-ltimo-e2ks71a"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/88005098/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-5-14%2F380627875-44100-2-0cf0f9b225055.m4a"
 palabras: 5434
-sha256_transcripcion: "2b694d946503a959a42c452f3b3f47703e29ae992c2e181d9104e8241c347a2f"
+sha256_transcripcion: "13918eac0e106599d7d3a67e5f089522906c895d6a9743226f1939cea82e6363"
 ---
 
 # Serie los del podio III. Carlos Rasquin. Cap 12 (último)
 
 ## Transcripción
 
-Nuestro programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlo Caravaggio. También puedes seguir la transmisión en vivo en mundour.com; debes buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos puedes seguir en @MundoURWeb y @RadioEscuelaUR.
+Nuestro programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. También puedes seguir la transmisión en vivo en mundour.com; debes buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos puedes seguir en @MundoURWeb y @RadioEscuelaUR.
 
 Bueno, Los del Podio, tercera temporada de nuestro programa Venezolanos. Hoy tenemos el gusto o el placer de recibir al doctor Carlos Rasquín Montiel, médico psiquiatra, psicoanalista, egresado de la Universidad Central de Venezuela; vamos a recorrer su vida. Bienvenido, Carlos. Bueno, encantado de estar y muy honrado de estar en este programa con mi querido amigo y también ha sido mi profesor en la Universidad Metropolitana. Bueno, muchas gracias, Carlos, e interesante esta experiencia de hacer como un recorrido biográfico, ¿no?
 
@@ -34,7 +34,7 @@ A las labores del hogar, bueno, y una empresa, ese ha sido un gran emprendimient
 
 Entonces todos tenemos así como valoramos mucho lo familiar, ¿no? Tengo lejano recuerdo, a lo mejor me equivoco, que ustedes vivían en El Paraíso. Sí, cómo no, vivíamos en una pequeña urbanización que se llamaba El Alto Pinar. Claro, la conocí mucho y ahí naciste tú... ¿Ese fue el escenario de tu infancia?
 
-Bueno, nací también en El Paraíso, en casa de mis abuelos maternos, que también forman una parte importantísima de mi vida. Yo era muy unido y siempre los teníamos cerca; además vivíamos cerca, pero nacimos, hasta creo que hasta el segundo o tercero, nacimos en la casa de esos abuelos. ¿Que también eran en El Pinar? Era en El Paraíso, mira, en La Vanidad del Club Paraíso. Ah, claro, el puente 9 de Diciembre. Sí, entonces por ahí era.
+Bueno, nací también en El Paraíso, en casa de mis abuelos maternos, que también forman una parte importantísima de mi vida. Yo era muy unido y siempre los teníamos cerca; además vivíamos cerca, pero nacimos, hasta creo que hasta el segundo o tercero, nacimos en la casa de esos abuelos. ¿Que también eran en El Pinar? Era en El Paraíso, mira, en la avenida del Club Paraíso. Ah, claro, el puente 9 de Diciembre. Sí, entonces por ahí era.
 
 Y bueno, ¿dónde estudiaste la escuela primaria? Bueno, yo estudié todo en una institución que ya no existe, que era muy popular allá, que era el Liceo de la República. Claro, y mis hermanos estudiaron el bachillerato en el Liceo Aplicación, son aplicacionistas, claro, que quedaba en los antiguos espacios del hipódromo de El Paraíso, pero yo por razones de amistad y mi papá... bueno, mis papás daban clases allí también, entonces me pusieron ahí.
 
@@ -96,7 +96,7 @@ Entonces, bueno, así como dije un momento dentro del panorama de la medicina: y
 
 Entonces, entre otras cosas, el psiquiatra como médico está equipado para medicar, para hospitalizar y eventualmente otros procedimientos; pues que entonces los maneja el médico psiquiatra. Entonces, claro, también un psiquiatra tiene que estar formado en hacer psicoterapia y ver la parte psicológica, emocional, de la orientación en muchas cosas, ¿no? Ahora hay especialidades dentro de las psicoterapias; quizás la más rigurosa, la más sistemática es la del psicoanálisis, a mi manera de ver.
 
-Hay otras corrientes, Gestalt, etcétera, pero en esa corriente me monté yo, bueno, y dentro del psicoanálisis a su vez hay distintas ramas, distintas concepciones, ¿no? Hay ramas y muchos autores importantes que hay que recorrerlos todos, empezando por Freud. Claro, empezando por el padre de asuntos. Sí, pues bueno. Y en la formación, por lo menos nuestro grupo, nuestra sociedad, se ven los principales autores, que serían quiénes?
+Hay otras corrientes, Gestalt, etcétera, pero en esa corriente me monté yo, bueno, y dentro del psicoanálisis a su vez hay distintas ramas, distintas concepciones, ¿no? Hay ramas y muchos autores importantes que hay que recorrerlos todos, empezando por Freud. Claro, empezando por el padre de asuntos. Sí, pues bueno. Y en la formación, por lo menos nuestro grupo, nuestra sociedad, se ven los principales autores, ¿que serían quiénes?
 
 Bueno, además de Freud, porque Freud, después vendría Melanie Klein, también está dentro del ámbito de los psicoanalistas formados en la corriente de Freud, y después viene una sucesión postkleinianos y postfreudianos, incluyendo al famoso Lacan que nosotros también lo estudiamos. ¿Ustedes ya estudiaron a Lacan? Sí, nosotros en nuestro programa está también ese autor francés. Claro, muy importante.
 

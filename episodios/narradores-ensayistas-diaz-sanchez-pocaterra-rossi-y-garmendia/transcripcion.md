@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/narradores-ensayista
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Narradores-Ensayistas--Daz-Snchez--Pocaterra--Rossi-y-Garmendia-e7sasp"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7268697/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Ff900c45154a54a60313a13f0728dd5d5.m4a"
 palabras: 4419
-sha256_transcripcion: "3df083fb839e2edf77f95c2203a97dfafd805d613acdd62c70a37bbd12d4f35f"
+sha256_transcripcion: "fc46ea59ce7b1355a7b05f63c2200555bc9b991cfa770153900c320ac971776c"
 ---
 
 # Narradores-Ensayistas. Díaz Sánchez, Pocaterra, Rossi y Garmendia.
@@ -28,7 +28,7 @@ En su desarrollo vamos a tener que en 1924, cuando tenía 19 años, se muda a Ma
 
 Y una vez que es liberado, después de un tiempo se marcha de nuevo al Zulia y se sumerge en la vida petrolera. Entonces va a ser cuando comienza a tomar notas para esa novela estupenda de él que se titula Mene. Mene, como los aborígenes llamaban a los afloramientos naturales de petróleo en la cuenca del lago de Maracaibo.
 
-Esa novela fabulosa, de Díaz Sánchez, es realmente una novela que yo leí en la doble ciencia y la recuerdo todavía. Fue publicada en 1936, ya el general Gómez había pasado a mejor vida y gobernaba otro general, Eleazar López Contreras, pero un general con un signo distinto de mayor apertura, un general civilista.
+Esa novela fabulosa, de Díaz Sánchez, es realmente una novela que yo leí en la adolescencia y la recuerdo todavía. Fue publicada en 1936, ya el general Gómez había pasado a mejor vida y gobernaba otro general, Eleazar López Contreras, pero un general con un signo distinto de mayor apertura, un general civilista.
 
 De modo que sus novelas son bastante más importantes para nuestra literatura que lo que la fragilidad en nuestra memoria advierte. Acabo de nombrar a Mene, que es un trabajo sobre el petróleo, el mundo del petróleo. Es una novela sobre el petróleo zuliano, pero también está Cumboto, otra novela excelente de Díaz Sánchez de 1950.
 
@@ -46,9 +46,9 @@ Hay otros sobre Arístides Rojas, sobre Michelena y sobre Gil Fortoul. Estos eje
 
 De modo que ese libro, El Guzmán de Díaz Sánchez, es de los tiempos en que la historiografía se permitía abarcar grandes espacios y tiempo, cosa que ahora es poco probable, pero todavía hay autores que felizmente lo intentan. La verdad es que en los últimos años los estudios históricos son más proclives a colocar la lupa en coyunturas de la historia y buscan darle luz a las mentalidades preponderantes, intentan estudiar la voz de los actores.
 
-Son nuevas aproximaciones a los fenómenos históricos, pero todavía queda esta tendencia felizmente de Díaz Sánchez de intentar períodos más largos, como recomendaba Fernández Rodel. Eso mismo lo hizo Picón Salas, también Briceño Iragorri, y también Uslar Pietri o Enrique Bernardo Núñez. Todos ellos intentaron comprender algunas vastedades historiográficas a través de personajes centrales.
+Son nuevas aproximaciones a los fenómenos históricos, pero todavía queda esta tendencia felizmente de Díaz Sánchez de intentar períodos más largos, como recomendaba Fernand Braudel. Eso mismo lo hizo Picón Salas, también Briceño Iragorri, y también Uslar Pietri o Enrique Bernardo Núñez. Todos ellos intentaron comprender algunas vastedades historiográficas a través de personajes centrales.
 
-Por supuesto, hay muchos otros, pero con estos ejemplos tenemos, en el caso de Picón Salas, ese gran estudio sobre los tiempos de Cipriano Castro que, además de una biografía de Castro, es un estudio epocal de su época, de su tiempo. Lo mismo han hecho Briceño Iragorri y Uslar Pietri, e Enrique Bernardo Núñez, como le señalé. De modo que esa veta de Díaz Sánchez, tomar un personaje y seguirlo en todo su devenir desde el nacimiento hasta la muerte, que puede llevar 70, 80 años, y que también constituye un estudio de época, pues es una tarea no solo fascinante sino necesaria.
+Por supuesto, hay muchos otros, pero con estos ejemplos tenemos, en el caso de Picón Salas, ese gran estudio sobre los tiempos de Cipriano Castro que, además de una biografía de Castro, es un estudio epocal de su época, de su tiempo. Lo mismo han hecho Briceño Iragorri y Uslar Pietri, y Enrique Bernardo Núñez, como le señalé. De modo que esa veta de Díaz Sánchez, tomar un personaje y seguirlo en todo su devenir desde el nacimiento hasta la muerte, que puede llevar 70, 80 años, y que también constituye un estudio de época, pues es una tarea no solo fascinante sino necesaria.
 
 Y ojalá se hiciera más, se hiciera más. Yo recomiendo este libro en ese sentido, es que dije antes que me parecía, si se quiere, hasta modélico.
 
@@ -96,7 +96,7 @@ En la próxima parte del programa vamos a seguir hablando de la obra literaria y
 
 Rossi, al igual que Juan Nuño, comenzó a publicar literatura siendo un hombre maduro, incluso ya jubilado en las tareas docentes más apremiantes en México, y antes de comenzar a publicar literatura, cuentos en particular, se le conocía en el reducidísimo jardín de los profesores de filosofía, en donde era sumamente respetado. Era tenido como un maestro.
 
-De modo que para el año 1987, que Alejandro Rossi tenía 54 años, apenas tenía dos libros publicados, Lenguaje insignificado y El manual del distraído. Y, por supuesto, sumaba décadas de docencia universitaria, centenares de discípulos y la compleja circunstancia de vivir en uno de los países más nacionalistas del mundo, que es México, sin ser de allí. Esto es una paradoja porque por otro lado México históricamente y tradicionalmente ha recibido con los brazos abiertos a la gente de gran valía, como era el caso de Alejandro Rossi.
+De modo que para el año 1987, que Alejandro Rossi tenía 54 años, apenas tenía dos libros publicados, Lenguaje y significado y El manual del distraído. Y, por supuesto, sumaba décadas de docencia universitaria, centenares de discípulos y la compleja circunstancia de vivir en uno de los países más nacionalistas del mundo, que es México, sin ser de allí. Esto es una paradoja porque por otro lado México históricamente y tradicionalmente ha recibido con los brazos abiertos a la gente de gran valía, como era el caso de Alejandro Rossi.
 
 Sin embargo, en muchos de sus libros Alejandro Rossi se identificaba como un autor venezolano nacido en Florencia y educado en la Argentina, en los Estados Unidos, en Inglaterra y Alemania, es decir, un laberinto cosmopolita completo. Y bueno, hasta que finalmente en 1995 hizo lo que era una deuda, lo que tenía que hacer, y adoptó la nacionalidad mexicana, ese país que lo recibió con los brazos abiertos a los 18 años.
 

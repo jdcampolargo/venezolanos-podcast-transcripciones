@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "economia-en-venezuela", "empresas-e-industria-
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-la-ganaderia-en-venezuela-capitulo-4"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-la-Ganadera-en-Venezuela--Captulo-4-e62a1k"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5367284/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Fca120b4e25d66cf24437dd2696975077.m4a"
-palabras: 4828
-sha256_transcripcion: "11affa0227e8e2e9fd1da8ac4a7a159b1ed068656209ca9a2364eede61cfcbe1"
+palabras: 4827
+sha256_transcripcion: "420429adefdfd7a8c33677ea4ca404c029227e884472ce03371205dd40b7c09a"
 ---
 
 # Historia de la Ganadería en Venezuela. Capítulo 4
@@ -48,7 +48,7 @@ De hecho, Páez era famoso por su habilidad para los toros coleados. De esto hay
 
 Yo soy uno de los que cree que el poder es pedagógico, el poder enseña, y por ejemplo el propio Páez va a ser uno de los más entusiastas animadores en la creación de la Sociedad Económica de Amigos del País en 1829, aquella institución que va a presidir con gran tino y gallardía José María Vargas, el doctor Vargas. En el decreto de creación, el general Páez esclarece el objeto de la Sociedad Económica de Amigos del País. Leamos algunas líneas.
 
-Dice: "Esta sociedad no ejercerá autoridad alguna ni se mezclará en la alta política del gobierno; su instituto se desempeña por la cooperación de sus miembros, sus suscripciones, sus tareas y patriótico entusiasmo en favor del país. Ella clasificará las secciones de su trabajo, dispondrá la redacción de memorias acerca de las materias de estos objetos y cartillas agrarias para difundir los conocimientos útiles, a traer a su seno las publicaciones de países más ilustrados, los informes de las personas nacionales o extranjeras más instruidas en los procesos de las diferentes clases de industria y la economía política aplicada a nuestras circunstancias".
+Dice: "Esta sociedad no ejercerá autoridad alguna ni se mezclará en la alta política del gobierno; su instituto se desempeña por la cooperación de sus miembros, sus suscripciones, sus tareas y patriótico entusiasmo en favor del país. Ella clasificará las secciones de su trabajo, dispondrá la redacción de memorias acerca de las materias de estos objetos y cartillas agrarias para difundir los conocimientos útiles, atraer a su seno las publicaciones de países más ilustrados, los informes de las personas nacionales o extranjeras más instruidas en los procesos de las diferentes clases de industria y la economía política aplicada a nuestras circunstancias".
 
 La Sociedad Económica de Amigos del País no era un organismo público sino privado, pero siendo un organismo privado era de interés público porque lo que quería para la República era el desarrollo de sus fuerzas productivas, su economía, de su agricultura y ganadería. Y en esa medida tuvo que ver con el desarrollo ganadero del país. De estos y otros temas seguiremos hablando en la próxima parte del programa cuando continuemos con la ganadería venezolana en el siglo XIX.
 
@@ -64,7 +64,7 @@ Lo introducen los hermanos Mainhart, que tenían ganados, hatos, en San Fernando
 
 Corrijo, los ingleses y los escoceses, los galeses, los irlandeses, los británicos en general. De modo que no nos extraña, como dice Calzadilla Valdés, que haya entrado el alambre de púas en el siglo XIX vía Trinidad. En todo caso, lo importante es situar la introducción de este recurso en las últimas décadas del siglo XIX.
 
-Fíjense, hay otro detalle interesante con la Ley de 1844. ¿Por qué? Porque esta ley autoriza la libre exportación de ganado. Estamos hablando de una ley promulgada durante la segunda presidencia del general Carlos Sublette, autorizar la exportación de ganado es una constatación del crecimiento del ganado en Venezuela: ya para 1844 se había recuperado la ganadería venezolana en tal magnitud que el gobierno autoriza la exportación.
+Fíjense, hay otro detalle interesante con la Ley de 1844. ¿Por qué? Porque esta ley autoriza la libre exportación de ganado. Estamos hablando de una ley promulgada durante la segunda presidencia del general Carlos Soublette, autorizar la exportación de ganado es una constatación del crecimiento del ganado en Venezuela: ya para 1844 se había recuperado la ganadería venezolana en tal magnitud que el gobierno autoriza la exportación.
 
 Una prueba contundente. También hay otras pruebas de viajeros. Karl Ferdinand Appun, en 1849, y Eduard Sullivan, en 1851, en sus relatos de viaje por Venezuela, apuntan ambos que el consumo de carne dentro de la dieta diaria del venezolano es muy alto. Aquí estamos hablando de una relación entre un país muy poco poblado y un crecimiento de la ganadería muy grande a partir de 1821, cuando termina la guerra.
 

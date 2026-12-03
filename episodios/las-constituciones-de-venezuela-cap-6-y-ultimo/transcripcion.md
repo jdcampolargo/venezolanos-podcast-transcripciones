@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/las-constituciones-d
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Las-Constituciones-de-Venezuela--Cap-6-y-ltimo-e7s09q"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7257850/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Ffd959240c5499dc462d33cf2a3ad5e0d.m4a"
 palabras: 4409
-sha256_transcripcion: "f957a308a53a8c46e407fb22ac0ca8de2d8f92969573d36f8ce55d9e2336dfaf"
+sha256_transcripcion: "7b4653b96f39080ce1b3a152e2b5a47f3f9c71c28b1ec41fb8856a6fafe5ce9c"
 ---
 
 # Las Constituciones de Venezuela. Cap 6 y último.
@@ -54,7 +54,7 @@ Eso no estaba escrito en ninguna parte, pero era la práctica. Era una tradició
 
 De modo que la reforma que hace Isaías Medina en 1945, cuando se esperaba, o un sector importante del país esperaba, que asumieran las elecciones universales, directas y secretas, no se pudo hacer. La reforma mantiene el período presidencial en cinco años, como ya lo había instituido la reforma de 1936, e impide la reelección inmediata, como era costumbre. La permite con un período por medio a la reelección.
 
-Los estados, la conformación político-territorial, era la misma. Hay un solo cambio interesante y es que el estado Zamora deja de llamarse el estado Zamorra y vuelve a denominarse Barinas, que fue su nombre original. En la próxima parte del programa veremos la Constitución de 1947. Ya regresamos.
+Los estados, la conformación político-territorial, era la misma. Hay un solo cambio interesante y es que el estado Zamora deja de llamarse el estado Zamora y vuelve a denominarse Barinas, que fue su nombre original. En la próxima parte del programa veremos la Constitución de 1947. Ya regresamos.
 
 Antes de ver la Constitución de 1947, es la primera constitución totalmente democrática del país, veamos el contexto histórico donde está ocurriendo. Recordemos que el 28 de marzo de 1946 se publica en Gaceta Oficial el Estatuto Electoral para la elección de los representantes a la Asamblea Nacional Constituyente. Y esas elecciones tienen lugar el 27 de octubre de 1946. Esos fueron los primeros diputados electos mediante el sufragio universal; fueron las primeras elecciones universales para diputados.
 
@@ -64,7 +64,7 @@ Así como Acción Democrática, dijimos antes que se había constituido en 1941,
 
 URD, Unión Republicana Democrática, se va a fundar el 17 de febrero de 1946. Por cierto, los fundadores son distintos a Jóvito Villalba. Los fundadores de URD fueron Elías Toro e Isaac Pardo y otros que en este momento no me vienen a la mente, pero será muy pronto el partido capitaneado y liderizado por Jóvito Villalba.
 
-Y estos van a ser entonces los partidos concurrentes a la convocatoria de elecciones en esa Asamblea Nacional Constituyente que se instala el 17 de diciembre de 1946, con un presidente nada menos. El presidente de esta asamblea fue nada menos que Andrés Eloy Blanco y, una vez en funciones, investida pues de la soberanía popular, la Asamblea procede a ratificar a las juntas revolucionarias de gobierno, la que presidía Betancourt desde el 18 de octubre de 1945. La Asamblea designa una comisión redactora de la nueva Carta Magna y esa comisión va a tomar como base los trabajos preliminares de la comisión anterior.
+Y estos van a ser entonces los partidos concurrentes a la convocatoria de elecciones en esa Asamblea Nacional Constituyente que se instala el 17 de diciembre de 1946, con un presidente nada menos. El presidente de esta asamblea fue nada menos que Andrés Eloy Blanco y, una vez en funciones, investida pues de la soberanía popular, la Asamblea procede a ratificar a la Junta Revolucionaria de Gobierno, la que presidía Betancourt desde el 18 de octubre de 1945. La Asamblea designa una comisión redactora de la nueva Carta Magna y esa comisión va a tomar como base los trabajos preliminares de la comisión anterior.
 
 ¿Quiénes integraban esta comisión redactora? Gustavo Machado, Juan Bautista Fuenmayor, Lorenzo Fernández, Panchita Subletz, Saluso, Mercedes Carvajal de Arrocha, Luis Augusto Dubuque, entre otros, y comienzan a trabajar el 30 de enero de 1947. La Constitución se aprueba el 5 de julio de 1947 y queda derogada la Constitución Nacional de 1936, que había sido modificada, como dijimos, en 1945. Los debates para la redacción de la nueva Constitución duraron seis meses y aquí hubo una novedad muy importante: esos debates eran transmitidos por radio.
 

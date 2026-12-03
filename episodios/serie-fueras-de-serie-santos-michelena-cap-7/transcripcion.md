@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-fueras-de-seri
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Fueras-de-Serie--Santos-Michelena--Cap-2-e2gmnmv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/83631263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-6%2F369885622-44100-2-661766b9ef938.m4a"
 palabras: 4575
-sha256_transcripcion: "4d72a8e846a08d18e2a3d28ab8ce4e2b3ef00a84a751dee95769c5d4cbf9da22"
+sha256_transcripcion: "24d440f004ccde56bd374955b7877b90912f2548842eb3557feabfbd617f9b9e"
 ---
 
 # Serie Fueras de Serie. Santos Michelena. Cap 7.
@@ -48,7 +48,7 @@ El presidente de la República tenía un período de cuatro años; a los dos añ
 
 Esta institución se perdió por los vericuetos constitucionales del siglo XIX, pero dada su importancia, su interés o naturaleza, es interesante recordarla, ¿no? Bueno, y entonces, cuando Páez es electo de nuevo presidente de la República para el período 1839-1843, Michelena es electo vicepresidente en 1840. Y asume el 29 de enero de 1841, a mitad exacta del período de Páez.
 
-¿Cómo lo establecía el texto constitucional? Su prestigio entonces era enorme y se presentaba luego como candidato a la presidencia de la República en 1843, pero pierde ante Carlos Soublette, que también tenía una resonancia pública muy grande por razones obvias. Era un militar triunfador en la guerra de Independencia y Michelena era un civil; el tercer candidato en esa contienda fue Diego Bautista Urbaneja.
+Como lo establecía el texto constitucional. Su prestigio entonces era enorme y se presentaba luego como candidato a la presidencia de la República en 1843, pero pierde ante Carlos Soublette, que también tenía una resonancia pública muy grande por razones obvias. Era un militar triunfador en la guerra de Independencia y Michelena era un civil; el tercer candidato en esa contienda fue Diego Bautista Urbaneja.
 
 Cuando Michelena pierde la presidencia, se retira de la vida pública y se establece en su hacienda Otoño, en el estado de Aragua, hasta que regresa como diputado al Congreso Nacional en 1846, pero estos hechos los veremos en la próxima parte del programa. Para alguna sugerencia sobre este espacio, pueden escribirnos al correo.
 

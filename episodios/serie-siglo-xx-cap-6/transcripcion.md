@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-siglo-xx-cap-6
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Siglo-XX--Cap-6-e1eqd87"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/48100039/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F48100039%2Fa7d16ee1ce5087be46e5f2f0bcbc4ea4.m4a"
 palabras: 5455
-sha256_transcripcion: "a510071c49513ae1190de6487edd3d956879bf5d4cda0d7eabe28fc9b72560bc"
+sha256_transcripcion: "79ec1ce4c435f78ee325482868d028f3b74bb84018f3cfdbb9c5bdf19ec23561"
 ---
 
 # Serie Siglo XX. Cap 6.
@@ -120,7 +120,7 @@ De modo que el cuadro electoral se complejizó aprovechando la división de AD. 
 
 En la próxima parte y última del programa continuamos con estos hechos. Este programa Venezolanos lo puedes volver a escuchar los sábados a las diez de la noche y los domingos a las 10 de la mañana. Somos Unión Radio Cultural. Julio César Pineda nos conecta al panorama internacional con noticias y sucesos que repercuten en Venezuela y el resto del mundo. La Ruta de la Seda nos hace pensar en China, en la antigua o histórica pero también en la moderna, porque el gobierno chino acaba de reunir 100 gobernantes representantes de gobiernos de Estados del mundo para abrir lo que llama la Ruta de la Seda e reinventar de nuevo lo que fue en su época ese inmenso comercio, reseñando los hechos mundiales que son parte de la memoria de la humanidad.
 
-Rújula Internacional con Julio César Pineda, sábados 3 de la tarde, domingos 6 de la mañana. Somos Unión Radio Cultural. Estamos de regreso con Venezolanos. Somos Unión Radio Cultural.
+Brújula Internacional con Julio César Pineda, sábados 3 de la tarde, domingos 6 de la mañana. Somos Unión Radio Cultural. Estamos de regreso con Venezolanos. Somos Unión Radio Cultural.
 
 En la parte anterior del programa veíamos esas elecciones muy apretadas que ganó Rafael Caldera en 1968, y los días posteriores a esos comicios fueron de grandes tensiones dado el estrecho margen de diferencia. Pero el presidente Leoni señaló que, así Caldera le ganase a Barrios por un voto, él le entregaba la presidencia al ganador. Así le hacía honor al proyecto para el que había consagrado su vida, la democracia, y concluía el gobierno de Leoni. Y por primera vez en nuestra historia un presidente que había sido electo encabezando a un partido, AD, le entregaba a otro que encabezaba a uno distinto, COPEI, y dada la tradición nacional el hecho fue verdaderamente histórico.
 
@@ -150,4 +150,4 @@ Lo hacía blandiendo la bandera de la autonomía y entonces estalló una crisis 
 
 Nombra de rector a Rafael Clemente Arráiz, de vicerrector académico a Osvaldo de Sola, de secretario a Eduardo Vázquez. En marzo, el rector Arráiz renuncia y es sustituido por De Sola. Y así pasaron meses antes de que se normalizaran las actividades de la UCV, mientras la protesta estudiantil se extendía a otras universidades y a muchos liceos del país. De modo que al gobierno de Caldera le tocó enfrentar una crisis universitaria y estudiantil.
 
-En nuestro próximo programa continuaremos viendo el gobierno de Rafael Caldera y entraremos también en el gobierno de Carlos Andrés Pérez. Hoy llegamos hasta aquí. Habló para ustedes Rafael Arráiz Lucca. Me acompaña en la producción Inmaculada Sebastiano y en el control técnico está Giancarlo Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba RafaelArraiz. Como siempre ha sido un gusto hablar para ustedes.
+En nuestro próximo programa continuaremos viendo el gobierno de Rafael Caldera y entraremos también en el gobierno de Carlos Andrés Pérez. Hoy llegamos hasta aquí. Habló para ustedes Rafael Arráiz Lucca. Me acompaña en la producción Inmaculada Sebastiano y en el control técnico está Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba RafaelArraiz. Como siempre ha sido un gusto hablar para ustedes.

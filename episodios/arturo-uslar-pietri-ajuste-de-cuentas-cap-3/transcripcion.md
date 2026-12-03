@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/arturo-uslar-pietri-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arturo-Uslar-Pietri-ajuste-de-cuentas--Cap-3-ecsoku"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/12525662/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-04-17%2F717f3952b4cd6b4f1f9abacaad2f0890.m4a"
 palabras: 5483
-sha256_transcripcion: "f254778bc6507b972eabdd31b22b422ad1f6bd55569f51efa9c083fa4a54d82f"
+sha256_transcripcion: "aeeefe6a21788412fe3b911a1391bedaed740bed446cc015cb143baffde8fd49"
 ---
 
 # Arturo Uslar Pietri: ajuste de cuentas. Cap 3
@@ -70,11 +70,11 @@ En la próxima parte del programa vamos a seguir revisando con Uslar sus opinion
 
 ## Venezuela: orígenes, rentismo y carácter nacional
 
-En la parte anterior del programa estuvimos viendo las opiniones de Uslar sobre Venezuela, la Venezuela colonial y la Venezuela precolombina, la Venezuela de los aborígenes que estaban aquí cuando llegaron los europeos. Y él venía diciendo, refiriéndose a Venezuela, que esto no era México ni el Perú, ni siquiera lo que llegó a hacer Bogotá. Yo le digo: se parecía a la situación de la Argentina.
+En la parte anterior del programa estuvimos viendo las opiniones de Uslar sobre Venezuela, la Venezuela colonial y la Venezuela precolombina, la Venezuela de los aborígenes que estaban aquí cuando llegaron los europeos. Y él venía diciendo, refiriéndose a Venezuela, que esto no era México ni el Perú, ni siquiera lo que llegó a ser Bogotá. Yo le digo: se parecía a la situación de la Argentina.
 
 Y él me responde lo siguiente: "Sí, tiene algún parecido, aunque la Argentina tuvo la vinculación con el Perú y eso significó mucho, y con el Atlántico. Pero a la Argentina no fueron a buscar el dorado nunca, fueron a buscar el camino para entrar al Perú; en cambio, en Venezuela, desde el principio se estuvo buscando tesoros, buscando riqueza, buscando el dorado.
 
-"Curiosamente se buscaban minas en un país que no era minero. Se buscó oro y no se encontró en grandes cantidades. No hubo una riqueza aurífera que se explotara durante la colonia. ¡No hubo betas! Además nosotros hablamos de Venezuela con mucha facilidad. Venezuela no era sino una parte mínima del territorio, la parte occidental del Cabo Codera.
+"Curiosamente se buscaban minas en un país que no era minero. Se buscó oro y no se encontró en grandes cantidades. No hubo una riqueza aurífera que se explotara durante la colonia. ¡No hubo vetas! Además nosotros hablamos de Venezuela con mucha facilidad. Venezuela no era sino una parte mínima del territorio, la parte occidental del Cabo Codera.
 
 "Por eso hubo dos colonizaciones distintas y dos regímenes coloniales distintos. La primera vez que aquí hubo una administración que cubría el país entero fue 60 o 70 años antes de la independencia. Ese no es el caso en ningún país latinoamericano. Insisto, esto no era México ni el Perú. Cuando los españoles llegaron aquí no había una ciudad en ninguna parte, no había estructura en ningún lugar, no había ni siquiera un nombre en conjunto… El país no existía como país.
 
@@ -194,4 +194,4 @@ Y en el próximo programa, que será el capítulo cuarto y último, comenzaremos
 
 Hasta aquí es El Venezolano de hoy, el tercer capítulo de la conversación con Arturo Uslar Pietri, ajuste de cuentas.
 
-Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho; en la dirección técnica, Fernando Camacho y Giancarlo Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz arroba hotmail.com y en Twitter, arroba Rafael Arraiz. Este ha sido el tercer capítulo, como venía diciendo, de esta serie de cuatro que culminará en el próximo, con esta larga conversación sostenida con Arturo Uslar Pietri a sus 94 años, incluso un mes antes de morir en el año 2001. Hasta nuestro próximo encuentro. ¡Suscríbete!
+Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho; en la dirección técnica, Fernando Camacho y Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz arroba hotmail.com y en Twitter, arroba Rafael Arraiz. Este ha sido el tercer capítulo, como venía diciendo, de esta serie de cuatro que culminará en el próximo, con esta larga conversación sostenida con Arturo Uslar Pietri a sus 94 años, incluso un mes antes de morir en el año 2001. Hasta nuestro próximo encuentro. ¡Suscríbete!

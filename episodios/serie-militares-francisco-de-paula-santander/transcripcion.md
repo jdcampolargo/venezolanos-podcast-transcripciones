@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-francisco-de-paula-santander"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Francisco-de-Paula-Santander-e13jevd"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/36338093/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-06-28%2F6e717c6497df00ce9bf51b0e33a98083.m4a"
-palabras: 5646
-sha256_transcripcion: "ecb9771904015945b6f8325c461e38fb2af7799b2a8b6223335c5f31e236139f"
+palabras: 5647
+sha256_transcripcion: "5978ec9b9327ce27b8363f9bcbfb357e95acff81771ed2bf7d11fc3ab6b33520"
 ---
 
 # Serie Militares. Francisco de Paula Santander.
@@ -32,9 +32,9 @@ Recordemos que en Nueva Granada, sin haber alcanzado la independencia plena, gue
 
 ¿Por qué? Castillo y Rada y Bolívar no se ponen de acuerdo, y los seguidores de Castillo permanecen en La Grita sin acompañar a Bolívar hasta Caracas en agosto de 1813, sino que se quedan en el cantón de La Grita y Cúcuta. Ahí está Santander, de modo que su participación en la Campaña Admirable es hasta La Grita. Luego, en los años 1814 y 1815, está a las órdenes del general Custodio García Rovira, ya en grado de coronel, y son derrotados por los realistas en la batalla de Cachirí, donde fallecieron cerca de mil republicanos, salvándose unos pocos, quizás treinta, que logran refugio en los llanos de Casanare y en Arauca.
 
-Luego Santander enfrenta las batallas del Acauya de Cáqueza y Guachiría, donde estuvo a las órdenes de Manuel Cervier o Cervés. En esta zona llanera será entre relación con José Antonio Páez, como ya antes lo ha hecho con Simón Bolívar, en 1813. Los tres años siguientes estará Santander batallando en suelo venezolano en distintas circunstancias, como veremos de inmediato.
+Luego Santander enfrenta las batallas del Acauya de Cáqueza y Guachiría, donde estuvo a las órdenes de Manuel Cervier o Cervés. En esta zona llanera entra en relación con José Antonio Páez, como ya antes lo ha hecho con Simón Bolívar, en 1813. Los tres años siguientes estará Santander batallando en suelo venezolano en distintas circunstancias, como veremos de inmediato.
 
-Están reunidos en Trinidad y Arichuna los restos del ejército de García Rovira, el de Páez y los de la República de Casanare. El 16 de septiembre de 1816 viene lugar al famoso Motín de Arichuna. ¿Qué es esto? Recordemos lo siguiente.
+Están reunidos en Trinidad y Arichuna los restos del ejército de García Rovira, el de Páez y los de la República de Casanare. El 16 de septiembre de 1816 tiene lugar el famoso Motín de Arichuna. ¿Qué es esto? Recordemos lo siguiente.
 
 El teniente coronel Páez viene de ganar las batallas de Mantecal y El Yagual y su ascendencia sobre la tropa sigue creciendo. Por su parte, el ejército patriota de la pequeña República de Casanare está al mando de Francisco de Paula Santander y allí han elegido un presidente incluso que se llama Fernando Serrano. No obstante, el liderazgo natural de los llaneros lo tiene Páez y la tropa decide elegirlo para comandarla.
 
@@ -48,7 +48,7 @@ Un factor determinante de las victorias patriotas que vendrán, entre ellas la d
 
 Es una nueva decisión de Mariño frente al mando de Bolívar, cosa que ocurrió en varias oportunidades, y en 1818 a Santander lo tenemos batallando en Calabozo, Sombrero, Semén u Ortiz y Rincón de los Toros. De hecho, él está con Bolívar el 16 de abril de 1818. Estos hechos han sido relatados por el propio Bolívar en el Diario de Bucaramanga, cuando se los relata a Luis Perú de la Croix, y también han sido relatados por el general Páez en su autobiografía.
 
-Y ambas versiones coinciden en lo siguiente: los realistas estaban buscando el lugar del descanso de Bolívar en Suamaca, colgada de una mata, un árbol. Y lo hallaron gracias a la confidencia forzada de alguien que conocía su paradero. Los realistas atraparon a alguien y lo obligaron mediante métodos de tortura para confesar dónde estaba Bolívar, y estaban dialogando, Bolívar y Santander; Bolívar se estaba calzando las botas sentado en la hamaca.
+Y ambas versiones coinciden en lo siguiente: los realistas estaban buscando el lugar del descanso de Bolívar en su hamaca, colgada de una mata, un árbol. Y lo hallaron gracias a la confidencia forzada de alguien que conocía su paradero. Los realistas atraparon a alguien y lo obligaron mediante métodos de tortura para confesar dónde estaba Bolívar, y estaban dialogando, Bolívar y Santander; Bolívar se estaba calzando las botas sentado en la hamaca.
 
 Comenzó una descarga que casi da con la vida de ambos, y de Pedro Meriseño Méndez, que estaba por allí, y de Diego Ibarra, que también estaba por ahí. Felizmente ninguno fue alcanzado por los disparos; los favoreció la oscuridad nocturna y lograron escapar a pie hasta que al amanecer hallaron unos caballos con los que poder volver al campamento y guarecerse. Los realistas estaban dominando los llanos centrales y Bolívar, que no lograba vencerlos, va a buscar refugio en Angostura, adonde llega impetuoso el 5 de junio de 1818, entre tanto Mariño y Bermúdez ganan y pierden escaramuzas en Oriente cada uno por su lado, ya que estaban distanciados una vez más.
 

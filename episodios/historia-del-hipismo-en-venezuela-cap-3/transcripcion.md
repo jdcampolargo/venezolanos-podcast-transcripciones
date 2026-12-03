@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-hipismo
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Hipismo-en-Venezuela--Cap-3-e7vdm8"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7369864/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F7a99db4091cbe92f2e3da767d58e8e33.m4a"
 palabras: 5036
-sha256_transcripcion: "8ff48a894da8c50cbed91b850ed32658c80a5ebb16708f6b998f78ce9270b378"
+sha256_transcripcion: "0865aea3945de3d729102da5163ecc0da606545100db094529447cc733dc5690"
 ---
 
 # Historia del Hipismo en Venezuela. Cap 3
@@ -32,7 +32,7 @@ Sabemos, por otra parte, que los Casanova, al recuperar el terreno donde estaba 
 
 También conviene recordar que la primera urbanización moderna que hubo en nuestra capital fue El Paraíso. Esa urbanización fue concebida por la empresa Tramvías de Caracas, esa empresa la manejaba el gerente Eugenio Mendoza Goiticoa, padre de los hermanos Mendoza Goiticoa, Eugenio, Carlos, Pedro, Eduardo, etcétera. Esa compañía Tramvías de Caracas compra la hacienda Trapiche de la familia Heche Suría en 1891, estaba ubicada cruzando el río Guaire.
 
-Estaba en las afueras de la ciudad, tan en las afueras que había que cruzar el río. Allí se trazan las dos primeras avenidas de El Paraíso, la avenida El Ejército y la avenida El Paraíso, y el primer edificio de importancia que se construye allí es el edificio para una exposición industrial que después de ocurrida la exposición industrial pasa a manos de las hermanas del Colegio San José de Tarbes. Allí, hasta el sol de hoy, está el Colegio San José de Tarbes del Paraíso, inaugurado el edificio en el año 1895. El pase a hacer colegio ocurrió unos pocos años después.
+Estaba en las afueras de la ciudad, tan en las afueras que había que cruzar el río. Allí se trazan las dos primeras avenidas de El Paraíso, la avenida El Ejército y la avenida El Paraíso, y el primer edificio de importancia que se construye allí es el edificio para una exposición industrial que después de ocurrida la exposición industrial pasa a manos de las hermanas del Colegio San José de Tarbes. Allí, hasta el sol de hoy, está el Colegio San José de Tarbes del Paraíso, inaugurado el edificio en el año 1895. El pase a ser colegio ocurrió unos pocos años después.
 
 En sus primeros años el colegio era un internado, ya que esto quedaba muy lejos del centro de Caracas, que era donde la mayor parte de las familias que podían o que querían que sus hijas estudiaran en un colegio católico como el Colegio San José de Tarbes, de modo que el colegio en su inicio fue un colegio internado.
 
@@ -48,11 +48,11 @@ Y desde allí anima a la junta directiva del Jockey Club para que compren los te
 
 Se reunieron los fondos entre los aficionados e integrantes del Jockey Club de Venezuela y compraron el terreno. Entonces el gobernador de Caracas ordenó el traslado de la tribuna inglesa de Sabana Grande a los nuevos terrenos de El Paraíso y comenzaba otra etapa en la historia del hipismo en Venezuela. El Hipódromo del Paraíso. Vamos a organizar la relación de los hechos en este hipódromo por etapas, esas etapas se van a corresponder con el funcionamiento.
 
-Hay una primera etapa en la que el hipódromo funciona de 1908 a 1914. Allí se suspenden las actividades hípicas durante siete años y viene una segunda etapa, que va de 1921 a 1928. En el año 28 de nuevo se suspenden las carreras y hay una tercera etapa donde ya no hay interrupciones, que va de 1932 a 1959. Que ocurre en el 59 se inaugura el gran hipódromo de La Rinconada y el hipódromo de El Paraíso cierra sus puertas.
+Hay una primera etapa en la que el hipódromo funciona de 1908 a 1914. Allí se suspenden las actividades hípicas durante siete años y viene una segunda etapa, que va de 1921 a 1928. En el año 28 de nuevo se suspenden las carreras y hay una tercera etapa donde ya no hay interrupciones, que va de 1932 a 1959. ¿Qué ocurre en el 59? Se inaugura el gran hipódromo de La Rinconada y el hipódromo de El Paraíso cierra sus puertas.
 
 Vamos a ver entonces la primera etapa. Dijimos antes que se había inaugurado en 1908 con la presencia del presidente de la República, el tachirense Cipriano Castro, y de la primera dama, doña Zoila Rosa de Castro. Lo acompañaba el factor esencial para aquel acontecimiento, Gustavo Sanabria, así como vicepresidente de la República Juan Vicente Gómez y la junta directiva del Jockey Club de Venezuela, que es la que retoma la actividad hípica.
 
-Va a estar presidida por Sanabria e integrada con un fanático y amante de los deportes, José Gil Fortul, también por Manuel Vicente Lander Gallegos, Celestino Martínez, Antonio Guzmán Blanco hijo, Eduardo Sucre, Germán Stelling, Félix Galavís y Manuel Corao. Hay varias crónicas sobre el evento en que ocurre ese 8 de febrero de 1908. Vamos a escoger un párrafo escrito por Manuel Jiménez, dice: "Un tupido matorral, cujíes y abundantes árboles cubrían la casi totalidad del campo, exceptuando la parte que daba frente a la tribuna, que era utilizada por los pocos que asistía en coche o en algunos quitrines, siendo uno de ellos el quitrín de Gustavo Sanabria, que era de los primeros en el campo".
+Va a estar presidida por Sanabria e integrada con un fanático y amante de los deportes, José Gil Fortoul, también por Manuel Vicente Lander Gallegos, Celestino Martínez, Antonio Guzmán Blanco hijo, Eduardo Sucre, Germán Stelling, Félix Galavís y Manuel Corao. Hay varias crónicas sobre el evento en que ocurre ese 8 de febrero de 1908. Vamos a escoger un párrafo escrito por Manuel Jiménez, dice: "Un tupido matorral, cujíes y abundantes árboles cubrían la casi totalidad del campo, exceptuando la parte que daba frente a la tribuna, que era utilizada por los pocos que asistía en coche o en algunos quitrines, siendo uno de ellos el quitrín de Gustavo Sanabria, que era de los primeros en el campo".
 
 En la próxima parte del programa continuaremos con esta festiva inauguración del hipódromo El Paraíso en 1908, ya regresamos. Decíamos antes que se inaugura el hipódromo en 1908 y decía Jiménez en su descripción, en la prensa, que faltaba mucho para que la pista y sus alrededores tuvieran un aspecto más profesional.
 
@@ -76,7 +76,7 @@ La suerte del hipismo en Venezuela durante la larga dictadura del general Gómez
 
 Y la poca información que se tiene es muy confusa. Sí sabemos que cada uno de estos años se disputó el clásico Presidente de la República, instituido por el general Gómez en 1910. También sabemos que fueron los ganadores Carabinero, Salor, Paso Doble y Fiel, pero no contamos con registros de otras carreras. Sabemos gracias a José Antonio Rodríguez Herrera que las temporadas se inauguraban en diciembre y cerraban en febrero y que constaban de 10 encuentros.
 
-También sabemos que ante las enormes dificultades económicas del Jockey Club este decidió donar el terreno del hipódromo de El Paraíso al gobierno nacional. Es un caso curioso y en 1910 lo recibe el gobierno nacional, lo adscribe al Ministerio de Fomento y pasa a denominarse Hipódromo Nacional. También sabemos que el primer intento de apuestas organizadas tuvo lugar en esta primera etapa del hipódromo de El Paraíso y fue, en la temporada 1912-1913, a instancias por el entusiasmo de José Gil Fortul.
+También sabemos que ante las enormes dificultades económicas del Jockey Club este decidió donar el terreno del hipódromo de El Paraíso al gobierno nacional. Es un caso curioso y en 1910 lo recibe el gobierno nacional, lo adscribe al Ministerio de Fomento y pasa a denominarse Hipódromo Nacional. También sabemos que el primer intento de apuestas organizadas tuvo lugar en esta primera etapa del hipódromo de El Paraíso y fue, en la temporada 1912-1913, a instancias por el entusiasmo de José Gil Fortoul.
 
 Y se juega la PUL, que era la práctica que trajo a Venezuela. Hay métodos desde Puerto Rico, donde él había experimentado con esta práctica, y las crónicas de la época señalan que fue un éxito, las PUL.
 

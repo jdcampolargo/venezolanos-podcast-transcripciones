@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/pedro-tinoco-cap-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Pedro-Tinoco--Cap-1-e1hlrlj"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/51096691/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F51096691%2F6ebdf0fec878bc6aa2996d138a7428fc.m4a"
 palabras: 5269
-sha256_transcripcion: "f90a79b9775c1a7a0df7e586bb26c9d575f9bd1cfd52fa555f964149e5916e7f"
+sha256_transcripcion: "592136931f6a91d956a8abc9c6d44ac264a89e101c39310777e327034ead0687"
 ---
 
 # Pedro Tinoco. Cap 1.
@@ -88,7 +88,7 @@ Ya regresamos. Bueno, el joven Tinoco, de quien venimos hablando, tiene 28 años
 
 De modo que durante 38 años, con algunos paréntesis que veremos en su momento, Tinoco fue actor principal de la banca venezolana y esto no cabe la menor duda. Y también en estos años de 1955 y 1956, el joven Tinoco va a formar parte de la junta directiva de la Empresa General de Seguros. Así lo testimonia quien era entonces su consultor jurídico Gustavo Planchart Manrique. En una breve semblanza inédita de Pedro Tinoco en ella también nos recuerda Planchart que durante la dictadura de Pérez Jiménez, Tinoco se mantuvo al margen en los asuntos públicos, enteramente dedicado al escritorio y las empresas donde representaba accionistas o él mismo lo era, como era el caso del Banco Mercantil y Agrícola.
 
-Por otra parte Gustavo Planchart Manrique e Enrique Delfino, según confiesa Alfredo Travieso Pardo, serán los amigos más cercanos que tuvo Tinoco y estamos ante un hombre que tuvo muchos amigos, de quien Travieso recuerda particularmente su sentido del humor. Su felicidad doméstica, casera, sus chistes, así como la afición de Tinoco por la equitación, particularmente por los caballos de paso que tenía en una hacienda que heredó su padre, llamada La Siria, en las inmediaciones de Guatire, esa era una hacienda cafetalera. Además recuerda Travieso Pardo su gusto por las armas antiguas, modernas, que coleccionaba y a la vez tenía una marcada afición por la pintura, de la que llegó a tener una buena colección, según refiere Travieso.
+Por otra parte Gustavo Planchart Manrique y Enrique Delfino, según confiesa Alfredo Travieso Pardo, serán los amigos más cercanos que tuvo Tinoco y estamos ante un hombre que tuvo muchos amigos, de quien Travieso recuerda particularmente su sentido del humor. Su felicidad doméstica, casera, sus chistes, así como la afición de Tinoco por la equitación, particularmente por los caballos de paso que tenía en una hacienda que heredó su padre, llamada La Siria, en las inmediaciones de Guatire, esa era una hacienda cafetalera. Además recuerda Travieso Pardo su gusto por las armas antiguas, modernas, que coleccionaba y a la vez tenía una marcada afición por la pintura, de la que llegó a tener una buena colección, según refiere Travieso.
 
 También recuerda su buen gusto para comer y cómo se reservaba tiempo para dormir reparadoramente. De modo que aquí tenemos unos datos personales, esos recuerdos de Travieso Pardo, y en el área laboral bancaria, poco tiempo después de haber ingresado a la junta directiva del Banco Mercantil y Agrícola como vocal suplente, el doctor Tinoco pasa a ser vocal principal.
 
@@ -138,4 +138,4 @@ La vocería de la institución se la repartían Mendoza, Machado Zuloaga, Nicome
 
 En ambos momentos está Tinoco defendiendo los valores que cree, ya investido de nueva condición porque ya entonces es el vicepresidente del Banco Mercantil y Agrícola, ya que el Chase Manhattan Bank ha comprado el 49% de sus acciones. Y también Tinoco, un hombre joven con muchas ganas de trabajar y destacarse, tiene 35 años en 1962. Hasta aquí el programa de hoy, faltan 30 años de la vida de Pedro Tinoco, va a morir en 1993 y estamos en 1962. Continuamos la semana que viene con el segundo capítulo de esta serie sobre la vida y obra de Pedro Tinoco. Epicentro y cambio.
 
-Habló para ustedes Rafael Arráiz Lucca, me acompaña en la producción Inmaculada Sebastiano y en la dirección técnica está Giancarlo Caravaggio. Me consiguen mi correo electrónico rafaelarraiz@hotmail.com y en Twitter, arroba Rafael Arraiz, como siempre ha sido un gusto hablar para ustedes en este primer capítulo de Pedro Tinoco. Epicentro y cambio.
+Habló para ustedes Rafael Arráiz Lucca, me acompaña en la producción Inmaculada Sebastiano y en la dirección técnica está Giancarlos Caraballo. Me consiguen mi correo electrónico rafaelarraiz@hotmail.com y en Twitter, arroba Rafael Arraiz, como siempre ha sido un gusto hablar para ustedes en este primer capítulo de Pedro Tinoco. Epicentro y cambio.

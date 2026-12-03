@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-12-e8cc1c"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7794156/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2Ffcada0884305bec6baf07a0f8db0f026.m4a"
 palabras: 5261
-sha256_transcripcion: "577b47d1bcce86b0c831de7bb07aef77e85ae4768bd519f896f08baa4103d87f"
+sha256_transcripcion: "baa48e3e6c8135758c334adde6a34822f2c4eda5055d462a64678e5d6daa5339"
 ---
 
 # Siglo XIX Venezolano. Cap 12.
@@ -102,7 +102,7 @@ Y a las elecciones de octubre de 1854 se presenta un solo candidato que reunía 
 
 Y el 20 de enero de 1855 José Gregorio Monagas entregaba el gobierno en manos del vicepresidente, que era Joaquín Herrera. Se iba a Barcelona, concluye su gobierno, que se recordará siempre por la abolición de la esclavitud, y volvía José Tadeo Monagas, su hermano mayor, a gobernar el período 1855-1859. Ese era el período que tenía que cumplir; ya veremos cómo eso no ocurrió.
 
-El 31 de enero de 1855 se juramenta José Tadeo Monagas en el templo de San Francisco en Caracas como presidente de la República para ese período constitucional 1855-1859. Era el séptimo presidente que gobernaba bajo la Constitución de 1830. Y el gabinete de Monagas se constituyó de la siguiente manera: Francisco Aranda en el Ministerio del Interior y en Relaciones Exteriores a Cinto Gutiérrez, y en Hacienda también, y Felipe Esteves en Guerra y Marina.
+El 31 de enero de 1855 se juramenta José Tadeo Monagas en el templo de San Francisco en Caracas como presidente de la República para ese período constitucional 1855-1859. Era el séptimo presidente que gobernaba bajo la Constitución de 1830. Y el gabinete de Monagas se constituyó de la siguiente manera: Francisco Aranda en el Ministerio del Interior y en Relaciones Exteriores a Jacinto Gutiérrez, y en Hacienda también, y Felipe Esteves en Guerra y Marina.
 
 El 23 de abril de 1856, un año después, el Congreso Nacional sancionó una ley de reorganización del territorio nacional que estableció 21 provincias. Esta ley le permitía, de manera temporal, al Presidente de la República nombrar a los gobernadores de las provincias, eliminando las diputaciones regionales hasta que unas nuevas elecciones lo eligieran. De tal modo que, después de la promulgación de la ley, el poder de Monagas era total.
 
@@ -160,7 +160,7 @@ Y ese día era recibido el general Páez, un aplauso prolongado en la Convenció
 
 Mientras tanto, el 20 de febrero de 1859 el comandante Tirso de la Berría toma el cuartel de Coro al frente de un contingente de hombres que abrazaban la bandera liberal y se hizo con el parque que estaba en el cuartel. Al día siguiente entregaron una proclama que culminaba exclamando "¡Viva el movimiento federalista de Coro! ¡Viva la Federación de todas las provincias de la República! ¡Viva el general Juan Crisóstomo Falcón, primer jefe del Movimiento Federalista Nacional!".
 
-Y los alzados tomaron dos goletas en la vela de Coro, se dirigieron a Curazao y en ellas regresaron, entre ellos Zamora y muchos otros liberales. El 22 de febrero ya Zamora estaba al frente del Ejército Federal de Occidente. De inmediato se le sumaron muchos hombres en rebeldía frente al gobierno de Castro, y el 25 se lanzó la proclama del Gobierno Provisional del Estado Independiente de Coro.
+Y los alzados tomaron dos goletas en La Vela de Coro, se dirigieron a Curazao y en ellas regresaron, entre ellos Zamora y muchos otros liberales. El 22 de febrero ya Zamora estaba al frente del Ejército Federal de Occidente. De inmediato se le sumaron muchos hombres en rebeldía frente al gobierno de Castro, y el 25 se lanzó la proclama del Gobierno Provisional del Estado Independiente de Coro.
 
 Entre tanto, Falcón en la isla de Santo Tomás, lo toma por sorpresa el alzamiento de la Berría y él y Zamora se viene hasta Curazao buscando estar más cerca de los acontecimientos. Ya la Guerra Federal había comenzado; nos dedicaremos a ella en el próximo programa, el programa número 13 de esta serie que venimos desarrollando. Hasta aquí el programa de hoy con el comienzo de la Guerra Federal en 1859, el 20 de febrero. Rafael Arráiz.
 

@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/los-del-podio-4-vasc
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-del-podio-4--Vasco-Szinetar-Gabaldn-e3pho6f"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/126459535/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-29%2F432867312-44100-2-ebe2b692af885.m4a"
 palabras: 5855
-sha256_transcripcion: "e88cb91b1cdd781752eea9493672b674404a25153e32976177ef78b004d49656"
+sha256_transcripcion: "096dd842ccf3e5a29408b8e9dc2546656f1ece4cea3653d9a45d95084cec7663"
 ---
 
 # Los del podio 4. Vasco Szinetar Gabaldón
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puede seguir en Instagram como @PisoLaCultural y también puede seguir la transmisión en vivo en www.mundovr.com.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puede seguir en Instagram como @PisoLaCultural y también puede seguir la transmisión en vivo en www.mundovr.com.
 
 Bienvenidos a Venezolanos, un programa sobre el país y su historia, en nuestra cuarta temporada de Los del Podio. Hoy tenemos el gusto, el placer y el honor de tener con nosotros a uno de los grandes fotógrafos venezolanos, Vasco Szinetar Gabaldón. Bienvenido, Vasco.
 
@@ -194,7 +194,7 @@ Sí.
 
 ¿Los recuerdas?
 
-Sí. Relato de tierra seca, de Ibor Cordido.
+Sí. Relatos de tierra seca, de Ivork Cordido.
 
 Ok. Hice un documental que se llama Los indios otis.
 
@@ -430,7 +430,7 @@ Sí. Y se formó una trifulca allí porque la persona que estaba, bueno, creó u
 
 Negativo.
 
-Entonces me llamaron el ministro Óscar Zambrano Urdaneta y Rafael. Y me dijeron: «Bueno, aquí se complicó esto». Entonces me preguntaron: «Bueno, ¿tú aceptarías ir con Thaía Rivero de presidenta y tú de director ejecutivo?»
+Entonces me llamaron el ministro Óscar Sambrano Urdaneta y Rafael. Y me dijeron: «Bueno, aquí se complicó esto». Entonces me preguntaron: «Bueno, ¿tú aceptarías ir con Thaía Rivero de presidenta y tú de director ejecutivo?»
 
 Yo le dije: «Pues claro, si yo lo que quiero es trabajar». Y entonces para mí fue una experiencia única porque Thaía venía de una de las grandes escuelas latinoamericanas de la gestión de museos, que fue la Galería de Arte Nacional. Y eso me permitió a mí aprender toda la cultura de museo sin tanta exposición.
 
@@ -544,7 +544,7 @@ Que es una mirada del silencio urbano, de la tristeza y melancolía urbana, dond
 
 Vale.
 
-Bueno, en los minutos que nos quedan, Vasco, háblanos de tu vida familiar. Tú estás casado con una diseñadora gráfica, con Cachalin Alaba. Tienes dos hijos músicos.
+Bueno, en los minutos que nos quedan, Vasco, háblanos de tu vida familiar. Tú estás casado con una diseñadora gráfica, con Kataliñ Alava. Tienes dos hijos músicos.
 
 Músicos.
 
@@ -552,13 +552,13 @@ Cuéntanos cómo ha sido eso.
 
 Yo tengo la suerte de estar casado con una mujer extraordinaria. Tengo ya casi 40 años.
 
-Siempre decías que te casaste con una etnia, porque es básica.
+Siempre decías que te casaste con una etnia, porque es vasca.
 
-Sí, es básica. Y, bueno, estoy feliz porque nosotros tenemos una relación de trabajo y de creación muy grande. Nosotros estamos todo el día trabajando juntos porque ella es una artista visual y, además de diseñadora, tiene una obra que está construyendo como artista.
+Sí, es vasca. Y, bueno, estoy feliz porque nosotros tenemos una relación de trabajo y de creación muy grande. Nosotros estamos todo el día trabajando juntos porque ella es una artista visual y, además de diseñadora, tiene una obra que está construyendo como artista.
 
-Y vivimos con mi hijo, ahorita el mayor, Anders, que además de contrabajista es artista visual. Y Mikkel, que está en Alemania, que es artista visual y es violinista, y toca en una orquesta, en la Filarmónica de Stuttgart.
+Y vivimos con mi hijo, ahorita el mayor, Ander, que además de contrabajista es artista visual. Y Mikel, que está en Alemania, que es artista visual y es violinista, y toca en una orquesta, en la Filarmónica de Stuttgart.
 
-Nosotros, vamos a decir, somos un taller, un taller de trabajo, porque nosotros estamos confrontando lo que hacemos todo el tiempo. Yo veo lo que hace Cachalin, Cachalin ve lo que es mío, veo lo que hace Anders, veo lo que hace Mikkel, ellos me ven a mí.
+Nosotros, vamos a decir, somos un taller, un taller de trabajo, porque nosotros estamos confrontando lo que hacemos todo el tiempo. Yo veo lo que hace Kataliñ, Kataliñ ve lo que es mío, veo lo que hace Ander, veo lo que hace Mikel, ellos me ven a mí.
 
 No, no, no, están retroalimentando todo el tiempo.
 

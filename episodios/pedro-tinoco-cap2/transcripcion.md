@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/pedro-tinoco-cap2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Pedro-Tinoco--Cap2-e1i03b6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/51432230/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F51432230%2Fcb62369fcd020ebc138b5615a43eca81.m4a"
 palabras: 5387
-sha256_transcripcion: "efac2ba03bf3d770b85b96419517331453ab7326647061157bddaf6dfdc9aaef"
+sha256_transcripcion: "4858d757226fdd06d6ebba9c825a5f7f6a92160215c3ada6066d2412f93366d0"
 ---
 
 # Pedro Tinoco. Cap2.
@@ -160,4 +160,4 @@ Bien, como vemos, no solo Andrade señala el protagonismo de Tinoco, sino tambi�
 
 Bien, hasta aquí este segundo capítulo de la vida y obra de Pedro Tinoco. En nuestro tercer y último programa de esta serie veremos los últimos años de su vida, sus últimas realizaciones y el final prematuro, porque Tinoco, al morir en 1993, es un hombre que entonces tenía apenas 65 años. Falleció el 30 de marzo de 1993.
 
-Bien, como siempre, ha sido un gusto hablar para ustedes. Soy Rafael Arráiz Lucca, me pueden conseguir en mi correo electrónico rafaelarraiz arroba hotmail.com y en Twitter, arroba rafaelarraiz. Me acompaña en la producción Inmaculada Sebastiano y en el control técnico está Giancarlo Caravaggio. Hasta nuestro próximo encuentro.
+Bien, como siempre, ha sido un gusto hablar para ustedes. Soy Rafael Arráiz Lucca, me pueden conseguir en mi correo electrónico rafaelarraiz arroba hotmail.com y en Twitter, arroba rafaelarraiz. Me acompaña en la producción Inmaculada Sebastiano y en el control técnico está Giancarlos Caraballo. Hasta nuestro próximo encuentro.

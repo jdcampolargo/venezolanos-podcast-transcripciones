@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/jose-maria-vargas"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Jos-Mara-Vargas-e6el2d"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5771789/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2F903b64250d35001faa90ddfd4e98104c.m4a"
 palabras: 5136
-sha256_transcripcion: "3536be37608b2b4d06e9780724e18d0128738b003ab5a85748b0c5f18e4b9b74"
+sha256_transcripcion: "aa24ed8a3da48bbad37ef4229664e2f724bcfd2240fbcbd63b9827e1f5645ca8"
 ---
 
 # José María Vargas
@@ -104,7 +104,7 @@ Como sabemos, Bolívar entra en desgracia, pero al general Páez le parece que l
 
 Muy bien, sobre este y otros temas continuaremos en la próxima parte del programa, cuando sigamos trabajando la vida y la obra de José María Vargas. Ya regresamos.
 
-Concluidos los cuatro años del primer gobierno de Juan Antonio Páez, de 1831 a 1835, Vargas continúa en sus tareas como profesor de la Universidad Central de Venezuela y como presidente de la Sociedad Económica de Amigos del País. Y entonces ocurre un hecho único en la historia de Venezuela: van a tener lugar las elecciones de segundo grado, por supuesto, del Congreso, voto indirecto y no universal. Solo votaban los hombres mayores de 21 años que supieran leer y escribir.
+Concluidos los cuatro años del primer gobierno de José Antonio Páez, de 1831 a 1835, Vargas continúa en sus tareas como profesor de la Universidad Central de Venezuela y como presidente de la Sociedad Económica de Amigos del País. Y entonces ocurre un hecho único en la historia de Venezuela: van a tener lugar las elecciones de segundo grado, por supuesto, del Congreso, voto indirecto y no universal. Solo votaban los hombres mayores de 21 años que supieran leer y escribir.
 
 Esas elecciones van a tener lugar en el segundo semestre de 1834, cuando tiene también lugar la campaña electoral. Se presentan varios candidatos: el general Páez, quien es presidente de la República, apoya la candidatura del general Carlos Soublette. Los hermanos Monagas apoyan la candidatura del general Santiago Mariño, y los comerciantes de Caracas apoyan la candidatura del doctor José María Vargas.
 

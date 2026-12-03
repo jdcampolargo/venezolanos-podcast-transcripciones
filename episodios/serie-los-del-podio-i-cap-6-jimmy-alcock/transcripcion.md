@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-6--Jimmy-Alcock-e1vnf5o"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/65829496/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F65829496%2Fee8e5dcff502dd07edac07c93e0a22ab.m4a"
 palabras: 6413
-sha256_transcripcion: "a29f34e8ae9a6f05067ce328271a1d4efccdfbec1816b6f96e0c56eff229aa88"
+sha256_transcripcion: "a6adf62743ceeb354c08f489b888ee9081374ec9c8ce6e3da7f9e6ef1037ad8c"
 ---
 
 # Serie Los del podio I. Cap 6. Jimmy Alcock
@@ -142,7 +142,7 @@ Jimmy, vamos a hablar entonces del edificio Altolar, 1964-1965, que es uno de lo
 
 Y había hecho un camino y un muro, pero los que compraron el terreno estaban empeñados, yo no hiciera un edificio, sino tres edificios exactamente iguales primeramente para más económicos, menos honorarios profesionales, eso fue la finalidad, ¿no? Pero yo no entré primero, no me caben tres, es una topografía muy fuerte.
 
-Sí, no me caben tres edificios y se los demostré. Yo les voy a hacer un planteamiento que se adapte al terreno, las condiciones del terreno, en el mismo tiempo yo estoy viendo la visión hermosa de Ávila, esto, o sea, la vista ya, eso te abre el camino, lo que tú quieres.
+Sí, no me caben tres edificios y se los demostré. Yo les voy a hacer un planteamiento que se adapte al terreno, las condiciones del terreno, en el mismo tiempo yo estoy viendo la visión hermosa del Ávila, esto, o sea, la vista ya, eso te abre el camino, lo que tú quieres.
 
 Claro, en un edificio que tiene una forma de bastón porque está adaptando a la curva. Es un bastón, es un bastón tal cual mismo. Yo no podía hacer más de cinco pisos en esa época, si hay en esa zona, entonces, y los apartamentos por dentro tienen hasta patios, bueno, extraordinarios.
 
@@ -154,7 +154,7 @@ Y Osvaldo Trejos se hizo en ellos todos porque eran apartamentos muy económicos
 
 No, los que Gego ahí, yo pasamos muchísimas horas allá en proyecto. ¿Qué hicimos? Que fue otra gran persona en Venezuela. Claro, sin duda. Bien, y después de Altolar viene el edificio Deaco del año 1967. Por algún motivo no lo ubico en el espacio, ¿es en El Rosal, en la avenida Venezuela?
 
-Ah, no. Sí, sí, sí, sí. Bueno, eso fue otro también porque también tenía sus indicaciones para apartamentos, ya con muy poca construcción y fue también un reto bien interesante, también porque yo sabía que a la hora de verdad se iban a convertir en oficinas, pero yo tenía que presentarlo como apartamento, como apartamiento, para que me lo probaran, ¿no?
+Ah, no. Sí, sí, sí, sí. Bueno, eso fue otro también porque también tenía sus indicaciones para apartamentos, ya con muy poca construcción y fue también un reto bien interesante, también porque yo sabía que a la hora de verdad se iban a convertir en oficinas, pero yo tenía que presentarlo como apartamento, como apartamiento, para que me lo aprobaran, ¿no?
 
 Claro. Pero, o sea, esos son todos los edificios pequeños, son los que son arquitectura. Los grandes son repeticiones. Ah, mira, ¿eso es un punto importante? Bueno, mira, es así, y esto cuando tú tienes seis pisos o siete meses, todo tú haces lo que te da la gana, como vamos a decir, como una obra escultórica, claro.
 
@@ -200,7 +200,7 @@ Tenías el Ávila. No estaba ahí, tenía árboles por detrás y otro edificio. 
 
 Claro, por eso es una edición más importante, toda estabas tratando de resolver allí. Bueno, mira, el problema siempre tiene que ver algo que te atrae y que la va a traer a gente que va a vivirlo. Sí, bueno, en la próxima parte del programa y las últimas seguimos hablando de la obra arquitectónica de Jimmy Alcock. Ya regresamos. En breve continúa, Venezolanos.
 
-Somos Unión Radio Cultural. ¿Estás escuchando Unión Radio Cultural? Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para algunas sugerencias sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Estamos de regreso con Venezolanos, somos Unión Radio Cultural. Estamos conversando con Jimmy Alcock.
+Somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para algunas sugerencias sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Estamos de regreso con Venezolanos, somos Unión Radio Cultural. Estamos conversando con Jimmy Alcock.
 
 Jimmy, estábamos hablando de las casas que has diseñado en su mayoría, ¿verdad? En Caracas, sí. He hecho también en la Antilla, Barbados, de ese tipo, pero Caracas. Mira, lo importante de los proyectos que uno hace, si uno lo hace en su propio país, conoce el clima, conoce las condiciones, conocer el tipo de construcción que se pueden hacernos.
 

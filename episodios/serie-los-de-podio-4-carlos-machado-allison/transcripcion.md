@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-de-podio-4
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-los-de-podio-4--Carlos-Machado-Allison-e3o3i9q"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/124946170/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-30%2F430833190-44100-2-3ae9abce35dc7.m4a"
 palabras: 5604
-sha256_transcripcion: "45d41f1d015c793e4676614eaf528e70b3f85f63e6006ce1c4a25e0ffe02b6d2"
+sha256_transcripcion: "667741d5760eb385df67555990047d84809e745b211b484b55a4ad8cc90f6cea"
 ---
 
 # Serie los de podio 4. Carlos Machado Allison
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.MundoVR.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia, en la cuarta temporada de Los del Podio.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.MundoVR.com. Bienvenidos todos a Venezolanos, un programa sobre el país y su historia, en la cuarta temporada de Los del Podio.
 
 Y hoy tenemos el gusto de tener en el estudio al doctor Carlos Machado Allison, individuo de número de la Academia de Ciencias Físicas, Matemáticas y Naturales, y además un profesional con una extensa y destacadísima carrera. Bienvenido, Carlos. Muchas gracias por la invitación.
 
@@ -42,7 +42,7 @@ México siempre fue como una suerte de refugio para los exiliados políticos lat
 
 De México se van a Colombia y en Colombia llegan a la casa, son alojados temporalmente por un pariente tuyo. ¿Sí? ¿Por quién?
 
-José Tomás Jiménez Arráez. Claro, por supuesto, un primo hermano de mi padre. Primo hermano de tu padre, en Bogotá.
+José Tomás Jiménez Arráiz. Claro, por supuesto, un primo hermano de mi padre. Primo hermano de tu padre, en Bogotá.
 
 Y en Bogotá, junto con mi tío Gustavo, tienen una librería y tratan de entrar en Venezuela. Desde antes ya lo habían intentado, pero obviamente con López Contreras lo expulsaron en este famoso barco, el Falke. Claro. No, no era el Falke, es la expulsión del otro barco.
 
@@ -98,7 +98,7 @@ Entonces ya era de tipo ecológico. Ya integraste también diversas instancias d
 
 Sí, creo que me tocó un período muy importante. Yo lo llamaría el período de oro de la investigación científica en Venezuela. ¿Cuál sería, Carlos? Este período que va de 1970 a 1984-1985, antes de que comience el declive de nuestra economía en el 83. Claro, el viernes negro. Ya la curva de crecimiento económico se va aplanando en el 77-78 y hace crisis.
 
-En ese período, todas las instituciones científicas y las universidades logran formar, en las mejores universidades del exterior, una generación de científicos que hoy están, en su mayoría —los que no han fallecido—, trabajando en universidades del exterior con mucho éxito. Algunos de ellos, como Rice, llegó a ser presidente del MIT.
+En ese período, todas las instituciones científicas y las universidades logran formar, en las mejores universidades del exterior, una generación de científicos que hoy están, en su mayoría —los que no han fallecido—, trabajando en universidades del exterior con mucho éxito. Algunos de ellos, como Reif, llegó a ser presidente del MIT.
 
 Ralph, o Rafael, creo que se llama, de la Universidad de Carabobo. El ingeniero Caraballo. Pero también fue de los que tuvieron becas, primero del Consejo de Desarrollo de la Universidad y posteriormente del programa de Gran Mariscal.
 

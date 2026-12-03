@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Mdicos-venezolanos--Maldonado--Herrera-Vegas-Toro--Rodrguez-Rivero-y-Rangel--Cap-4-e7vfnq"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7371962/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fffed793faf809658e618a22ebb9c87af.m4a"
 palabras: 4699
-sha256_transcripcion: "65582cd4843062fc0debc2e2362992b87271433cba87db62005bc412d29a2e06"
+sha256_transcripcion: "b489d8262b4f69072df8630fbd9f3f3a98d1c4572df44bdf5052fcffec8e0ad9"
 ---
 
 # Médicos Venezolanos. Maldonado, Herrera Vegas,Toro, Rodríguez Rivero y Rangel. Cap 4
@@ -104,7 +104,7 @@ También está publicada La primera trepanación craneana practicada, eso lo pub
 
 En una por sus saberes médicos y en otra por sus contribuciones muy particulares a la historia de la medicina en Venezuela, que le ha valido la calificación de pionero de la historiografía de este sector profesional de la vida venezolana. Hasta aquí los hechos de Plácido Daniel Rodríguez Rivero. Vamos a ver ahora un personaje prácticamente mitológico en Venezuela que es Rafael Rangel.
 
-Tenemos que decir que el doctor Rangel no fue doctor porque no se graduó de médico. Sin embargo, sus aportes y su personalidad fueron tan apreciados que uno lo consigue por donde lo busque en materia de medicina, sin haberse graduado, como vamos a advertir claramente. Me voy a basar en lo escrito nada menos que por Marcel Roche, ese gran médico venezolano, lo escrito por Marcel Roche sobre este trujillano nacido en Béticojoque el 25 de abril de 1877 y fallecido en 1909.
+Tenemos que decir que el doctor Rangel no fue doctor porque no se graduó de médico. Sin embargo, sus aportes y su personalidad fueron tan apreciados que uno lo consigue por donde lo busque en materia de medicina, sin haberse graduado, como vamos a advertir claramente. Me voy a basar en lo escrito nada menos que por Marcel Roche, ese gran médico venezolano, lo escrito por Marcel Roche sobre este trujillano nacido en Betijoque el 25 de abril de 1877 y fallecido en 1909.
 
 He dicho fallecido, pero es un error porque él se quitó la vida, se suicidó el 20 de agosto de 1909. Este hombre va a ser calificado por Roche como científico e investigador que se dedicó al estudio en las enfermedades tropicales. Dice Roche que era hijo de Eusebio Rangel y de Teresa Estrada y fue reconocido por su padre y criado por su madrastra.
 

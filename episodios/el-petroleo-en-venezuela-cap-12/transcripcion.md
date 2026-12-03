@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "economia-en-venezuela", "petroleo-y-energia-en
 url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venezuela-cap-12"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Petrleo-en-Venezuela--Cap-12-e7l053"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7028323/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F66081b0c2e625398b41e8b43e7ab0c38.m4a"
-palabras: 5255
-sha256_transcripcion: "ff24fbea9e0667512c9ae990c51f65b09b4d4a47c84097519a1eb730320a5439"
+palabras: 5256
+sha256_transcripcion: "c685e9fcf6ad9bf3ce8c25e9e06e04ead1f6042066e69906481c8f04f9dd3cf6"
 ---
 
 # El Petróleo en Venezuela. Cap 12
@@ -42,7 +42,7 @@ Estos son, entonces, los hechos durante ese primer gobierno de Caldera en materi
 
 Un destacado o destacadísimo economista, de origen alemán, británico, quien decía lo siguiente: "Los suministros petrolíferos mundiales no estarán asegurados ni para los próximos 20 años y ciertamente a precios harto diferentes de los actuales". De modo que Schumacher, muy distinto al corredor de la Fórmula 1 por cierto, tocaba la campana permanentemente sobre este asunto y casi nadie escuchaba el sonido de la campana. Sin embargo, los hechos estaban allí.
 
-Los datos estaban allí pero no se querían ver. Demos algunas cifras: en 1960 la demanda mundial de crudo era 19 millones de barriles por día. Doce años después, en 1972, había crecido a 44 millones diarios. Era un crecimiento enorme. Esta brecha entre la producción y el consumo se cerraba a pasos agigantados, con una gravante nada despreciable: alrededor del 35% de la producción mundial la aportaba el Medio Oriente y cerca del 60% de las reservas petrolíferas del planeta estaban allí.
+Los datos estaban allí pero no se querían ver. Demos algunas cifras: en 1960 la demanda mundial de crudo era 19 millones de barriles por día. Doce años después, en 1972, había crecido a 44 millones diarios. Era un crecimiento enorme. Esta brecha entre la producción y el consumo se cerraba a pasos agigantados, con un agravante nada despreciable: alrededor del 35% de la producción mundial la aportaba el Medio Oriente y cerca del 60% de las reservas petrolíferas del planeta estaban allí.
 
 De modo que la dependencia con respecto a esta región inestable del mundo, lejos de crecer, se venía incrementando. En la próxima parte del programa continuaremos con estos temas internacionales con incidencia directa en el petróleo venezolano. Ya regresamos.
 
@@ -72,9 +72,9 @@ El caso de Noruega es notable porque es un país con apenas 5 millones de habita
 
 En la próxima parte del programa veremos entonces ya el primer gobierno de Carlos Andrés Pérez y la industria petrolera venezolana y mundial. Ya regresamos. Decíamos en la parte anterior del programa que en esta nos ocuparíamos de ese primer gobierno de Carlos Andrés Pérez, qué tan importante fue para la política petrolera venezolana. Recordemos que Pérez, después de ganar las elecciones de diciembre de 1973, en medio de un torbellino de cambios en la manera como se hacían las campañas electorales en Venezuela, designa un gabinete ejecutivo ya asumiendo el poder.
 
-Y esto llamó la atención de mucha gente porque nombra a Carmelo Lauría en el Ministerio de Fomento, Agumercindo Rodríguez en la jefatura de Cordiplán, a Diego Arria en la Gobernación del Distrito Federal y la Presidencia del Centro Simón Bolívar. Y estos tres ministros que he señalado, ministros y gobernador, no provenían de Acción Democrática, lo que señalaba que su gabinete ejecutivo iba a tener personas diferentes a las que su partido le sugería. Y ese va a ser también el caso del Ministerio de Minas e Hidrocarburos. Él designa allí una persona a la que él no conoce, que se llama Valentín Hernández Acosta. ¿Por qué lo hacen?
+Y esto llamó la atención de mucha gente porque nombra a Carmelo Lauría en el Ministerio de Fomento, a Gumersindo Rodríguez en la jefatura de Cordiplán, a Diego Arria en la Gobernación del Distrito Federal y la Presidencia del Centro Simón Bolívar. Y estos tres ministros que he señalado, ministros y gobernador, no provenían de Acción Democrática, lo que señalaba que su gabinete ejecutivo iba a tener personas diferentes a las que su partido le sugería. Y ese va a ser también el caso del Ministerio de Minas e Hidrocarburos. Él designa allí una persona a la que él no conoce, que se llama Valentín Hernández Acosta. ¿Por qué lo hacen?
 
-Pues la primera respuesta es que no quiere nombrar al candidato natural de AD para ese cargo, que es Arturo Hernández Grisanti. ¿Por qué? Bueno, porque Hernández Grisanti estuvo siempre vinculado a Pérez Alfonzo y sus políticas, y Pérez quería diferenciar su política petrolera de la de Pérez Alfonzo o por lo menos no entregársela a él como habían hecho Betancourt y Leóni en los gobiernos anteriores de Acción Democrática.
+Pues la primera respuesta es que no quiere nombrar al candidato natural de AD para ese cargo, que es Arturo Hernández Grisanti. ¿Por qué? Bueno, porque Hernández Grisanti estuvo siempre vinculado a Pérez Alfonzo y sus políticas, y Pérez quería diferenciar su política petrolera de la de Pérez Alfonzo o por lo menos no entregársela a él como habían hecho Betancourt y Leoni en los gobiernos anteriores de Acción Democrática.
 
 Nosotros comenzamos a indagar entonces, bueno, quién le sugirió a Hernández Acosta y nuestra investigación da con un personaje muy importante que creemos que fue quien se lo sugirió, nada menos que Rómulo Betancourt. Betancourt había conocido en su exilio... ¿más que exilios? Su periplo europeo, después de dejar la presidencia, ese periplo que va desde 1964 a 1974 cuando regresa, y allá conoce a un funcionario de la embajada de Venezuela en Gran Bretaña, que no era otro que Valentín Hernández. Pero ese funcionario de la embajada era egresado de la primera promoción de ingenieros petroleros de la Universidad Central de Venezuela, la promoción de 1948, y eso avalaba las propuestas de Betancourt para designarlo a él.
 

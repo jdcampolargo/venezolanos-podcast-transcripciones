@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/arturo-uslar-pietri-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arturo-Uslar-Pietri-ajuste-de-cuentas--Cap-2-ecso32"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/12525090/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-04-17%2F306357836ceb17b450ecc98abc40dc43.m4a"
 palabras: 5640
-sha256_transcripcion: "c12be0df974aa58c7017e8a2beb905b8429b2dd89c64b9dfe6342028493de702"
+sha256_transcripcion: "7154e818df72829fae44c431cbd9dfd96dac5d020706fe04888895e88109c5bb"
 ---
 
 # Arturo Uslar Pietri: ajuste de cuentas. Cap 2
@@ -58,7 +58,7 @@ Y vuelvo y le pregunto: durante la presidencia de Medina, ¿el general López no
 
 Yo le digo: el general López era muy anticomunista. Y Uslar dice: “Mucho”. Y el general Medina era más bien... y él no me deja terminar y dice: “Era un hombre ecléctico y muy abierto. Comunista no era, claro”.
 
-Medina, y usted, ¿llegaron a conversar a fondo la posibilidad de hacer unas elecciones? Escuchen la respuesta: “Sí, como no. En esa época se habló de muchas posibilidades, pero el problema era complejo. Medina siempre me decía lo que le dije antes: ‘Arturo, mi padre peleó con un fusil contra Castro y ahora yo soy su sucesor’”.
+Medina, y usted, ¿llegaron a conversar a fondo la posibilidad de hacer unas elecciones? Escuchen la respuesta: “Sí, cómo no. En esa época se habló de muchas posibilidades, pero el problema era complejo. Medina siempre me decía lo que le dije antes: ‘Arturo, mi padre peleó con un fusil contra Castro y ahora yo soy su sucesor’”.
 
 Y empieza Uslar a pensar en voz alta sobre la situación y dice: “Medina era un hombre excelente. Un caso excepcional. ¡Un hombre de una gran limpieza de propósitos! No tenía odios”. Yo recuerdo cuando estábamos desterrados en Miami, una noche en una fiestica, yo estaba hablando con el general Medina y se acercó Irma, su mujer —se refiere a Irma Felizola de Medina— y se me quedó mirando y me dijo: “¿Usted sabe quién lo quiere a usted?” “¡No, Irma! ¿Quién?”, le repregunté. Y ella me dijo: “Pues ese señor con el que usted estaba hablando”.
 
@@ -74,7 +74,7 @@ Y sigue hablando Uslar en esta larga respuesta: “Medina ha sido el presidente 
 
 “A mí me pidieron que escribiera una frasecita para ponerla en su tumba, que creo que está todavía allí, y dice la frase: ‘Sirvió a su patria con su vida y después de muerto la sigue sirviendo con sus ejemplos’”.
 
-Una reya frase, realmente un gran homenaje de Uslar a Medina. Le pregunto entonces: ¿el golpe del 18 de octubre los tomó por sorpresa?, ¿no tenían noticias de lo que estaba tramándose? Usted era ministro de Relaciones Interiores, le digo yo a Uslar, y él responde: “No sabíamos la conspiración. Tal vez fue mejor así. Si hubiésemos tenido noticia, pues Medina hubiera tenido que tomar medidas represivas y hubiera quedado de otra forma en la historia. Pero claro, ese golpe le costó muy caro al país”.
+Una bella frase, realmente un gran homenaje de Uslar a Medina. Le pregunto entonces: ¿el golpe del 18 de octubre los tomó por sorpresa?, ¿no tenían noticias de lo que estaba tramándose? Usted era ministro de Relaciones Interiores, le digo yo a Uslar, y él responde: “No sabíamos la conspiración. Tal vez fue mejor así. Si hubiésemos tenido noticia, pues Medina hubiera tenido que tomar medidas represivas y hubiera quedado de otra forma en la historia. Pero claro, ese golpe le costó muy caro al país”.
 
 Le pregunto: ¿qué pasa con usted inmediatamente después del golpe? ¿Qué ocurre con usted? “Me ponen preso en la Escuela Militar. A los días me manda a llamar Balmér Rodríguez, que era ministro del Interior, y me dice: ‘Yo lamento mucho todo esto, Arturo. Usted sabe que lo aprecio mucho, pero para hacer una tortilla hay que romper los huevos’. Le contesté: ‘Bueno, con tal de que la tortilla salga bien’”.
 
@@ -122,7 +122,7 @@ Y comienzo diciendo lo siguiente: apenas llega al país, su amigo de infancia Ca
 
 Dice entonces Uslar acerca de su regreso: “Cuando me dejaron regresar, inmediatamente me vine a visitar a mis padres, a quienes tenía casi cinco años sin ver. Pasé un mes en Caracas y esos días fue a verme Miguel Moreno, viejo amigo de la universidad, secretario de la Presidencia entonces, me dijo que la Junta Militar veía con buenos ojos que yo regresara y me preguntó si quería una embajada”.
 
-“Le dije: ‘No, chico, estoy tratando de regresar a Venezuela y rehacer mi vida. ¿Cómo voy a aceptar un embargo y irme otra vez? Sería absurdo. Se los agradezco mucho, pero esta es la situación’. Entonces Carlos Eduardo Frías me invitó a trabajar con él en su publicidad y allí permanecí varios años”.
+“Le dije: ‘No, chico, estoy tratando de regresar a Venezuela y rehacer mi vida. ¿Cómo voy a aceptar una embajada e irme otra vez? Sería absurdo. Se los agradezco mucho, pero esta es la situación’. Entonces Carlos Eduardo Frías me invitó a trabajar con él en su publicidad y allí permanecí varios años”.
 
 Yo le digo: ¿quién sabe cuántas campañas publicitarias fueron obra suya? Y él responde: “Sí, claro. Además, en ARS había un clima o ambiente muy bueno, más que una oficina de trabajo; era una reunión de intelectuales, de gente refinada, de venezolanos preocupados”.
 
@@ -196,4 +196,4 @@ En 1985 aceptó la presidencia de la Comisión Presidencial para el Estudio del 
 
 Bien, hasta aquí el programa de hoy, hasta 1985. En los próximos dos programas seguiremos avanzando con la vida y obra de Arturo Uslar Pietri en esta larga entrevista que me concedió entre septiembre y diciembre del año 2000, y estos diálogos tuvieron lugar en su casa de La Florida, cuando Uslar ya era un anciano de 94 años, pero con la cabeza perfecta.
 
-Bien, ha sido como siempre un placer hablar para ustedes. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la dirección técnica Giancarlo Caravaggio. A mí me consiguen en mi correo electrónico rafaelarraiz arroba hotmail.com y en Twitter arroba rafaelarraiz. Hasta nuestro próximo encuentro, que sería el capítulo 3 de Arturo Uslar Pietri: ajuste de cuentas.
+Bien, ha sido como siempre un placer hablar para ustedes. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la dirección técnica Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz arroba hotmail.com y en Twitter arroba rafaelarraiz. Hasta nuestro próximo encuentro, que sería el capítulo 3 de Arturo Uslar Pietri: ajuste de cuentas.

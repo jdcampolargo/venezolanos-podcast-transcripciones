@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "ciencia-medicina-y-educacion-en-venezuela", "d
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-3-benjamin-scharifker"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio--Cap-3--Benjamn-Scharifker-e1uiopt"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/64626941/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F64626941%2Fb1d452c9b402b79ad58cb3523a04bb16.m4a"
-palabras: 6766
-sha256_transcripcion: "43b2dfe9455c0315c6af99d0253dd5617fe2c37ac137ff43639089864b5f9b14"
+palabras: 6767
+sha256_transcripcion: "bcd513ae84b84ccde41bccf37bcd89aaea1cc71505ec44fc27078957138490a9"
 ---
 
 # Serie Los del Podio I. Cap 3. Benjamín Scharifker
@@ -178,7 +178,7 @@ El doctor Scharifker es uno de los científicos venezolanos con mayor cantidad d
 
 ¿Cuál es la aplicación práctica? ¿Cómo llegó usted a esos aportes que ha venido haciendo? Bueno, como dije anteriormente, a mí me interesó desde muy temprano la ciencia como una forma de entender el mundo en el que vivo.
 
-Primero como una cuestión lúdica, porque sencillamente me parecían maravillosas las cosas que yo podía ver en un laboratorio y quería entenderlas, porque esas cosas ocurren así. Y eso me llevó a hacer el doctorado en cristalización, electrocristalización; o sea, cristalización inducida por campos eléctricos y por corrientes eléctricas, en donde entonces puede haber un líquido que se transforma en sólido o algo que está disuelto en solución se puede convertir en un cristal.
+Primero como una cuestión lúdica, porque sencillamente me parecían maravillosas las cosas que yo podía ver en un laboratorio y quería entenderlas, por qué esas cosas ocurren así. Y eso me llevó a hacer el doctorado en cristalización, electrocristalización; o sea, cristalización inducida por campos eléctricos y por corrientes eléctricas, en donde entonces puede haber un líquido que se transforma en sólido o algo que está disuelto en solución se puede convertir en un cristal.
 
 Eso tiene aplicaciones médicas, por ejemplo. Tiene aplicaciones importantísimas hoy en día en baterías, por ejemplo, tanto la batería de plomo, que la tenemos todos en los carros, como la batería de litio.
 

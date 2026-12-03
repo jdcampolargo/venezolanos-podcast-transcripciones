@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-hipismo
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Hipismo-en-Venezuela--Cap-5-e7ve6b"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7370379/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fa82e2a619f2a20b073c7b5555b0f0e9f.m4a"
 palabras: 4949
-sha256_transcripcion: "b1f680e8f46e1c0691fcf4d97d4163c89e6a16daed92c9db9c17f577985db06e"
+sha256_transcripcion: "d4fc285b4ee5bb83fa1dcfafc6315d1ee93da06c7bea656b83ad12db723f0933"
 ---
 
 # Historia del Hipismo en Venezuela. Cap 5
@@ -42,7 +42,7 @@ Entonces vemos que el primer presidente del INH será el teniente Fernández, ya
 
 Sabemos que hubo hipódromos en Aragua, a instancias del general Gómez. En 1913 se abre un óvalo en Aragua, en el sitio donde hoy en día está el Museo de la Aviación; ahí está el hipódromo. Y después se construye otro en 1926 y también hay referencia a otro hipódromo trazado ya en las décadas de los años 40, cuando Gómez había muerto, por supuesto, en las afueras de Maracay, pero tampoco lo tenemos precisado con detalle.
 
-En el Zulia, la afición hípica toma cuerpo a partir de la creación del hipódromo de Santa María en 1930. Este óvalo fue iniciativa del general Vicencio Pérez Soto, que era gran aficionado a la hípica y en aquel momento era el gobernador del Zulia durante la dictadura del general Gómez. Ese hipódromo de Santa María queda destruido después de un incendio en 1936 y les tomó 11 años reconstruirlo, y abre sus puertas de nuevo en 1947. Después, en el año 1948, entra en funciones otro hipódromo de Maracaibo que fue conocido como La Limpia.
+En el Zulia, la afición hípica toma cuerpo a partir de la creación del hipódromo de Santa María en 1930. Este óvalo fue iniciativa del general Vincencio Pérez Soto, que era gran aficionado a la hípica y en aquel momento era el gobernador del Zulia durante la dictadura del general Gómez. Ese hipódromo de Santa María queda destruido después de un incendio en 1936 y les tomó 11 años reconstruirlo, y abre sus puertas de nuevo en 1947. Después, en el año 1948, entra en funciones otro hipódromo de Maracaibo que fue conocido como La Limpia.
 
 También se le llamaba el hipódromo de Maracaibo. ¿Por qué se llamaba La Limpia? Bueno, porque quedaban las avenidas a La Limpia. Ese hipódromo entró en receso durante unos años de la dictadura de Pérez Jiménez por problemas de diversa índole y abrió sus puertas de nuevo en 1958, ya cuando despuntaba la democracia y el entusiasmo que trajo consigo el proyecto democrático. También muy pronto se hace evidente que el Hipódromo de La Limpia era insuficiente y comenzó el Instituto Nacional de Hipódromos a construir el hipódromo de Santa Rita, que abre sus puertas el 11 de noviembre de 1988 con la presencia del presidente de la República, el médico Jaime Lusinchi.
 

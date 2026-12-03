@@ -12,21 +12,21 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-10-ultimo-gobierna-la-izquierda-1999-2023"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-La-democracia-en-Venezuela--Cap-10-ltimo--Gobierna-la-izquierda-1999-2023-e26pea6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/73234182/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-6-10%2F338739027-44100-2-24fa6300917c5.m4a"
-palabras: 4971
-sha256_transcripcion: "15e11de2bd87b87b23f34929835105979d73fc2adc43d899f5e44e0dbb0beb24"
+palabras: 4970
+sha256_transcripcion: "7c59661fad798825ec52496a50507d2505e79a8739e774e2f6bfc9c64f1dd8bb"
 ---
 
 # Serie La Democracia en Venezuela. Cap 10 (último). Gobierna la izquierda (1999-2023).
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Gian Carlos Caravaggio. También puedes seguir la transmisión en vivo en mundour.com: busca la pestaña de radio en vivo, baja y dale clic en Unión Radio 90.3. Recuerda que nos puedes seguir en Arroba MundoURWeb y Arroba RadioEscuelaUR.
+Este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. También puedes seguir la transmisión en vivo en mundour.com: busca la pestaña de radio en vivo, baja y dale clic en Unión Radio 90.3. Recuerda que nos puedes seguir en Arroba MundoURWeb y Arroba RadioEscuelaUR.
 
 En este nuestro último capítulo sobre la democracia en Venezuela comenzamos con el proceso consultivo para la convocatoria de una Asamblea Nacional Constituyente. Ese proceso comenzó el 25 de abril de 1999 con una pregunta: ¿convoca usted a una Asamblea Nacional Constituyente con el propósito de transformar el Estado y crear un nuevo ordenamiento jurídico que permita el funcionamiento efectivo de una democracia social y participativa? Participó el 37,65 % de los electores y la abstención fue muy grande: 62,35 %. La Asamblea Nacional Constituyente que se elige decreta el 30 de agosto una emergencia legislativa y suspende la actividad del Congreso Nacional que se había electo en 1998.
 
 Y comienza a gobernar en lo que entonces la prensa llamó un congresillo, hasta que finalmente se aprueba la Constitución Nacional de 1999, que introduce cambios importantes en relación con la Constitución de 1961. Por ejemplo, desaparece la bicameralidad del Parlamento. El Parlamento pasa a llamarse Asamblea Nacional y tiene una sola cámara. Otro cambio: los militares pueden votar.
 
-El período presidencial se extiende a seis años con una reelección inmediata, mientras que el período de los diputados se mantiene en cinco años, hasta con dos reelecciones inmediatas. A los gobernadores y alcaldes se les extiende el período a cuatro años. La democracia que persigue el texto constitucional dice dejar de ser representativa y pasa a ser, entre comillas, participativa y protagónica, si reza el texto constitucional.
+El período presidencial se extiende a seis años con una reelección inmediata, mientras que el período de los diputados se mantiene en cinco años, hasta con dos reelecciones inmediatas. A los gobernadores y alcaldes se les extiende el período a cuatro años. La democracia que persigue el texto constitucional dice dejar de ser representativa y pasa a ser, entre comillas, participativa y protagónica, así reza el texto constitucional.
 
 Por otra parte se debilita el control civil sobre el estamento militar en el momento en que se despoja al Poder Legislativo del análisis de los ascensos militares. Se establece la posibilidad de convocar a referendo revocatorio a mitad del mandato de todos los cargos electos por voluntad popular. Además la República pasa a llamarse República Bolivariana de Venezuela.
 

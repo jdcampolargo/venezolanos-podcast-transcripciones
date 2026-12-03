@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-1-rafael-cadenas"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-1--Rafael-Cadenas-e1u077h"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/64019121/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F64019121%2F7d444414441c9f60185522ae736e7a34.m4a"
-palabras: 3621
-sha256_transcripcion: "5fc475ebe315a6e79c4bf04602384b639ee02d9598293d072a74287f73de8569"
+palabras: 3619
+sha256_transcripcion: "9cbc8008fe32f1fdd796e80bbaa475ec03dd0e2d9b8069cfafcbe316fdc56596"
 ---
 
 # Serie Los del podio I. Cap 1. Rafael Cadenas
@@ -64,9 +64,9 @@ Estoy seguro... que esto es una revelación. Bueno, por poco tiempo sí porque l
 
 Pero también poetas franceses. También poesía francesa, es... porque algunos escribían poemas en prosa y Ramos Sucre nosotros podemos considerarlo a la par de ellos. Claro, ¿de acuerdo? Porque esa es una forma como muy francesa, ¿no? Incluso en mí influyó bastante Henri Michaux, que me... en cierto modo yo cambié el estilo. ¿Influenciado por Michaux? Influenciado por Michaux, pero después de Falsas maniobras.
 
-Porque Falsas maniobras es del año 1966 y se produce un hiato de 11 años porque lo que viene después es de 1977, que es Intemperie. Ahí en el medio está probablemente la influencia de mi yo, pero vamos a hacer una pausa. Rafael, quédate con esta idea en la cabeza y ya regresamos. Volvemos en nuestra conversación con Rafael Cadenas.
+Porque Falsas maniobras es del año 1966 y se produce un hiato de 11 años porque lo que viene después es de 1977, que es Intemperie. Ahí en el medio está probablemente la influencia de Michaux, pero vamos a hacer una pausa. Rafael, quédate con esta idea en la cabeza y ya regresamos. Volvemos en nuestra conversación con Rafael Cadenas.
 
-Rafael, habíamos hablado de esa etapa en la que va de Falsas maniobras a Intemperie y Memorial. En Falsas maniobras, Los cuadernos del destierro, tú tienes un verso bíblico discursivo muy musical; después se produce algo, una poesía más escueta, más resumida. Allí me decías que en el medio está la influencia de mi yo, probablemente, ¿no? Sí. Pero Los cuadernos del destierro, más bien... La influencia fue de Saint-John Perse.
+Rafael, habíamos hablado de esa etapa en la que va de Falsas maniobras a Intemperie y Memorial. En Falsas maniobras, Los cuadernos del destierro, tú tienes un verso bíblico discursivo muy musical; después se produce algo, una poesía más escueta, más resumida. Allí me decías que en el medio está la influencia de Michaux, probablemente, ¿no? Sí. Pero Los cuadernos del destierro, más bien... La influencia fue de Saint-John Perse.
 
 De Saint-John Perse, que por cierto nació en una isla del Caribe. Sí, creo que nació en Guadalupe o Martinica, una de las dos. Yo no recuerdo cuál, pero pasamos por alto el período de Barquisimeto cuando formábamos un pequeño grupo con pretensiones literarias. Eso fue con Salvador Garmendia, que fue el que me ayudó muchísimo en cuanto a la lectura. Porque solíamos encontrarnos en la Plaza de Altagracia todas las noches y leíamos en alta voz.
 

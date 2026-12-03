@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "independencia-de-venezuela", "economia-en-vene
 url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1728-1830-guipuzcoana-e-independencia-cap-11"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1728-1830--Guipuzcoana-e-Independencia--Cap-11-e6or1p"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6105593/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fe3fc29c7c6e71aae49d131a726ef83d4.m4a"
-palabras: 5325
-sha256_transcripcion: "0671bc744822106e8e7952e5e93484243f4c788ad2032d28bfb7585745bac292"
+palabras: 5327
+sha256_transcripcion: "4ee6824d2e23a265364f3b7dbadb9761bbf097e43373e647fc3889d65ddc8f8d"
 ---
 
 # Venezuela: 1728-1830. Guipuzcoana e Independencia. Cap 11
@@ -30,7 +30,7 @@ Al punto que Diamond concluye en que las enfermedades fueron un factor de muerte
 
 Podemos llamarla la guerra de guerrillas. Por ejemplo, José Tadeo Monagas, quien entonces era muy joven, vence en San Diego de Cabrutica a una escuadra realista; pierde Empañas Negras y vence en San Diego, como les acabo de decir, de Cabrutica. Manuel Sedeño ocupa la zona del Orinoco.
 
-Son movimientos de pequeños ejércitos de varios actores que se unen y se separan, vuelven a unir y se dan vueltas, y van despejando territorios. Esta práctica de guerra de guerrillas la estudió estupendamente Clémont-Thibaud, un profesor francés cuya tesis doctoral se titula "República en armas: los ejércitos bolivarianos de la guerra de independencia, Colombia y Venezuela". Y Thibaud señala el punto de inflexión que se produce en 1815 luego de la derrota de Urica. De este movimiento de guerra de guerrillas que sobrevive a la derrota de Urica forman parte, como dijimos antes, Sedeño, Manuel Sedeño, Jesús Barreto, Francisco Vicente Parejo, Pedro Saraza, José Miguel Guanaguanay y el que nombramos al principio, José Tadeo Monagas.
+Son movimientos de pequeños ejércitos de varios actores que se unen y se separan, vuelven a unir y se dan vueltas, y van despejando territorios. Esta práctica de guerra de guerrillas la estudió estupendamente Clément Thibaud, un profesor francés cuya tesis doctoral se titula "República en armas: los ejércitos bolivarianos de la guerra de independencia, Colombia y Venezuela". Y Thibaud señala el punto de inflexión que se produce en 1815 luego de la derrota de Urica. De este movimiento de guerra de guerrillas que sobrevive a la derrota de Urica forman parte, como dijimos antes, Sedeño, Manuel Sedeño, Jesús Barreto, Francisco Vicente Parejo, Pedro Zaraza, José Miguel Guanaguanay y el que nombramos al principio, José Tadeo Monagas.
 
 Hay otro factor clave en la guerra de guerrillas: obviamente va a ser José Antonio Páez en Arauca, Casanare, Apure y Barinas. Esos son los predios en los que se está moviendo Páez y, de hecho, el 29 de enero de 1815 derrota en Guadualito a los realistas y regresa a su refugio en el Casanare. Luego, en noviembre, al final de ese mismo año, lo hallamos en Barinas con su escuadrón de 200 lanceros, los famosos lanceros de Páez, y allí integra el ejército de Joaquín Ricaurte.
 
@@ -82,7 +82,7 @@ En ese momento recuerden ustedes a aquella proclama que le atribuye al faccional
 
 Bueno, en nuestra historia los hechos que van a ocurrir ahora tienen que ver de nuevo con el general Páez; nos referimos a la victoria en Mata de Miel, que ocurre el 16 de febrero de 1816. Recordemos que Páez está en La Resistencia y decide quedarse en sus predios, y se separa entonces del coronel Joaquín Ricaurte, quien opta por regresar al Casanare. Páez se queda en sus predios, en territorio venezolano, y el 16 de febrero en Mata de Miel vence al coronel realista Francisco López en combate nocturno.
 
-Al amanecer, la victoria patriótica era evidente. No solo fue sustancial la cantidad de pertrechos que Páez se adueñó, sino que se hizo de 3.000 caballos de la fuerza realista, lo que le dio un nuevo aire a su ejército. No solo los derrotó, sino que lo que obtuvo de la derrota fue un cambio de tercio y una vuelta de tuerca importante en el desarrollo de las hazañas bélicas de José Antonio Páez. De allí, después de esta victoria, es ascendido al grado de teniente coronel y la autoridad que él tenía sobre su tropa ya era cada vez mayor.
+Al amanecer, la victoria patriótica era evidente. No solo fue sustancial la cantidad de pertrechos de que Páez se adueñó, sino que se hizo de 3.000 caballos de la fuerza realista, lo que le dio un nuevo aire a su ejército. No solo los derrotó, sino que lo que obtuvo de la derrota fue un cambio de tercio y una vuelta de tuerca importante en el desarrollo de las hazañas bélicas de José Antonio Páez. De allí, después de esta victoria, es ascendido al grado de teniente coronel y la autoridad que él tenía sobre su tropa ya era cada vez mayor.
 
 Ahora comenzaba: ya no era autoridad solamente sino prácticamente una leyenda, la leyenda del general Páez, que ya se estaba haciendo famosa. En la próxima parte del programa veremos la expedición de los Cayos, del 31 de marzo de 1816. Ya regresamos.
 
@@ -98,15 +98,15 @@ De modo que allí el azar jugó a favor de Bolívar y se salvó de chiripa. Buen
 
 La pretensión que tienen es temeraria porque las fuerzas realistas en Venezuela son muy superiores a 200 hombres, de modo que el fracaso estaba cantado, pero veamos los hechos. De esa expedición forman parte, además de Bolívar, Santiago Mariño, Piar, Gregor MacGregor. A José Francisco Bermúdez, que estaba en el exilio en Haití, Bolívar expresamente le impide embarcarse.
 
-Recordemos que ya habían tenido un problema muy serio en el que Bermúdez casi mata a Bolívar y pues no había un avenimiento o la antipatía era mutua. También está en la expedición Carlos Sublet, José Antonio Anzoátegui, Bartolomé Salom, Ambrosio Plaza, Pedro Briceño Méndez y el general franco-prusiano Ducoudray-Holstein, quien provenía del sitio de Cartagena.
+Recordemos que ya habían tenido un problema muy serio en el que Bermúdez casi mata a Bolívar y pues no había un avenimiento o la antipatía era mutua. También está en la expedición Carlos Soublette, José Antonio Anzoátegui, Bartolomé Salom, Ambrosio Plaza, Pedro Briceño Méndez y el general franco-prusiano Ducoudray-Holstein, quien provenía del sitio de Cartagena.
 
 El curazoleño animador de la aventura, Luis Brión, es así como se hacen a la mar siete goletas. Pero antes de eso Bolívar reúne un consejo y tiene que ejercer su autoridad de nuevo, es decir, le ruega, les ordena, que haya unidad de mando en torno a él. Antes de llegar a Juan Griego, en Margarita, libran un breve combate naval frente a los islotes de Los Frailes. Esto hoy en día sería enfrente de Playa El Agua y de Playa Parguito; allí, en frente de estas tres playas, se dio ese breve combate naval.
 
-Llegan a Margarita finalmente, y están allí hasta el 31 de mayo cuando van hacia Carúpano. Cuando llegan a Carúpano, empiezan a atribuir tareas: Mariño es enviado a tomar Güiria, Piar es destinado a Maturín y Bolívar envía mensajes a los que ya estaban en tierra firme resistiendo desde hace años. Me refiero a Monagas, Saraza, Sedeño y Rojas.
+Llegan a Margarita finalmente, y están allí hasta el 31 de mayo cuando van hacia Carúpano. Cuando llegan a Carúpano, empiezan a atribuir tareas: Mariño es enviado a tomar Güiria, Piar es destinado a Maturín y Bolívar envía mensajes a los que ya estaban en tierra firme resistiendo desde hace años. Me refiero a Monagas, Zaraza, Sedeño y Rojas.
 
 Los mensajes es notificándoles la llegada. En Margarita, como dijimos, había sido reconocido como Jefe Supremo Simón Bolívar el 7 de mayo, de modo que su autoridad estaba ratificada. El primero de julio se decide mover hacia Ocumare de la Costa, y allá llega el 6 de julio.
 
-De allí avanza Carlos Sublet a tomar los valles de Aragua y Morales lo advierte. Bolívar, por su parte, ve que la situación es muy precaria y, ante la posibilidad de perder la vida, corre y se embarca de nuevo y va hacia Bonaire, a donde llega el 15 de julio. Allí se reúne con Brión y deciden intentar otro desembarco.
+De allí avanza Carlos Soublette a tomar los valles de Aragua y Morales lo advierte. Bolívar, por su parte, ve que la situación es muy precaria y, ante la posibilidad de perder la vida, corre y se embarca de nuevo y va hacia Bonaire, a donde llega el 15 de julio. Allí se reúne con Brión y deciden intentar otro desembarco.
 
 Ese desembarco se va a intentar ahora en las playas de Choroní, Puerto Colombia, que es como se llama hoy el puerto de Choroní. No lo logran porque advierten que el puerto está ocupado por los españoles y se van hacia Chuao, pero a la playa de Chuao llegan y no hay nadie. Alzan velas y siguen hacia Güiria.
 
@@ -114,9 +114,9 @@ En Güiria Bolívar es culpado del fracaso por Mariño y es expulsado de Oriente
 
 Por su parte, en Güiria, Bermúdez, que había llegado porque Bolívar no le permitió la entrada y ya se ha sumado Bermúdez al ejército de Mariño, le lanza un sablazo a Bolívar que lo roza sin causarle daño, pero la animadversión entre Bermúdez y Bolívar ya era insostenible. La molestia de Bermúdez con Bolívar era muy grande. Bueno, esta junta reunida ante la expulsión de Bolívar tiene que nombrar un jefe supremo y nombran a Mariño, jefe supremo.
 
-Y a Bermúdez lo nombran segundo al mando, como vemos. La suerte había cambiado una vez más para Simón Bolívar, que ha tenido que irse en medio del mayor fracaso; ha perdido el mando y ha sido sustituido por Santiago Mariño. Han quedado en tierra, por su parte, Sublet y Gregor MacGregor, que están acosados en los valles de Aragua por los realistas y deciden regresar a Choroní.
+Y a Bermúdez lo nombran segundo al mando, como vemos. La suerte había cambiado una vez más para Simón Bolívar, que ha tenido que irse en medio del mayor fracaso; ha perdido el mando y ha sido sustituido por Santiago Mariño. Han quedado en tierra, por su parte, Soublette y Gregor MacGregor, que están acosados en los valles de Aragua por los realistas y deciden regresar a Choroní.
 
-Y otros se van al centro del país rumbo a Oriente, buscando unirse a los que sobreviven en mejores condiciones, que son Mariño y Bermúdez. Sublet y MacGregor van avanzando con pequeñas victorias y van sumando gente, y llegan a contar como un ejército de 2.000 soldados, que no está nada mal. Y es entonces cuando se enfrenta a Morales y a López, ya en Oriente, con el respaldo de Monagas, de Anzoátegui y de Sarasa.
+Y otros se van al centro del país rumbo a Oriente, buscando unirse a los que sobreviven en mejores condiciones, que son Mariño y Bermúdez. Soublette y MacGregor van avanzando con pequeñas victorias y van sumando gente, y llegan a contar como un ejército de 2.000 soldados, que no está nada mal. Y es entonces cuando se enfrenta a Morales y a López, ya en Oriente, con el respaldo de Monagas, de Anzoátegui y de Zaraza.
 
 Luego se le suma Piar con su ejército y entre todos le propinan una derrota a los realistas en El Juncal, el 26 de septiembre de 1816. Por su parte, Arismendi ha retomado a Margarita, Sedeño ha tomado Caicara del Orinoco y ocurre algo inesperado: que después de todas estas victorias hay una junta de los patriotas y deciden llamar a Bolívar para que asuma la conducción del proceso. Parece que los pleitos entre ellos, las diatribas permanentes entre todos, eran muchas y necesitaban alguien que pusiera orden y no se les ocurre nada mejor que llamar de nuevo a Bolívar, a quien habían expulsado.
 

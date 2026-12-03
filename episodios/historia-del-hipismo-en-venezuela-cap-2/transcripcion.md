@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-hipismo
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Hipismo-en-Venezuela--Cap-2-e7vddb"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7369579/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-26%2Fe0d95ef97e55555487cc7a4207ec61f9.m4a"
 palabras: 4931
-sha256_transcripcion: "dbadecb3acf079ad07f5dbf3da18430c35057adb0e3a64ec0cc47a8684b9d7c8"
+sha256_transcripcion: "d82f2ee1795ca1d387965f6bdc416cf0044dc39260b7738aa501f7ca23b51e30"
 ---
 
 # Historia del Hipismo en Venezuela. Cap 2
@@ -80,7 +80,7 @@ Lo lógico es que estuviese participando junto con otros en la creación de aque
 
 Lo primero, hubo un intento inicial de construcción del hipódromo por parte de la Gobernación del Distrito Federal y un señor que se llamaba Sebastián de la Cavalerie. Que siendo un apellido tan particular me atrevo a afirmar que ha debido ser el abuelo o el bisabuelo del Museu la Cavalerie, queridísimo venezolano. Sebastián de la Cavalerie firma un contrato para tal fin en 1893 pero no logra recaudar el dinero necesario y el proyecto queda en el aire.
 
-Hay otro, en paralelo, que lo motoriza otro corso que se llamaba Mathieu Valérie. Valérie le propone al gobierno de Crespo la creación de una red de hipódromos nacionales. Bueno, esto es verdaderamente fantasioso para la época pero muy interesante como proyecto y daba una idea del empuje que tenía el hipismo y el señor Mathieu Valérie, ¿no? Y pues ante la imposibilidad de un proyecto que motorizó la Cavalerie, la Gobernación del Distrito Federal firma contrato con Mathieu Valérie.
+Hay otro, en paralelo, que lo motoriza otro corso que se llamaba Mathieu Valery. Valery le propone al gobierno de Crespo la creación de una red de hipódromos nacionales. Bueno, esto es verdaderamente fantasioso para la época pero muy interesante como proyecto y daba una idea del empuje que tenía el hipismo y el señor Mathieu Valery, ¿no? Y pues ante la imposibilidad de un proyecto que motorizó la Cavalerie, la Gobernación del Distrito Federal firma contrato con Mathieu Valery.
 
 Y este a su vez estimula la creación del Jockey Club de Venezuela y es así como el 10 de agosto de 1895 queda registrada en el registro principal la compañía anónima Jockey Club de Venezuela. Y en el texto se lee lo siguiente, interesante ver quiénes están participando, dice el registro.
 
@@ -98,11 +98,11 @@ También se da noticia de que han llegado a puerto las dos tribunas para el nuev
 
 Este E. E. suponemos es llamado Eduardo Emilio o Emilio Ernesto, no hemos podido saberlo. La inauguración estaba prevista para el 1º de marzo de 1896 con presencia del presidente de la República, el general Joaquín Crespo. La reseña de la prensa señala que las tribunas albergaban a 800 personas, mientras en los alrededores se reunieron 4 mil almas en la inauguración, esto era mucha gente. En las tribunas estaban el general Crespo y su gabinete ejecutivo, como otras personas principales de la época.
 
-Las carreras se organizaron con las pautas del rigor establecidas por los ingleses, el juez de salida fue Allen Thomas, ministro plenipotenciario de los Estados Unidos en Venezuela. Es decir, el embajador de los EEUU aquí y que a su vez era un gran aficionado a la hípica. El juez de llegada fue el corso Mathieu Valérie y los comisarios fueron Francisco Sucre, Juan Delfino, Octavio Escobar Vargas y Julio Núñez Meneses. Esta primera temporada ocurrió el domingo primero, el ocho y el quince de marzo, luego hay otra el diecinueve y el 26 de abril y otros días de carrera es el diez y el dieciséis de mayo.
+Las carreras se organizaron con las pautas del rigor establecidas por los ingleses, el juez de salida fue Allen Thomas, ministro plenipotenciario de los Estados Unidos en Venezuela. Es decir, el embajador de los EEUU aquí y que a su vez era un gran aficionado a la hípica. El juez de llegada fue el corso Mathieu Valery y los comisarios fueron Francisco Sucre, Juan Delfino, Octavio Escobar Vargas y Julio Núñez Meneses. Esta primera temporada ocurrió el domingo primero, el ocho y el quince de marzo, luego hay otra el diecinueve y el 26 de abril y otros días de carrera es el diez y el dieciséis de mayo.
 
 Y ya para este año de mil ochocientos noventa y seis se cuenta con suficientes evidencias de que corren caballos purasangre ingleses y probablemente argentinos, por qué digo probablemente porque no está aquello comprobado, en los ingleses no hay duda. ¿Quiénes fueron los jinetes? En estas primeras temporadas del segundo hipódromo de Sabana Grande se llamaban Manuel González, Enrique Follmer, Fred Archer, Héctor Silva y los norteamericanos Becker Green, Hubert Whitman, Lynch Leavitts y Washburn. Y Lady también.
 
-¿Quiénes eran los propietarios de los caballos? Juan Uslar Hijo, un descendiente de Johan von Uslar que fue el primero que llegó a Venezuela de los Uslar, en la legión británica procedente de Hannover, de Alemania. ¿Qué otros propietarios había? Gustavo Follmer Ribas, Joaquín Crespo, Domingo Codazzi, los hermanos Carlos y Hermann Stelling, Mathieu Valérie, Francisco Becerra, Lorenzo González Bravo, el pintor Arturo Michelena, Martín Tobar, Eduardo Payer, los hermanos Pérez Vera y John Boulton.
+¿Quiénes eran los propietarios de los caballos? Juan Uslar Hijo, un descendiente de Johan von Uslar que fue el primero que llegó a Venezuela de los Uslar, en la legión británica procedente de Hannover, de Alemania. ¿Qué otros propietarios había? Gustavo Follmer Ribas, Joaquín Crespo, Domingo Codazzi, los hermanos Carlos y Hermann Stelling, Mathieu Valery, Francisco Becerra, Lorenzo González Bravo, el pintor Arturo Michelena, Martín Tobar, Eduardo Payer, los hermanos Pérez Vera y John Boulton.
 
 ¿Quiénes se destacaron en aquella temporada como entrenadores? Los hermanos Cipriani, o debía decirse correctamente Cipriani, que procedían de Trinidad y también estuvo entre los entrenadores Eduardo Resbein. Bueno, la temporada de 1897 en el hipódromo de Sabana Grande fue un éxito, tiene lugar en enero, febrero, marzo y abril. Y consta que seguían llegando purasangres a Venezuela, ahora de Trinidad y de otras islas antillanas anglosajonas.
 

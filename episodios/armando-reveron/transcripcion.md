@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "arte-y-musica-en-venezuela", "cultura-en-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/armando-reveron"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Armando-Revern-e5rogd"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5152717/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Fcf3f141bf03c93d6e1e540dd0fb3bc85.m4a"
-palabras: 5410
-sha256_transcripcion: "f393bfc42bfb1a1d569b9f8f08e367746ae570744e8f2a49b85e0fab68b70b48"
+palabras: 5411
+sha256_transcripcion: "1e8e6ce33a66e4b4f0e2c6169472ba9aed3826078741dd870ecc31aea33df962"
 ---
 
 # Armando Reverón
@@ -124,7 +124,7 @@ Entonces, con actitudes de espasmos, era cuando embestía la tela como si fuese 
 
 Bueno, maravillosa la descripción de Boulton: el trance de pintar en que se sumergía Reverón. Se amarraba un mecate para la cintura porque tenía que separar las partes limpias del cuerpo de lo que él consideraba las partes bajas, vamos a llamarlo así. Era todo un ritual lleno de símbolos y de mitos que recalaban en él.
 
-De esta época son obras maravillosas: Lustras bien ramadas, desde 1926, Cocoteros en la playa, Rancho con árboles, Ranchón, Macuto y autorretratos, etcétera. Es un período extraordinariamente fértil, el Período Blanco, que va a su final y va a coincidir con otra crisis psicológica.
+De esta época son obras maravillosas: Luz tras mi enramada, desde 1926, Cocoteros en la playa, Rancho con árboles, Ranchón, Macuto y autorretratos, etcétera. Es un período extraordinariamente fértil, el Período Blanco, que va a su final y va a coincidir con otra crisis psicológica.
 
 Entonces deja de pintar. Cuando deja de pintar, Reverón queda inerme en su Castillete, acostado quién sabe haciendo qué. Hay muchos testimonios sobre qué ocurría con él mientras estaban estos períodos de desarreglo, de tempestades, vamos a llamarlas así. Hasta que se recupera y comienza el último período, que es el Período Sepia, que va desde 1934 hasta su muerte en 1954.
 
@@ -166,7 +166,7 @@ Después tenemos un trabajo que se titula El erotismo creador de Armando Reveró
 
 “Casi nunca Reverón, en su etapa sepia o blanca, pintó varones. El único varón era él mismo. Existen innumerables autorretratos suyos. En cambio, las mujeres colman sus composiciones hasta poder afirmar que la fémina y el paisaje fueron los temas de su vida. La obra de Reverón en gran parte expresa profundo erotismo visual sensorial, con fijación carnal en la mujer. Esa atracción por las formas femeninas y los acercamientos vagamente lésbicos se advierten ya en los primeros cuadros que iniciaban su etapa de liberación”.
 
-Los objetos de Reverón y qué significaban dentro de su obra los trabaja muy bien José Balza en un texto recogido en su libro Analoga simultánea. Allí leemos:
+Los objetos de Reverón y qué significaban dentro de su obra los trabaja muy bien José Balza en un texto recogido en su libro Análogo simultáneo. Allí leemos:
 
 “¿Qué decir? ¿Cómo mirar? ¿Qué fondo encontrar precisamente en la piel o en el lenguaje iniciático de esas piezas maestras? De ese engranaje para un mundo paralelo al nuestro. Nada, mucho... Tal vez solo las fuerzas de su extensión simultánea, quizás el enlace entre ellos y otras vidas de Reverón, posiblemente el nudo que ata a una realidad con otra y que la vuelve indecifrable”.
 

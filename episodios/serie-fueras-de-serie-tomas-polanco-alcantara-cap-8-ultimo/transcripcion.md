@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-fueras-de-seri
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Fueras-de-Serie--Toms-Polanco-Alcntara--Cap-8-ltimo-e2h38dm"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/84041590/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-14%2F9a38cb53-50cf-47f3-41eb-99a8777385d3.mp3"
 palabras: 4888
-sha256_transcripcion: "4f47d84912abc3bfe8ecb0902d3025046510d841dd07738cb2710fa371559d43"
+sha256_transcripcion: "fb1f6ff04bfbd620987fd3505d7175c769be3c84f1c652d06fc989a0b826d487"
 ---
 
 # Serie Fueras de Serie. Tomás Polanco Alcántara. Cap 8 (último).
@@ -74,11 +74,11 @@ Con el fervor del relojero que anhela escuchar las campanadas de las máquinas q
 
 Sabemos además que había tomado notas para su próximo trabajo, que apenas esbozó antes de que lo alcanzara la muerte. ¿De quién se trataba? De nada menos que Rómulo Betancourt, y si observamos con cuidado las secuencias notaremos que cada tres años estaba lista una investigación y no había concluido una cuando ya tenía entre ceja y ceja la próxima. Esto se llama fervor, vocación, voluntad y alegría de vivir también, porque esto no se hace en medio de la tristeza o la depresión o una actitud taciturna.
 
-Se necesita mucho entusiasmo para emprender unas tareas como esta. Esta nutrida lista de biografías nos tomó segundos leerla, ¿verdad? Pero detrás de ella hay veinticinco años de investigación documental, de urgar en archivos en Venezuela y la Biblioteca del Congreso en Washington, y además de trabajo conjunto con su esposa, porque ella fue una suerte para el trabajo de Polanco. Ella fue una suerte de ave propiciatoria para el vuelo del escritor.
+Se necesita mucho entusiasmo para emprender unas tareas como esta. Esta nutrida lista de biografías nos tomó segundos leerla, ¿verdad? Pero detrás de ella hay veinticinco años de investigación documental, de hurgar en archivos en Venezuela y la Biblioteca del Congreso en Washington, y además de trabajo conjunto con su esposa, porque ella fue una suerte para el trabajo de Polanco. Ella fue una suerte de ave propiciatoria para el vuelo del escritor.
 
 Yo creo que muy pocas veces en la historia y la escritura en nuestro país ha habido un escritor que ha tenido en su pareja o en su esposa una aliada tan persistente y tan acuciosa, porque me consta que lo ayudó no solo en la investigación sino en el trabajo de la escritura y la corrección del libro. Estamos hablando de una época donde no se escribía en computadoras: esto era escritura a máquina, probablemente a mano y transcrito a máquina después, corregido, era mucho más trabajoso que lo que hacemos nosotros hoy en día frente a la computadora que tantísimos beneficios nos trae. Bien, en la próxima parte del programa vamos a continuar con la vida de biógrafo del doctor Polanco y vamos a ir adentrándonos en otras etapas.
 
-Hoy iremos organizando otras etapas de su vida y nos vamos a basar en el reportaje de Rodrigo Lárez Baza, ese título Historia de un camino, como un trabajo bastante bien hecho por Rodríguez Golaes. Ya regresamos. Decíamos en la parte anterior del programa que les referiríamos algo de la biografía de Rodrigo Lárez Baza del propio doctor Polanco, y es que hay una carta que él anexa allí de Polanco a Lárez comentándole su trabajo. Entonces el oficio de biógrafo o del biografiado se le sale por los poros.
+Hoy iremos organizando otras etapas de su vida y nos vamos a basar en el reportaje de Rodrigo Lárez Baza, ese título Historia de un camino, como un trabajo bastante bien hecho por Rodrigo Lárez. Ya regresamos. Decíamos en la parte anterior del programa que les referiríamos algo de la biografía de Rodrigo Lárez Baza del propio doctor Polanco, y es que hay una carta que él anexa allí de Polanco a Lárez comentándole su trabajo. Entonces el oficio de biógrafo o del biografiado se le sale por los poros.
 
 Polanco organiza su propia vida en cuatro etapas; esto, repito, es como Polanco concibe su vida para ese momento ya en que estaba cerca de despedirse de este mundo. Le dice: la primera, del nacimiento a la graduación de bachiller. Bueno, esto coincide con el fin de la... Esto es la infancia y la adolescencia. La segunda, desde entonces y hasta su nombramiento como embajador de Venezuela en Chile en 1969.
 

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-9-maria-teresa-parima"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-9--Mara-Teresa-Parima-e20un2f"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/67115535/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F67115535%2F36b0d6e6066797818350216ca43801e4.m4a"
-palabras: 5699
-sha256_transcripcion: "55caf2f80f8c4f29c8e050a5b9f7d45d385a1bac480c65dbc518e3bf540bccc8"
+palabras: 5697
+sha256_transcripcion: "a54e5abe761e6edf2297e37a29a64d50d6808200070ddf7d2d17001e2867baaf"
 ---
 
 # Serie Los del podio I. Cap 9. María Teresa Parima
@@ -64,7 +64,7 @@ Este y otros programas de Venezolanos los puedes oír en formato podcast a trav�
 
 Entonces estamos conversando con María Teresa Parima, una enfermera nacida en Onoto en 1930, ya cerca de sus 93 años y una vida entera de servicio como enfermera. Una parte en la Cruz Roja Venezolana desde el año sesenta y otra en la Maternidad Concepción Palacio del Hospital Barré, el Hospital de Lídice. Trabajé en todos los hospitales de las beneficencias que antes se llamaba Junta de Beneficencia de la Gobernación del Distrito Federal.
 
-Y le comentaban en la sección anterior qué distinguía a las enfermeras venezolanas, esa larga experiencia suya. Bueno, nos distingue primero en que el latino tiene un corazón muy noble, primero es muy servicial, le gusta ayudar al próximo como a sí mismo, y trata al ser humano como si fuera algo familiar de uno. Es verdad. En las otras partes, por lo menos yo tengo una experiencia en Alemania, que digo, ay, cuando me dicen Alemania digo yo no quiero nada con Alemania.
+Y le comentaban en la sección anterior qué distinguía a las enfermeras venezolanas, esa larga experiencia suya. Bueno, nos distingue primero en que el latino tiene un corazón muy noble, primero es muy servicial, le gusta ayudar al prójimo como a sí mismo, y trata al ser humano como si fuera algo familiar de uno. Es verdad. En las otras partes, por lo menos yo tengo una experiencia en Alemania, que digo, ay, cuando me dicen Alemania digo yo no quiero nada con Alemania.
 
 ¿Por qué? Porque en Alemania yo iba cruzando una calle, entonces venía un carro que sí, y no me aparto o me lleva por delante. También duramos desde como de las 7 de la noche buscando habitación, claro, hotel, pues, entonces ok, ahí cuántos son, tantos y tres niños. Nos quedábamos allí y vamos. Llegaba una persona con dos perros y a esos les daban los alimentos en el hotel, con perro o con niños. Yo decía, no, yo con Alemania no quiero nada que yo vea, perdí alemán. Nada de eso.
 
@@ -116,7 +116,7 @@ Usted probablemente formó equipo con algunos, con algún médico durante muchos
 
 Yo les di anestesia a todos ellos. ¿Ah sí? El doctor Garriaga, un cirujano de cabeza y cuello de primerísima. Muchos, muchos. Qué bien, que es muy bonito cuando uno tiene vocación del servicio y honestidad y lealtad. Y lealtad, sí, amor al prójimo y tratar al paciente como si fuera un amigo o un familiar de uno, con cariño, con amor, comprensión.
 
-El tema de las horas de trabajo, uno se asombra, por ejemplo, hay enfermeras, yo no sé cómo funciona eso, son turnos de ocho horas, pero pareciera que cumplen más. Hay como una adrenalina por el servicio público o la vocación, muy importante. Sus jornadas de trabajo eran muy largas, bueno, en las épocas de Pérez y Menes los trabajos eran... sí, bueno, uno trabajaba un día de siete de la mañana a cinco de la tarde, sí. Las anestesistas nos recibíamos a las tres de la tarde y quedaban dos de guardia y las otras se iban a esa hora para su residencia.
+El tema de las horas de trabajo, uno se asombra, por ejemplo, hay enfermeras, yo no sé cómo funciona eso, son turnos de ocho horas, pero pareciera que cumplen más. Hay como una adrenalina por el servicio público o la vocación, muy importante. Sus jornadas de trabajo eran muy largas, bueno, en las épocas de Pérez Jiménez los trabajos eran... sí, bueno, uno trabajaba un día de siete de la mañana a cinco de la tarde, sí. Las anestesistas nos recibíamos a las tres de la tarde y quedaban dos de guardia y las otras se iban a esa hora para su residencia.
 
 Era fuerte. Y en la noche eran todas las noches, todas las noches, con una sola noche libre. Todas las noches y tres horas de descanso. Ustedes van desarrollando como unas facultades en ese sentido, porque no pueden fallar o digamos... No se puede, uno tiene como que Dios le dice: bueno, yo soy un rayo del amor a ustedes, el convertido en enfermería, y debe ser que nos da mucha fuerza, claro, mucho valor para seguir adelante. Claro.
 
@@ -168,6 +168,6 @@ En la Maternidad Concepción Palacio estuve veinte años. ¿Veinte años en la d
 
 Qué bien. Bueno, esta ha sido nuestra conversación con María Teresa Parima en esta serie que venimos desarrollando o que se titula Los del Podio. Ha sido un honor para nosotros contar con su presencia aquí en la cabina. Qué gusto haberla escuchado, una mujer de una trayectoria hermosísima, un ejemplo para muchos otros venezolanos. Bueno, continuaré, como digo, hasta que el Padre me lo permita, ayudando y protegiendo a toda la población de Venezuela porque sí lo necesita nuestro país.
 
-Muchísimas gracias a María Teresa Parima. Y despedimos nuestro programa Venezolanos en esta serie titulada Los del Podio. Recordemos que este programa es posible gracias al equipo conformado por Isabela y Turrisa, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho, Yiancarlos Caravallo, quien está aquí en la dirección técnica. Nos pueden seguir la transmisión en vivo en la página mundour.com y además nos pueden seguir en @MundoURWeb, @radioEscuelaUR y @RafaelArraiz en Twitter.
+Muchísimas gracias a María Teresa Parima. Y despedimos nuestro programa Venezolanos en esta serie titulada Los del Podio. Recordemos que este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho, Giancarlos Caraballo, quien está aquí en la dirección técnica. Nos pueden seguir la transmisión en vivo en la página mundour.com y además nos pueden seguir en @MundoURWeb, @radioEscuelaUR y @RafaelArraiz en Twitter.
 
 Recuerden que Venezolanos ya está disponible el canal de YouTube de Unión Radio Cultural hasta

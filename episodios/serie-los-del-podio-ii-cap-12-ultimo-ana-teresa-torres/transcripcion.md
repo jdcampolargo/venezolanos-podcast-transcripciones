@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-12-ultimo-ana-teresa-torres"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-II--Cap-12-ltimo--Ana-Teresa-Torres-e2d4jkb"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/79891531/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-12%2F359535817-44100-2-07baa8878ea53.m4a"
-palabras: 6302
-sha256_transcripcion: "7ca0089f60dea6fde26a32cd4d334759850217192a6d3735e23ad393baa610d0"
+palabras: 6306
+sha256_transcripcion: "994b75c790f643f81013f4a4efd132d40302ec6273194ca64a281d9cf28fae93"
 ---
 
 # Serie Los del podio II. Cap 12 (último). Ana Teresa Torres
@@ -108,7 +108,7 @@ Y no tengo ninguna duda que ahí está la solución, no en la radicalidad de la 
 
 Entonces yo he podido verlas de cerca viendo a mis hijos y mi nieto, y yo digo: esto funciona. Mira qué interesante. Estamos conversando con Ana Teresa Torres sobre su vida y obra, vamos a una pausa y ya regresamos.
 
-Estamos conversando con Ana Teresa Torres, hemos ido recorriendo su obra narrativa y ensayística. Y hemos llegado a un libro que yo juzgo muy importante, Ana Teresa, creo que es uno de los libros que va a quedar casi que canónico en el ensayo venezolano, que es La herencia del atributo. Del mito de la independencia a la Revolución Bolivariana tiene... es desde 2009, pero tiene varias ediciones, es un libro de consulta permanente.
+Estamos conversando con Ana Teresa Torres, hemos ido recorriendo su obra narrativa y ensayística. Y hemos llegado a un libro que yo juzgo muy importante, Ana Teresa, creo que es uno de los libros que va a quedar casi que canónico en el ensayo venezolano, que es La herencia de la tribu. Del mito de la independencia a la Revolución Bolivariana tiene... es desde 2009, pero tiene varias ediciones, es un libro de consulta permanente.
 
 Ese libro lo fuiste tejiendo a lo largo de esos años en que la vida en Venezuela era muy difícil y era evidente, estaba ocurriendo una suerte de cambio cultural, si se puede decir así. Sí, sí, claro. Bueno empezó como todo porque me empezaron a invitar... en algunas creo que coincidimos nosotros, me empezaron a invitar como a eventos que estuvieran de dar un... y entonces fui acumulando material hasta que pensé: no, esto yo debería hacer lo que llaman un libro orgánico, es decir, no solamente unir los artículos.
 
@@ -116,9 +116,9 @@ Y entonces me puse a leer mucho de lo que los pensadores venezolanos de los año
 
 Por alguna razón, no, nada en particular. No, para nada en particular. Sí, Velázquez, quizás Ramón Velázquez. Arturo Berlisca, no, yo traté de leer todo, quiere decir, al leerlo es que yo estaba de acuerdo. Claro. Yo traté de decir: esto es lo que este señor decía.
 
-Exactamente, y me pareció que era una manera de ver cuál era la herencia del atributo, o sea, que era también una herencia intelectual que se ha despreciado mucho, pero que estaba. Y el libro, bueno, tuvo un éxito increíble, sí, increíble, me invitaron a yo no sé a cuántas cosas me pudieran invitar para hablar y ahora la cosa se tranquilizó y... Pero fue para mí importante porque fue como decir: bueno, déjame ver qué está pasando. Estamos un poquito sorprendidos, diría yo, de lo que ha pasado.
+Exactamente, y me pareció que era una manera de ver cuál era la herencia de la tribu, o sea, que era también una herencia intelectual que se ha despreciado mucho, pero que estaba. Y el libro, bueno, tuvo un éxito increíble, sí, increíble, me invitaron a yo no sé a cuántas cosas me pudieran invitar para hablar y ahora la cosa se tranquilizó y... Pero fue para mí importante porque fue como decir: bueno, déjame ver qué está pasando. Estamos un poquito sorprendidos, diría yo, de lo que ha pasado.
 
-Y después vienen dos libros que me parecen muy interesantes: una biografía, que no lo había ensayado ese camino antes, es la biografía de la doctora Inés Coronil, publicada en el año 2010 en la Biblioteca Biográfica Venezolana del diario El Nacional, aquella que concibió Simón Alberto Consalvi. Probablemente fue un encargo de Simón, ¿te dijo, no? No fue al revés, yo se la propuse.
+Y después vienen dos libros que me parecen muy interesantes: una biografía, que no lo había ensayado ese camino antes, es la biografía de la doctora Lía Ímber de Coronil, publicada en el año 2010 en la Biblioteca Biográfica Venezolana del diario El Nacional, aquella que concibió Simón Alberto Consalvi. Probablemente fue un encargo de Simón, ¿te dijo, no? No fue al revés, yo se la propuse.
 
 Qué bien. Yo se lo propuse y él me dijo: qué bueno, porque yo andaba buscando quién podía hacerlo. Ok. Entonces dije: bueno, yo creo que yo lo puedo hacer, yo la conocí personalmente y fui muy amiga de María Elena Coronil, también de Fernando, pero más de María Elena; trabajamos juntos incluso en una época que éramos muy cercanas y yo iba a su casa con frecuencia. Y yo creo que ella merecía, aunque fuera una modesta biografía, porque como aquí se olvida casi todo, pues entonces por lo menos un trabajo bueno.
 
@@ -126,7 +126,7 @@ Si ella viera lo que pasa hoy en el hospital de niños, no sé lo que pasaría. 
 
 Y además estamos hablando de la primera mujer graduada de médico, ¿no? La primera mujer que estudió y se graduó de médico, sí, porque habían reválidas, había un poco de confusión. Por ejemplo, la madre de Teodoro Petkoff hizo una reválida y había otras mujeres que también trabajaron, se graduaron, pero después de ellas. Ella fue la primera que se inscribió y estudió, y se graduó aquí.
 
-Y se casó con un médico, pues, que después también fue muy notable, era Rubén Coronil, y bueno, no me fue difícil recoger los datos porque tenía Sofía y Enver, fue también muy generosa conmigo, me dio muchos datos de su infancia y todo eso, ¿no? Y después viene un libro que yo estimo mucho, que es El oficio por dentro, es donde tú reflexionas sobre el arte de escribir. Es un libro excepcional porque muy pocos escritores a su vez reflexionan sobre lo que están haciendo en materia de escritura.
+Y se casó con un médico, pues, que después también fue muy notable, era Rubén Coronil, y bueno, no me fue difícil recoger los datos porque tenía a Sofía Ímber, fue también muy generosa conmigo, me dio muchos datos de su infancia y todo eso, ¿no? Y después viene un libro que yo estimo mucho, que es El oficio por dentro, es donde tú reflexionas sobre el arte de escribir. Es un libro excepcional porque muy pocos escritores a su vez reflexionan sobre lo que están haciendo en materia de escritura.
 
 Sí, bueno, es que a veces los libros se van haciendo no sé ni por qué y, por ejemplo, una parte del libro es un curso de cómo se escribe la novela. Eso fue una petición que me hizo María Fernanda Palacio, pero cuando yo trato, tú sabes, de no dar puntadas sin hilo, y yo tengo que dar este curso, tengo que prepararlo. Yo no voy a perder ese tiempo, eso lo voy a escribir, claro, y queda. Y me han invitado, tengo unos chamos, el año pasado me invitaron para que dé ese curso por Zoom.
 

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/elizabeth-schon"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Elizabeth-Schn-e6a7nu"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5627070/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F144b91c1d31f1f7e3460b8b09c0b4189.m4a"
-palabras: 5128
-sha256_transcripcion: "758d2a73e66c7ddb519994587615df103818555045a7a1d41dd0ef0f05614ee3"
+palabras: 5129
+sha256_transcripcion: "1b2efd45d61db06eb03430a257238726b9e7404d053e1bcde7c0d204994408a6"
 ---
 
 # Elizabeth Schön
@@ -48,7 +48,7 @@ Es un amor bastante particular, muy estudiado por la psicología, porque es un a
 
 "Siempre he pensado que el amor que tiene el abuelo por mí es muy semejante al amor que tiene la savia por el árbol. Lo deja crecer tanto cuantos sus raíces y semillas dan. Jamás he sentido su amor como una red que me aprisiona o me atrapa. Esto nunca lo podría decir. Me demuestra constantemente que amar es dejar que las aguas sigan su curso sin que derrumben o encarcelen".
 
-Qué belleza, qué sabiduría, y queda contracorriente de muchas pedagogías equivocadas, fundadas en la obligación, en la violencia, en la imposición de unas pautas. Repito la última oración del texto, dice Elizabeth: me demuestra constantemente que amar es dejar que las aguas sigan su curso sin que derrumben o encarcelen.
+Qué belleza, qué sabiduría, y queda a contracorriente de muchas pedagogías equivocadas, fundadas en la obligación, en la violencia, en la imposición de unas pautas. Repito la última oración del texto, dice Elizabeth: me demuestra constantemente que amar es dejar que las aguas sigan su curso sin que derrumben o encarcelen.
 
 Bellísimo, bellísimo porque es una sabiduría fundada en el respeto a la naturaleza. En este sentido su obra es muy taoísta y, de hecho, ella dice en una entrevista que su iniciación a la poesía fue leyendo poesía china. De modo que esto que acabo de decir no es gratuito.
 
@@ -120,7 +120,7 @@ Les repito: "Solo el círculo en la vibrante intensidad de lo que comienza concl
 
 Ahora veamos algo de su dramaturgia, que está fundamentada en otros temas, diríamos sobre una urgencia: la imperiosa necesidad de comunicación entre los hombres y los graves grandes problemas que se crean cuando no hay comunicación entre los seres humanos. Menudo tema: tiene mucho que ver con los tiempos venezolanos del 2016 y no de los años en que escribió Elizabeth sus libros de teatro.
 
-Me refiero a Intervalo, 1957; Melisa y el yo, 1961; La aldea, 1967; Lo importante es que nos miramos, 1967; Al unísono, 1971; Jamás me miró, 1972; y El limpiavotas y la nube, 1973. Y hasta ahí llega su obra teatral. Muchas de estas obras se montaron en aquel tiempo.
+Me refiero a Intervalo, 1957; Melisa y el yo, 1961; La aldea, 1967; Lo importante es que nos miramos, 1967; Al unísono, 1971; Jamás me miró, 1972; y El limpiabotas y la nube, 1973. Y hasta ahí llega su obra teatral. Muchas de estas obras se montaron en aquel tiempo.
 
 En sus obras de teatro, mirarse a los ojos opera como una suerte de símbolo en las relaciones amorosas, amables. Ella creía mucho en esto, en la mirada. De hecho, la relación personal con Elizabeth se fundaba en la mirada de Elizabeth: unos ojos azules, profundos, escrutadores, amables, mansos, pero eran unos ojos que hablaban prácticamente solos y te invitaban a un diálogo, una relación personal que no admitía inadvertencias, que no admitía descuidos e indiferencia, sino que se estaba hablando con ella. Era un alma que te estaba invitando al diálogo. Esto en lo personal se daba mucho con Elizabeth; en el teatro de ella está permanentemente anunciado.
 

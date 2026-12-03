@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "independencia-de-venezuela", "economia-en-vene
 url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1728-1830-guipuzcoana-e-independencia-cap-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1728-1830--Guipuzcoana-e-Independencia--Cap-1-e6opnv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6104255/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fc833df825680434724437c0d4358a87b.m4a"
-palabras: 5445
-sha256_transcripcion: "6efbfac8cbbab8a042e8b481dfdc24013cb6bd88656d3ad95106407c3d8ece61"
+palabras: 5446
+sha256_transcripcion: "1de5c074204b4f6d86cba5869c3d49bfcd4d586fcb0d2dc275aa95fca56f584f"
 ---
 
 # Venezuela: 1728-1830. Guipuzcoana e Independencia. Cap 1
@@ -78,7 +78,7 @@ Y comienzan a tratar de meter en cintura a los mantuanos caraqueños y a los cab
 
 En este caso, los enviados del rey tienen doble función: la función de un monopolio comercial a través de la compañía guipuzcoana y los capitanes generales o los gobernadores, porque todavía no hay capitanías en general, los gobernadores de la provincia de Venezuela que designa el rey, por lo general, son factores de la compañía guipuzcoana, de modo que se va a concentrar el poder económico del poder político en la compañía guipuzcoana durante este período.
 
-En cuanto a los borbones conviene recordar lo siguiente, ¿no? Quien crea la Compañía Guipuzcoana es Felipe V, que es el primero de los borbones en gobernar. Felipe V gobierna de 1701 hasta 1746; le sucede Fernando VI, que gobierna de 1746 a 1759; a Fernando VI le sucede Carlos III, que va de 1759 a 1788, y luego vendrá Carlos IV, 1788-1808. Que es el padre de Fernando VII, ¿quien les sucede?
+En cuanto a los borbones conviene recordar lo siguiente, ¿no? Quien crea la Compañía Guipuzcoana es Felipe V, que es el primero de los borbones en gobernar. Felipe V gobierna de 1701 hasta 1746; le sucede Fernando VI, que gobierna de 1746 a 1759; a Fernando VI le sucede Carlos III, que va de 1759 a 1788, y luego vendrá Carlos IV, 1788-1808. Que es el padre de Fernando VII, quien les sucede.
 
 Y entre ellos dos, Carlos IV y Fernando VII, veremos en un momento cómo protagonizan los sucesos de Bayona en 1808, que son los sucesos que abren la puerta de la independencia a las provincias españolas en América y la consecuente creación de las repúblicas. Advertimos que cuando hacemos esta lista de monarcas no se nos escapa que muchos de ellos no gobernaban ellos tal cual, sino que algunos tenían su cabeza muy bien puesta y todas sus facultades para gobernar, pero algunos otros no, como es el caso de Felipe V, que estuvo atormentado por una psicopatología que lo neutralizaba con mucha frecuencia y lo entrega en manos tanto de sus mujeres como de sus respectivos favoritos, quienes eran lo que se puede decir el poder detrás del trono.
 
@@ -142,4 +142,4 @@ Los grandes cacaos, como les digo, estaban perjudicados, pero de alguna manera s
 
 Porque fue una primera rebelión contra la autoridad, ahora por supuesto esa rebelión ocurre en 1749 y 1751, la idea de república no existía entonces los rebeldes lo que más que alcanzaban a decir era muera la compañía guipuzcoana, viva el rey, que es una contradicción porque el rey también era la compañía guipuzcoana, tenía el 51% de las acciones, pero en 1749-1751 no podían decir otra cosa porque no existía, no había ocurrido la Revolución francesa. No había ocurrido la revolución norteamericana que crea los Estados Unidos de Norteamérica y en pocas palabras el liberalismo como fuerza política no había instituido las primeras repúblicas en el mundo, pero esos y otros temas los vamos a ver en nuestro próximo programa.
 
-Ha sido un gusto hablar para ustedes, soy Rafael Arráiz Lucca, desde Unión Radio esto es Venezolanos, un programa sobre el país y su historia. Me acompaña en la producción Merizosa y en la dirección técnica Víctor Hugo Rodríguez y Fernando Camacho. Me consiguen en las redes sociales, en mi correo electrónico RafaelArraiz@hotmail.com. En Facebook y en Twitter, ha sido un gusto hablar para ustedes.
+Ha sido un gusto hablar para ustedes, soy Rafael Arráiz Lucca, desde Unión Radio esto es Venezolanos, un programa sobre el país y su historia. Me acompaña en la producción Meri Sosa y en la dirección técnica Víctor Hugo Rodríguez y Fernando Camacho. Me consiguen en las redes sociales, en mi correo electrónico RafaelArraiz@hotmail.com. En Facebook y en Twitter, ha sido un gusto hablar para ustedes.

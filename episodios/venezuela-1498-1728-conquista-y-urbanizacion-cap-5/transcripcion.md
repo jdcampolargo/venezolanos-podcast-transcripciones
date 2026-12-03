@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1498-1728-conquista-y-urbanizacion-cap-5"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1498-1728--Conquista-y-Urbanizacin--Cap-5-e6mvi8"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6044680/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-9-11%2F27770628-44100-2-30c0b6d5568d.mp3"
-palabras: 5351
-sha256_transcripcion: "d101f6eb7f0baf5575d6d0b6e26dfde814f0e3f9fb1bc5cc4aca225d68e1c7ac"
+palabras: 5352
+sha256_transcripcion: "bd67a4144be0815947e9c4790080384ce696be7b0acaea7b6c29be716af73359"
 ---
 
 # Venezuela: 1498-1728. Conquista y Urbanización. Cap 5
@@ -28,7 +28,7 @@ Por su parte, Gutiérrez de la Peña va a designar a Diego García de Paredes pa
 
 En Cajamarca. De modo que Diego García de Paredes tiene esa experiencia peruana, regresa a España y la corona lo envía a otros destinos: a batallar en África, en Francia, en Alemania, en Sicilia. Hasta que vuelve a zarpar hacia América y penetra en el Amazonas con Francisco de Orellana; también tiene un fracaso allí en esa expedición. Luego desembarca en Margarita, sigue a Cartagena, Coro, El Tocuyo; estamos en 1552 y es cuando recibe las órdenes de fundar la ciudad de Trujillo.
 
-Cosa que ha debido ocurrir entre marzo y abril de 1558, sin que hasta la fecha pueda comprobarse el día exacto; esto es muy común, vamos a hallar esta circunstancia en repetidas oportunidades, que no puede fijarse con exactitud el día de la fundación de una ciudad porque no se conservaron las actas. Ya veremos en su momento que esta va a ser la situación de la ciudad de Caracas, como veremos en el momento en que lleguemos allí. Diego García de Paredes, a su vez, forma parte —como veremos luego— de quienes le dan muerte, hacen preso a López de Aguirre en Barquisimeto y lo ejecutan.
+Cosa que ha debido ocurrir entre marzo y abril de 1558, sin que hasta la fecha pueda comprobarse el día exacto; esto es muy común, vamos a hallar esta circunstancia en repetidas oportunidades, que no puede fijarse con exactitud el día de la fundación de una ciudad porque no se conservaron las actas. Ya veremos en su momento que esta va a ser la situación de la ciudad de Caracas, como veremos en el momento en que lleguemos allí. Diego García de Paredes, a su vez, forma parte —como veremos luego— de quienes le dan muerte, hacen preso a Lope de Aguirre en Barquisimeto y lo ejecutan.
 
 También García de Paredes, después de toda esta peripecia, regresa a España. En España es designado gobernador de Popayán, en el sur de Colombia y la frontera con el Ecuador del Nuevo Reino de Granada, que era como se llamaba. De modo que García de Paredes va a zarpar desde Sevilla hacia Santo Domingo, hace una escala en Borburata, actual Venezuela, sigue hacia Cartagena, pero se detiene en Cabo Blanco y en Cabo Blanco es sujeto de una emboscada en un banquete que se le ofrece de manera artera. Lo hacen preso y lo ejecutan los indígenas, cobrándose algunas otras ejecutorias de García de Paredes.
 
@@ -42,7 +42,7 @@ De allí que Bogotá decide enviar a Juan de Maldonado y Ordoñez a hacerle pres
 
 Por eso envían a Juan de Maldonado y Ordoñez a hacerle preso, y en efecto, Maldonado lo hace preso en Mérida. Sin embargo, no echan para atrás la fundación de la ciudad de Mérida, sino que convienen en que la ciudad ha quedado fundada y que se designe de una manera diferente a cómo estaba designada con el escueto nombre de Mérida. Ahora debía llamarse Santiago de los Caballeros de Mérida.
 
-Regresan juntos a Bogotá, Rodríguez Suárez hecho preso y Maldonado y Ordoñez; en Bogotá juzgan a Rodríguez Suárez y le propinan la pena capital, en 1560. Es decir... La pena es la pena de muerte. Sin embargo, el famoso Caballero de la Caparroja logra escapar y logra escapar hacia Pamplona, que es lugar de sus querencias, y ahí sucede algo todavía más extraño, y es que sus amigos lo protegen.
+Regresan juntos a Bogotá, Rodríguez Suárez hecho preso y Maldonado y Ordoñez; en Bogotá juzgan a Rodríguez Suárez y le propinan la pena capital, en 1560. Es decir... La pena es la pena de muerte. Sin embargo, el famoso Caballero de la Capa Roja logra escapar y logra escapar hacia Pamplona, que es lugar de sus querencias, y ahí sucede algo todavía más extraño, y es que sus amigos lo protegen.
 
 No deciden ejecutar la sentencia ¡y él sigue rumbo a Mérida! Escapando de la justicia bogotana sigue hacia Mérida... y las autoridades venezolanas, tanto Pablo Collado como Diego García de Paredes, tampoco cumplen sentencia bogotana y, por el contrario, deciden proteger y distinguir a Rodríguez Suárez con nuevas misiones.
 
@@ -88,7 +88,7 @@ Ella pasa revista a cómo fue recibido el episodio de Aguirre en cronistas, hist
 
 De modo que ella se va a detener muy especialmente en el tratamiento que le da Miguel Otero Silva a Lope de Aguirre en su novela, Lope de Aguirre, Príncipe de la Libertad. ¿Por qué? Porque la mayoría de las reseñas del fenómeno Aguirre, la peripecia aguirrista, son condenatorias. Se les llama el Tirano, es siempre negativa su aventura; el primero que le da un giro positivo es Otero Silva.
 
-A pesar de que Otero Silva no disculpa los crímenes de Aguirre y jamás pretende decir que no es un hombre de ejecutorias sangrientas, Otero no escabulle ese bulto, dice: sí, fue sangriento, pero ¿dónde coloca el acento Otero Silva? En el hecho de que fue el primero que se revela contra la corona española abiertamente, de que desafía al rey y le dice no, sigue su gobierno y decide gobernarse por sí solo.
+A pesar de que Otero Silva no disculpa los crímenes de Aguirre y jamás pretende decir que no es un hombre de ejecutorias sangrientas, Otero no escabulle ese bulto, dice: sí, fue sangriento, pero ¿dónde coloca el acento Otero Silva? En el hecho de que fue el primero que se rebela contra la corona española abiertamente, de que desafía al rey y le dice no, sigue su gobierno y decide gobernarse por sí solo.
 
 También en esta obra se desliza la posible admiración de Bolívar hacia el tirano Aguirre, pero realmente no hay unas pruebas contundentes de que eso haya sido así, de manera explícita. En todo caso, lo que sí es muy interesante es que Otero Silva con la novela le da un giro al asunto y coloca el mito en otra dimensión. Esa otra dimensión es la que vamos a seguir revisando en esta tercera parte del programa, cuando regresemos, con Lope de Aguirre, Príncipe de la Libertad.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-7--Solveig-Hoogesteijn-e208c8d"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/66383565/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F66383565%2Fadde349812e27091a2bf1e63a7138a39.m4a"
 palabras: 5577
-sha256_transcripcion: "61ffb32c5d205c6d23aa03c89bb0699871509733fe3daf873d9a2cd2dee99bbf"
+sha256_transcripcion: "81a297578778c91de87d336b1803a66d2059a48820bd11e480dbb1bb9da74e9c"
 ---
 
 # Serie Los del podio I. Cap 7. Solveig Hoogesteijn
@@ -152,7 +152,7 @@ Estamos de regreso con Venezolanos, somos Unión Radio Cultural.
 
 Bien, Solveig, yo estoy seguro que quienes nos escuchan quieren saber cómo fue que tú llegaste al Trasnocho cuando ese espacio estaba, creo yo, todavía en construcción. No existía. No existía. Cuéntanos esa epopeya de tu vida. Esas son anécdotas, ¿verdad?
 
-Claro. Yo trabajaba para Margoven Acerraf, también le creé su fundación Fundavisual Latina con la cual organizamos cuatro festivales de cortometraje latinoamericano en cine y video, tres concursos de guiones venezolanos, que todas esas películas resultaron maravillosas, premiadas internacionalmente. Hicimos un registro del cortometraje latinoamericano desde el sesenta y ocho hasta la actualidad, un trabajo de hormiguita, pero el primer catálogo de los cortometrajes latinoamericanos que existió.
+Claro. Yo trabajaba para Margo Benacerraf, también le creé su fundación Fundavisual Latina con la cual organizamos cuatro festivales de cortometraje latinoamericano en cine y video, tres concursos de guiones venezolanos, que todas esas películas resultaron maravillosas, premiadas internacionalmente. Hicimos un registro del cortometraje latinoamericano desde el sesenta y ocho hasta la actualidad, un trabajo de hormiguita, pero el primer catálogo de los cortometrajes latinoamericanos que existió.
 
 Hicimos el primer encuentro de la telenovela latinoamericana, un gran evento en el Tamanaco al que estuvieron invitados Colombia, Brasil y México. Fue el primer encuentro en el que se estudiaba la telenovela, sobre todo la telenovela de ruptura porque estaba TV Globo, estaba Argos Televisión. Estaba Fernando Gaitán, que había escrito Café con aroma de mujer.
 

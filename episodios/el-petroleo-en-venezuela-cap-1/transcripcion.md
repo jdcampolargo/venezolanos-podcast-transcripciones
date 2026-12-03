@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venez
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-petrleo-en-Venezuela--Cap-1-e7kbp5"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7007461/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F9f8ec3d118e9029b92cd2048a544cb18.m4a"
 palabras: 4938
-sha256_transcripcion: "9a472958a3e57ea015d4ca4d6d37c5b555b5250eb22f089a2a546144e52c2d6b"
+sha256_transcripcion: "d6ddfa0e4baeeb4045832ddb4280e502549434bcfd8aeda54245b4208cbc4026"
 ---
 
 # El Petróleo en Venezuela. Cap 1
 
 ## Transcripción
 
-Tomando en cuenta que es una historia nacional con implicaciones internacionales, los hechos del mundo petrolero, económico, bélico y geopolítico inciden directamente en la industria petrolera. Eso siempre ha sido así porque el mercado petrolero es fundamentalmente internacional, de allí que vayamos a hacer una serie sobre el petróleo en Venezuela y sus implicaciones internacionales, cómo se teje esta actividad con los hechos del mundo. Para tal fin hemos organizado el trabajo de esta serie en siete etapas que se corresponden con siete hitos indudables para la industria petrolera venezolana, esos hitos cuáles van a ser.
+Tomando en cuenta que es una historia nacional con implicaciones internacionales, los hechos del mundo petrolero, económico, bélico y geopolítico inciden directamente en la industria petrolera. Eso siempre ha sido así porque el mercado petrolero es fundamentalmente internacional, de allí que vayamos a hacer una serie sobre el petróleo en Venezuela y sus implicaciones internacionales, cómo se teje esta actividad con los hechos del mundo. Para tal fin hemos organizado el trabajo de esta serie en siete etapas que se corresponden con siete hitos indudables para la industria petrolera venezolana, ¿esos hitos cuáles van a ser?
 
 El primero es la creación de la primera empresa petrolera en Venezuela, en 1878, Petrolia del Táchira. Ese es un hito importante a finales del siglo XIX; el segundo hito va a ser el hallazgo de un yacimiento de enormes proporciones que ubica a Venezuela en el mapa mundial de los países productores, me refiero al estallido de Los Barrosos II, eso ocurre en 1922. El tercero va a ser la promulgación de la Ley de Hidrocarburos en 1943; el cuarto va a ser la fundación de la OPEP en 1960; el quinto será la estatización de la industria petrolera venezolana en 1976 y el sexto será la política de Apertura Petrolera que se establece formalmente en 1995. Estos seis hitos organizan estas siete etapas que vamos a trabajar a lo largo de esta serie; primero se impone intentar explicar en qué consiste el petróleo, qué es.
 
@@ -100,7 +100,7 @@ Estamos hablando de hechos de 1642, 1668, 1678, cuando los piratas entraban al l
 
 “Esta pez mezclada con cebo sirve para embrear los navíos, como vemos hasta ahora”. Además, las facultades medicinales ya anunciadas, enumeradas por Plinio y usadas por Carlos V, pues los viajeros y los piratas para lo que están usando mayormente el petróleo es para calafatear sus barcos. Otro viajero, Jean-Joseph Dauxion de la Hay, en su libro Viaje a las islas de Trinidad, Tobago, Margarita y diversas partes de la América meridional, un libro de 1813, hace alusión al lago de asfalto de Trinidad que, por cierto, es el lago de asfalto más grande del mundo.
 
-El asfalto natural por una emanación o un afloramiento, y hace alusión a un pantano cerca de Cariaco donde recogí petróleo. Es posible que este pantano cerca de Cariaco sea el lago de asfalto de Guanoco, pero no lo sabemos, es una probabilidad; también puede ser algún otro mené, pero pareciera que es Guanoco. De todos esos viajeros ninguno más importante que Alejandro de Humboldt y Aimé Bonpland; y el petróleo, naturalmente, no quedó fuera de sus registros.
+El asfalto natural por una emanación o un afloramiento, y hace alusión a un pantano cerca de Cariaco donde recogí petróleo. Es posible que este pantano cerca de Cariaco sea el lago de asfalto de Guanoco, pero no lo sabemos, es una probabilidad; también puede ser algún otro mene, pero pareciera que es Guanoco. De todos esos viajeros ninguno más importante que Alejandro de Humboldt y Aimé Bonpland; y el petróleo, naturalmente, no quedó fuera de sus registros.
 
 Recordemos que el dúo de este par de naturalistas llega a Cumaná el 16 de julio de 1799 y estuvo en Venezuela hasta el 24 de noviembre de 1800. De aquí se va para Cuba, de Cuba viajan a Cartagena, de allí suben a Bogotá por el río Magdalena y recorren el Altiplano hasta Quito. Luego van a Cajamarca en Perú, de allí se van a Acapulco en México y llegan el 7 de marzo a La Habana, de ahí a los Estados Unidos y finalmente en agosto de 1804 vuelven a Europa, es decir, estuvieron cinco años del viaje por América.
 
@@ -112,7 +112,7 @@ Bueno, este relato de Humboldt continúa a lo largo de varias páginas de su lib
 
 Hay un dato interesante, que es en el año 1825 cuando se envía a Europa y Estados Unidos una muestra de petróleo denominada aceite Colombia o colombio. Obviamente, en 1825 estos territorios formaban parte de la República de Colombia. Estas muestras proceden de Betijoque y Escuque, en la provincia del Trujillo o los Andes venezolanos; se trata de unos afloramientos que Miguel Tejera, en su Venezuela pintoresca e ilustrada, un libro de 1875, refiere de la siguiente manera.
 
-“Se conocen dos minas en Trujillo, departamento Escuque, varias en el estado Falcón, lo mismo que al estado Nueva Andalucía, parroquia de Araya, cerca del golfo de Cariaco”. Y luego, cuando refiere al asfalto, dice: “Este combustible es por demás abundante en territorio venezolano y afirma que se haya en Falcón, Zulia y Guayana”, lo que denota que ignora la existencia del lago de asfalto de Guanoco. En la próxima parte del programa continuaremos con esta relación del petróleo en la Venezuela ya del siglo XIX, volvemos pronto.
+“Se conocen dos minas en Trujillo, departamento Escuque, varias en el estado Falcón, lo mismo que al estado Nueva Andalucía, parroquia de Araya, cerca del golfo de Cariaco”. Y luego, cuando refiere al asfalto, dice: “Este combustible es por demás abundante en territorio venezolano y afirma que se halla en Falcón, Zulia y Guayana”, lo que denota que ignora la existencia del lago de asfalto de Guanoco. En la próxima parte del programa continuaremos con esta relación del petróleo en la Venezuela ya del siglo XIX, volvemos pronto.
 
 Decíamos que en el siglo XIX venezolano comenzamos a hallar referencias al petróleo. Hay una muy importante para Colombia y para Venezuela, que es las menciones del petróleo del coronel italiano Agustín Codazzi. Codazzi vive entre 1793 y 1859 y va a ser el primero que establece croquis geográficos profesionales y no deja de señalar los manaderos de petróleo donde los hubiere.
 

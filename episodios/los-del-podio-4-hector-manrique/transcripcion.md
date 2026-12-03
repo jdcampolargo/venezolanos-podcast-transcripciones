@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/los-del-podio-4-hector-manrique"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-del-podio-4--Hctor-Manrique-e3phoco"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/126459736/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-29%2F432867544-44100-2-8a74a0295c039.m4a"
-palabras: 6085
-sha256_transcripcion: "3834218f5cf429cc59b991558dafc52896541079fb2faedb6093d91cdbc53c7b"
+palabras: 6084
+sha256_transcripcion: "e5ae18aabba563a103d7588c3ce0d72f76c04d467b894bac79cfc7726b962e89"
 ---
 
 # Los del podio 4. Héctor Manrique.
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlo Caravaggio. Recuerda que nos puede seguir en Instagram como @PisoLaCultural y también puede seguir la transmisión en vivo en www.mundovr.com.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puede seguir en Instagram como @PisoLaCultural y también puede seguir la transmisión en vivo en www.mundovr.com.
 
 Bienvenidos a Venezolanos, un programa sobre el país y su historia, en esta serie que venimos desarrollando en su cuarta temporada: Los del Podio. Hoy tenemos el honor, el gusto de estar con uno de los grandes hombres del teatro venezolano, Héctor Manrique. Bienvenido, Héctor.
 
@@ -232,7 +232,7 @@ Lo que sí no he hecho nunca es pertenecer a un partido político. No. Además, 
 
 Pero lo que yo pueda ayudar, sí, también lo he hecho. Lo he hecho y lo he dicho. Por ejemplo, en la campaña de Enrique Capriles, primero contra Chávez y después contra Maduro, estuve toda esa campaña al lado de Enrique; viajamos y recorrimos todo el país.
 
-Lo ayudaba en toda la parte del discurso y del mensaje, y además lo hacía con enorme compromiso. Y, ojo, lo acabé de hacer con El Mundo. El segundo o tercer día después de que le propusieron ser candidato y él aceptó, él me llamó.
+Lo ayudaba en toda la parte del discurso y del mensaje, y además lo hacía con enorme compromiso. Y, ojo, lo acabé de hacer con Edmundo. El segundo o tercer día después de que le propusieron ser candidato y él aceptó, él me llamó.
 
 Yo estuve todos los días yendo a su casa a las siete de la mañana. Trabajábamos todos los días desde las siete de la mañana hasta las nueve de la mañana; grabábamos sus mensajes y los escribíamos juntos.
 

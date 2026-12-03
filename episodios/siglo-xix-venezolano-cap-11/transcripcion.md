@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-11-e8cbvq"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7794106/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F1108309d085f24ce882fe191bea36f10.m4a"
 palabras: 5032
-sha256_transcripcion: "072dcae2d89beb4cfafed3a52cabc01f0e4671ed86ee0ba11cd1a376605b0a5d"
+sha256_transcripcion: "f61f8dbcc91eb3576fa87ea06f8bdabd4c523704d1b8188119abd0734cce5b06"
 ---
 
 # Siglo XIX Venezolano. Cap 11.
@@ -38,7 +38,7 @@ De inmediato el general Páez le ordena al general José Cornelio Muñoz entrar 
 
 Ya el designado que fuese electo vicepresidente de la República terminaría el período constitucional de Vargas. Recordemos que ese período se inició en el 35 e iba a terminar en 1839, y había varios aspirantes a ser electos vicepresidentes de la República, que de inmediato pasaban a ser presidente por la renuncia de Vargas. El candidato que escogió el general Páez fue, como solía hacerlo, el general Carlos Soublette. De modo que el período de Andrés Narvarte vence el 20 de enero de 1837; entonces es reemplazado por el vicepresidente, el general José María Carreño, y éste le entrega a Soublette el 11 de abril de 1837.
 
-Cuando asume el gobierno, Carlos Soublette tiene 47 años y ya una larga participación en la vida pública venezolana, porque comenzó siendo un muchachito: se inició como secretario de Francisco de Miranda en 1811 cuando apenas contaba 21 años. Soublette integraba, formaba parte de una de las familias principales de Caracas por parte de su madre. Carlos Soublette era hijo de Teresa Jerez de Aristeguieta, una de las llamadas Nueve Musas, y por esa vía era primo de Simón Bolívar. Dónde estaba Soublette cuando Páez decide que lo que suceda a Vargas estaba como ministro plenipotenciario en Europa, lo que hoy en día se llama un embajador, negociando el Tratado de Independencia, Paz y Amistad con España; ese tratado llegaría a firmarse varios años después, en 1845.
+Cuando asume el gobierno, Carlos Soublette tiene 47 años y ya una larga participación en la vida pública venezolana, porque comenzó siendo un muchachito: se inició como secretario de Francisco de Miranda en 1811 cuando apenas contaba 21 años. Soublette integraba, formaba parte de una de las familias principales de Caracas por parte de su madre. Carlos Soublette era hijo de Teresa Jerez de Aristeguieta, una de las llamadas Nueve Musas, y por esa vía era primo de Simón Bolívar. ¿Dónde estaba Soublette cuando Páez decide que lo que suceda a Vargas? Estaba como ministro plenipotenciario en Europa, lo que hoy en día se llama un embajador, negociando el Tratado de Independencia, Paz y Amistad con España; ese tratado llegaría a firmarse varios años después, en 1845.
 
 Pero en eso estaba Carlos Soublette en Madrid. Allí estaba cuando Páez decide y le propone que se venga a desempeñarse como vicepresidente para asumir la presidencia de inmediato. Soublette llega a La Guaira el 10 de abril de 1837 y al día siguiente es investido en su cargo. El general Páez se traslada desde su hato San Pablo hasta Caracas para ayudar a Soublette a formar gobierno, y eligen a Ramón López y José Luis Ramos, secretarios del Estado, mientras que el coronel Guillermo Smith es designado en la cartera de Guerra y Marina, lo que hoy es el Ministerio de la Defensa.
 
@@ -128,4 +128,4 @@ Soublette se retira a su hato en Chaguaramas. Hay que decir que Soublette intent
 
 También es cierto que esta presidencia de Soublette fue la última del largo período conservador, que se había iniciado en 1830, y el poder desgasta naturalmente.
 
-En nuestro próximo programa seguiremos con estos temas; ya estaremos en 1847, un año en que hay un cambio político importante en Venezuela. Como siempre es un gusto para mí hablar a ustedes y me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la Dirección Técnica Giancarlo Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba Rafael Arráiz. ¡Hasta nuestro próximo encuentro!
+En nuestro próximo programa seguiremos con estos temas; ya estaremos en 1847, un año en que hay un cambio político importante en Venezuela. Como siempre es un gusto para mí hablar a ustedes y me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la Dirección Técnica Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba Rafael Arráiz. ¡Hasta nuestro próximo encuentro!

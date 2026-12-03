@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-2--Siglo-XVI-y-XVII-e2q3rpa"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/93498602/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-24%2F388669270-44100-2-95fe60329b355.m4a"
 palabras: 5836
-sha256_transcripcion: "4ce3f40b457a11213e98111552127fac81a0f11a56042712d2174e1d66472ac7"
+sha256_transcripcion: "44cd811a7d119e33c44646d9075572681ce99dc512c2742dac15888efdffcec5"
 ---
 
 # Historia de Caracas. Cap 2. Siglo XVI y XVII
@@ -50,7 +50,7 @@ Se pregunta en voz alta Isabel la Católica, y ciertamente se trataba de algo nu
 
 En cuanto a la Corona, los encomendados funcionaban como fuerza militar a favor del rey en caso de necesidad. Los encomendados, es decir, los indígenas, debían pagar un tributo al monarca a través del encomendero, pero siendo tan pobres, lo que ocurría es que el tributo se pagaba en un servicio personal obligatorio al encomendero. Es decir, que los indígenas terminaban sirviendo sin contraprestación alguna, sino como pago de los tributos adeudados. Una injusticia impresionante; en algunos casos en que trabajaban por cuenta propia y pagaban sus tributos al encomendero, se establecía claramente el número de días de trabajo.
 
-Esto fue el caso de los indígenas llamados Indios Salineros, que trabajaban las salinas. En todo caso es obvio que se tratara de un régimen menos arduo que el de la esclavitud, pero no por ello dejaba de ser un mecanismo de explotación. Por la manera como se articulaba, la Corona abogaba por la condición de los indígenas como súbditos, pero las realidades de la conquista les imponía unas circunstancias no siempre favorables. De allí que algunas veces los encomendados, es decir, los indígenas, se revelaron en contra de los encomenderos y hasta los pasaron por las armas.
+Esto fue el caso de los indígenas llamados Indios Salineros, que trabajaban las salinas. En todo caso es obvio que se tratara de un régimen menos arduo que el de la esclavitud, pero no por ello dejaba de ser un mecanismo de explotación. Por la manera como se articulaba, la Corona abogaba por la condición de los indígenas como súbditos, pero las realidades de la conquista les imponía unas circunstancias no siempre favorables. De allí que algunas veces los encomendados, es decir, los indígenas, se rebelaron en contra de los encomenderos y hasta los pasaron por las armas.
 
 Muy pronto los conquistadores españoles advirtieron que el modelo funcionaba a su favor y solicitaron sus encomiendas. De modo que será imposible entender el proceso de conquista y urbanización sin esta institución, que en la práctica lo que ocurrió fue que le dio mano de obra gratuita a los conquistadores para sus tareas. En la próxima parte del programa seguiremos viendo los intríngulis de la encomienda y algunos otros aspectos. Ya regresamos, en breve continúa Venezolanos, somos Unión Radio Cultural, estás escuchando Unión Radio Cultural.
 

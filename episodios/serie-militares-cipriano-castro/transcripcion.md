@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-cipriano-castro"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Cipriano-Castro-e199l78"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/42308264/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-10-25%2Ff77c15b33b6dee76572743a069b51105.m4a"
-palabras: 5259
-sha256_transcripcion: "a6c270c3630f47aaaba4789bda6c7455e8168f96a2bd99bf676d09c94daf321a"
+palabras: 5260
+sha256_transcripcion: "a4884669171c90692a71235545dbffbfbc64094a78e606d09373ef8295f2cebb"
 ---
 
 # Serie Militares. Cipriano Castro
@@ -34,7 +34,7 @@ De modo que allá va a ocurrir su matrimonio en 1887 y ellos van a regresar ya c
 
 En 1888, Rangel Garbiras es designado entonces gobernador del Gran Estado Los Andes y Cipriano Castro de la sección Táchira. A todos los efectos era el gobernador del Táchira porque el Gran Estado Los Andes incluía lo que hoy en día está Táchira, Mérida, Trujillo y algunos otros territorios que hoy en día pertenecen a otros estados nacionales. De modo, el jefe político del Táchira va a ser Cipriano Castro, ya es un hombre de 30 años, no es un muchacho para las edades de la época, y va a gobernar su terruño, digamos así. Y dos años después, en 1890, comienza una etapa muy interesante para él y es que se viene a vivir a Caracas, porque es electo diputado por el Táchira al Congreso Nacional reunido en Caracas.
 
-Recordemos ya que se había construido para 1890 el Palacio Federal Legislativo, lo había construido Antonio Guzmán Blanco en 1874, de modo que los diputados hacían vida en el hemiciclo del Palacio Federal Legislativo existente hoy en día, por supuesto. Y allí él realmente se entusiasma con la figura de Raimundo Andueza Palacio, que era un civil, un tribuno que hablaba muy bien y quedaba unos discursos extraordinarios y que concitó a su alrededor muchísima admiración. Uno de los admiradores de Raimundo Andueza Palacio va a ser el joven tachirense Cipriano Castro y, en representación de Andueza, él va a regresar al estado Táchira a apoyar la causa de Andueza, a enfrentar las fuerzas de Joaquín Crespo en toda la región de los Andes.
+Recordemos ya que se había construido para 1890 el Palacio Federal Legislativo, lo había construido Antonio Guzmán Blanco en 1874, de modo que los diputados hacían vida en el hemiciclo del Palacio Federal Legislativo existente hoy en día, por supuesto. Y allí él realmente se entusiasma con la figura de Raimundo Andueza Palacio, que era un civil, un tribuno que hablaba muy bien y que daba unos discursos extraordinarios y que concitó a su alrededor muchísima admiración. Uno de los admiradores de Raimundo Andueza Palacio va a ser el joven tachirense Cipriano Castro y, en representación de Andueza, él va a regresar al estado Táchira a apoyar la causa de Andueza, a enfrentar las fuerzas de Joaquín Crespo en toda la región de los Andes.
 
 Y Cipriano Castro derrota a las fuerzas de Crespo en la región de los Andes, pero Crespo vence en todo el resto del país.
 
@@ -68,7 +68,7 @@ Y de estas familias proviene la mayoría de los tachirenses que llegan al poder 
 
 De modo que todas las insurrecciones va a tener que enfrentarlas el ejército de Castro, comandado por Juan Vicente Gómez y otros generales fieles al tachirense. De modo que aquí empiezan los últimos combates de los caudillos regionales contra este gobierno que se inicia con Cipriano Castro. En la próxima parte del programa seguiremos viendo su peripecia. En la parte anterior del programa vimos cómo Cipriano Castro y el jefe de sus ejércitos, Juan Vicente Gómez, enfrentaban a una ristra de caudillos regionales.
 
-Y ahora van a enfrentar algo más grande, que es la Revolución Libertadora de Manuel Antonio Matos. De modo que esto ya son palabras mayores porque estamos hablando del fundador de la banca en Venezuela, un hombre que contaba con muchísimos recursos y Castro pretendía lograr un crédito como el Banco de Venezuela, que era un banco propiedad de Manuel Antonio Matos, y esta institución consideró que no se ofrecían suficientes garantías y le negó el crédito por razones obvias. Esto enfureció a Castro, que entró en cólera e inició un enfrentamiento.
+Y ahora van a enfrentar algo más grande, que es la Revolución Libertadora de Manuel Antonio Matos. De modo que esto ya son palabras mayores porque estamos hablando del fundador de la banca en Venezuela, un hombre que contaba con muchísimos recursos y Castro pretendía lograr un crédito con el Banco de Venezuela, que era un banco propiedad de Manuel Antonio Matos, y esta institución consideró que no se ofrecían suficientes garantías y le negó el crédito por razones obvias. Esto enfureció a Castro, que entró en cólera e inició un enfrentamiento.
 
 Manuel Antonio Matos, con el apoyo de la New York and Bermuda Company, era una empresa que explotaba el lago de asfalto de Guanoco, más la empresa alemana del Gran Ferrocarril Venezuela, que era el ferrocarril Caracas-Valencia, y la compañía francesa del cable interoceánico, era el cable que iba de Francia a Carúpano.
 

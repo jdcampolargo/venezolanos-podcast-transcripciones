@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/alfredo-boulton"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Alfredo-Boulton-e6el7i"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5771954/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2Fbed5a92b5f31fd542ed491fcd237e2f2.m4a"
 palabras: 4836
-sha256_transcripcion: "1e035887d05a9d54004c60eac37182da0ca82bd61da8f4555f6742f5ee7ca0da"
+sha256_transcripcion: "06e554b6f5a31e72e5e388b6f19aca556df1706d7b13235344d0926c9c111914"
 ---
 
 # Alfredo Boulton
@@ -98,7 +98,7 @@ Y de allí surgen unos cuantos libros que luego daremos sus títulos sobre la ic
 
 Esa historia le toma varios años. Fue un proyecto de vida que lo fue combinando con la tarea del crítico, pero la tarea del crítico se desprendía o iba de la mano con las tareas del historiador. ¿Qué quiere decir esto? Que de pronto en la investigación le aparecía un personaje, un pintor que le importaba mucho, detenía la investigación y trabajaba ese pintor de manera monográfica, exclusiva, durante meses y a veces años, como es el caso de Reverón, por citar un solo ejemplo.
 
-De modo que el crítico y el historiador comenzaron a encontrar un camino. Ese camino no se detuvo hasta el final de los días de Boulton. El fotógrafo quedó en el pasado. Por supuesto él era quien negaba su condición de fotógrafo. De hecho, reeditó varios libros de fotografía suyos, pero la tarea del historiador y las artes plásticas le había tomado toda la líbido, toda su pasión, todo su entusiasmo. Y en eso estuvo durante varios años, como veremos con detenimiento en la próxima parte del programa. Ya regresamos.
+De modo que el crítico y el historiador comenzaron a encontrar un camino. Ese camino no se detuvo hasta el final de los días de Boulton. El fotógrafo quedó en el pasado. Por supuesto él era quien negaba su condición de fotógrafo. De hecho, reeditó varios libros de fotografía suyos, pero la tarea del historiador y las artes plásticas le había tomado toda la libido, toda su pasión, todo su entusiasmo. Y en eso estuvo durante varios años, como veremos con detenimiento en la próxima parte del programa. Ya regresamos.
 
 ## Historia del arte e iconografía
 
@@ -112,7 +112,7 @@ En el tomo 1 vamos a leerles un fragmento, no tan largo, cuando él explica lo q
 
 “Dentro de las principales actividades culturales de Venezuela, la pintura ha ocupado siempre un importante sitio. A muchos podrá parecer esta afirmación un tanto arriesgada, pero tal escepticismo es debido en buena parte a que, en general, falta un verdadero conocimiento de aquellas actividades, especialmente de las realizadas durante el período colonial”.
 
-“El estudio de las artes plásticas venezolanas ha quedado circunscrito a un pequeño grupo de especialistas; los responsables de nuestros programas educacionales casi todos desconocen aquel aspecto de nuestro acontecer cultural. Para la consulta del estudioso existen los trabajos de Ramón de la Plaza, publicados en 1883, ciertas notas de Arístides Rojas y luego los aportes de Manuel Landaeta Rosales, Jesús Semprún e Enrique Planchart”.
+“El estudio de las artes plásticas venezolanas ha quedado circunscrito a un pequeño grupo de especialistas; los responsables de nuestros programas educacionales casi todos desconocen aquel aspecto de nuestro acontecer cultural. Para la consulta del estudioso existen los trabajos de Ramón de la Plaza, publicados en 1883, ciertas notas de Arístides Rojas y luego los aportes de Manuel Landaeta Rosales, Jesús Semprún y Enrique Planchart”.
 
 “Posteriormente han tratado el tema Carlos Manuel Möller, Enrique Bernardo Núñez, José Nucete Sardi, Juan Roll, Juan Calzadilla, Perán Erminy y quien esto escribe. Recientes investigaciones basadas en nuevos métodos han permitido modificar varios conceptos emitidos anteriormente por muy valiosos historiadores y críticos, en especial en lo relativo a la pintura del período español”.
 

@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/juan-liscano"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Juan-Liscano-e5rnlo"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5151864/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Fb2ea2b1833bfde91764a9f54541ed503.m4a"
 palabras: 5068
-sha256_transcripcion: "d1b2d2a7161e9cd2fec6b20fb569c8a563fd818d0010baba10e11d61df92f5ca"
+sha256_transcripcion: "2b462863734e85da7d2c979dd38a68754b074b77d648224fb5fbad2a8bdaabf2"
 ---
 
 # Juan Liscano
 
 ## Transcripción
 
-Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos. Un programa sobre el país y su historia. Esquina de Yaguno, en la parroquia Tagracia de Caracas, cuando faltan minutos para la medianoche del 7 de julio de 1915, estamos hablando del poeta, intelectual y escritor Juan Liscano Belutini. Su padre, Juan Liscano; su madre, Clementina Belutini Couturier; como vemos, apellidos venezolanos pero de otros orígenes. El apellido Liscano es de origen vasco, probablemente, y el apellido Belutini es evidentemente corso, de la gran inmigración corsa a Venezuela a mediados del siglo XIX, asentada mayoritariamente en el oriente del país.
+Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos. Un programa sobre el país y su historia. Esquina de Yaguno, en la parroquia Altagracia de Caracas, cuando faltan minutos para la medianoche del 7 de julio de 1915, estamos hablando del poeta, intelectual y escritor Juan Liscano Belutini. Su padre, Juan Liscano; su madre, Clementina Belutini Couturier; como vemos, apellidos venezolanos pero de otros orígenes. El apellido Liscano es de origen vasco, probablemente, y el apellido Belutini es evidentemente corso, de la gran inmigración corsa a Venezuela a mediados del siglo XIX, asentada mayoritariamente en el oriente del país.
 
 El abuelo es Juan Liscano, va a ser un hombre importante de la política de finales del siglo XIX y principios del XX. Estamos hablando del general José Antonio Belutini-Rome, pero no es del general que venimos a hablar sino del nieto. El nieto, como les decía, va a nacer en Caracas y va a experimentar muy tempranamente la ausencia del padre. Su padre, del mismo nombre, fallece en 1918 cuando Liscano tiene apenas tres años.
 

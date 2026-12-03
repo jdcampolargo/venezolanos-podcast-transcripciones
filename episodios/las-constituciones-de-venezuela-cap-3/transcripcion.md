@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/las-constituciones-d
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Las-Constituciones-de-Venezuela--Cap-3-e7pene"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7174318/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F218f4edf7ffd8b0acbdbec703f55149d.m4a"
 palabras: 4810
-sha256_transcripcion: "50a801d1501bc5255bb2f20ca2a55ea374b82c7668e7b2fa8d91f87612591239"
+sha256_transcripcion: "bdda2f241d6b8268e2ba0b0153c3d63b408fd5f140cc1ce662b6f13180c928fa"
 ---
 
 # Las Constituciones de Venezuela. Cap 3
@@ -76,7 +76,7 @@ Bien, el historiador David Bushnell, gran historiador norteamericano que le dedi
 
 Este es un texto constitucional de impronta monárquica, esto no hay duda, y Bolívar intentó que fuese acogido en Perú y en Colombia; imperó en Bolivia, el país que lleva por nombre su apellido. El origen de la denominación Bolivia fue un diputado que dijo: si de Rómulo Roma, de Bolívar, Bolivia. Porque siempre se busca que los países tengan nombres femeninos por la identidad que hay entre la mujer y la tierra, eso tiene una carga simbólica y mitológica muy grande.
 
-Bueno, cuando Bolívar coloca la Constitución de Bolivia sobre el escritorio de Francisco de Paula Santander, pues comienzan graves problemas tanto para Colombia como para Santander, como para Bolívar, porque Santander no va a estar de acuerdo con semejante proyecto y muchos otros colombianos y venezolanos tampoco. El tema era muy difícil de ventilar porque la Constitución propone una presidencia vitalicia y muchos de ellos decían: bueno, pero nosotros batallamos contra las monarquías españolas para constituir ahora otra monarquía, no era una república lo que estábamos construyendo. Esto trajo muchos problemas para Bolívar y yo creo que signó negativamente sus últimos años porque el intentar esto pues le trajo muchas resistencias, muchos problemas.
+Bueno, cuando Bolívar coloca la Constitución de Bolivia sobre el escritorio de Francisco de Paula Santander, pues comienzan graves problemas tanto para Colombia como para Santander, como para Bolívar, porque Santander no va a estar de acuerdo con semejante proyecto y muchos otros colombianos y venezolanos tampoco. El tema era muy difícil de ventilar porque la Constitución propone una presidencia vitalicia y muchos de ellos decían: bueno, pero ¿nosotros batallamos contra las monarquías españolas para constituir ahora otra monarquía? ¿No era una república lo que estábamos construyendo? Esto trajo muchos problemas para Bolívar y yo creo que signó negativamente sus últimos años porque el intentar esto pues le trajo muchas resistencias, muchos problemas.
 
 Pero claro, no incluimos la Constitución de Bolivia en nuestro análisis, a pesar de que es la más bolivariana de todas, porque no imperó en Venezuela, pero sí consignamos su existencia porque trajo una tormenta política en Colombia del entonces, que incluía el departamento de Venezuela y buena parte, como dije, de los últimos años de Bolívar, del 27 al 30, van a estar signados por la sombra de esta Constitución y su carácter monárquico. No hay otra palabra porque, ¿qué es un presidente vitalicio hereditario? Pues un monarca. La diferencia es que aquí lo designaría un cuerpo constitucional, pero incluso cualquiera que me esté oyendo también puede decir: bueno, es que hay cortes que también eligen al rey, de modo que es más o menos lo mismo.
 

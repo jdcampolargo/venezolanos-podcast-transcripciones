@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-8-e8cbgj"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7793619/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F1ce0a3f1b93b4962643efbedcdc1f20b.m4a"
 palabras: 5152
-sha256_transcripcion: "2c79b8912999c64e45403a3367cb2c9bce8e16ae89c793e00dac1ffae361ba08"
+sha256_transcripcion: "51e2ad0d54a1454b3c68cfabdc9d7568b8a22193cc052159816dcdda747afa95"
 ---
 
 # Siglo XIX Venezolano. Cap 8.
@@ -22,7 +22,7 @@ sha256_transcripcion: "2c79b8912999c64e45403a3367cb2c9bce8e16ae89c793e00dac1ffae
 
 Rafael Arráiz Lucca, Productor Nacional Independiente n.º 30.720, y esto es Venezolanos, un programa sobre el país y su historia. En la continuación de la serie sobre la historia política venezolana del siglo XIX, este es el capítulo 8, que va a comenzar entonces con la batalla de Carabobo, el 24 de junio de 1821. Vamos a ver el grosso modo y las líneas generales.
 
-Comienza por el hecho de que Bolívar le ordena al país avanzar desde Apure hacia el centro. Por su parte, Ambrosio Plaza ocupa Barinas antes de movilizarse también hacia el centro. Bermúdez inicia su famosa diversión. Esta es una estrategia que utiliza Bermúdez, es decir, marcha hacia Caracas de manera tal de ocupar al ejército realista en defender a la ciudad mientras los ejércitos patriotas avanzan hacia Carabobo.
+Comienza por el hecho de que Bolívar le ordena a Páez avanzar desde Apure hacia el centro. Por su parte, Ambrosio Plaza ocupa Barinas antes de movilizarse también hacia el centro. Bermúdez inicia su famosa diversión. Esta es una estrategia que utiliza Bermúdez, es decir, marcha hacia Caracas de manera tal de ocupar al ejército realista en defender a la ciudad mientras los ejércitos patriotas avanzan hacia Carabobo.
 
 Por eso se llama una diversión, en el sentido de que está creando un espejismo para el ejército realista. Los está empleando, los está ocupando en enfrentarlo, de manera de dejar un espacio libre para que el ejército patriota avance hacia Carabobo. Urdaneta toma Barquisimeto y avanza hacia San Carlos. Todo esto se hace porque Bolívar busca que los realistas se concentren en Carabobo, hasta que finalmente ambos ejércitos están listos para la batalla al amanecer del 24 de junio de 1821.
 
@@ -100,9 +100,9 @@ Los realistas, por su parte, estaban comandados por el virrey José de la Serna,
 
 El virrey sufrió siete heridas, quedó fuera del combate. El ejército de Sucre, por su parte, sufrió cerca de 400 bajas, alrededor de 700 heridos en el mismo campo de batalla. Sucre otorga los ascensos a Córdoba y Lara, a Silva, Carvajal, Otero, Sánchez, y él mismo es ascendido, días después, por Bolívar a Gran Mariscal de Ayacucho, el título más alto alcanzado por alguien después del título de Libertador, que solo le correspondía a Simón Bolívar y le correspondió muchos años antes a Santiago Mariño, tuvo el título de Libertador de Oriente. Bien, de modo que las consecuencias son extraordinarias.
 
-Volvamos a 1822, retrocedamos dos años. Cuando el presidente Bolívar y su vicepresidente Santander designan autoridades en el departamento de Venezuela, es designado Carlos Sublet como intendente general, ese era el cargo más alto. Designa a José Antonio Páez como comandante general del Departamento de Venezuela, con sede en Caracas y Barinas. A José Francisco Bermúdez igual designación en el Orinoco, que incluía Guayana, Margarita, Barcelona y Cumaná. A Lino de Clemente se le nombra también comandante general en Zulia, y esto incluye Mérida, Trujillo, Coro y Maracaibo.
+Volvamos a 1822, retrocedamos dos años. Cuando el presidente Bolívar y su vicepresidente Santander designan autoridades en el departamento de Venezuela, es designado Carlos Soublette como intendente general, ese era el cargo más alto. Designa a José Antonio Páez como comandante general del Departamento de Venezuela, con sede en Caracas y Barinas. A José Francisco Bermúdez igual designación en el Orinoco, que incluía Guayana, Margarita, Barcelona y Cumaná. A Lino de Clemente se le nombra también comandante general en Zulia, y esto incluye Mérida, Trujillo, Coro y Maracaibo.
 
-No es sorprendente que sea Sublet el intendente, ya que Sublet tenía una cercanía con Bolívar estrechísima, hay un largo historial en el ejército patriota y hasta un parentesco con Bolívar. Y Páez, desde su cuartel de Valencia, sale a enfrentar pequeñas columnas realistas que insisten en enfrentarse con los ejércitos patriotas y son vencidos en Vigirima y Patanemo. Morales se desplaza hacia Coro, luego se armará Caio Otello, es derrotado en Coro en abril, y Morales se moviliza hacia Puerto Cabello a sustituir a De la Torre, quien se va a Puerto Rico como capitán general y queda al mando Morales.
+No es sorprendente que sea Soublette el intendente, ya que Soublette tenía una cercanía con Bolívar estrechísima, hay un largo historial en el ejército patriota y hasta un parentesco con Bolívar. Y Páez, desde su cuartel de Valencia, sale a enfrentar pequeñas columnas realistas que insisten en enfrentarse con los ejércitos patriotas y son vencidos en Vigirima y Patanemo. Morales se desplaza hacia Coro, luego se armará Caio Otello, es derrotado en Coro en abril, y Morales se moviliza hacia Puerto Cabello a sustituir a De la Torre, quien se va a Puerto Rico como capitán general y queda al mando Morales.
 
 Y en agosto se mueve a Curazao y deja a De la Calzada al mando de Puerto Cabello. A finales de 1822 Morales navega de Curazao a Maracaibo, en septiembre Morales derrota a Lino de Clemente y se prenden las alarmas. Y desde Bogotá le ordena a Montilla reforzar a Clemente desde el Magdalena. Morales y De la Calzada se mueven hacia Trujillo y Mérida, regresan a Gibraltar en diciembre de 1822 para salir de nuevo hacia Trujillo a comienzos de 1823, donde son derrotados y se ven en la necesidad de regresar al Maracaibo a reconcentrar sus fuerzas.
 
@@ -134,6 +134,6 @@ Bueno, pero no obstante eso la proposición de Bolívar se impuso y aprobó la C
 
 Por cierto, que hay una cantidad de cartas donde Sucre se queja frente a Bolívar que le haya enviado a Simón Rodríguez a organizarle la educación en la nueva República y que tiene aquello hecho un verdadero desorden, una locura. Sucre es un hombre muy serio y le pide por favor que busque la manera de no perturbarle el sistema educativo que está tratando de construir Simón Rodríguez.
 
-Bien, estos y otros temas los vamos a ver en nuestro próximo programa porque hasta aquí nos trajo el río, no tenemos más tiempo. Es un tema fascinante, lo continuaremos del programa 9 de esta serie. Habló para ustedes Rafael Arráiz Lucca, me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la Dirección Técnica Giancarlo Caravaggio.
+Bien, estos y otros temas los vamos a ver en nuestro próximo programa porque hasta aquí nos trajo el río, no tenemos más tiempo. Es un tema fascinante, lo continuaremos del programa 9 de esta serie. Habló para ustedes Rafael Arráiz Lucca, me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la Dirección Técnica Giancarlos Caraballo.
 
 A mí me consiguen en mi correo electrónico rafaelarice arroba hotmail o en Twitter arroba rafaelarraiz. Como siempre, un gusto discurrir y hablar para ustedes, hasta nuestro próximo encuentro.

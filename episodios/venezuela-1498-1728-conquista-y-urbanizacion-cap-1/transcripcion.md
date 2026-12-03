@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1498-1728-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1498-1728--Conquista-y-Urbanizacin--Cap-1-e6fniv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5807135/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-9-11%2F27483544-44100-2-b83698425324b.mp3"
 palabras: 5691
-sha256_transcripcion: "2fce6e366457ee3fdebe274ebae66b0fe829d069f34d849209273f9c2c2fd9e1"
+sha256_transcripcion: "ffb1254e4d24b4a73c15083393d8bf0fc5114e6175310b4e1bf1ba015f43faa1"
 ---
 
 # Venezuela: 1498-1728. Conquista y Urbanización. Cap 1
@@ -88,7 +88,7 @@ De modo que, hecha esta aclaratoria, señalada la injusticia histórica de la de
 
 ¿Quién fue el primer gobernador español, el primer gobernador de la Corona Española en Venezuela? Fue Alonso de Ojeda, quien firma capitulación con la Corona española en 1502 y la Corona, los reyes, lo designan gobernador de Coquibacoa, que es la zona, ¿verdad?, que comprende hoy en día el lago de Maracaibo, el golfo de Venezuela, la península de la Guajira y también las zonas de los actuales Santa Marta, Barranquilla y Cartagena.
 
-Ojeda, una vez con la capitulación en la mano, busca tripulación, busca embarcaciones y se viene a conquistar ese territorio que los reyes le han entregado en su condición de gobernador. Por supuesto, para enamorar a una tripulación a hacer un viaje tan azaroso y la aventura de irse a unos territorios desconocidos tiene que ofrecerle villas y castillos. Se dice aquello está lleno de riquezas, coloca su dinero aquí, arriesguémonos juntos en estos barcos, vámonos allá y les ofrece el oro o el moro a aquella tripulación de marineros e financistas.
+Ojeda, una vez con la capitulación en la mano, busca tripulación, busca embarcaciones y se viene a conquistar ese territorio que los reyes le han entregado en su condición de gobernador. Por supuesto, para enamorar a una tripulación a hacer un viaje tan azaroso y la aventura de irse a unos territorios desconocidos tiene que ofrecerle villas y castillos. Se dice aquello está lleno de riquezas, coloca su dinero aquí, arriesguémonos juntos en estos barcos, vámonos allá y les ofrece el oro o el moro a aquella tripulación de marineros y financistas.
 
 Porque es bueno recordar que estas capitulaciones de estos viajeros posteriores a Colón corrían por cuenta absolutamente de ellos; la Corona no colocaba un centavo en esto. Es decir, de ellos eran los barcos, de ellos era la tripulación y algo tenían que ofrecer porque si no, para qué hacer el viaje, y ofrecían lo de siempre. El honor, la gloria y la riqueza, el oro, eso ofreció, ¿verdad?, como era común hacerlo. Alonso de Ojeda, en ese primer viaje, al cabo de poco tiempo de haber llegado a la península de la Guajira, de haber recorrido sus costas y de haberse encontrado con aquella aridez, con aquel desierto, su tripulación comenzó a preguntarse: ¿y dónde están las riquezas? ¿Y dónde está todo lo que me prometiste?
 
@@ -104,7 +104,7 @@ Claro, yo estoy partiendo de la idea de que no era esa la gloria con lo que esta
 
 Que, por supuesto, estaba muy lejos de consagrarse como religioso, era un viajero más, un viajero de Indias más el que viene por primera vez en ese tercer viaje de Colón. Pero es importante porque él queda como imantado con Cumaná, con toda esa zona del oriente del país, a la que va a regresar más adelante. Pero no nos adelantemos. Bartolomé de las Casas es un personaje entrañable al que le dedicaremos un segmento. Detengámonos en el placer de perlas de Cubagua y en la fundación de Nueva Cádiz, la primera ciudad que se fundó en Venezuela.
 
-Hay varias hipótesis en relación al momento en que comienza a explotarse el placer de perlas de Cubagua, la más aceptada es el año de 1510. Cuando comienzan a levantarse unos toldos en Cubaguá para el buceo de las perlas y allí se va a crear una situación muy compleja. Porque quienes bucean para sacar las perlas del fondo del mar no son los españoles, son los indígenas sometidos, esclavizados por los españoles, y esa va a ser una de las primeras escenas que verá luego Bartolomé de las Casas.
+Hay varias hipótesis en relación al momento en que comienza a explotarse el placer de perlas de Cubagua, la más aceptada es el año de 1510. Cuando comienzan a levantarse unos toldos en Cubagua para el buceo de las perlas y allí se va a crear una situación muy compleja. Porque quienes bucean para sacar las perlas del fondo del mar no son los españoles, son los indígenas sometidos, esclavizados por los españoles, y esa va a ser una de las primeras escenas que verá luego Bartolomé de las Casas.
 
 Y escenas que lo tocarán mucho y lo conducirán, en su momento, a esa aventura, esa larga aventura jurídica, demostrando que los indígenas tienen alma y no pueden ser esclavizados. Pero eso va a ocurrir después. Lo que ocurre antes, ¿verdad?, la fundación de esta ciudad que va a llegar a ser una ciudad importante, Nueva Cádiz, en una punta de la isla de Cubagua, va a crecer sobre la base de esa actividad muy comercial, muy rendidora, que es el buceo y la búsqueda de las perlas.
 

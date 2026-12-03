@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-la-electricida
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-La-Electricidad-de-Caracas--Cap-5-ltimo-e1l9n14"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/54893028/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F54893028%2F2da99434c30f364e2b6697c42d87c890.m4a"
 palabras: 5216
-sha256_transcripcion: "11e298d6ccf1bd52e32eef6ac61c981dbcdfadd8fb447fd8cddc599487b3cb91"
+sha256_transcripcion: "e891fa9e0f3058ce01da5bd569bea9b99b743a1304a77244dd311bf7fd7827db"
 ---
 
 # Serie La Electricidad de Caracas. Cap 5 (último)
@@ -70,9 +70,9 @@ Por donde comenzó la expansión de la Electricidad de Caracas fue por una oport
 
 Esto se va a materializar en el año 1997 y así consta en la memoria de 1997. Y en 1998 se profundizó todavía más el proceso expansivo. Se ganaron los procesos de privatización de dos empresas eléctricas colombianas más, Electrocosta y Electricaribe, ambas en la llamada costa atlántica colombiana, por cierto nunca he entendido por qué le llaman Atlántica cuando la costa colombiana es caribeña. Y allí se invirtieron 550 millones de dólares para obtener el 65 por ciento de la totalidad de las acciones.
 
-Esa operación se hizo también en alianza con Houston Industries Energy. Esto va a aparecer en la memoria de 1998. Y en la República de El Salvador, en sociedad con Reliant, una de las empresas de electricidad más grandes del mundo, LKR ganó las licitaciones de dos de las empresas eléctricas más grandes del país, El Salvador. Estas se llamaron Compañía de Alumbrado Público de El Salvador y Empresa Eléctrica de Oriente, y pasaron ambas a estar englobadas bajo la denominación EnerSal, es decir Energía de El Salvador.
+Esa operación se hizo también en alianza con Houston Industries Energy. Esto va a aparecer en la memoria de 1998. Y en la República de El Salvador, en sociedad con Reliant, una de las empresas de electricidad más grandes del mundo, ELECAR ganó las licitaciones de dos de las empresas eléctricas más grandes del país, El Salvador. Estas se llamaron Compañía de Alumbrado Público de El Salvador y Empresa Eléctrica de Oriente, y pasaron ambas a estar englobadas bajo la denominación EnerSal, es decir Energía de El Salvador.
 
-Obviamente, de la primera, EnerSal tenía el 75 % de las acciones y, de la segunda, la totalidad del capital. De modo que la inversión en este país centroamericano pequeño fue por el orden de 298 millones de dólares. De modo, aquí vemos operaciones importantes que suman unas cifras importantes de compras, empresas en Colombia y El Salvador. El crecimiento de la corporación LKR en el exterior era sostenido e exitoso.
+Obviamente, de la primera, EnerSal tenía el 75 % de las acciones y, de la segunda, la totalidad del capital. De modo que la inversión en este país centroamericano pequeño fue por el orden de 298 millones de dólares. De modo, aquí vemos operaciones importantes que suman unas cifras importantes de compras, empresas en Colombia y El Salvador. El crecimiento de la corporación ELECAR en el exterior era sostenido y exitoso.
 
 La deuda agobiante de los primeros años de los 80 había sido superada y la solidez permitía acudir a los mercados foráneos en busca de financiamiento para seguir creciendo, siempre bajo el criterio de diversificar el riesgo incursionando en áreas afines pero distintas al negocio específicamente eléctrico. Particularmente se buscaba capitalizar los años de experiencia y crecimiento gerencial que bajo prácticas modernas había logrado desarrollar Aguerrevere y su equipo en la empresa. En otras palabras, había una capacidad gerencial excepcional con una experiencia acumulada de muchos años que se había adiestrado para la prestación de servicios públicos y que podía utilizarse en la incursión de nuevas unidades de negocios fuera de Venezuela.
 

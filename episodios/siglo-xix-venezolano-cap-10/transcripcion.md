@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-10-e8cbut"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7794077/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F07b70e23ef0119dfe8da47cd3ee57d14.m4a"
 palabras: 5025
-sha256_transcripcion: "4e28bb6f428c0dc9fe774af5e399e06cee08a2ef53c33d218d03e8e9fd23e684"
+sha256_transcripcion: "dfdbc92cc6b3b71c3ef1ccd27efaf06f370819a4c75d65f3208f825504c5d7e7"
 ---
 
 # Siglo XIX Venezolano. Cap 10.
@@ -120,4 +120,4 @@ Y pues, al no más conocerse la asonada acompañada del texto de 9 puntos en el 
 
 Así es como Páez entra triunfante a Caracas el 28 de julio de 1835 y el 20 de agosto de ese año está de nuevo Vargas en la Presidencia de la República. Y el movimiento insurreccional va a ser derrocado el 1º de marzo de 1836, en Puerto Cabello. Aquí se portó muy bien el general Páez, muy cuestionable la actitud de Santiago Mariño y todos sus compañeros en el golpe de Estado, José Tadeo Monagas, etcétera. Bien, hasta aquí el programa de hoy, en el próximo seguiremos viendo las vicisitudes de esta presidencia de José María Vargas y por supuesto veremos las presidencias provisionales de Andrés Narvarte y José María Carreño.
 
-Ha sido, como siempre, un gusto hablar para ustedes. Soy Rafael Arráiz Lucca, esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Fernando Camacho e Inmaculada Sebastiano y en la dirección técnica Giancarlo Caravaggio. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com.
+Ha sido, como siempre, un gusto hablar para ustedes. Soy Rafael Arráiz Lucca, esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Fernando Camacho e Inmaculada Sebastiano y en la dirección técnica Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com.

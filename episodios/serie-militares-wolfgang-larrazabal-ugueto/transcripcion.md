@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-wolfgang-larrazabal-ugueto"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Wolfgang-Larrazbal-Ugueto-e1blgn0"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/44794016/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-12-13%2F15103a002ae39b852026592eedb18e2b.m4a"
-palabras: 5265
-sha256_transcripcion: "7f1ab8608b148d47eca5d240514bbcf767d51195458d8c94dda687b5ca9c6e03"
+palabras: 5268
+sha256_transcripcion: "3eef00eed5ffa7402a587e9bf5d196a94f69ae524c08b973a2dc9e73537dfb08"
 ---
 
 # Serie Militares. Wolfgang Larrazábal Ugueto
@@ -82,7 +82,7 @@ Esta Junta de Gobierno va a conformar un gabinete ejecutivo mayoritariamente civ
 
 Luego llega Gustavo Machado, el gran líder del Partido Comunista. Después llega Rafael Caldera, el líder de Copei; después llega Rómulo Betancourt, el gran líder de Acción Democrática. Y los recibimientos en Maiquetía eran multitudinarios en todos los casos, y todos los testimonios señalan que en el país se respiraba un aire de esperanza por la democracia que se quería construir.
 
-La Junta de Gobierno anuncia la inminente convocatoria de elecciones. Buen paso, y en marzo de 1958 se nombra la Comisión Redactora del Estatuto Electoral, integrada por representantes de todas las fuerzas políticas del país. De modo que todo apuntaba a que las elecciones fuesen en diciembre como, en efecto, fueron, y junto con este río democrático regreso los líderes políticos y la habilitación de los partidos políticos que habían sido suspendidos durante la dictadura militar de Pérez Jiménez, corría otro río subterráneo.
+La Junta de Gobierno anuncia la inminente convocatoria de elecciones. Buen paso, y en marzo de 1958 se nombra la Comisión Redactora del Estatuto Electoral, integrada por representantes de todas las fuerzas políticas del país. De modo que todo apuntaba a que las elecciones fuesen en diciembre como, en efecto, fueron, y junto con este río democrático, el regreso de los líderes políticos y la habilitación de los partidos políticos que habían sido suspendidos durante la dictadura militar de Pérez Jiménez, corría otro río subterráneo.
 
 Me refiero a las pugnas internas en las fuerzas armadas. Unas, liderizadas por el coronel Hugo Trejo, quien habiendo sido pionero en su insurrección no integró la junta del gobierno, lo que en muchos sentidos era una injusticia. Y otro río subterráneo provenía del propio ministro de la Defensa del gobierno de Larrazábal, que era el general Jesús María Castro León, quien creyendo interpretar el sentimiento de las fuerzas armadas abogaba por un deslinde absoluto entre los militares y el poder civil.
 
@@ -110,7 +110,7 @@ De modo que a Larrazábal no le tocó un gobierno de miel sobre hojuelas. Ese nu
 
 Algunos de los alzados buscaron refugio en embajadas, otros fueron hechos presos y sometidos a las justicias militares. Esta vez a estos sí no los enviaron fuera de Venezuela. Esta vez la Junta civil-militar de gobierno incrementó su severidad en contra de este tipo de manifestaciones inconstitucionales, buscando dar el ejemplo y señalar un camino.
 
-De modo que en apenas meses vemos como por lo menos dos, hasta tres, porque Castro León tuvo dos intentos militares por derrocar al gobierno de Larrazábal. Esto, por supuesto, le daba un pie importante a los partidos políticos que negociaban una situación política duradera. Y es porque en octubre de 1958 se firma el Pacto de Punto Fijo.
+De modo que en apenas meses vemos cómo por lo menos dos, hasta tres, porque Castro León tuvo dos intentos militares por derrocar al gobierno de Larrazábal. Esto, por supuesto, le daba un pie importante a los partidos políticos que negociaban una situación política duradera. Y es porque en octubre de 1958 se firma el Pacto de Punto Fijo.
 
 Les recuerdo que Punto Fijo en este caso es corrido, no se escribe como la ciudad de Falcón. Es Punto Fijo porque era el nombre de la casa de Rafael Caldera en Sabana Grande, donde ocurrieron las negociaciones del pacto y donde el pacto se firmó en una mesita allí de la casa. Ese pacto va a firmarse entre los líderes de Acción Democrática, Copei y URD.
 
@@ -142,7 +142,7 @@ Por cierto, Betancourt, ese gobierno le ofrece nada menos que la embajada de los
 
 Bueno, por la Armada chilena, que él quería estar en un país que tenía una de las mejores armadas del mundo, que es la Armada chilena. Allí uno ve que el hombre era un hombre de mar, un marino, y eso pesaba más que sus propias ambiciones políticas. Sin embargo, lo vamos a tener luego en las elecciones de 1963, donde se presenta como candidato presidencial otra vez, pero esta vez su porcentaje se reduce del 34% al 9%.
 
-Esas son las elecciones que gana Raúl Leoni y Larrazábal perdió un capital electoral importante, creo que se debía sobre todo a su formación. Él no era un político de formación, era un hombre público que había hecho una tarea importante en el año 1958. Ya después nos presenta más como candidato presidencial, pero sí fue electo senador en varios períodos e incluso se le consideraba un senador vitalicio porque había sido presidente de la República, aunque no había sido electo, pero sí había sido presidente de la República.
+Esas son las elecciones que gana Raúl Leoni y Larrazábal perdió un capital electoral importante, creo que se debía sobre todo a su formación. Él no era un político de formación, era un hombre público que había hecho una tarea importante en el año 1958. Ya después no se presenta más como candidato presidencial, pero sí fue electo senador en varios períodos e incluso se le consideraba un senador vitalicio porque había sido presidente de la República, aunque no había sido electo, pero sí había sido presidente de la República.
 
 Es una coyuntura muy difícil y era evidente que había llevado a Venezuela hacia la democracia, declarando el mismo 23 de enero del 58 que iban a ocurrir unas elecciones y ese año Larrazábal enfrentó por lo menos tres golpes de Estado militares. Condujo al barco, válgame la metáfora marina, hasta las elecciones. Se presentó como candidato, obtuvo una altísima votación, lo que significaba que recibía el respaldo de los venezolanos por su tarea desempeñada.
 
@@ -160,4 +160,4 @@ No se requería gobernar con base en un pacto político entre distintas fuerzas 
 
 Recordemos que durante su campaña presidencial fugaz, porque duró apenas tres semanas, se valió de un cuatro que lo tocaba muy bien y entonaba canciones venezolanas con muchísima destreza. Eso le valió una gran simpatía de la gente. No es poco conseguir el 34% de los votos para una persona que no forma parte del estamento político sino que más bien provenía del mundo militar; esto lo que hace es probarnos, verdad, el cariño que los venezolanos tuvieron por Larrazábal en ese fugaz, difícil y eficiente gobierno que encabezó en 1958.
 
-Hasta aquí nuestro programa de hoy; habló para ustedes Rafael Arráiz Lucca. Me acompañan en la producción Inmaculada Sebastiano, Fernando Camacho, y en la dirección técnica Giancarlo Caravaggio. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter, arroba RafaelArraiz. Hasta nuestro próximo encuentro cuando haremos el último programa de la serie de militares venezolanos.
+Hasta aquí nuestro programa de hoy; habló para ustedes Rafael Arráiz Lucca. Me acompañan en la producción Inmaculada Sebastiano, Fernando Camacho, y en la dirección técnica Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter, arroba RafaelArraiz. Hasta nuestro próximo encuentro cuando haremos el último programa de la serie de militares venezolanos.

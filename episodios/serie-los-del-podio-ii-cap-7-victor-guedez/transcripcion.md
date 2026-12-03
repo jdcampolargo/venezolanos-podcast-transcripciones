@@ -13,18 +13,18 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-II--Cap-7--Vctor-Gudez-e2bndfg"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/78410672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-9%2F354867883-44100-2-cb20dfc82d0ce.m4a"
 palabras: 6032
-sha256_transcripcion: "8f0d64b6ea2175fb21c75aaa7f387f6b44f30f65a6f4a4a306f0ba8a55da56c4"
+sha256_transcripcion: "f79ee1497bb81d611e4d1ec1f349b37137aed1fd7e3eadf726a5b827177ef952"
 ---
 
 # Serie Los del podio II. Cap 7. Víctor Guédez.
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlo Caravaggio. También puedes seguir la transmisión en vivo en mundour.com: busca la pestaña de Radio en vivo, baja y dale clic en Unión Radio 90.3. Recuerda que nos puedes seguir en arroba MundoURWeb y arroba RadioescuelaUR. Muy bien, en nuestra serie Los del podio, segunda temporada, tenemos el honor y el gusto de recibir en el estudio a Víctor Guédez.
+Este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. También puedes seguir la transmisión en vivo en mundour.com: busca la pestaña de Radio en vivo, baja y dale clic en Unión Radio 90.3. Recuerda que nos puedes seguir en arroba MundoURWeb y arroba RadioescuelaUR. Muy bien, en nuestra serie Los del podio, segunda temporada, tenemos el honor y el gusto de recibir en el estudio a Víctor Guédez.
 
 Un venezolano excepcional que se ha desarrollado en varias áreas del conocimiento, del arte y la intelectualidad. Vamos a conversar con un crítico de artes plásticas, con un educador de larga trayectoria, con un profesor universitario de muchos años, y en los últimos 30 o 20 años se ha ido especializando en la responsabilidad social empresarial, en los temas sobre la ética y las herramientas estratégicas también. Te saludamos, Víctor. Muchas gracias, Rafael, la verdad que me honra tu invitación.
 
-Bien, estas entrevistas vamos recorriendo la vida de nuestros invitados. Tú eres caraqueño, estudiaste en el colegio La Salle de Tienda Onda, lo que yo recuerdo. No sé si estudiaste primario y bachillerato allí completo. De modo que eres un lasallista raigal absolutamente, y después entraste a estudiar Educación en la Universidad Central de Venezuela. ¿De dónde regresaste?
+Bien, estas entrevistas vamos recorriendo la vida de nuestros invitados. Tú eres caraqueño, estudiaste en el colegio La Salle de Tienda Honda, lo que yo recuerdo. No sé si estudiaste primario y bachillerato allí completo. De modo que eres un lasallista raigal absolutamente, y después entraste a estudiar Educación en la Universidad Central de Venezuela. ¿De dónde regresaste?
 
 Vamos a detenernos un momento en la Central porque además entiendo que fuiste dirigente político-estudiantil en democracia cristiana universitaria. Allí desempeñaste algún cargo del cogobierno universitario en las escuelas donde estudiabas. Sí, bueno, yo fui miembro como representante estudiantil en el Consejo de la Facultad.
 
@@ -84,7 +84,7 @@ Cuando uno habla de metacríticas se supone que no se puede ir más allá del lu
 
 Yo me robé ese título y eso es el libro que estoy trabajando y que estoy terminando en estos días realmente, donde planteo cómo ir más allá de la crítica, y seguir más allá significa que me despoje de todas las pautas de lectura y de toda esa hermenéutica que lo lleva a uno a analizar demasiado, si logísticamente o algorítmicamente, una obra para disfrutarla con mayor vivencia.
 
-Claro. Bueno, ya hay otra línea del trabajo que son los libros sobre educación: Educación para el autodesarrollo, del año 1977; Pedagogía general, de 1980; Educación y proyecto histórico pedagógico, del año 1987; y Gerencia, cultura y educación. Es de modo que hay una reflexión sobre el tema, vinculado también con la gestión cultural. Yo creo que tú ensamblaste las reflexiones de la educación y la gestión cultural en la próxima parte del programa vamos a comenzar hablando sobre esos libros centrados en la educación e entraremos también en la faceta de la ética y de la responsabilidad social empresarial. Ya regresamos en nuestra conversación con Víctor Guédez.
+Claro. Bueno, ya hay otra línea del trabajo que son los libros sobre educación: Educación para el autodesarrollo, del año 1977; Pedagogía general, de 1980; Educación y proyecto histórico pedagógico, del año 1987; y Gerencia, cultura y educación. Es de modo que hay una reflexión sobre el tema, vinculado también con la gestión cultural. Yo creo que tú ensamblaste las reflexiones de la educación y la gestión cultural en la próxima parte del programa vamos a comenzar hablando sobre esos libros centrados en la educación y entraremos también en la faceta de la ética y de la responsabilidad social empresarial. Ya regresamos en nuestra conversación con Víctor Guédez.
 
 Víctor, hablábamos en la sección anterior del programa como el profesor que está en aula o que da clase o que gerencia un instituto de educación superior también escribe y reflexiona sobre el proceso educativo. Ese fue tu primer libro, un libro del año 1977. ¿Qué edad tenías tú en 1967? La verdad que no me acuerdo la edad de ese momento, si ahorita tengo setenta y ocho, en aquella época no sé cuánto tendría, pero ese es un libro muy preliminar, pero que me da una visión muy estructurada de lo que se quería en el mundo de la educación en aquella época.
 
@@ -102,7 +102,7 @@ Mientras te oigo hablar, me doy cuenta que también tus años en PDVSA, que fuer
 
 Y ahí se me planteó el gran desafío: cómo hago yo para administrar contenidos de naturaleza humanística e orientación ética a profesionales que se mueven en las operaciones y en el ámbito de la ingeniería. Y eso me dio una capacidad didáctica, poder sistematizar todos los elementos de la ética aplicada al mundo de la operación y al mundo ingenieril, digamos. Y bueno, ahí se abrió la puerta de la ética en términos de divulgación, en términos de su proyección u operacionalización empresarial y en términos de su implantación como práctica en la gerencia, y todavía la verdad que me sigue despertando muchísima inquietud.
 
-Y sigo trabajando, no abandono nunca ese tema. Bueno, de hecho, La ética gerencial: instrumentos estratégicos que facilitan decisiones correctas es un libro que tiene cuatro ediciones y es prácticamente un libro de texto para los estudios de ética gerencial. Y ese libro fue publicado cuando yo estaba todavía en PDVSA. Sí, es del año 2001. Exacto, todavía así pues dos años antes que nos votaran.
+Y sigo trabajando, no abandono nunca ese tema. Bueno, de hecho, La ética gerencial: instrumentos estratégicos que facilitan decisiones correctas es un libro que tiene cuatro ediciones y es prácticamente un libro de texto para los estudios de ética gerencial. Y ese libro fue publicado cuando yo estaba todavía en PDVSA. Sí, es del año 2001. Exacto, todavía así pues dos años antes que nos botaran.
 
 Claro, exactamente, y también El orden de la ética: tenemos que aprender e imprender desde la gerencia al conocimiento, a las éticas de la sabiduría. Tenemos Ética política y reconciliación, una reflexión sobre el origen y propósito de la inclusión, prologado por mí, valga la cuña, Ética y práctica en responsabilidad social empresarial del año 2006. Y aquí empieza la responsabilidad social empresarial que tú entiendes, a mi juicio, corrígeme si no es así, dentro de un paraguas más amplio que es la ética, al cual la responsabilidad social empresarial vendría a ser como la implementación ética del empresario.
 

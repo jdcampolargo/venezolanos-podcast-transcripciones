@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-III--Manuel-Riber--Cap-10-e2k7rur"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/87338395/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-4-29%2F379077265-44100-2-4951e8a51782e.m4a"
 palabras: 4495
-sha256_transcripcion: "4903c62b426ed7fcb399ea3473bf5469c8f9cb3514bbedb773d5371d64b22437"
+sha256_transcripcion: "22cf22db6870e76902006e1a6c3d493b7e89829db65c4faa9e17aed165616cce"
 ---
 
 # Serie Los del podio III. Manuel Riber. Cap 10.
 
 ## Transcripción
 
-Música. Este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. También puedes seguir la transmisión en vivo en mundowr.com, debes buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos pueden seguir en arroba MundoURWeb y arroba Radio Escuela UR.
+Música. Este programa es posible gracias al equipo conformado por Isabela Iturriza, Inmaculada Sebastiano, Carlos Javier Virgüez, Juan Juárez, Fernando Camacho y Giancarlos Caraballo. También puedes seguir la transmisión en vivo en mundour.com, debes buscar la pestaña de radio en vivo, bajar y darle clic en Unión Radio 90.3. Recuerda que nos pueden seguir en arroba MundoURWeb y arroba Radio Escuela UR.
 
 En Los del Podio, tercera temporada, en nuestro programa Venezolanos, hoy vamos a conversar con el Dr. Manuel Riber, un destacadísimo científico venezolano que hizo toda su carrera en el IVIC, egresado de la Universidad Central de Venezuela. Por supuesto, hoy en día jubilado, pero nos interesa mucho recorrer su vida. Lo saludamos, doctor Riber, buenas tardes, ¿cómo está? Muy buenas tardes.
 
@@ -126,4 +126,4 @@ Absolutamente, mientras una persona ejercita, hace deporte, se mueve, eso tiene 
 
 En estos minutos que nos quedan del programa, miren, yo he tenido una suerte extraordinaria. Mi esposa es médico especializada en hematología y trabajó un tiempo en el hospital universitario, después fue invitada a trabajar, no solamente ha sido un talento que sinergiza con lo que queríamos hacer nosotros y yo quería ser. Pero me ha permitido crear una familia, tenemos dos hijas. Yo creo que una familia estable, organizada, estructurada es también como un antídoto contra las enfermedades mentales o físicas y cuando yo estoy con ellas es absolutamente extraordinario.
 
-¿Qué belleza? O sea, son focos de inspiración y motivación y bueno, me considero tremendamente afortunado. Bueno, doctor Riber, muchísimas gracias por esta entrevista. Estoy seguro que nuestros oyentes estarán muy satisfechos de sus reflexiones sobre el cáncer, una voz autorizadísima como la suya, un investigador sobre esta enfermedad en Venezuela con muchísimo kilometraje. Y muchas gracias por todas sus observaciones y por este comentario final. Gracias por la entrevista. Muchísimas gracias. Bueno, nosotros así despedimos nuestro programa con el doctor Manuel Riber, en Los del Podio, tercera temporada, en Venezolanos y hasta nuestro próximo encuentro.
+¡Qué belleza! O sea, son focos de inspiración y motivación y bueno, me considero tremendamente afortunado. Bueno, doctor Riber, muchísimas gracias por esta entrevista. Estoy seguro que nuestros oyentes estarán muy satisfechos de sus reflexiones sobre el cáncer, una voz autorizadísima como la suya, un investigador sobre esta enfermedad en Venezuela con muchísimo kilometraje. Y muchas gracias por todas sus observaciones y por este comentario final. Gracias por la entrevista. Muchísimas gracias. Bueno, nosotros así despedimos nuestro programa con el doctor Manuel Riber, en Los del Podio, tercera temporada, en Venezolanos y hasta nuestro próximo encuentro.

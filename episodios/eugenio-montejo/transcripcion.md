@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/eugenio-montejo"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Eugenio-Montejo-e6el4s"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5771868/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2F8aa39260cba14408505490fbdf14c6c5.m4a"
 palabras: 5814
-sha256_transcripcion: "486cd5b4068999a1fb8bfd3338746f202c3d3b2140a0743ce520d5b92b409b47"
+sha256_transcripcion: "6fb0f89403b7598c75a8a6ae904a30196613934880288e19fcb484510798a2ea"
 ---
 
 # Eugenio Montejo
@@ -198,7 +198,7 @@ al ver sus hojas de oro,
 
 y recorrió Manoa sobre el errante caballo
 
-De sus muertos.
+de sus muertos.
 
 “El que hablaba en secreto con los árboles
 

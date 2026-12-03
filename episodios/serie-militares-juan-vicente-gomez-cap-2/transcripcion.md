@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-juan
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Juan-Vicente-Gmez--Cap-2-e1a29nm"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/43115702/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-11-10%2Ff75845153d264d2965207a3340a06b60.m4a"
 palabras: 5648
-sha256_transcripcion: "348a9df2efe7e9cc3ae458fd2dc8a23d139a7266ef02c4e7c8b3942117e441df"
+sha256_transcripcion: "0191f0bcb55d4b8485d7a7e5403dc72798cbfcebb3ede032dc97e8586dc3fb37"
 ---
 
 # Serie Militares. Juan Vicente Gómez. Cap 2.
@@ -92,7 +92,7 @@ Luego vamos a tener otra reforma en 1929. Esta reforma introducía cambios en el
 
 Esto le dio una solidez moral importante al general López Contreras al inicio de su gobierno, esta modificación de la reforma constitucional que estamos viendo en este momento, producida en 1929. A su vez la reforma establecía que el jefe del Ejército compartiría funciones como jefe de Estado con quien fuese electo presidente de la República, es decir, que se creaba una suerte de copresidencia de la República, porque iba a gobernar el presidente de la República electo con el jefe del Ejército designado, que tendría en este caso funciones de jefe de Estado.
 
-Lo que ocurre es que en algún momento estos dos cargos se concitan en la figura de Juan Vicente Gómez, pero en las primeras de cambio no fue así porque Gómez recomienda al Congreso Nacional que designe a Juan Bautista Pérez, quien venía desempeñándose en la presidencia de la Corte Federal y de Casación, como presidente de la República. Recuerden ustedes que en esta larga dictadura del general Gómez, de 1908 a 1935, hubo tres presidentes de la República distintos a él. Presidente de la República en el papel, no en los hechos: primero fue José Gil Fortul, después fue siete años Víctorino Márquez Bustillos y ahora por año y medio o dos Juan Bautista Pérez, que venía de ser, como les acabo de decir, presidente de la Corte Federal y de Casación.
+Lo que ocurre es que en algún momento estos dos cargos se concitan en la figura de Juan Vicente Gómez, pero en las primeras de cambio no fue así porque Gómez recomienda al Congreso Nacional que designe a Juan Bautista Pérez, quien venía desempeñándose en la presidencia de la Corte Federal y de Casación, como presidente de la República. Recuerden ustedes que en esta larga dictadura del general Gómez, de 1908 a 1935, hubo tres presidentes de la República distintos a él. Presidente de la República en el papel, no en los hechos: primero fue José Gil Fortoul, después fue siete años Victorino Márquez Bustillos y ahora por año y medio o dos Juan Bautista Pérez, que venía de ser, como les acabo de decir, presidente de la Corte Federal y de Casación.
 
 Pérez detentó el cargo en las condiciones descritas hasta 1931, de modo que fue durante dos años y salió por conflictos internos dentro del gomecismo, no con conflictos con Gómez, pero sí conflictos con seguidores de Gómez, porque el gomecismo, hay que señalarlo, no era monolítico, el gomecismo tenía facciones. Por una parte estaban los militares que venían desde tiempos de la Revolución Liberal Restauradora, algunos castristas y otros gomecistas, ahora lópezistas... Y por otro lado estaba la familia Gómez, que era muy grande, porque Gómez tuvo muchos hijos, con Dionisia y su segunda mujer, Dolores Amelia Núñez de Cáceres, con quien cohabitaba sin casarse, pero tuvo muchos hijos también.
 
