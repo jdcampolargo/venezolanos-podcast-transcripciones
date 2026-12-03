@@ -5,7 +5,7 @@ fecha_publicacion: "2019-10-12"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
-descripcion: "Recordemos que Morillo va a entrar por Guadualito hacia San Fernando de Apure y va a tener un encontronazo con José Antonio Páez el 28 de enero de 1817, cuando…"
+descripcion: "Recordemos que Morillo va a entrar por Guasdualito hacia San Fernando de Apure y va a tener un encontronazo con José Antonio Páez el 28 de enero de 1817, cuando…"
 serie: "Venezuela: 1728-1830. Guipuzcoana e Independencia"
 serie_slug: "venezuela-1728-1830-guipuzcoana-e-independencia"
 temas: ["historia-de-venezuela", "independencia-de-venezuela", "economia-en-venezuela"]

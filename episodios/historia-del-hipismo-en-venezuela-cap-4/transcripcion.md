@@ -5,7 +5,7 @@ fecha_publicacion: "2019-10-22"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
-descripcion: "Qué nombre es tan hermoso, ¿no? Perfecto Antonio Chapellín, Pedro Emilio y Yumar, unos nombres sonoros en el universo de los propietarios."
+descripcion: "Qué nombre es tan hermoso, ¿no? Perfecto Antonio Chapellín, Pedro Emilio Yumar, unos nombres sonoros en el universo de los propietarios."
 serie: "Historia del Hipismo en Venezuela"
 serie_slug: "historia-del-hipismo-en-venezuela"
 temas: ["historia-de-venezuela", "deporte-en-venezuela"]

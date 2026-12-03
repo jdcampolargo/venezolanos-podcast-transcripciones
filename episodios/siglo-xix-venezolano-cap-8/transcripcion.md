@@ -5,7 +5,7 @@ fecha_publicacion: "2019-10-29"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
-descripcion: "Comienza por el hecho de que Bolívar le ordena al país avanzar desde Apure hacia el centro."
+descripcion: "Comienza por el hecho de que Bolívar le ordena a Páez avanzar desde Apure hacia el centro."
 serie: "Siglo XIX Venezolano"
 serie_slug: "siglo-xix-venezolano"
 temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]

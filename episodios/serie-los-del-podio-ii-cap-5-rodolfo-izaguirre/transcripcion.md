@@ -5,7 +5,7 @@ fecha_publicacion: "2023-10-25"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
-descripcion: "Bueno, aquí estamos en Los del Podio, segunda temporada, en casa de Rodolfo y Sagir Retosta, qué alegría y qué honor."
+descripcion: "Bueno, aquí estamos en Los del Podio, segunda temporada, en casa de Rodolfo Izaguirre, qué alegría y qué honor."
 serie: "Serie Los del Podio"
 serie_slug: "serie-los-del-podio"
 temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos"]

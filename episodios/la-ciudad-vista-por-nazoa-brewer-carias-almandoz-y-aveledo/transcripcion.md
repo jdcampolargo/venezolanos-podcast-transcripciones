@@ -5,7 +5,7 @@ fecha_publicacion: "2019-10-19"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
-descripcion: "Cultivó el humorismo inverso, siguiendo esa línea que desarrollaron con tanta gracia Francisco Pimentel, Hopping y Leóncio Martínez, Leo."
+descripcion: "Cultivó el humorismo en verso, siguiendo esa línea que desarrollaron con tanta gracia Francisco Pimentel, Job Pim, y Leoncio Martínez, Leo."
 serie: "Venezolanos de Honor: Hombres y Mujeres que Forjaron Nuestro País"
 serie_slug: "venezolanos-de-honor-hombres-y-mujeres-que-forjaron-nuestro-pais"
 temas: ["historia-de-venezuela", "personajes-venezolanos"]
