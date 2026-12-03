@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-1-ramon-j-velasquez-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales-Cap-1--Ramn-J--Velsquez-1-ea3lg8"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/9606088/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-10%2Fb071ada2e76bf7c7776af51fe9ae97bc.m4a"
-palabras: 5957
-sha256_transcripcion: "dfe9ef9a69beeb9c7c3828bb9846666675519c2c95f654e40f2b0e5375718a00"
+palabras: 5956
+sha256_transcripcion: "91725d4ead4aa725499b1fc51969edaddf0ef14bba998b29f179980fda12ad63"
 ---
 
 # Excepcionales. Cap 1. Ramón J. Velásquez (1)
@@ -112,7 +112,7 @@ En eso aparece el coronel Pulido Barreto y me dice: "Ah, usted ya llegó, vénga
 
 Llegó un día a un tribunal y me dicen: "Aquí dieron instrucciones de que cualquier caso que tú traigas no se le dé curso", caramba. Y en otra parte, como a los tres días, me dicen lo mismo. Me valía entonces, para los casos que yo tenía, una persona a quien quiero mucho por el comportamiento que tuvo conmigo esa época, fue Arístides Calvani. Él trabajaba en el bufete del Dr. Vicente Grisanti y, desesperado con aquella situación, me preguntó qué hago hasta que Miguel Ángel Capriles me dijo: "Te entrego Élite siempre que no firmes, tú manejas la revista, yo te pago el sueldo". Entonces vi el cielo abierto.
 
-En ese momento llegaba de sus primeros destierros Jesús Sanoja Hernández y la llegada de Margarita de Sosa Marcano, el poeta, y me presentaron a un dibujante que se llamaba Jacobo Borges. Hasta que un día llegan dos personajes de la Seguridad Nacional y me dicen: "Doctor Velásquez, usted está preso". Me llevaron a la Seguridad donde está hoy el Hotel Hilton, una vieja casa de La Creole; me dijo Pedro Estrada: "Doctor, usted vino por sus pasos, nosotros no lo hemos traído, mire esto".
+En ese momento llegaba de sus primeros destierros Jesús Sanoja Hernández y llegaba de Margarita Jesús Rosas Marcano, el poeta, y me presentaron a un dibujante que se llamaba Jacobo Borges. Hasta que un día llegan dos personajes de la Seguridad Nacional y me dicen: "Doctor Velásquez, usted está preso". Me llevaron a la Seguridad donde está hoy el Hotel Hilton, una vieja casa de La Creole; me dijo Pedro Estrada: "Doctor, usted vino por sus pasos, nosotros no lo hemos traído, mire esto".
 
 Nosotros teníamos, dice Velásquez, un grupo que informábamos a Nueva York, unos de política, otros de economía y presupuesto. Le informábamos a Betancourt. Cepino Gervasi era redactor económico de El Nacional, informaba de economía; Alberto Aranguren de presupuesto. Tenía quien le diera los datos, yo informaba de política. Y me dijo Estrada: "Mire este hermoso archivo, doctor, la primera regla de la política venezolana es ser desconfiado. Usted le ha entregado todo eso a personas que no conoce".
 

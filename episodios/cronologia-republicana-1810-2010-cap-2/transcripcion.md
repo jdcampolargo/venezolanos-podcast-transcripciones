@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/cronologia-republicana-1810-2010-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Cronologa-republicana-1810-2010--Cap-2-e3gle4d"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/117143117/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-18%2F420314000-44100-2-e5ec7717d287e.m4a"
-palabras: 5785
-sha256_transcripcion: "91966c1ca8c97f0691a5e012d586ecbd6523b747f521cc40e00040dcbeecd277"
+palabras: 5786
+sha256_transcripcion: "df75e7bac31be8fd2799e289a8093a607ce53534fc0ff814233c226d01f495a3"
 ---
 
 # Cronología republicana 1810-2010. Cap 2.
@@ -118,7 +118,7 @@ Curiosamente, se ha dicho que el centralismo de Bolívar era netamente caraqueñ
 
 Eso dicen sus acusadores. Recordemos también que la hazaña de San Félix que abrió el paso de Guayana es de Piar y que el propio Piar se vio con pelido a entregarles su ejército de casi tres mil hombres a Bolívar.
 
-Bueno, Piar fue hecho preso y llevado a Angostura el 3 de octubre se le abre un juicio, el fiscal acusador es su blet quien por cierto era su pariente, eran primos, su blet y Piar y el defensor Fernando Galindo. Lo jugo a un consejo de guerra presidido por Obrión e integrado por Torres, Ansoate y José Lucros o se María Carreño, juda hasta de opiniando y Francisco Conde. Se le ayó culpable de los cargos y se le fusiló contra la pared de la Iglesia de Angostura el 16 de octubre de 1817.
+Bueno, Piar fue hecho preso y llevado a Angostura el 3 de octubre se le abre un juicio, el fiscal acusador es su blet quien por cierto era su pariente, eran primos, su blet y Piar y el defensor Fernando Galindo. Lo juzga un consejo de guerra presidido por Obrión e integrado por Torres, Ansoate y José Lucros o se María Carreño, juda hasta de opiniando y Francisco Conde. Se le ayó culpable de los cargos y se le fusiló contra la pared de la Iglesia de Angostura el 16 de octubre de 1817.
 
 Bolívar consideraba el más debible rival a Piar de lo contrario no se entiende a manera como lo condena en una proclama del 17 de octubre de 1817 al día siguiente del fusilamiento. Escribe Bolívar. Allera ha sido un día dolor para mi corazón.
 
@@ -152,7 +152,7 @@ De modo que sobrecoge dore el esfuerzo de Roscio repasa con lupa la bíblica bus
 
 A las páginas del reino espiritual de Jesucristo iban los enemigos de la libertad en busca de textos que sirviesen de dogma al gobierno temporal de las entes contra la sana intención de su autor. Bueno, el que Roscio cree ayer en el antiguo y el notestamento toda una organización social sustentada en la igualdad y la libertad, muy distinta a la que la monarquía venía estableciendo. De modo que puede afirmarse que adelanta una lectura filosófica y política de la Biblia.
 
-Desde postulados distintos a los de la monarquía, el propio autor lo señalan el trólogo de su obra, dice esto. Por fruto de mi estarea se ha que argumentos contra la tiranía y por la libertad nuevas pruebas del carácter sublime y divino de una religión que hace las delicias del hombre libre y el tormento de sus opresores. Bien y el trasfondo filosófico con el que se apoya el autor es el liberalismo, de ellos dan fe, las diversas alusiones al contrato social de Juanjo a Corso, así como a ciertos principios cartesianos, pero no abandonaba su formación católica.
+Desde postulados distintos a los de la monarquía, el propio autor lo señalan el trólogo de su obra, dice esto. Por fruto de mi estarea se ha que argumentos contra la tiranía y por la libertad nuevas pruebas del carácter sublime y divino de una religión que hace las delicias del hombre libre y el tormento de sus opresores. Bien y el trasfondo filosófico con el que se apoya el autor es el liberalismo, de ellos dan fe, las diversas alusiones al contrato social de Juan Jacobo Rousseau, así como a ciertos principios cartesianos, pero no abandonaba su formación católica.
 
 En tal sentido no puede afirmarse que Roscio fue ese un liberal ortodoxo, ya que su condición de feligres no lo abandonó nunca. De modo que uno de los primeros intentos hispanoamericanos, sino el primero, por avenir postulados liberales y católicos a debido a ser este de Roscio, más que una refutación liberal de postulados, de teología monárquica, nuestro autor se desmeró en dibujar una teología emancipadora, sustentada en los mismos libros sagrados en que se fundamentaba la contraria.
 
@@ -170,7 +170,7 @@ La continuación de la autoridad en un mismo individuo frecuentemente ha sido el
 
 El Congreso Angostura no fue exclusivamente electo con objetivos constituyentes, ya que tomó decisiones previas pero sí se abocó a la redacción del texto constitucional lo que nos conduce a firmar que es una naturaleza no fue constituyente en el sentido expreso, estuvo compuesto ese Congreso por 26 de los 30 diputados electos y se estendió desde el 15 de febrero de 1819 hasta el 20 de enero de 1820.
 
-Por la provincia de Caracas existieron Juan Germán Roscio, Luis Tomás Peraza, José España o Nofre Basalo y Francisco Antonio Sea, por Barcelona Francisco Vicente Parejo, Eduardustado, Diego Autisturbaneja, Ramón García Cádiz y Diego Antonio Alcalá. Por Cúmana Santiago Marigno, Tomás Montilla, Juan Martínez y Diego Ayenilla. Por varinas Ramón Ignacio Mendes, Miguel Guerrero, Rafael Urdaneta y Antonio María Briseño.
+Por la provincia de Caracas existieron Juan Germán Roscio, Luis Tomás Peraza, José España o Nofre Basalo y Francisco Antonio Sea, por Barcelona Francisco Vicente Parejo, Eduardo Hurtado, Diego Bautista Urbaneja, Ramón García Cádiz y Diego Antonio Alcalá. Por Cúmana Santiago Marigno, Tomás Montilla, Juan Martínez y Diego Ayenilla. Por varinas Ramón Ignacio Mendes, Miguel Guerrero, Rafael Urdaneta y Antonio María Briseño.
 
 Por Guayana, Eusebio Afanador, Juan Vicente Cardoso, Fernando Peñalver y Pedro León Torres. Por Margarita, Gaspar Marcano, Manuel Palacio Fajardo, Domingo Alzuru y José de Jesús Guevara. Por anteriormente se incorporaron los diputados por Casanare, José Ignacio Muñoz, José María Vergara y Vicente Uribe.
 
@@ -178,4 +178,4 @@ Manuel Sedeño se incorporó luego como diputado por la provincia de Guayana. La
 
 El sistema electoral escogido fue el censitario sobre la base de la condición de ciudadano activo. En tal sentido votaban los varones, mayores de 21 años, que supiesen leer y escribir y que fuese en propietarios. El período presidencial se estableció en cuatro años, sin reelección inmediata, pero sí con un período de por medio.
 
-La organización político territorial comprendió 10 provincias, Barcelona, Varinas, Caracas, Coro, Cumana, Guayana, Maracaibo, Margarita Mérida y Trujillo. Como vemos, volvió a lograr una legitimidad jurídica e institucional notable con el Congreso, señalando el camino republicano que se propone por más que la mayor parte del territorio, este en manos realistas. Y hasta aquí el programa de hoy en nuestro próximo programa, seguiremos en el año 1819 y comenzaremos con la victoria de Oceantonio País en las que serás el medio el 2 de abril hasta nuestro próximo encuentro.
+La organización político territorial comprendió 10 provincias, Barcelona, Varinas, Caracas, Coro, Cumana, Guayana, Maracaibo, Margarita Mérida y Trujillo. Como vemos, volvió a lograr una legitimidad jurídica e institucional notable con el Congreso, señalando el camino republicano que se propone por más que la mayor parte del territorio, este en manos realistas. Y hasta aquí el programa de hoy en nuestro próximo programa, seguiremos en el año 1819 y comenzaremos con la victoria de José Antonio Páez en las Queseras del Medio el 2 de abril hasta nuestro próximo encuentro.

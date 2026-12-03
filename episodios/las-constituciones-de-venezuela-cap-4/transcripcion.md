@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/las-constituciones-d
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Las-Constituciones-de-Venezuela--Cap-4-e7s032"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7257634/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F99f3b1d2972b050dfc3840deb2886f6b.m4a"
 palabras: 4544
-sha256_transcripcion: "17928c845744dd7693b909c08ef3417d0c0708838abb2788ade07b7d846145a9"
+sha256_transcripcion: "b9ad522d8e1d5b812be3feaf198e76f391486df9a3ffe6b56f646fb9fe2ceca3"
 ---
 
 # Las Constituciones de Venezuela. Cap 4
@@ -92,7 +92,7 @@ Esto es terrible: a partir de entonces se requería que el voto fuese público y
 
 Y entonces se alzan en armas; esta vez el ejército que respaldaba a Guzmán Blanco era un ejército de cerca de 20 mil hombres, mientras que los ejércitos de Pulido y Colina no llegaban ni a la mitad, el resultado fue favorable para el poder constituido. Y para el año siguiente, en 1875, ya reinaba de nuevo la paz y los generales alzados habían pasado al exilio, como era la costumbre. Guzmán traza una política desde el comienzo: era la de dejar que los caudillos regionales gobernaran en sus comarcas y también trazó otra política, que fue cambiar el nombre de su partido. Ya dejaría llamarse el Partido Liberal y pasa a denominarse Gran Partido Liberal Amarillo, y Guzmán soñaba con que la mayoría de los candidatos presidenciales surgieran de la cantera de su partido.
 
-El debate electoral se anima a partir de finales de 1875 y, después de haber apoyado al general Hermenegildo Sabarse, Guzmán Blanco se decide por la candidatura del general Francisco Linares Alcántara, uno de esos caudillos que surge desde el momento mismo del desembarco en Curamichate de Guzmán Blanco. Le entrega la presidencia a Linares Alcántara el 20 de febrero de 1877 y el 18 de mayo se va a Francia como embajador del gobierno de Venezuela, entonces llamado ministro plenipotenciario. En la Constitución de 1874 van a consagrarse unas denominaciones por primera vez; vamos a ver cuáles son.
+El debate electoral se anima a partir de finales de 1875 y, después de haber apoyado al general Hermenegildo Zavarce, Guzmán Blanco se decide por la candidatura del general Francisco Linares Alcántara, uno de esos caudillos que surge desde el momento mismo del desembarco en Curamichate de Guzmán Blanco. Le entrega la presidencia a Linares Alcántara el 20 de febrero de 1877 y el 18 de mayo se va a Francia como embajador del gobierno de Venezuela, entonces llamado ministro plenipotenciario. En la Constitución de 1874 van a consagrarse unas denominaciones por primera vez; vamos a ver cuáles son.
 
 En esa constitución se establece el estado Bolívar, deja de llamarse Guayana, y se establece el estado Falcón, antes se llamaba Coro. Guzmán Blanco establece un estado con sus apellidos: se establece el estado Guzmán Blanco, como les parece, antes se llamaba Aragua; establece un estado con el apellido de su padre, el estado Guzmán, antes se llamaba Mérida. Aparece por primera vez Nueva Esparta, que antes se llamaba Margarita, y aparece el estado Zamora, antes se llamaba Barinas. Y aparece el estado Zulia, que antes se llamaba Maracaibo.
 

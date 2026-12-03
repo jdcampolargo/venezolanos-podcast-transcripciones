@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos", "cultura-en-venezuela
 url_canonica: "https://www.venezolanospodcast.com/episodios/eugenio-montejo"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Eugenio-Montejo-e6el4s"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5771868/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2F8aa39260cba14408505490fbdf14c6c5.m4a"
-palabras: 5814
-sha256_transcripcion: "6fb0f89403b7598c75a8a6ae904a30196613934880288e19fcb484510798a2ea"
+palabras: 5817
+sha256_transcripcion: "2ba1cbcd1902b9feddd409f05c598a778e2c9f4e5a929877421bcc2b5dee45a4"
 ---
 
 # Eugenio Montejo
@@ -96,9 +96,9 @@ la memoria y el deseo, hasta el fin,
 
 si hay un fin, voz a voz, casa por casa,
 
-sea quien lleve las tierras o quien la espere,
+sea quien lleve la tierra, si la llevan,
 
-si lo aguardan, partiendo juntos cada vez
+o quien la espere, si la aguardan, partiendo juntos cada vez
 
 en dos, tres, cuatro, sin olvidar las obras
 
@@ -238,7 +238,7 @@ Vamos a visitar ahora su obra ensayística y su obra de los heterónimos, su obr
 
 De 1986 será un libro de otro de sus heterónimos, Sergio Sandoval; se titula Guitarra del horizonte. No recuerdo haber leído en años recientes ensayos de Eugenio Montejo, pero sí escuché hace unos años, en una sesión extraordinaria de la Academia Venezolana de la Lengua, una lectura de su conferencia sobre la poesía de Francisco Pimentel Hoppin, donde Montejo elogiaba emocionado la obra del juglar humorista. Y allí Montejo reflexionaba sobre la poesía política. Este tema lo venía acosando en los últimos años de su vida y de acuerdo con la situación política venezolana. Recordemos que Montejo murió en el año 2008.
 
-Volvamos a La ventana oblicua, un libro de ensayos que nos habla de sus lecturas y de sus devociones. Allí hay ensayos sobre Valéry, Novalis, Supervielle, Drummond de Andrade, el gran poeta brasileño, Gambo, Espriu, Antonio Machado, Garrett, Luis Cernuda, Kafka, Cazú, Carl Gustav Jung, y sobre dos venezolanos, Ramos Sucre y Sánchez Peláez. Y es un libro verdaderamente valioso porque nos coloca en el mapa a Montejo ensayista con este primer libro de ensayos.
+Volvamos a La ventana oblicua, un libro de ensayos que nos habla de sus lecturas y de sus devociones. Allí hay ensayos sobre Valéry, Novalis, Supervielle, Drummond de Andrade, el gran poeta brasileño, Rimbaud, Espriu, Antonio Machado, Ungaretti, Luis Cernuda, Kafka, Cassou, Carl Gustav Jung, y sobre dos venezolanos, Ramos Sucre y Sánchez Peláez. Y es un libro verdaderamente valioso porque nos coloca en el mapa a Montejo ensayista con este primer libro de ensayos.
 
 En relación con sus heterónimos, el nacimiento del seudónimo lo relata Francisco Rivera en un ensayo muy lúcido sobre El cuaderno de Blas Coll. Allí refiere Rivera que el origen es escolar, ya que el estudiante bachillerato Eugenio Hernández se ve obligado a escoger un seudónimo literario para el periódico mural, a instancias de sus profesores. De modo que la pseudonimia tocó su puerta en la adolescencia, porque los profesores le piden que escoja un seudónimo. En este caso, un seudónimo que va a convertirse luego en un heterónimo.
 

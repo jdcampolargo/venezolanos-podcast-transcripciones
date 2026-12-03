@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-el-sistema-50-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-El-Sistema--Cap-2-e31oe4r"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/101512795/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-20%2F398681687-44100-2-8cec861d5d776.m4a"
 palabras: 5274
-sha256_transcripcion: "1d85c390a4c034d22b6ec2a357621da7b2c788d4fda41dbb705cfc6ac1362448"
+sha256_transcripcion: "dee97e873df25b459d6805dee62bf4d37259db3d95ec912c41c29a1af52947f2"
 ---
 
 # Serie El Sistema, 50 años. Cap 2.
@@ -24,7 +24,7 @@ Carlos Javier Virgüez, Fernando Camacho y Giancarlos Caraballo, Escuela UR y @r
 
 Y en el capítulo de hoy vamos a comenzar hablando de los pioneros. En el año 1975, recordemos que en los meses finales de 1974 y los primeros meses de 1975, la Orquesta de Jóvenes Músicos que había convocado Abreu ensayaba para su primer concierto. Fue el 30 de abril de 1975 en el patio de la Cancillería, en la Casa Amarilla, en la Plaza Bolívar de Caracas.
 
-La orquesta ya tenía nombre y forma jurídica: era una sociedad civil denominada Juan José Landaeta, y la orquesta se llamaba Orquesta Nacional Juvenil de Venezuela Juan José Landaeta. Jesús Alfonso, en su libro Solleto Cabato, nos informa de lo siguiente: su presidente era Frandi Polo y tenía como asesor jurídico al doctor Fernando Guerrero, y como administradores a Ricardo Uría y a Edgardo Cuevas.
+La orquesta ya tenía nombre y forma jurídica: era una sociedad civil denominada Juan José Landaeta, y la orquesta se llamaba Orquesta Nacional Juvenil de Venezuela Juan José Landaeta. Jesús Alfonzo, en su libro Soggetto Cavato, nos informa de lo siguiente: su presidente era Frandi Polo y tenía como asesor jurídico al doctor Fernando Guerrero, y como administradores a Ricardo Uría y a Edgardo Cuevas.
 
 Aquel programa legendario del primer concierto estuvo integrado por Concerto grosso de Vivaldi, la Pequeña serenata nocturna de Mozart y el Concierto en re menor para dos violines, cuerdas y continuo de Johann Sebastian Bach; la obertura de La flauta mágica de Mozart y la Fanfarria solemne para metales y timbal de Händel; y, por supuesto, el himno nacional de Venezuela.
 
@@ -204,11 +204,11 @@ Entre los venezolanos destacan Inocente Carreño, Antonio Estévez, Gonzalo Cast
 
 Entre los venezolanos se cuentan Fedor Alemán, Judith Haimes, Alirio Díaz, José Francisco del Castillo, José Vicente Torres, Morela Muñoz, Carlos Duarte, Isabel Palacios, Edith Peña, Margo Pérez-Reina, William Alvarado, Pedro Liendo, Flor García. Cecilia Núñez, Rosita del Castillo, David Ascanio, Gabriela Montero, Beatriz Abreu, Antonio Bujanda, José Weisman, Ulises Ascanio, entre muchos otros.
 
-Y entre los solistas extranjeros se cuentan Moriza André, Mstislav Rostropovich, Jean-Pierre Rampal, Montserrat Caballé, Renata Scotto, Claudio Arrau, Pinchas Zukerman, Luciano Pavarotti, Plácido Domingo, Henryk Szeryng, Moriz Rosenthal y una lista muy larga de virtuosos.
+Y entre los solistas extranjeros se cuentan Maurice André, Mstislav Rostropovich, Jean-Pierre Rampal, Montserrat Caballé, Renata Scotto, Claudio Arrau, Pinchas Zukerman, Luciano Pavarotti, Plácido Domingo, Henryk Szeryng, Moriz Rosenthal y una lista muy larga de virtuosos.
 
 En 1990, Arturo Uslar Pietri escribe lo siguiente: "Si alguien dudara, si alguien vacilara y pensara que esta tierra es yerma, no tendría más que venir a la sala para escuchar a la Orquesta Sinfónica Nacional de la Juventud Venezolana, para salir con el corazón lleno de esperanzas".
 
-Bueno, y en la celebración de esos primeros quince años ya el repertorio de las orquestas del sistema era vasto y variado. Entre compositores latinoamericanos y universales se tocaban piezas de Beethoven, Bach, Berlioz, Bartók, Brahms, Bernstein, Bruckner, Bloch, Borodin, Boccherini, Britten, Brüg, Bellini, Corelli, Copland, Chopin, Donizetti, Debussy, Wozniak, Dukas, Elgar, Gluck, Händel, Haydn e Hindemith.
+Bueno, y en la celebración de esos primeros quince años ya el repertorio de las orquestas del sistema era vasto y variado. Entre compositores latinoamericanos y universales se tocaban piezas de Beethoven, Bach, Berlioz, Bartók, Brahms, Bernstein, Bruckner, Bloch, Borodin, Boccherini, Britten, Brüg, Bellini, Corelli, Copland, Chopin, Donizetti, Debussy, Dvořák, Dukas, Elgar, Gluck, Händel, Haydn e Hindemith.
 
 También Rimsky-Korsakov, Khachaturian, Liszt, Mahler, Milhaud, Mozart, Paganini, Prokofiev, Pergolesi, Ravel, Rodrigo, Rossini, Rachmaninov, Saint-Saëns, Schoenberg, Schumann, Sibelius, Strauss y Strauss, Stravinsky, Schubert, Salieri, Telemann, Tchaikovsky, Verdi, Vivaldi y Varèse. Y entre los latinoamericanos ya se tocaban piezas de Colón Simarroza, Chávez, Guevara, Ginastera, Moncayo, Montero, Nobre, Revueltas y Villalobos.
 
@@ -216,7 +216,7 @@ Y entre los compositores venezolanos, obras de Edencio Castellanos, Juan Bautist
 
 En Londres, por ejemplo, el director del Royal Opera House, Paul Findlay, dijo en 1986, sin que seamos exagerados: "La Orquesta Juvenil Simón Bolívar es la mejor orquesta que hemos tenido en toda esta gira". Eso es mucho decir, al lado de la de Boston, Cleveland, Bellas Artes de México, y el secreto de estos jóvenes músicos está en su altísimo nivel de profesionalismo y en su sentido de servicio al ballet.
 
-Bueno, recordemos también que en febrero de 1989 el maestro Abreu fue designado ministro de Estado para la Cultura, presidente del CONAC, el CONAC, Consejo Nacional de la Cultura. Y detentó el cargo hasta 1994 sin abandonar al sistema en su día a día, y contó con el apoyo de una junta directiva integrada por Igor Lanz, Inocente Carreño e Iana Mercedez Azuaje de Rujeles; y un consejo directivo integrado por Fedor Alemán, Gonzalo Castellanos, Yumar, Eric Colón, Antonio Estévez, Racesz Hernández López, Blanca Estrella de Méscoli, Bolivia Botón, Isabel Aretz y José Vicente Torres.
+Bueno, recordemos también que en febrero de 1989 el maestro Abreu fue designado ministro de Estado para la Cultura, presidente del CONAC, el CONAC, Consejo Nacional de la Cultura. Y detentó el cargo hasta 1994 sin abandonar al sistema en su día a día, y contó con el apoyo de una junta directiva integrada por Igor Lanz, Inocente Carreño e Iana Mercedez Azuaje de Rujeles; y un consejo directivo integrado por Fedor Alemán, Gonzalo Castellanos, Yumar, Eric Colón, Antonio Estévez, Rházes Hernández López, Blanca Estrella de Méscoli, Bolivia Botón, Isabel Aretz y José Vicente Torres.
 
 Ya entonces, durante muchos años, la dirección ejecutiva del sistema estuvo en manos de Igor Lanz, quien fue central para el sostenimiento y crecimiento del sistema. Allí estuvo Igor entre 1988 y 2009, es decir, 21 años. No olvidemos que Lanz forma parte del Grupo de Pioneros del Sistema y, además, fundó la Coral Filarmónica de Aragua. Es licenciado en composición orquestal y coral e hizo un posgrado en dirección orquestal en la Guildhall School of Music and Drama de Londres.
 

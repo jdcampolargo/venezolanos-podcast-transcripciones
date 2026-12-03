@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "arte-y-musica-en-venezuela", "personajes-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-8-soledad-bravo"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales--Cap-8--Soledad-Bravo-eat9dv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/10445695/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-18%2Fe9820a6ebc798484034c6b8d25ffce25.m4a"
-palabras: 5387
-sha256_transcripcion: "56b5d051b9488fc1ee53459f273a67fad0f0d37b3bd37c8f6e345ae22d4eb1ea"
+palabras: 5388
+sha256_transcripcion: "f3d48a3be4e38038888375dc1e1b6f63f030a52ef34e799039e98ebd37ba26fe"
 ---
 
 # Excepcionales. Cap 8. Soledad Bravo
@@ -92,7 +92,7 @@ Casi todas esas canciones son inéditas menos una. Hice un disco bellísimo, le 
 
 Él le abre las puertas, lo que habla muy bien de él porque estamos hablando de una muchacha venezolana española, bueno ya era conocida en España porque estaba abriéndose camino como cantante y seguramente a Alberti le gustó mucho lo que escuchó de ella, que ha debido ser en algún disco.
 
-Porque Alberti vivía en Roma y bueno, empezaron a trabajar juntos, una belleza de esta historia. Entonces yo le cambio el tercio, como dicen del mundo taurino, y le pregunto, ¿nunca ha cantado con Serrat? No. Nunca. Nosotros hemos sido amigos, dice Soledad, y cuando vino Serrat por primera vez aquí nos conocimos y cada vez que venía nos veíamos e intercambiábamos canciones, pero nunca he cantado con él. He cantado con Paco Ibáñez, con otra gente. Pero con Juan Manuel nunca lo conocí, nos queremos pero nunca hemos coincidido.
+Porque Alberti vivía en Roma y bueno, empezaron a trabajar juntos, una belleza de esta historia. Entonces yo le cambio el tercio, como dicen del mundo taurino, y le pregunto, ¿nunca ha cantado con Serrat? No. Nunca. Nosotros hemos sido amigos, dice Soledad, y cuando vino Serrat por primera vez aquí nos conocimos y cada vez que venía nos veíamos e intercambiábamos canciones, pero nunca he cantado con él. He cantado con Paco Ibáñez, con otra gente. Pero con Juan Manuel nunca. Lo conozco y nos queremos, pero nunca hemos coincidido.
 
 Y entonces yo le pregunto sobre Antonio Sánchez García, su esposo, nuestro amigo además, le pregunto, ¿y cuándo conoció a Antonio Sánchez García, su esposo? Yo conozco a Antonio una noche cuando ya me iba para España. Nos conocimos y nos pusimos a vivir juntos para toda la vida esa misma noche. Y yo, claro, expreso en voz alta, vaya, y ella ve mi cara de sorpresa, que dice, esas cosas pasan, Rafael, pero claro, siempre en eso de los amores fui muy apasionada.
 
@@ -130,4 +130,4 @@ Y en el caso de ella, pues imagínense, una de nuestras mejores cantantes con to
 
 Esa escena en Las Ventas de Madrid, esa muchacha sola en el escenario con una guitarra que ha conmovido 40 mil personas en homenaje a Blas de Otero, emblematiza un poco lo que ha sido la vida de Soledad Bravo como cantante, que comienza su carrera, como ella misma lo dice, en el Canal 5, en Venezuela, por invitación de Sofía Imber, que siempre fue una admiradora de la voz y el talante musical y artístico de Soledad Bravo. Bien, para mí es un gusto este programa hoy porque la admiro muchísimo. Y bueno, hasta aquí el programa, les habla Rafael Arráiz Lucca, esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la dirección técnica, Giancarlos Caraballo.
 
-A mí me consiguen en mi correo electrónico rafaelarays@hotmail.com y en Twitter arroba Rafael Arraiz. Este es el capítulo 8 de esta serie de venezolanos excepcionales. Hasta nuestro próximo encuentro.
+A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba Rafael Arraiz. Este es el capítulo 8 de esta serie de venezolanos excepcionales. Hasta nuestro próximo encuentro.

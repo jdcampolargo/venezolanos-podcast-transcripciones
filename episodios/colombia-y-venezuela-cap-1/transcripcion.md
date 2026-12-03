@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/colombia-y-venezuela
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Colombia-y-Venezuela--Cap-1-e7s133"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7258659/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F55b918d3457125f2c3a180072d6616e0.m4a"
 palabras: 4974
-sha256_transcripcion: "fbd17c5b150587030ac77f27f78677dd99f81cb85f749c32f446f653f4018773"
+sha256_transcripcion: "5c6a657658a6a07f92053b23b222ea693a0fc12cccfb050a697330a69c0cd87c"
 ---
 
 # Colombia y Venezuela. Cap 1
 
 ## Transcripción
 
-Venezolanos. Nuestro periplo histórico, sociológico entre las dos naciones parte de algunas experiencias que yo tuve allá en los años en que viví en Bogotá. Entre 2010 y 2013 me permitiré algunas anécdotas iniciales de orden personal para explicar el contenido del programa. Allá estuve dando clases en la Universidad del Rosario y me interesé muchísimo, por supuesto, por la historia colombiana. Tuve la suerte de muy pronto ser invitado a la tertulia histórico-literaria de Alfonso Ricabrote.
+Venezolanos. Nuestro periplo histórico, sociológico entre las dos naciones parte de algunas experiencias que yo tuve allá en los años en que viví en Bogotá. Entre 2010 y 2013 me permitiré algunas anécdotas iniciales de orden personal para explicar el contenido del programa. Allá estuve dando clases en la Universidad del Rosario y me interesé muchísimo, por supuesto, por la historia colombiana. Tuve la suerte de muy pronto ser invitado a la tertulia histórico-literaria de Alfonso Ricaurte.
 
 Es una tertulia que tiene en Bogotá cerca de 30 años reuniéndose una y hasta dos veces por semana. Allí hice muchísimos amigos, entre quienes estaban profesores y colegas de la Universidad del Rosario, que me fueron facilitando mediante conversaciones y bibliografía las claves esenciales del mapa de la vida colombiana, tanto en lo político como en lo literario y en lo cultural. Imposible no mencionarlos: Camilo Gutiérrez Jaramillo, Mauricio Acero, Álvaro Pablo Ortiz, Enrique Serrano, Eduardo Barajas, Juan Londoño, Diana Plata, Juan Carlos Guerrero, Juan Esteban Constaín, y a viejos amigos de tiempos anteriores a esa estadía en Bogotá, como el poeta Darío Jaramillo Agudelo y también Juan Gustavo Cobo Borda.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-11-e8cbvq"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7794106/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F1108309d085f24ce882fe191bea36f10.m4a"
 palabras: 5032
-sha256_transcripcion: "f61f8dbcc91eb3576fa87ea06f8bdabd4c523704d1b8188119abd0734cce5b06"
+sha256_transcripcion: "9e1b48d6ae1d770330178d294b64813368e642a6092d458f7a2a4ced3cf836ab"
 ---
 
 # Siglo XIX Venezolano. Cap 11.
@@ -30,7 +30,7 @@ Esto finalmente terminó por reventar la cuerda. Vargas renunció el 24 de abril
 
 Con esto, además, por más que el general Páez se comportaba con apego a la separación de los poderes y estaba comprometido con la creación de una república, se reforzaba la ascendencia de un hombre de armas sobre la mayoría de la población civil. Era, pero bueno. Uno se pregunta: ¿comenzaba el caudillismo en Venezuela? Quizás la respuesta es otra pregunta: ¿podía no ser el caudillismo el signo de la Venezuela republicana?
 
-Era difícil que no lo fuera. Todo indica que el caudillo emergería de inmediato, enfrentando las inercias republicanas, buscando imponer su propia gramática, empuñando sus espadas y cobrando los servicios prestados durante la guerra de la independencia. Esto último, como veremos, va a ser un tema recurrente a lo largo de casi todo el siglo XIX. Si extremamos el argumento, cuando llegue al poder Antonio Guzmán Blanco en 1870, cualquiera pudiera decir que muchas actuaciones de Guzmán Blanco fueron tributarias de las de su padre, Antonio Diocadio; es extremar el argumento, pero de alguna manera hay que considerarlo.
+Era difícil que no lo fuera. Todo indica que el caudillo emergería de inmediato, enfrentando las inercias republicanas, buscando imponer su propia gramática, empuñando sus espadas y cobrando los servicios prestados durante la guerra de la independencia. Esto último, como veremos, va a ser un tema recurrente a lo largo de casi todo el siglo XIX. Si extremamos el argumento, cuando llegue al poder Antonio Guzmán Blanco en 1870, cualquiera pudiera decir que muchas actuaciones de Guzmán Blanco fueron tributarias de las de su padre, Antonio Leocadio; es extremar el argumento, pero de alguna manera hay que considerarlo.
 
 De modo que toda una generación de próceres de la independencia, muchas veces pasando por encima de las instituciones republicanas, buscó poder para sí misma como si se tratara de una deuda que la nación había contraído con ellos. En la coyuntura en la que estamos, una vez que le aceptan la renuncia a Vargas, Andrés Narvarte toma posesión de la Presidencia de la República. Ya era vicepresidente y asume el 24 de abril de 1836, el mismo día que le aceptan la renuncia a Vargas. Contemporáneamente, con estos cambios de mando, el coronel José Francisco Farfán se alza en Apure por un motivo distinto a los golpistas, los llamados de la Revolución de las Reformas, que más que una revolución se trata de un golpe de Estado.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/arturo-uslar-pietri-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arturo-Uslar-Pietri--Parte-2-e5rkmr"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5148827/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Fc9142ebcb40a154bb5152fec9452324a.m4a"
 palabras: 5220
-sha256_transcripcion: "9d48c33385e8323fcecadd5f6620990f1b005663098fbcbc856609faa0b13679"
+sha256_transcripcion: "13bae8c68bc9b8fa8580d2cd0300399398378b164ada6ae9fdf7ccbd570b2f10"
 ---
 
 # Arturo Uslar Pietri. Parte 2
@@ -82,7 +82,7 @@ Siete novelas, entonces; cinco libros de cuentos. Este es el Uslar narrador. Y a
 
 ## Ensayo, teatro y viajes
 
-Estamos hablando de 31 libros de ensayos entre 1945 y 1994. El primero va a ser Sumario de economía venezolana para libro de estudiantes, en 1945, y el último, Del Cerro de la Plata a los Caminos Extraviados, publicado en Bogotá en 1994. Imposible revisar en un programa como el nuestro una obra tan vasta, pero sí vamos a detenernos en lo que nosotros consideramos son sus libros fundamentales en el cultivo de este género, donde Uslar llega a cotas de maestría también.
+Estamos hablando de 31 libros de ensayos entre 1945 y 1994. El primero va a ser Sumario de economía venezolana para alivio de estudiantes, en 1945, y el último, Del Cerro de la Plata a los Caminos Extraviados, publicado en Bogotá en 1994. Imposible revisar en un programa como el nuestro una obra tan vasta, pero sí vamos a detenernos en lo que nosotros consideramos son sus libros fundamentales en el cultivo de este género, donde Uslar llega a cotas de maestría también.
 
 Su primer libro de ensayo que lo señala como ensayista importante va a ser Letras y hombres de Venezuela, un libro escrito en el exilio en Nueva York y publicado en el Fondo de Cultura Económica, en México, la legendaria editorial mexicana que tanto servicio le ha prestado al mundo de habla hispana.
 

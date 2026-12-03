@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-la-democracia-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-La-democracia-en-Venezuela--Cap-3--El-proyecto-liberal-de-los-conservadores-e24mp3m"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/71049782/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F71049782%2Fc89b694b0d2f69c73cad1f4751665590.m4a"
 palabras: 5662
-sha256_transcripcion: "01e2475ad5b2e41430cd654406317772b2290d5517b1d9c9547a0f001518b17c"
+sha256_transcripcion: "9e3c5ba69fafb934a711bf6a19e2a379c55b72e7a187faa91c96dbf89d37dd68"
 ---
 
 # Serie La Democracia en Venezuela. Cap 3. El proyecto liberal de los conservadores.
@@ -106,7 +106,7 @@ La ocupación de la totalidad de los cargos de la administración pública por p
 
 Intentan entrar y son repelidas con plomo por la guardia, dándose las primeras escaramuzas y desatándose una violencia incontrolada. Los heridos y los muertos van en ascenso. Los enfrentamientos entre conservadores y liberales son a cuchillo, a puñal, con piedras y hasta con lanzas y bayonetas. Santos Michelena intenta salir por una puerta y es herido con una bayoneta.
 
-Fue tan grave el daño que murió 48 días después. Los parlamentarios Francisco Argote, José Antonio Salas y Juan García son asesinados por las turbas. La misma suerte corren el sargento Pedro Pablo Aspúrba y un sastre que se había animado a participar en la trifulca. Monagas, alertado acerca de los hechos en curso, se presenta a caballo, acompañado del general Santiago Mariño, y con las fuerzas del orden restablece la calma.
+Fue tan grave el daño que murió 48 días después. Los parlamentarios Francisco Argote, José Antonio Salas y Juan García son asesinados por las turbas. La misma suerte corren el sargento Pedro Pablo Azpúrua y un sastre que se había animado a participar en la trifulca. Monagas, alertado acerca de los hechos en curso, se presenta a caballo, acompañado del general Santiago Mariño, y con las fuerzas del orden restablece la calma.
 
 La herida para el Poder Legislativo había sido mortal. El Parlamento después de estos hechos tardó años en recuperar su autonomía; Monagas cada vez más lo doblegó como un apéndice de su propio mando. Las cámaras se reunían con Juan Vicente González como secretario, lo que causó un asombro mayúsculo, ya que hasta el día anterior González había sido fervoroso conservador y ahora aceptaba trabajar con los liberales. Bueno, Fermín Toro, a diferencia de González, no acudió al llamado de Monagas y pronunció una de sus frases más famosas.
 

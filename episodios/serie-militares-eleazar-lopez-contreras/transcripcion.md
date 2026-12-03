@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-eleazar-lopez-contreras"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Eleazar-Lpez-Contreras-e1aegii"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/43515922/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-11-17%2F635be58ef0908070f2ec9a9943e9e47e.m4a"
-palabras: 5766
-sha256_transcripcion: "08566a2c3d564c6d22926cc3713c96f9185f3763fe95a87102fb1d159747e475"
+palabras: 5765
+sha256_transcripcion: "f092649ac1abb5745ba2b82369d17334b6e59e3746ddc5df5737cb3fad6bf832"
 ---
 
 # Serie Militares. Eleazar López Contreras.
@@ -46,7 +46,7 @@ De modo que esto, quizás sin proponérselo, le dio una formación geográfica i
 
 En la próxima parte del programa seguiremos viendo su historia, su biografía, y ya regresamos. Estás en sintonía de Unión Radio Cultural. Recuerda: todos los programas están colgados en la aplicación anchor.fm. Este programa Venezolanos lo puedes volver a escuchar los sábados a las 10 de la noche y los domingos a las 10 de la mañana. Somos Unión Radio Cultural. Escuchar la Palabra de Dios nos acerca a la reflexión espiritual, nos fortalece la fe y la esperanza, vital para la humanidad, para Venezuela, para el mundo entero. Y nosotros somos parte de esta historia del reinado de Dios.
 
-Ustedes y yo, los cristianos católicos, y aquellos que se sientan tocados por el Espíritu de Jesús de Nazaret, por el Espíritu Santo. De vuelta ya del Perú, celebrado el centenario de la batalla de Ayacucho, el general López continuó al frente de la Guarnición de Caracas y en 1928 le va a tocar un caso muy difícil, muy complejo. Y es el caso de la rebelión estudiantil de la Semana del Estudiante, en febrero de 1928, donde ocurre un hecho que lo involucra, porque su hijo Eleazar López Paul Mrakch se suma a los estudiantes con algunos compañeros de armas.
+Ustedes y yo, los cristianos católicos, y aquellos que se sientan tocados por el Espíritu de Jesús de Nazaret, por el Espíritu Santo. De vuelta ya del Perú, celebrado el centenario de la batalla de Ayacucho, el general López continuó al frente de la Guarnición de Caracas y en 1928 le va a tocar un caso muy difícil, muy complejo. Y es el caso de la rebelión estudiantil de la Semana del Estudiante, en febrero de 1928, donde ocurre un hecho que lo involucra, porque su hijo Eleazar López Wolkmar se suma a los estudiantes con algunos compañeros de armas.
 
 Por supuesto Eleazar hijo está comenzando la carrera en las armas y se entusiasma por la rebelión estudiantil, comulga con las proposiciones democráticas de esta rebelión estudiantil comandada por Raúl Leoni y Rómulo Betancourt, Miguel Otero Silva, José Tomás Jiménez Arráiz y muchísimos otros estudiantes venezolanos. Y aquí viene la circunstancia difícil: le toca al general López hacer presos a los estudiantes, a su hijo, y no le tiembla el pulso, ese es su deber en esta circunstancia. Y vienen los episodios que conocemos de la generación del 1928, que nos hemos referido en programas anteriores pero que lo volvemos a señalar en este momento porque tiene a López Contreras en el epicentro.
 

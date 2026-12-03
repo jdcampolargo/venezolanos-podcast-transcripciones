@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/4-inmigrantes-luminosos-grases-garcia-bacca-garcia-pelayo-y-nectario-maria"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/4-inmigrantes-luminosos--Grases--Garca-Bacca--Garca-Pelayo-y-Nectario-Mara-e7sa8o"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7268056/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F1e10a3debc63bf52d0f5e67078f48848.m4a"
-palabras: 4453
-sha256_transcripcion: "fdae43550796740343c518ed63dc737e547c97609f04fd43be436303e3f879dc"
+palabras: 4454
+sha256_transcripcion: "db43711b7926cdf4254e42891b00c2d628708f860110596c7744338ca2355d5a"
 ---
 
 # 4 inmigrantes luminosos. Grases, García Bacca, García Pelayo y Nectario María
@@ -72,7 +72,7 @@ Yo centré mi trabajo allí, en homenaje a García Bacca, con una autobiografía
 
 Ese niño tiene 9 años y él va a regresar del mundo conventual, donde se formó como sacerdote, en 1938, cuando tiene 37 años, de modo que tuvo 28 años de vida religiosa. Esto muy poca gente lo sabe, y allí en ese texto lo que el gran filósofo confiesa de su experiencia dentro de una institución de la Iglesia Católica es verdaderamente conmovedor. Claro, las críticas que hay allí se refieren a este período; la Iglesia católica ha cambiado mucho, de modo que él estuvo allí entre 1911 y 1938.
 
-Y allí estuvo contra su voluntad, esto hay que recordarlo: él ingresa allí porque sus padres no tenían cómo darle de comer, prefieren que lo eduquen los curas a que se les muera de hambre el muchacho. Pero la vocación religiosa de García Bacca no existía, de modo que aquellos años fueron deformación por una parte, pero también unos años muy duros para él porque él no estaba allí por motu proprio, sino por la necesidad.
+Y allí estuvo contra su voluntad, esto hay que recordarlo: él ingresa allí porque sus padres no tenían cómo darle de comer, prefieren que lo eduquen los curas a que se les muera de hambre el muchacho. Pero la vocación religiosa de García Bacca no existía, de modo que aquellos años fueron de formación por una parte, pero también unos años muy duros para él porque él no estaba allí por motu proprio, sino por la necesidad.
 
 En la próxima parte del programa seguiremos viendo a Juan David García Bacca a través de esta autobiografía que escribió el gran, gran filósofo español radicado en Venezuela, profesor de la Universidad Central de Venezuela, traductor de la obra de Platón y, por supuesto, considerado en nuestro país y en España como uno de los grandes filósofos del siglo XX. Ya regresamos.
 

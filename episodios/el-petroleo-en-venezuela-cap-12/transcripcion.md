@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venez
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Petrleo-en-Venezuela--Cap-12-e7l053"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7028323/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F66081b0c2e625398b41e8b43e7ab0c38.m4a"
 palabras: 5256
-sha256_transcripcion: "c685e9fcf6ad9bf3ce8c25e9e06e04ead1f6042066e69906481c8f04f9dd3cf6"
+sha256_transcripcion: "22b191390b5f68d2e2a5ba9e1cee65376a10cedb39fdb65e65be3bd6b4e41427"
 ---
 
 # El Petróleo en Venezuela. Cap 12
@@ -124,4 +124,4 @@ Era un logotipo precioso, es una lástima que haya caído en desuso y se haya ca
 
 Este reto ahora estaba en cabeza del Estado venezolano, exclusivamente a través de su Ministerio de Minas e Hidrocarburos o de Energía y Minas, como comenzó a llamarse a partir de entonces, y de la casa matriz, PDVSA, y las empresas petroleras estatales. En nuestro próximo programa veremos cómo fue este desarrollo inicial de la industria petrolera venezolana ya en manos de los venezolanos. Ha sido un gusto hablar para ustedes.
 
-Habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano y Víctor Hugo Rodríguez, en la dirección técnica Víctor Hugo Rodríguez y Fernando Camacho. A mí me consiguen a través de mi correo electrónico rafaelarice@hotmail.com, en Twitter arroba rafaelarice. Ha sido un gusto hablar para ustedes, hasta nuestro próximo encuentro.
+Habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano y Víctor Hugo Rodríguez, en la dirección técnica Víctor Hugo Rodríguez y Fernando Camacho. A mí me consiguen a través de mi correo electrónico rafaelarraiz@hotmail.com, en Twitter arroba rafaelarraiz. Ha sido un gusto hablar para ustedes, hasta nuestro próximo encuentro.

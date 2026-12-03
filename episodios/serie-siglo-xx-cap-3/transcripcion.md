@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-siglo-xx-cap-3
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Siglo-XX--Cap-3-e1dpvd2"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/47037282/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F47037282%2F0bf8494e6331e022ccabf0fea5342bfb.m4a"
 palabras: 5656
-sha256_transcripcion: "d92411d3a1439eedafed95c4928f2fb6ecedb024a4c2eaca740023716de12680"
+sha256_transcripcion: "17251990c4b0603debb478eae50019a9f2d4edc0c437d95a5c5a0e51413de833"
 ---
 
 # Serie Siglo XX. Cap 3.
@@ -122,7 +122,7 @@ Además los sueldos de los militares eran extremadamente bajos, lo que se sumaba
 
 Todo lo anterior indicaba que convivía en el país tres proyectos de poder: Medina Angarita con su candidato Diógenes Escalante, apoyado por Acción Democrática de acuerdo con el pacto de caballeros; el expresidente López Contreras y sus deseos de regresar a la presidencia de la República; y, el tercero, la logia de jóvenes militares que también buscaban el poder. La enfermedad de Escalante descompone este cuadro tripartito.
 
-Ya que cuando Medina propone como candidato a la presidencia de la República a su ministro de Agricultura y Cría, que era el doctor Ángel Villagini, en sustitución de Escalante, este no recibe el apoyo de Acción Democrática porque no había un acuerdo con él, verbal ni ningún tipo. Y la logia militar también se activa al ver que el acuerdo Escalante de Acción Democrática no tenía vigencia, se activó la logia y esta vez se hace una asociación extraña para algunos, contra natura incluso, entre Acción Democrática, los jóvenes militares de la logia militar encabezada por Pérez Jiménez, y entre ambos sectores dan el golpe de Estado del 18 de octubre de 1945. Los conjurados contaban con un significativo apoyo dentro de las Fuerzas Armadas.
+Ya que cuando Medina propone como candidato a la presidencia de la República a su ministro de Agricultura y Cría, que era el doctor Ángel Biaggini, en sustitución de Escalante, este no recibe el apoyo de Acción Democrática porque no había un acuerdo con él, verbal ni ningún tipo. Y la logia militar también se activa al ver que el acuerdo Escalante de Acción Democrática no tenía vigencia, se activó la logia y esta vez se hace una asociación extraña para algunos, contra natura incluso, entre Acción Democrática, los jóvenes militares de la logia militar encabezada por Pérez Jiménez, y entre ambos sectores dan el golpe de Estado del 18 de octubre de 1945. Los conjurados contaban con un significativo apoyo dentro de las Fuerzas Armadas.
 
 Pero hay que decirlo, si Medina Angarita hubiese querido resistir tenía con qué hacerlo. La Policía de Caracas le era fiel, pero Medina optó por entregarse y evitar un derramamiento de sangre. Fue encarcelado, al igual que otros altos funcionarios del gobierno de Medina y a los pocos días los mandaron a todos al exilio, al destierro.
 

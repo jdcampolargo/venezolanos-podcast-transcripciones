@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "historia-de-caracas"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-cap-2-siglo-xvi-y-xvii"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-2--Siglo-XVI-y-XVII-e2q3rpa"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/93498602/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-24%2F388669270-44100-2-95fe60329b355.m4a"
-palabras: 5836
-sha256_transcripcion: "44cd811a7d119e33c44646d9075572681ce99dc512c2742dac15888efdffcec5"
+palabras: 5841
+sha256_transcripcion: "0473d7ed8aa9c2a8bb6600454655aeb2da06a95b379ae2962cb2d96fb6ce8fb4"
 ---
 
 # Historia de Caracas. Cap 2. Siglo XVI y XVII
@@ -62,7 +62,7 @@ El religioso, que trabajaba para la evangelización y no a la esclavitud velada 
 
 La etapa guerrera de consolidación de la ciudad tuvo además de García González de Silva como gran capitán a Sebastián Díaz Alfaro, a Francisco Maldonado de Armendáriz, a Pedro Alonso Galeas y a Juan de Guevara. Quienes en conjunto terminaron de asentar el dominio. Como es obvio, no he extendido el período que en este caso, ni en algunos otros; ya hemos consignado las razones de superioridad militar y tecnológica que hacían posible la victoria rápida. Claro, hay excepciones como la de los jirajaras en Nirgua, que resistieron más de un siglo.
 
-Resistieron hasta 1625-1628. Bueno, y ahora vamos a ver la relación de Juan López de Velasco de 1574, exactamente titulada Corografía de la Gobernación de Venezuela y de la Nueva Andalucía. Años de 1571-1574, se trata de una de las primeras relaciones donde aparece nuestra ciudad. Al referirse a la provincia de Caracas señala lo siguiente: hay en toda ella dos pueblos solos de españoles; entre ambos tendrán 80 o 90 vecinos españoles y en Sucamarca como 10 o 12 mil indios, repartidos en tantos repartimientos como vecinos españoles.
+Resistieron hasta 1625-1628. Bueno, y ahora vamos a ver la relación de Juan López de Velasco de 1574, exactamente titulada Corografía de la Gobernación de Venezuela y de la Nueva Andalucía. Años de 1571-1574, se trata de una de las primeras relaciones donde aparece nuestra ciudad. Al referirse a la provincia de Caracas señala lo siguiente: hay en toda ella dos pueblos solos de españoles; entre ambos tendrán 80 o 90 vecinos españoles y en su comarca como 10 o 12 mil indios, repartidos en tantos repartimientos como vecinos españoles.
 
 Es tierra sana y fértil, rica en minas de oro que pasa a 20 quintales, muy poblada de naturales, entre belicosa, grandes flecheros de hierbas caribes, que sirven mal por ser tan rebeldes. Y así mataron al capitán Juan Rodríguez de Suárez y en otra ocasión al capitán Rodríguez Narváez con más de 60 soldados. Hasta allí el texto de la relación. Recordemos que se refiere a la provincia, en este caso no a la ciudad de Caracas; las dos ciudades a las que alude son Santiago de León y Caraballeda.
 
@@ -82,7 +82,7 @@ Naturalmente Pimentel no viaja a Margarita y Cumaná, que para entonces ya estab
 
 En las actas del cabildo caraqueño de su período en la ciudad consta que comparte reunión con los alcaldes Francisco Infante, Diego Denares, Garci González de Silva, Francisco Maldonado, Cristóbal Cobbo, Alonso Andrea de Ledezma, Sebastián Díaz Alfaro, entre otros. Y con los regidores Sebastián Díaz, Alonso Andrea de Ledezma y Pedro Alonso Galeas, entre otros también. Como vemos, la misma plantilla de los integrantes de la expedición de Losada y don Garci, que no vino en la expedición pero que llegó dos años después. Naturalmente cuando llega Pimentel la ciudad no ha cumplido diez años de fundada.
 
-Veamos ahora con mayor precisión la relación de Pimentel, ya se trata del primer texto descriptivo de Caracas y de la provincia de Venezuela, 11 años después de fundada la urbe. Entonces vamos a verlo, verdad que aparte. Y a partir de entonces Caracas va a ser en las residencias la ciudad donde reside el gobernador. Bueno, vamos a ver qué preguntas responde el gobernador Pimentel.
+Veamos ahora con mayor precisión la relación de Pimentel, ya se trata del primer texto descriptivo de Caracas y de la provincia de Venezuela, 11 años después de fundada la urbe. Entonces vamos a verlo, verdad que aparte. Y a partir de entonces Caracas va a ser la residencia, la ciudad donde reside el gobernador de la provincia de Venezuela. Bueno, vamos a ver qué preguntas responde el gobernador Pimentel.
 
 En el punto 9 afirma: en la provincia de Caracas a su reedificación entraron con el capitán Diego de Losada a 136 españoles, de los cuales hay vivos 18 en esta ciudad y 4 en la de Nuestra Señora de Caraballeda. Es posible que hayan muerto 118 expedicionarios en 11 años, no lo creemos. Lo que sí ha debido ocurrir es que muchos de ellos regresaron a El Tocuyo o Barquisimeto, que eran sus lugares de origen; un ejemplo es el propio Lozada, que no se trajo a su familia a la recién fundada ciudad sino que permaneció en El Tocuyo. La otra explicación es la agresta y la ruda condición que pasaba el habitante de la Nueva Urbe, que le llevaba a abandonar la ciudad.
 

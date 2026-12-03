@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/la-radio-en-venezuel
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-radio-en-Venezuela--Programa-especial-e2v41pv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/98747647/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-19%2F395188471-44100-2-6ad0df1684157.m4a"
 palabras: 8107
-sha256_transcripcion: "5a10675b634bb8859d30a98bf871b6de8ddde5bb173fbad1dbe54de9550297fc"
+sha256_transcripcion: "3b056c80f11906841689b6ea5406a2938054f159b94fa6ef8949f1e485000c3e"
 ---
 
 # La radio en Venezuela. Programa especial
@@ -192,7 +192,7 @@ Nosotros hemos generado unos locutores, unos programadores o unos musicalizadore
 
 Mucha gente no puede pensar que hay discos como Sergeant Pepper's, el de Los Beatles, que fue grabado en ocho canales. ¿Qué es eso? Tiene que tener por lo menos 46 canales, porque estaban disponibles 8. Entonces la agilidad para ir poniendo una pieza sobre la otra, un instrumento sobre el otro en las mismas pistas eran habilidades del departamento técnico y promotores de la radio, dueños. Hablamos de Osvaldo Llepe hace rato, mencionábamos a William Phelps que es el fundador de la radio en Venezuela. Histuris, la gente del Joaquín Mundial se llama... Histuries.
 
-Antonio Histurys. Antonio José Histurie, António José. Filipe Terrano, dueño de Radio Rumbos y El Circulito Rumbos. Cale White no era dueño de Radio Continente, que Élito White se llamaba él. En Continente que tuvo varios, los White eran unos de los socios. Hasta que le embargó la Corporación Venezolana de Fomento al primer gobierno de Pérez. Bueno, Enrique Cusco, su papá, padre e hijo. Y con Rodríguez Miranda también.
+Antonio Histurys. Antonio José Histurie, António José. Felipe Serrano, dueño de Radio Rumbos y El Circulito Rumbos. Cale White no era dueño de Radio Continente, que Élito White se llamaba él. En Continente que tuvo varios, los White eran unos de los socios. Hasta que le embargó la Corporación Venezolana de Fomento al primer gobierno de Pérez. Bueno, Enrique Cusco, su papá, padre e hijo. Y con Rodríguez Miranda también.
 
 ¿En aquel momento como museo? En aquel momento, con Museo de la Caballerie en el 69, los Rodríguez Miranda, padre e hijos. ¿Quiénes se enojó? Mira, hay que poner también al Grupo Cisneros que en un momento determinado compró Radiovisión, te acuerdas que inicialmente eran Ondas Populares, la convirtieron con gran circuito también en principio Ondas Populares. Y Radio Caracas Radio era de la misma familia Phelps, después se separaron, las negociaron ahí en el interior, que había muchas familias, las familias Sánchez en Valencia, que eran la gente del Magallanes, fueron los dueños de Radio Latina, una de las primeras emisoras que conformó el circuito con nosotros en Éxitos en 1990, en Unión Radio, y después mucho tiempo después era la señal en FM de Éxitos allá en Valencia. Claro...
 

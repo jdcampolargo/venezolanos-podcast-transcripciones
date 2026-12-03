@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "petroleo-y-energia-en-
 url_canonica: "https://www.venezolanospodcast.com/episodios/antonio-arraiz"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Antonio-Arriz-e7pdth"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7173489/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F911a6c04f56a86195eb4185e5d35ab8c.m4a"
-palabras: 4989
-sha256_transcripcion: "acebf1543e5f60a8b214693cf5dda9d886c6e256d6246befca590182ba5e1b01"
+palabras: 4987
+sha256_transcripcion: "eaae9c4eea276b7422102bad55b44018bb2edbf4c692d6d40225aed273a7336c"
 ---
 
 # Antonio Arráiz
@@ -68,7 +68,7 @@ Cuando muere el general Gómez, Arráiz sale de la cárcel y se va a Colombia; l
 
 Y en ese poemario del que venimos hablando, Parsimonia, están algunos de los poemas venezolanos más celebrados de Arráiz. Allí está un poema muy famoso que les voy a leer en su totalidad. Muchos de los oyentes lo recordarán porque alguna vez lo han oído o leído, y muchos otros será la primera vez que lo escuchen. Dice así:
 
-“Quiero estar en ti, junto a ti, sobre ti, Venezuela; pese aún a ti misma quiero quedarme aquí, firme y siempre, sin un paso adelante, sin un paso hacia atrás. He de amarte tan fuerte que no pueda más. Y el amor que te tenga a Venezuela me disuelva en ti. Quiero ser de ti misma, de tu propia sustancia como roca, o quizás echar hondas, infinitas raíces, enterrarme los pies como árbol y plantarme en ti, de tal modo que no me conmuevan. Bien podrás darme cieno a beber, y cuando yo te humedezca de sudor, contestarme con tus áridos cardos como sola comida. O quizá se te ocurra flagelarme la cara con tus brisas y tus lluvias más frías, o tal vez concentrar en mis corvas espaldas tu sol lacerante. Aunque seas mala madre, estaré adherido a ti, Venezuela, adherido de amor, y sumirme sentiré de ti, buena o mala, tu vida propia como savia”.
+“Quiero estar en ti, junto a ti, sobre ti, Venezuela; pese aún a ti misma quiero quedarme aquí, firme y siempre, sin un paso adelante, sin un paso hacia atrás. He de amarte tan fuerte que no pueda más. Y el amor que te tenga, Venezuela, me disuelva en ti. Quiero ser de ti misma, de tu propia sustancia como roca, o quizás echar hondas, infinitas raíces, enterrarme los pies como árbol y plantarme en ti, de tal modo que no me conmuevan. Bien podrás darme cieno a beber, y cuando yo te humedezca de sudor, contestarme con tus áridos cardos como sola comida. O quizá se te ocurra flagelarme la cara con tus brisas y tus lluvias más frías, o tal vez concentrar en mis corvas espaldas tu sol lacerante. Aunque seas mala madre, estaré adherido a ti, Venezuela, adherido de amor, y sumirme sentiré de ti, buena o mala, tu vida propia como savia”.
 
 Este es un poema sumamente conmovedor sobre la relación con la patria. Y bueno, si en Áspero se expresaba la crispación, en Parsimonia, como el mismo vocablo lo indica, el poeta accede a espacios reflexivos menos signados por la urgencia, pero no por ello menos dolorosos o menos conmovedores como este poema que les acabo de leer: “Quiero estar en ti, Venezuela”, y lo que sigue.
 
@@ -154,13 +154,13 @@ Vamos a concluir este programa leyendo uno de sus poemas que se publicaron póst
 
 “El viejo Harry King nos hizo una cerca de piedra enfrente de nuestro sitio. Levantaba las piedras con sus manos nudosas como si fueran sus hijas. Las domesticaba, las cambiaba de forma, les alisaba las aristas anárquicas, las esculpía y las hacía sonreír, despertando en ellas como talentos las escondidas vetas, las vocaciones, las revelaciones. Las sobaba. Se pasaba los días con ellas en brazos; aunque no hablaba, no había duda de que debajo de sus bigotes de cerda, de su pipa carcomida, cantaba canciones de cuna.
 
-En sus manos groseras ellas se volvían piedras civiles. El viejo Harry King trabajaba con la marra, el dolobre, el martillo y el escoplo del cincel. El bosque se poblaba de sonidos certeros como aforismos. Los árboles se llenaban de sabiduría y los pájaros salían a dar la noticia. El viejo Harry King apilaba sus piedras a la altura del sol; extendía la gruesa mano, la peluda, la colorada, el forzado pulgar, el erudito índice, el medio veterano y rechoncho, un poco socarrón, el anular medio inválido, cubierto de callos, de emplastos y de adhesivos. ¡El meñique aprendiz! El viejo Harry King guiñaba con ojo azul, humillo azul, echaba a bocanadas de humo. La cerca iba saliendo recta como la vida del justo.
+En sus manos groseras ellas se volvían piedras civiles. El viejo Harry King trabajaba con la marra, el dolobre, el martillo y el escoplo del cincel. El bosque se poblaba de sonidos certeros como aforismos. Los árboles se llenaban de sabiduría y los pájaros salían a dar la noticia. El viejo Harry King apilaba sus piedras a la altura del sol; extendía la gruesa mano, la peluda, la colorada, el forzado pulgar, el erudito índice, el medio veterano y rechoncho, un poco socarrón, el anular medio inválido, cubierto de callos, de emplastos y de adhesivos. ¡El meñique aprendiz! El viejo Harry King guiñaba con ojo azul, un ojillo azul. Echaba bocanadas de humo. La cerca iba saliendo recta como la vida del justo.
 
 Las piedras se encarrilaban, se daban lugar unas a otras. Comenzaban a conversar como si vivieran. ¡La cerca iba apareciendo en la tierra como creada por ella! En su sitio en la tierra, con los árboles, con el césped, y empezábamos a dudar de que no hubiese estado antes.
 
 El viejo Harry King la descubrió sin duda. La conjuró con sus manos sabias, la desencantó del paisaje y la dejó allí plantada al sol inmóvil para que la refugiasen los soles, para que la lavasen las lluvias, para que se le llenaran de tierra los intersticios, para que viniese el césped a lamerle los pies. Para que las zarzas treparan entre sus grietas, para que se posara en ella el petirrojo, cantando en primavera, llamándola compañera, para que viniesen los muchachos a abusar de ella para sus juegos, corriendo sobre su cresta en filas de moicanos, y para que el mancebo y la doncella, reclinados en ella, platicando, hallasen en su borde una margarita.
 
-El viejo Harry King la hizo para que cabalgaran sobre ella, unos tras otros, los años, en débiles y netas, vencidas unas tras otras, encalladas batallas.
+El viejo Harry King la hizo para que cabalgaran sobre ella, unos tras otros, los años, endebles jinetes, vencidos unos tras otros en calladas batallas.
 
 El viejo Harry King la hizo para que permaneciera. ¿Cómo es pues entonces que el viejo Harry King murió? ¿Cómo es que alzando una piedra grande, pesada, le estalló el corazón, se arrodilló, la puso en el suelo, cuidadosamente, como se coloca una hija en el torno del orfanato? Tuvo todavía tiempo para echar una bocanada de humo y se tendió a su lado. ¿Cómo es que se rompieron sus manos?
 

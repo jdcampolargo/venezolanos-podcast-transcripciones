@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-el-trienio-adeco-1945-1948-cap-4"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-El-Trienio-adeco-1945-1948--Cap-4-e34r0p6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/104743142/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-27%2F402942840-44100-2-316be736f4698.m4a"
-palabras: 5933
-sha256_transcripcion: "3c6f442cad909f61aa53ad74d241838b92c35187b1b7c6b2153a5c9dd4afb41f"
+palabras: 5932
+sha256_transcripcion: "d1e72534616fcc074239ca630dae0b0178e1cfad048291de7b0bc75628d8ac01"
 ---
 
 # Serie El Trienio Adeco (1945-1948). Cap 4.
@@ -128,7 +128,7 @@ Para otros, los de la oposición al gobierno, esto es una señal de hartazgo por
 
 Por otra parte, desde el sector militar seguramente la abstención fue vista como una señal de falta de respaldo al proyecto político emprendido por AD y quizá un resquicio a favor del proyecto acariciado por ese sector militar. En todo caso, la fábrica de rumores sobre el descontento militar iba en aumento. Por ello, quizá el presidente Gallegos, en momento de viajar a los Estados Unidos, dejó encargado de la Presidencia de la República al ministro de la Defensa, Carlos Delgado Chalbaud, y no al de Relaciones Interiores, como era costumbre.
 
-Eligió a Ansola. El viaje se originaba en una invitación formulada por la Casa Blanca el 12 de abril de 1948. El motivo estaba en la entrega de una estatua de Bolívar que el gobierno venezolano había donado a un pueblo del estado de Misuri, que lleva el apellido del libertador. En Misuri hay un pueblo que se llama Bolívar, y antes del viaje el clima de agitación nacional era considerable, lo que llevó al gabinete ejecutivo el 19 de junio a autorizar al presidente la aplicación del artículo 77, el que lo facultaba para las detenciones preventivas.
+Eligio Anzola. El viaje se originaba en una invitación formulada por la Casa Blanca el 12 de abril de 1948. El motivo estaba en la entrega de una estatua de Bolívar que el gobierno venezolano había donado a un pueblo del estado de Misuri, que lleva el apellido del libertador. En Misuri hay un pueblo que se llama Bolívar, y antes del viaje el clima de agitación nacional era considerable, lo que llevó al gabinete ejecutivo el 19 de junio a autorizar al presidente la aplicación del artículo 77, el que lo facultaba para las detenciones preventivas.
 
 Sin embargo, Gallegos mantuvo la calma y dio una alocución tranquilizadora y salió de viaje el primero de julio, llegando al National Airport de Washington en la tarde. En el avión del presidente Truman, The Independence se llamaba, que había sido enviado para llevarlo del aeropuerto de Maiquetía a la capital norteamericana. El relato de la visita de Gallegos a los Estados Unidos de Harry Truman lo hace formidablemente Lowell Dunham en su libro Rómulo Gallegos: Vida y Obra, un libro del año 1957.
 

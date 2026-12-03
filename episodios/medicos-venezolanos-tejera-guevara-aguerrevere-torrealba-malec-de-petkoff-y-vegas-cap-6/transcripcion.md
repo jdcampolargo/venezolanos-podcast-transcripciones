@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Mdicos-venezolanos--Tejera-Guevara--Aguerrevere--Torrealba--Malec-de-Petkoff-y-Vegas--Cap-6-e81as7"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7432519/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-26%2F42899972270396fdf979b96470936e1f.m4a"
 palabras: 4340
-sha256_transcripcion: "be05aa6831ab43493590ba69d4bf682121eac6978279830fcf372015d79b801d"
+sha256_transcripcion: "ace3f3a8bb4f2e9c5c35b1ddd19c486ca81e4062a53df12b9c5f2d92100efe32"
 ---
 
 # Médicos Venezolanos. Tejera Guevara, Aguerrevere, Torrealba, Malec de Petkoff y Vegas. Cap 6.
@@ -78,7 +78,7 @@ Allí va a ejercer entre 1943 y 1947, y allí entonces en 1948 va a desempeñars
 
 Les decía en la parte anterior del programa que en el Centro de Investigaciones sobre la Enfermedad de Chagas, en San Juan de los Morros, fue donde desarrolló el doctor Torrealba sus investigaciones entre 1948 y 1973, fecha de su muerte. Y de allí se le considera uno de los grandes investigadores en Venezuela dedicado a las principales endemias que ha padecido nuestro país. Me refiero a la anquilostomiasis, la bilharciasis, el paludismo y la leishmaniasis.
 
-Sin embargo, dice el doctor José Enrique López, su mayor entusiasmo fue en el estudio de la investigación de la tripanosomiasis americana o enfermedad de Chagas, como se le conoce comúnmente. Y en 1943 el doctor Torrealba aplicó por primera vez en el mundo el xenodiagnóstico para realizar el diagnóstico parasitológico de la enfermedad y esto fue ideado por el científico francés Emile Hombt, pero hasta ese momento no había sido llevada a la práctica diagnóstica en los pacientes en ninguna parte del mundo, y eso entonces lo va a hacer aquí en San Juan de los Morros, el doctor Torrealba.
+Sin embargo, dice el doctor José Enrique López, su mayor entusiasmo fue en el estudio de la investigación de la tripanosomiasis americana o enfermedad de Chagas, como se le conoce comúnmente. Y en 1943 el doctor Torrealba aplicó por primera vez en el mundo el xenodiagnóstico para realizar el diagnóstico parasitológico de la enfermedad y esto fue ideado por el científico francés Émile Brumpt, pero hasta ese momento no había sido llevada a la práctica diagnóstica en los pacientes en ninguna parte del mundo, y eso entonces lo va a hacer aquí en San Juan de los Morros, el doctor Torrealba.
 
 En esa campaña en contra del mal de Chagas, en 1947 va a presentar ante la Academia Nacional de Medicina una cartilla antichagásica que se publica y se distribuye gratuitamente, donde se resumen los aspectos generales de la enfermedad señalando los lugares en los cuales la enfermedad era muy frecuente en Venezuela, lo que constituye un problema de salud pública. Y además el doctor Torrealba proponía allí las medidas que había que tomar para erradicar este mal, y esta cartilla fue traducida al francés.
 
@@ -126,4 +126,4 @@ En nuestro próximo programa nos dedicaremos a cinco médicos también: veremos 
 
 Bueno, como siempre ha sido un gusto hablar para ustedes en esta serie dedicada a grandes médicos venezolanos, que me gusta tanto hacerla porque lo creo de justicia. Porque si algo se ha desarrollado de manera óptima y ejemplar en Venezuela ha sido la medicina, es una de las profesiones de los que los venezolanos debemos sentirnos particularmente orgullosos. Habló para ustedes Rafael Arráiz Lucca y esto es Venezolanos, un programa sobre el país y su historia.
 
-Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho. Y en la Dirección Técnica, Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarays arroba hotmail.com y en Twitter arroba Rafael Arráiz, hasta nuestro próximo encuentro.
+Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho. Y en la Dirección Técnica, Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraiz arroba hotmail.com y en Twitter arroba Rafael Arráiz, hasta nuestro próximo encuentro.

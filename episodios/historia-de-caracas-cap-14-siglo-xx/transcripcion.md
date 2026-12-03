@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "historia-de-caracas"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-cap-14-siglo-xx"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-14--Siglo-XX-e2tesl9"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/97005673/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-13%2F393017564-44100-2-bc0397a02d599.m4a"
-palabras: 4937
-sha256_transcripcion: "1ca3627794a06e1d3064c4759a65e7bd9e16007ce043693e6bbb8cde1ff8c1f6"
+palabras: 4938
+sha256_transcripcion: "4bfc04d8452b55b043a7276c415f8a7e9bb49bb9006db6252c4d4307576c66c0"
 ---
 
 # Historia de Caracas. Cap 14. Siglo XX.
@@ -38,7 +38,7 @@ También de estos años van a ser los mercados municipales: el de Quinta Crespo 
 
 El primero conectaba la autopista del Este con la autopista Valle-Coche y la ARC, Autopista Regional del Centro, y el segundo con la autopista de Prados del Este. En 1960 se inició el proyecto para extender la autopista del Este desde Puente Moedano, que es donde hoy en día queda el Parque Central, hasta La Yaguara en el oeste de la ciudad. Esto fue abonando la idea de cambiarle el nombre, porque ya no solo conectaba al este de la urbe, sino el centro con el oeste, y por eso le cambia el nombre a Autopista Francisco Fajardo, como veremos luego. También se va a construir el distribuidor La Araña y la urbanización La Floresta es de 1952; allí de nuevo Perret-Gentil y Sosa Rodríguez urbanizan terrenos que pertenecían a la familia de Julio Sosa Báez y Ana Teresa Rodríguez Aspúrua.
 
-Se construyó la urbanización La Floresta; hoy en día queda la vieja casa colonial, sede cultural de PDVSA, PDVSA La Estancia. De modo que eso es en 1952, y en 1953 los primeros estudios de factibilidad de la autopista Caracas-La Guaira son del año 1945, pero la decisión de construirla emana de un decreto del 15 de marzo de 1949 por parte del presidente de la Junta Militar Carlos Delgado Chalbaud. Se inició un proceso de licitación pública, fracasó, y el ministro de Obras Públicas, Gerardo Sansón, se lo explicó a Juan José Martín Frechilla. Luego Clara Sansón fue contratando cada parte y cada etapa de la autopista.
+Se construyó la urbanización La Floresta; hoy en día queda la vieja casa colonial, sede cultural de PDVSA, PDVSA La Estancia. De modo que eso es en 1952, y en 1953 los primeros estudios de factibilidad de la autopista Caracas-La Guaira son del año 1945, pero la decisión de construirla emana de un decreto del 15 de marzo de 1949 por parte del presidente de la Junta Militar Carlos Delgado Chalbaud. Se inició un proceso de licitación pública, fracasó, y el ministro de Obras Públicas, Gerardo Sansón, se lo explicó a Juan José Martín Frechilla. Luego aclara Sansón que fue contratando cada parte y cada etapa de la autopista.
 
 Los dos túneles los hizo la compañía Morrison Knudsen de Idaho. El Boquerón 1 tiene mil novecientos dos metros de arco y el Boquerón 2 tiene cuatrocientos noventa y siete. En su momento, Boquerón 1 fue el túnel más largo construido en América Latina y uno de los más largos del mundo; estamos en 1953. Los viaductos fueron asesorados por el inventor del concreto precomprimido, Eugène Freyssinet, quien in situ aconsejó sobre la obra a la empresa francesa Campenon Bernard, que construyó los tres viaductos.
 

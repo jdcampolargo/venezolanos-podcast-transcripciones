@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "economia-en-venezuela", "petroleo-y-energia-en
 url_canonica: "https://www.venezolanospodcast.com/episodios/la-energia-electrica-en-venezuela-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-energa-elctrica-en-Venezuela--Cap-2-e7s0o3"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7258307/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F0f18710ad720f390664dcbe294d0cd8c.m4a"
-palabras: 4337
-sha256_transcripcion: "b32a3f7d6a28e04b4107465941c789184a8a0e42b076497bc13f069f71764b72"
+palabras: 4339
+sha256_transcripcion: "37b340795aa2f9b6485572e219b1b8089e20010f87905719e8fb4033137fbc18"
 ---
 
 # La Energía Eléctrica en Venezuela. Cap 2
@@ -80,7 +80,7 @@ Estamos hablando de las compañías eléctricas de Apure, Bolívar, Miranda, Car
 
 En este desarrollo también va a ser un hito de la mayor importancia el 29 de diciembre de 1960. ¿Por qué? Porque el presidente Rómulo Betancourt crea la Corporación Venezolana de Guayana, la CVG, y designa al general Rafael Alfonzo Ravard como su presidente fundador. Esta corporación se proponía el desarrollo de las industrias básicas en Guayana; solo podía planificar este emporio industrial si contaba con energía eléctrica suficiente. De allí que en 1963 se cree EDELCA, significaba Electrificación del Caroní, C.A., y tiene el cometido específico de desarrollar el potencial hidroeléctrico del río Caroní.
 
-En 1957, ya el entonces coronel Alfonzo Ravard afirmaba lo siguiente: "El programa para la utilización de potencial hidroeléctrico del río Caroní viene por fin a industrializar en gran escala la Guayana venezolana y la incorporación de esa extensa y rica tierra en el país mediante la utilización racional de los ingentes recursos de materias primas con que cuenta, en fin, la sierra". Y con la creación de la CVG entonces se formalizaron dos divisiones dentro de la estructura de la empresa. La División de Operaciones de Centrales Hidroeléctricas, destinada a la entonces existente Macagua 1, y la División de Construcción de Centrales Hidroeléctricas, cuyo proyecto principal era Guri. Por cierto, aquí hay un detalle interesante: se llamaban divisiones, porque quien presidía la institución era un militar.
+En 1957, ya el entonces coronel Alfonzo Ravard afirmaba lo siguiente: "El programa para la utilización del potencial hidroeléctrico del río Caroní tiene por fin la industrialización en gran escala de la Guayana venezolana y la incorporación de esa extensa y rica tierra a la economía nacional mediante la utilización racional de los ingentes recursos de materias primas con que cuenta". Fin de la cita. Y con la creación de la CVG entonces se formalizaron dos divisiones dentro de la estructura de la empresa. La División de Operaciones de Centrales Hidroeléctricas, destinada a la entonces existente Macagua 1, y la División de Construcción de Centrales Hidroeléctricas, cuyo proyecto principal era Guri. Por cierto, aquí hay un detalle interesante: se llamaban divisiones, porque quien presidía la institución era un militar.
 
 Probablemente el general Alfonzo concebía la empresa un poco influido por su formación académica castrense, aunque recordar que Alfonzo Ravard era ingeniero egresado del MIT nada menos. Muy bien, entonces los trabajos de EDELCA comienzan el 23 de julio de 1963 y el 8 de agosto del mismo año se firma el contrato para la construcción de la represa de Guri. Se hace una licitación internacional, se presentan varias empresas en su mayoría europeas y norteamericanas, y después de muchos estudios técnicos se decide la construcción en el cañón de Necuima, cerca de 90 kilómetros aguas arriba de la central de Macagua 1.
 

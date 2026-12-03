@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-3-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales--Cap-3--Carlos-Cruz-Diez-1-ea3lqm"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/9606422/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-10%2F015a70a3952c1658c57a9c2b687f01a1.m4a"
 palabras: 5970
-sha256_transcripcion: "d5f64dc4ccaae8b487ea9b144e274c44a78d16d7bb3efd6fd195a79a9e75b07f"
+sha256_transcripcion: "4a0437f1effb291411ea958cb545a060baa3f03f4cd235eff2574c2da5861ff2"
 ---
 
 # Excepcionales. Cap 3. Carlos Cruz-Diez (1)
@@ -92,11 +92,11 @@ Yo le oí una vez a alguien decir que un artista que llega a los 40 años y no h
 
 Entonces se me acercaban ya los 40 años y me dije: no, me voy. Pero, como suele sucederle a los latinoamericanos que llegan a Europa, el continente que dejan se les magnifica; te preguntas: ¿qué hago yo aquí?, esto no tiene nada aquí. No hay nada que hacer, mi país qué maravilla es mi país. Entonces empiezas a inflarte, a hacer proyectos, a llenarte de proyectos, y vuelves lleno de proyectos como un globo inflado.
 
-Regreso en el 57 y resulta que al llegar aquí a los seis meses se me acabó el dinerito que tenía. No había llamado nadie, le pregunto. "Nadie, hasta que me llama un día Pedro Francisco Lizarlo. Estaba en ese momento en la revista Momento, Mateo Manaure se había molestado con Casanova, el papá de Eduardo, y había dejado la revista".
+Regreso en el 57 y resulta que al llegar aquí a los seis meses se me acabó el dinerito que tenía. No había llamado nadie, le pregunto. "Nadie, hasta que me llama un día Pedro Francisco Lizardo. Estaba en ese momento en la revista Momento, Mateo Manaure se había molestado con Casanova, el papá de Eduardo, y había dejado la revista".
 
 Y me llaman para diseñar Momento, le dije que sí. Caí en el mismo hueco otra vez. A la vez fundé un estudio de artes visuales, ya con empleados formalmente. Pero en el 59 volvía a decir: no, hasta aquí llegó; me voy otra vez, pero definitivamente.
 
-En el 60 me instalé definitivamente en París y pasamos ocho años sin regresar a Venezuela. Yo le digo: ocho años seguidos sin venir es mucho. "Sí, es mucho, hasta que un día", me dice el maestro Cruz-Diez, "llegó un sobre con unos billetes de avión. Era Simón Alberto González que había llegado al ministerio y me invitaba a venir".
+En el 60 me instalé definitivamente en París y pasamos ocho años sin regresar a Venezuela. Yo le digo: ocho años seguidos sin venir es mucho. "Sí, es mucho, hasta que un día", me dice el maestro Cruz-Diez, "llegó un sobre con unos billetes de avión. Era Simón Alberto Consalvi que había llegado al ministerio y me invitaba a venir".
 
 Y vinimos a ver a mi mamá y llegamos al Hotel Ávila. Me trataron de maravilla; el país había cambiado, físicamente había cambiado. Por eso perdí a Caracas. Tú me invitas a tu casa porque todas esas urbanizaciones surgieron en los 60.
 

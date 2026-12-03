@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "arquitectura-e-infraestructura-en-venezuela", 
 url_canonica: "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-cap-8-alcock-borges-pimentel"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arquitectos-venezolanos--Cap-8--Alcock--Borges--Pimentel-e9fnpm"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/8953078/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-04%2F87bf21e3522892971ecd9fa57166d466.m4a"
-palabras: 4693
-sha256_transcripcion: "c549f97e68c5738e37983cc2ef41675b46922a4bc6242268465501510875fd56"
+palabras: 4694
+sha256_transcripcion: "d82e5a227180bebd311fdbeef7117221e0b85cc4958a9af625f9a17b34259a8a"
 ---
 
 # Arquitectos Venezolanos. Cap 8. Alcock, Borges, Pimentel.
@@ -58,7 +58,7 @@ Estas condiciones hacen que la arquitectura parezca no tan bella ni poética cua
 
 "La implantación es el reconocimiento de las condiciones del sitio, de la topografía. Es la relación con el entorno circundante, todo enmarcado dentro de una composición, como en la Alhambra de Granada o en el Palacio de Chantilly. Creo que el terreno tiene mucho que decir en un proyecto", y así va él pensando y reflexionando. Este texto extraordinario, les leo el último párrafo: se refiere a su ciudad natal, nuestra ciudad Caracas. Allí dice: "Caracas, por su parte, particularmente ofrece unas condiciones para la arquitectura que es imposible despreciar. Es un clima ideal para hacer lo que se quiera, el aire acondicionado se usa solo en oficinas".
 
-"El valle de Caracas es bello desde cualquier punto de vista. Por todos lados hay panorama y paisaje, hay topografías interesantes, además de la ciudad con su propio paisaje. Esas son cosas que hay que aprovechar. A la arquitectura le va dando el país del terreno o la topografía, por ello hay que saber cómo funciona el clima, cómo se mueve el sol, cuáles son sus ángulos, ¿de dónde viene la lluvia? La arquitectura está dada por el país, por la tierra, por la topografía, por el clima y por las condiciones del lugar; no tiene por qué ser buena arquitectura. Entonces ya es posible hacer una arquitectura del trópico".
+"El valle de Caracas es bello desde cualquier punto de vista. Por todos lados hay panorama y paisaje, hay topografías interesantes, además de la ciudad con su propio paisaje. Esas son cosas que hay que aprovechar. A la arquitectura le va dando el país del terreno o la topografía, por ello hay que saber cómo funciona el clima, cómo se mueve el sol, cuáles son sus ángulos, ¿de dónde viene la lluvia? La arquitectura está dada por el país, por la tierra, por la topografía, por el clima y por las condiciones del lugar; no tiene por qué no ser buena arquitectura. Entonces ya es posible hacer una arquitectura del trópico".
 
 Bueno, en estas palabras uno advierte un amor por el valle de Caracas, la ciudad, por la ciudad natal de Jimmy Alcock, donde ha hecho casi toda su obra. También hay obras en el interior: por ejemplo, en materia de espacio público, olvidé señalar que él es el arquitecto del Hotel Jirajara en Barquisimeto. Un hotel bellísimo que está volcado sobre el valle del Turbio, mira hacia Cabudare y es un hotel también integrado a la naturaleza. Es un hotel de ladrillos rojos, de los mejores hoteles de Barquisimeto.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-10
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales--Cap-10--D-F--Maza-Zavala-2-eatkb7"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/10456871/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-18%2F1a5239cbaf50b77a68823e6dcd6053ab.m4a"
 palabras: 5859
-sha256_transcripcion: "6fb76b4a232df317587ed6902795fd5e2b69245e96a515e6e4e3b52b4a4188d7"
+sha256_transcripcion: "de4d041965b5927e503b54ddd475e8b4cb70f5885334a3931dc8e108dac26b62"
 ---
 
 # Excepcionales. Cap 10. D.F. Maza Zavala (2)
@@ -188,4 +188,4 @@ Y además, como él mismo confesó, pasó 10 años de diputado en el Congreso Na
 
 Bien, hasta aquí el programa de hoy, esta segunda parte de la entrevista con el profesor Maza Zavala, ocurrida en 2009. En el próximo programa continuaremos con esta serie de Excepcionales venezolanos, este es el programa número 10 de la serie y la segunda parte de la conversación con Domingo Felipe Maza Zavala. Bueno, ha sido un placer como siempre hablar para ustedes.
 
-Soy Rafael Arráiz Lucca, esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastián o Fernando Camacho, y en la dirección técnica Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter, arroba Rafael Arráiz. Hasta nuestro próximo encuentro.
+Soy Rafael Arráiz Lucca, esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la dirección técnica Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter, arroba Rafael Arráiz. Hasta nuestro próximo encuentro.

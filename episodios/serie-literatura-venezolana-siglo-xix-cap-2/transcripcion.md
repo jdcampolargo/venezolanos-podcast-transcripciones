@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-literatura-ven
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Literatura-Venezolana-del-Siglo-XIX--Cap-2-e1pfb6a"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/59271818/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F59271818%2F2eb3ff3e0a534732f840ff6018551b0e.m4a"
 palabras: 5115
-sha256_transcripcion: "62cd7532a545c7049d147ce76709cf2911d586f8538b38375256c717c723893a"
+sha256_transcripcion: "9e263a46c1a77141dad4c1d57a83b68b52715069ab688a6c7eaebc057b0eca6b"
 ---
 
 # Serie Literatura Venezolana Siglo XIX. Cap 2.
@@ -86,7 +86,7 @@ El tercer período va desde 1836 a 1841 y esta es la época en que su afición p
 
 Estamos hablando, bueno, de 19 años en Europa; los primeros meses lo pasan en Londres, en la delegación diplomática venezolana donde le ha sido encargado el estudio de todo el asunto en la Guayana inglesa y Venezuela. Y por eso se traslada a Sevilla a buscar los archivos de Sevilla; allí reside entre 1841-1844, está tres años en los Archivos de Sevilla y luego se muda a Madrid. Y allí conoce la gloria y la desgracia, ambas circunstancias. ¿Y de estas cuatro etapas en relación con su obra poética? La significativa es la última por una razón muy sencilla: es lo único que escribió, poesía.
 
-Hay un poema de él muy celebrado que se titula Adiós a la patria, fue escrito en Sevilla, en 1843. Y ahí él comienza a intuir que su regreso a Venezuela no va a ocurrir nunca y uno puede leer cinco versos de ese poema que son los siguientes: "Yo al cielo en tanto mi oración llevaré por ti, debuta como eleva su llanto el esclavo y su canto por la patria perdida, en triste nota". Bueno...
+Hay un poema de él muy celebrado que se titula Adiós a la patria, fue escrito en Sevilla, en 1843. Y ahí él comienza a intuir que su regreso a Venezuela no va a ocurrir nunca y uno puede leer cinco versos de ese poema que son los siguientes: "Yo al cielo en tanto mi oración llevaré por ti devota, como eleva su llanto el esclavo y su canto por la patria perdida, en triste nota". Bueno...
 
 Y luego, en ese camino de sus afanes poéticos en suelo español, suelo ibérico, compone la Oda a Cristóbal Colón en 1849. Con este poema obtiene el premio del certamen de poesía del Liceo de Madrid, que era un premio muy reputado entonces. Y ese mismo año publica el prospecto de una obra que lamentablemente no llegó a concluir, el Diccionario matriz de la lengua castellana. Pero esto le trajo un gran respeto a los académicos en la lengua y, en 1853, escuchen bien, es el primer americano que ocupa un sillón en la Academia Española de la Lengua, el marabino, el venezolano Rafael María Baralt.
 

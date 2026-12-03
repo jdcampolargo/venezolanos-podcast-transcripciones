@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1728-1830-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1728-1830--Guipuzcoana-e-Independencia--Cap-6-e6oqi1"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6105089/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Ff5cbcd814d902f9a8f77fe6d0ef78f46.m4a"
 palabras: 5181
-sha256_transcripcion: "c9f52bcf0cbee0f18267d96d3f94edabcad9994a8b5d25f4e943a21bcce4b7f0"
+sha256_transcripcion: "1ed664e882b11ec645a7b98a6cff26820906bbbc1c84af8f65e9a47ebfd6de20"
 ---
 
 # Venezuela: 1728-1830. Guipuzcoana e Independencia. Cap 6
@@ -78,7 +78,7 @@ Ese es el título, muy largo, del libro de De Pons. La importancia de esta obra 
 
 Hay varios viajeros que redactan o relaciones de viajes, o informes, o libros voluminosos, y son muchos, vamos a hacer la lista. Habíamos citado antes el informe de la Barriaga, que es de 1721, lo citamos en algún momento antes, pero también está el famoso "El Orinoco ilustrado" del padre José Gumilla de 1741, el libro "La descripción exacta de la provincia de Venezuela", de José Luis Cisneros, 1764. La relación del doctor Agustín Marón de 1775, las memorias y recuerdos y anécdotas del conde Luis Felipe Oseguido, tomadas en 1783 y publicadas en 1824 y 1826.
 
-Está el famoso libro de Jean-Joseph D'Occiton Lavas que se titula "Viaje a las islas de Trinidad, de Tobago, de Margarita y a diversas partes de Venezuela en la América meridional". Esos viajes ocurrieron en 1805, 1807, 1808, y fue publicado el libro en 1813. Está el muy polémico libro de Gustavus Matías Hippesley en inglés, "Una narración de la expedición por los ríos Orinoco y Apure en Suramérica, con una navegación que partió de Inglaterra en noviembre de 1817 y se juntó con las fuerzas patrióticas en Venezuela y Caracas", publicado en 1819.
+Está el famoso libro de Jean-Joseph Dauxion Lavaysse que se titula "Viaje a las islas de Trinidad, de Tobago, de Margarita y a diversas partes de Venezuela en la América meridional". Esos viajes ocurrieron en 1805, 1807, 1808, y fue publicado el libro en 1813. Está el muy polémico libro de Gustavus Matías Hippesley en inglés, "Una narración de la expedición por los ríos Orinoco y Apure en Suramérica, con una navegación que partió de Inglaterra en noviembre de 1817 y se juntó con las fuerzas patrióticas en Venezuela y Caracas", publicado en 1819.
 
 Es un libro muy polémico por los conceptos que emite Hippesley sobre Simón Bolívar y también está otro libro todavía más polémico, que es "Las memorias de Simón Bolívar, presidente libertador de la República de Colombia y sus principales generales". Este es un libro de 1828, se publicó en español hace muy pocos años; cuando les digo pocos años, estoy diciéndoles que este libro creo que se publica por primera vez en Colombia en el año 2011 o 2012. Hasta ese momento solo se conocía en inglés y es un libro del general H. L. V. Ducoudray-Holstein, esos son sus apellidos.
 

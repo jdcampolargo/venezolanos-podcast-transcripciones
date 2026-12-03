@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "literatura-venezolana"
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-literatura-venezolana-siglo-xix-cap-3"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Literatura-Venezolana-del-Siglo-XIX--Cap-3-e1pn8ko"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/59531352/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F59531352%2F5f828e87c76c9027af91b062a2a6e20b.m4a"
-palabras: 5247
-sha256_transcripcion: "5a1838bc697abcd55f35839f8724e03e5c067350ffef5d7b96b136f216967a72"
+palabras: 5246
+sha256_transcripcion: "e7219797fbce91eab289c3d93e59d9d05a013491420e7a941e69d07c1b1e4022"
 ---
 
 # Serie Literatura Venezolana Siglo XIX. Cap 3
@@ -66,7 +66,7 @@ Se lo lleva como funcionario diplomático a José Antonio Maitín y, cuando regr
 
 Eso es un poema de 1851, y a partir de la viudez José Antonio Maitín se recoge en el bellísimo pueblo de Choroní, donde su familia conservaba una hacienda, y allí se va a confinar, a esperar la llegada de su propia muerte. De modo que su obra poética es breve, pero este poema del Canto fúnebre vale la pena considerarlo; para mí es un poema con logros importantes, tiene momentos muy hermosos y bueno, ciertamente que es un poema romántico, pero esa sensibilidad que le dicta el poema a Maitín es genuina, por más que el romanticismo de Maitín haya surgido en su poesía súbitamente cuando tiene 40 años.
 
-Que en esa época 40 años era una edad madura y no me parece que sea un canto gimiente, romántico y edulcorado, sino más bien hay un lenguaje preciso que es hermoso. Por ejemplo, él hace la remembranza de su mujer hasta el destino del fin del cementerio y afirma lo siguiente en los últimos cuatro versos: "Que te aromen las flores que aquí dejo, que tu cama de tierra halles liviana, sombra querida y santa, yo me alejo, descansa en paz". Yo volveré mañana, es hermoso esto, sobre todo "que tu cama de tierra halles liviana".
+Que en esa época 40 años era una edad madura y no me parece que sea un canto gimiente, romántico y edulcorado, sino más bien hay un lenguaje preciso que es hermoso. Por ejemplo, él hace la remembranza de su mujer hasta el destino del fin del cementerio y afirma lo siguiente en los últimos cuatro versos: "Que te aromen las flores que aquí dejo, que tu cama de tierra halles liviana, sombra querida y santa, yo me alejo, descansa en paz. Yo volveré mañana". Es hermoso esto, sobre todo "que tu cama de tierra halles liviana".
 
 Bien, hay algunos logros sin duda en la poesía de Maitín, y la de Lozano merece otras consideraciones. Quizás en Maitín sus primeros intentos poéticos neoclásicos contribuyeron a que su romanticismo estuviese un poco más atemperado, pero Lozano no. Lozano, por otra parte, muere a los cuarenta y tres años. Si por una parte Maitín provenía de una familia pudiente, Lozano provenía de los estratos más bajos de la sociedad. Y bueno, es muy probable que Maitín y Lozano, las familias, se conocían, que es algo curioso, proveniendo de sectores sociales diferentes.
 
@@ -126,7 +126,7 @@ Uno de los conocedores de la obra de Pardo, Luis Correa, dice lo siguiente, refi
 
 Y el mismo Correa recoge en un ensayo una anécdota sobre Pardo que merece resumirse, simpática. Había llegado a Caracas la marquesa Olga de Tallene con su hija, la Marquesita Jenny de Tallene, y Pardo se enamora perdidamente de esta niña. Esta muchacha, los caraqueños entonces habían hecho de la Marquesita el tema de sus tertulias, se barajaban nombres como posibles candidatos a robar el corazón, y mientras esto ocurría en los salones, Pardo callaba muy confiado. Incluso el propio general Guzmán Blanco se interesó en la muchacha y en un baile del 1 de 1881, en la Casa Amarilla, en medio de los cristales de Baccarat y ataviado con su traje napoleónico, quiso bailar con la marquesita Guzmán Blanco.
 
-La buscó por todos los rincones y la encontró en el fumoir en una animada plática, tomadas las manos del poeta Pardo, y entonces cuentan que dijo Guzmán Blanco: "A quien Dios se lo da, San Pedro se le bendiga". Y tres años después sale publicado en Francia el libro de viajes de Jenny de Tallene. Se titula Su venirse de Venezuela. En ese libro la marquesita hace un comentario agradecido de Pardo e incluso llega a traducir al francés un poema de su enamorado caraqueño, pero para desgracia del Pardo ya había fallecido.
+La buscó por todos los rincones y la encontró en el fumoir en una animada plática, tomadas las manos del poeta Pardo, y entonces cuentan que dijo Guzmán Blanco: "A quien Dios se lo da, San Pedro se le bendiga". Y tres años después sale publicado en Francia el libro de viajes de Jenny de Tallenay. Se titula Souvenirs du Vénézuéla. En ese libro la marquesita hace un comentario agradecido de Pardo e incluso llega a traducir al francés un poema de su enamorado caraqueño, pero para desgracia del Pardo ya había fallecido.
 
 Bueno, estos son estas anécdotas de la Caracas del siglo XIX que se debatía entre el poder político y la poesía. Y aunque la poesía de Pardo se recoge en un libro después de su muerte, sus versos eran conocidos en el universo de las revistas. Él cultivó el ditirambo, el culto indigenista, esto lo llamó muy particularmente, y la heroicidad de las etnias cercanas, las leyendas del atributo, quizás le hacía un homenaje a su segundo nombre, Francisco Guacaipuro Pardo. Bueno, y hasta aquí nuestro romanticismo en el programa de hoy.
 

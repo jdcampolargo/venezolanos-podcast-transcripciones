@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1498-1728-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1498-1728--Conquista-y-Urbanizacin-Cap-4-e6mvdv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6044543/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-9-11%2F27769794-44100-2-378f1ac23815e.mp3"
 palabras: 4929
-sha256_transcripcion: "5573e775512cad4787eaa6be5cee8bc92580af33081edfb12cdbf133426c681a"
+sha256_transcripcion: "6767561ca08dd1e3d469d24fe5abccaf47af367a4562924c9fd19af82572a213"
 ---
 
 # Venezuela: 1498-1728. Conquista y Urbanización Cap 4
@@ -38,7 +38,7 @@ La otra institución que le toca a Pérez de Tolosa implementar a partir de 1545
 
 De modo que a Pérez de Tolosa también le toca la implementación de las encomiendas por primera vez en Venezuela, porque los Welser, los alemanes, se negaron de plano a implementarlas. Ese no era el proyecto de ellos y, además, como hemos referido en programas anteriores, los Welser estaban en otro trabajo, el trabajo de explorar y de proveerse las riquezas mineras lo más rápidamente posible, si fuese con la mayor abundancia posible.
 
-De modo que no exageramos si decimos que El Tocuyo va a funcionar como un epicentro de la aventura fundadora de ciudades de los españoles en Venezuela, en la región occidental del país. Porque en Oriente ya vimos cómo se fundó Nueva Cádiz, la ciudad dedicada o especialmente ubicada en Cubagua para la explotación del placer de perlas a la isla. Vimos cómo se funda Cumaná, vimos la capitulación de Marcelo de Villalobos de Margarita y su hija, doña Samarrique. De modo que en Oriente hay un proceso de fundación de ciudades y en Occidente va a haber otro, y ese otro va a tener a El Tocuyo como epicentro. Sin embargo, no todas las ciudades del occidente del país van a ser fundadas por tocuyanos; el proceso fue de la siguiente manera.
+De modo que no exageramos si decimos que El Tocuyo va a funcionar como un epicentro de la aventura fundadora de ciudades de los españoles en Venezuela, en la región occidental del país. Porque en Oriente ya vimos cómo se fundó Nueva Cádiz, la ciudad dedicada o especialmente ubicada en Cubagua para la explotación del placer de perlas a la isla. Vimos cómo se funda Cumaná, vimos la capitulación de Marcelo de Villalobos de Margarita y su hija, Aldonza Manrique. De modo que en Oriente hay un proceso de fundación de ciudades y en Occidente va a haber otro, y ese otro va a tener a El Tocuyo como epicentro. Sin embargo, no todas las ciudades del occidente del país van a ser fundadas por tocuyanos; el proceso fue de la siguiente manera.
 
 Una vez fundado El Tocuyo, Juan Pérez de Tolosa organiza las primeras expediciones. Recordemos que El Tocuyo fue fundado en 1545. Al poco tiempo, Pérez de Tolosa organiza la primera expedición y se funda Borburata en 1548, eso lo hace Juan de Villegas Maldonado el 24 de febrero de 1548. De modo que Borburata va a ser fundada alrededor de las salinas de Borburatá.
 

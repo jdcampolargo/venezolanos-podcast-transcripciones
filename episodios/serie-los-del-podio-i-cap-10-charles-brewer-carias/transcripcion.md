@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-10-charles-brewer-carias"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-10--Charles-Brewer-Caras-e218knl"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/67440821/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F67440821%2F53e5fa8ead5c7108c44c7049020549ea.m4a"
-palabras: 6421
-sha256_transcripcion: "9f765c0604fa8c1cbf7efdea0df91560f717bb5257b14e78b28c96ae22040835"
+palabras: 6423
+sha256_transcripcion: "d3d8d564a90e0722e75864f5820a27917e14e655002a87d925398520f8c677a8"
 ---
 
 # Serie Los del podio I. Cap 10. Charles Brewer-Carías
@@ -36,9 +36,9 @@ Pero entonces en esa quebrada Catuche botábamos el agua con la cual limpiábamo
 
 Sí, entonces no, con chinas, era con arco y flecha. Y entonces recuerdo que una vez agarré un azulejo y me pareció muy triste. No agarré más lagartijos nunca con arco y flecha. Pero en ese caminar por el monte encontré unos pedazos como de tejas, de tejas rotas. Era muy normal porque habían construcciones en Valle Arriba por todas partes.
 
-Entonces, esa construcción de tejas rotas, yo recogí una y me di cuenta que no era una teja, era una cerámica indígena. A su superficie, ¿qué es esto? Escarbé en esas cerámicas donde estaba y como a los veinte centímetros encontré más cerámicas. Qué tal, entonces yo fui a la Sociedad de Ciencias Naturales en La Salle, le dije a Alberto Mendejarocha que había encontrado un yacimiento arqueológico. Ellos dicen: bueno, te vamos a visitar, Pedro Jam...
+Entonces, esa construcción de tejas rotas, yo recogí una y me di cuenta que no era una teja, era una cerámica indígena. A su superficie, ¿qué es esto? Escarbé en esas cerámicas donde estaba y como a los veinte centímetros encontré más cerámicas. Qué tal, entonces yo fui a la Sociedad de Ciencias Naturales en La Salle, le dije a Alberto Méndez Arocha que había encontrado un yacimiento arqueológico. Ellos dicen: bueno, te vamos a visitar, Pedro Jam...
 
-Claro, era un niño, me imagino, 12 años, claro. Entonces ellos fueron conmigo y entre mis hermanos, mis primos, empezamos a hacer una excavación y lo publicó Pedro Jam como el primer yacimiento arqueológico del Valle de Caracas. Yo tenía 12 años, no podía publicarlo, claro, pero ya Amsilio publicó también Alberto Mendejarocha. Pero eso me dejó como una sensación de caramba, qué importante es dar a conocer lo que hay alrededor nuestro, aunque eso sea una cerámica indígena en la cual yo tenía total conocimiento porque las limpiaba permanentemente para poder poner el museo.
+Claro, era un niño, me imagino, 12 años, claro. Entonces ellos fueron conmigo y entre mis hermanos, mis primos, empezamos a hacer una excavación y lo publicó Pedro Jam como el primer yacimiento arqueológico del Valle de Caracas. Yo tenía 12 años, no podía publicarlo, claro, pero ya Amsilio publicó también Alberto Méndez Arocha. Pero eso me dejó como una sensación de caramba, qué importante es dar a conocer lo que hay alrededor nuestro, aunque eso sea una cerámica indígena en la cual yo tenía total conocimiento porque las limpiaba permanentemente para poder poner el museo.
 
 Allá en La Salle, o sea que La Salle fue determinante en el nacimiento de esa vocación tuya. Bueno, sí, definitivamente sí. También ocurrió, ya que me preguntas de historia, ocurrió que en el consultorio de mi papá, de Baja del doctora Enrique Tejera, iban personas muy interesantes y él me llamaba para los martes que se reunía con amigos para que conociera a alguno de sus amigos. Y yo en esas reuniones de los martes conocí varias personas muy interesantes para lo que fue el resto de mi vida, Carlos Freeman, Gustavo Geni, Cabulla. Ellos eran pacientes de mi papá, ambos, entonces tuve oportunidad de hablar con ellos o escuchar su historia muchísimo.
 
@@ -142,7 +142,7 @@ Claro, es un trabajo en equipo, digámoslo así. No se ha conocido en millones d
 
 ¿Cuál era el cuartel general? En la base del Cerro de la Neblina. Muy bien. Pero entonces, ¿qué ocurre?, que todas estas especies en las cuales participan científicos encuentran que mi trabajo es sumamente importante y le dan mi nombre a la especie botánica. Muy buena explicación y muy justa. O sea, no soy yo el que puede dar mis nombres al nada y no son ellos los que dan esta información. Perfecto, que ofrecen esa información del mundo.
 
-Ese se va a llamar Hydrolotus breweri. Hydrolotus breweri es un grillo subacuático ya que tiene sistema como de acuafón para poder caminar por debajo del agua. Es muy grande pero es un grillo y nadie lo había visto nunca. Yo lo agarré y lo describe Tomás Derca. Pero bueno, vamos a ubicar las expediciones más recientes del siglo XXI, al 2004, 2002. Soy invitado por Ricardo Sinner para ver una cueva que le parece que habían visto en la base de un tepuy y voy con él como esta visita.
+Ese se va a llamar Hydrolutos breweri. Hydrolutos breweri es un grillo subacuático ya que tiene sistema como de acuafón para poder caminar por debajo del agua. Es muy grande pero es un grillo y nadie lo había visto nunca. Yo lo agarré y lo describe Tomáš Derka. Pero bueno, vamos a ubicar las expediciones más recientes del siglo XXI, al 2004, 2002. Soy invitado por Ricardo Sinner para ver una cueva que le parece que habían visto en la base de un tepuy y voy con él como esta visita.
 
 Encontramos una rendija enorme con una cascada y tú habrás visto y tú recuerdas que en el Nacional había un periódiquito, que era El Fantasma Que Camina. Claro, sí. Y su cueva era de su guarida atrás de la caverna donde había una cascada. Sí, en el helicóptero fue muy difícil entrar dentro de esa grieta porque había una cascada.
 

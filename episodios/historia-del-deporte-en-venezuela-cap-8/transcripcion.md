@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-deporte
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Deporte-en-Venezuela--Cap-8-e7tddh"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7304049/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F3a0add341db7b1500a605859205e5f44.m4a"
 palabras: 4342
-sha256_transcripcion: "2609da3d39bb5a4c75bc92146d618f94c989ac559528efab0787c794befa6a8d"
+sha256_transcripcion: "5497d7e9141df4eeb0af3a130a42152ca0f72b7d9e11277530a489852812a85f"
 ---
 
 # Historia del Deporte en Venezuela. Cap 8
@@ -82,11 +82,11 @@ También en ese ascenso estuvo Agustín Aveledo, Agustín Valarino, entre otros.
 
 Como es evidente, el montañismo del siglo XIX era un montañismo científico y expedicionario. Son antecedentes del montañismo deportivo que se practica en la actualidad.
 
-Y ahora, más cerca en el tiempo, está el proyecto Cumbre que lideraron José Antonio Delgado, nacido en 1965 y fallecido en el año 2006. Marcos Tobía nació en 1965. Esto lo hacen ellos a partir del año 1996.
+Y ahora, más cerca en el tiempo, está el proyecto Cumbre que lideraron José Antonio Delgado, nacido en 1965 y fallecido en el año 2006. Marcus Tobia nació en 1965. Esto lo hacen ellos a partir del año 1996.
 
-A partir de entonces se propusieron alcanzar las cimas más altas del mundo, estos venezolanos, y lo lograron. José Antonio Delgado escaló cerca de 35 montañas en Asia, Europa y América. Junto con Marcos Tobía, Martín Echevarrilla, Marco Calluso, Carlos Caldera y Carlos Castillo subieron hasta la cima del Everest, siendo estos los primeros venezolanos en la historia en lograr alcanzar la cima del Everest.
+A partir de entonces se propusieron alcanzar las cimas más altas del mundo, estos venezolanos, y lo lograron. José Antonio Delgado escaló cerca de 35 montañas en Asia, Europa y América. Junto con Marcus Tobia, Martín Echevarría, Marco Cayuso, Carlos Calderas y Carlos Castillo subieron hasta la cima del Everest, siendo estos los primeros venezolanos en la historia en lograr alcanzar la cima del Everest.
 
-Lamentablemente José Antonio Delgado falleció escalando el monte Nanga Parbat; este monte tiene 8.125 metros de altura y queda en Pakistán, y allí falleció Delgado, víctima de una avalancha. Por otra parte, Marcos Tobía es el único venezolano y latinoamericano en toda la historia que ha ido a los dos polos de la Tierra, al Polo Norte y al Polo Sur. Es el único venezolano y el único latinoamericano que ha puesto su pie en los dos polos.
+Lamentablemente José Antonio Delgado falleció escalando el monte Nanga Parbat; este monte tiene 8.125 metros de altura y queda en Pakistán, y allí falleció Delgado, víctima de una avalancha. Por otra parte, Marcus Tobia es el único venezolano y latinoamericano en toda la historia que ha ido a los dos polos de la Tierra, al Polo Norte y al Polo Sur. Es el único venezolano y el único latinoamericano que ha puesto su pie en los dos polos.
 
 Con este proyecto Cumbre, Venezuela colocó su bandera en el Aconcagua, el McKinley en los Estados Unidos, el Kilimanjaro en África, el Elbrus en Europa, el Kosciuszko en Australia, el macizo Vinson en la Antártida y la pirámide Carstensz en Papúa Nueva Guinea. Y así cumplieron el sueño de cualquier montañista en el mundo: coronaron los picos más altos de todos los continentes del planeta. Toda una hazaña que poquísimos nacionales de un país han logrado.
 

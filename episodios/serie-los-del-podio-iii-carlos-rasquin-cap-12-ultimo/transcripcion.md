@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-los-del-podio-III--Carlos-Rasquin--Cap-12-ltimo-e2ks71a"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/88005098/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-5-14%2F380627875-44100-2-0cf0f9b225055.m4a"
 palabras: 5434
-sha256_transcripcion: "13918eac0e106599d7d3a67e5f089522906c895d6a9743226f1939cea82e6363"
+sha256_transcripcion: "c7013e769e42157c0f8cd233615e44f3ee6d29da31e8fee961d356795d5194c9"
 ---
 
 # Serie los del podio III. Carlos Rasquin. Cap 12 (último)
@@ -130,7 +130,7 @@ Pero fíjate también trabajé cuando salí de Anare, pasé a trabajar en el INA
 
 Entonces bueno, allí trabajó y creó un cierto patrón de trabajo con esos jóvenes un gran psiquiatra que también era scout, y los scouts también forman parte de mi formación y experiencia juvenil. Yo fui scout durante toda mi juventud. ¿En dónde? En el Parque La Paz. No, pero fíjate, la oferta me la hicieron en Los Palos Grandes, arriba se rebuscaron y subíamos al Ávila todos los sábados.
 
-¿Quién es ese psiquiatra scout? Bueno, este psiquiatra es Adolfo Aristigueta Granpo. Aristiguete Granpo, hermano de Enrique. Enrique también era scout, bueno, sigue siendo scout, ¿no? Scout toda la vida. Entonces él organizó con el sistema de patrullas que los muchachos tuviesen trabajar en equipo, se les diera responsabilidad, etcétera. Yo llegué después, pero yo conocía eso, eso.
+¿Quién es ese psiquiatra scout? Bueno, este psiquiatra es Adolfo Aristeguieta Gramcko. Aristeguieta Gramcko, hermano de Enrique. Enrique también era scout, bueno, sigue siendo scout, ¿no? Scout toda la vida. Entonces él organizó con el sistema de patrullas que los muchachos tuviesen trabajar en equipo, se les diera responsabilidad, etcétera. Yo llegué después, pero yo conocía eso, eso.
 
 Y bueno, trabajé ahí cinco años y un trabajo ahí también metiendo el pecho a trabajar todos los días con jóvenes que son problemas gravísimos. Es una ventana a calamidades y sufrimientos y tragedias del país, absoluta, por supuesto. Por cierto, María Corina Machado... Sí, su mamá trabajó ahí. Trabajó allí. Había un proyecto, Atenea, el Proyecto Atenea, y María Corina iba a ir. Yo la vi hace unos años hablar de esa experiencia.
 

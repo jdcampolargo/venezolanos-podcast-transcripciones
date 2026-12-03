@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venez
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Petrleo-en-Venezuela--Cap-6-e7kv75"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7027365/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F69e2726d0801e6fa114375ec504472b5.m4a"
 palabras: 4817
-sha256_transcripcion: "edb56d337560e005d2a643b4ca2a6b7471ee7bd996cc62255d51804ea944fc8f"
+sha256_transcripcion: "af5c6b640525dc50eb53e8e9dd1f8e8ee278924e10fdfd69335896004ff69cb7"
 ---
 
 # El Petróleo en Venezuela. Cap 6
@@ -124,4 +124,4 @@ Pero vimos los motivos de esta tardanza: recordemos que las empresas norteameric
 
 Como dije antes, de todas las adquisiciones de la Jersey Standard en Venezuela, la más significativa por sus volúmenes fue la de la Lago Petroleum Corporation. En nuestro próximo programa veremos un mapa petrolero venezolano entre 1928 y 1935. Continuaremos viendo cifras, seguiremos revisando lo que se hace en materia petrolera en los años finales de la dictadura del general Gómez. Veremos el acuerdo D'Arcy-Carrie en Escocia y llegaremos muy probablemente hasta la Gran Depresión, la caída de la bolsa de valores en Nueva York y cómo afectó al mundo petrolero internacional y al venezolano, en particular.
 
-Ha sido un gusto hablar para ustedes, les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia. En esta serie sobre la industria petrolera, del petróleo en Venezuela, me acompañan Ana en la producción, Inmaculada Sebastiano, Víctor Hugo Rodríguez y, en la dirección técnica, Vítor Hugo Rodrigues y Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com, en Twitter arroba RafaelArraiz y en Facebook. Y a estos programas los consiguen en la página web UniónRadioCultural.com. Allí están para ser escuchados desde cualquier lugar del mundo y en cualquier momento. Ha sido un gusto hablar con ustedes. Hasta nuestro próximo encuentro.
+Ha sido un gusto hablar para ustedes, les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia. En esta serie sobre la industria petrolera, del petróleo en Venezuela, me acompañan Ana en la producción, Inmaculada Sebastiano, Víctor Hugo Rodríguez y, en la dirección técnica, Víctor Hugo Rodríguez y Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com, en Twitter arroba RafaelArraiz y en Facebook. Y a estos programas los consiguen en la página web UniónRadioCultural.com. Allí están para ser escuchados desde cualquier lugar del mundo y en cualquier momento. Ha sido un gusto hablar con ustedes. Hasta nuestro próximo encuentro.

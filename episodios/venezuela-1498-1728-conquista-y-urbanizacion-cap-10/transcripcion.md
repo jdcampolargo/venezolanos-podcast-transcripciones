@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1498-1728-conquista-y-urbanizacion-cap-10"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela1498-1728--Conquista-y-Urbanizacin--Cap-10-e6n06k"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6045332/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Ff856cf24103696f852e9e65dc1f8ab04.m4a"
-palabras: 5351
-sha256_transcripcion: "9a6b6b01da60f505c672af2a71ce7b94717df58280c2f3d011f1a0311c38c34c"
+palabras: 5350
+sha256_transcripcion: "7e561466cc833637d63954aaef7c0d7ca67495536d0ea67248e14164d333c5be"
 ---
 
 # Venezuela: 1498-1728. Conquista y Urbanización. Cap 10
@@ -86,7 +86,7 @@ Cuando regresa los españoles están dispuestos a enfrentarlo, tienen cómo, y �
 
 Se escapan del asedio español que amenazaba con devastarlo completamente; bueno, se salvó de milagro. Esta vez los habitantes pagaron para que no les quemaran la ciudad. Una vez más, Morgan regresa a Jamaica, luego toma Panamá; en Panamá se lleva uno de los tesoros más grandes que se recuerden de todo este período y finalmente llega a Londres y la corona inglesa lo distingue con el título de Sir y pasa a ser Sir Henry Morgan y regresa como una autoridad militar a Jamaica, donde muere en 1688.
 
-El periplo de Morgan refleja perfectamente lo que era la piratería inglesa y cómo terminaban coronadas sus cabezas con algún título nobiliario después de los estropicios que cometían en el Caribe. Vamos a una pausa y regresamos a la tercera parte de nuestro programa. Lo que referíamos antes del fallecimiento de Felipe IV, las tropelías de Olonés y de Henry Morgan en Maracaibo, van a ocurrir durante la gobernación de Félix Gárrés y González del León.
+El periplo de Morgan refleja perfectamente lo que era la piratería inglesa y cómo terminaban coronadas sus cabezas con algún título nobiliario después de los estropicios que cometían en el Caribe. Vamos a una pausa y regresamos a la tercera parte de nuestro programa. Lo que referíamos antes del fallecimiento de Felipe IV, las tropelías de Olonés y de Henry Morgan en Maracaibo, van a ocurrir durante la gobernación de Félix Garci González de León.
 
 A quien le sigue un juicio de residencia como solía ocurrir al final de su período porque cometió excesos con los indígenas, descubiertos en ese juicio de residencia. El Consejo de Indias lo condena a diez años de prisión en el Castillo del Morro, en Puerto Rico. No sabemos cuándo murió pero consignamos el hecho para señalar una vez más que los juicios de residencia, cuando eran bien sustentados y cuando los delitos cometidos por la autoridad eran considerables y podían sustanciarse, las consecuencias eran graves.
 

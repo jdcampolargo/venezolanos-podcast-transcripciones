@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "historia-de-caracas"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-cap-17-siglo-xx-y-xxi"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-17--Siglo-XX-y-XXI-e2uh969"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/98132617/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-6%2F394422022-44100-2-694345b8134d7.m4a"
-palabras: 4867
-sha256_transcripcion: "32cb4ec7e2ca6a1765a3ce2a514f71cb44fed1c079298147d853a1d503c7cfd4"
+palabras: 4868
+sha256_transcripcion: "0c00179d1558b75c73781944766328f8cfb733687292eb773316be078beac1f0"
 ---
 
 # Historia de Caracas. Cap 17. Siglo XX y XXI
@@ -50,7 +50,7 @@ Le siguieron Aristóbulo Istúriz, de 1993 al 1996, Antonio Ledesma, 1996-2000, 
 
 En la próxima parte del programa seguiremos desgranando los alcaldes de los nuevos municipios de Caracas. ¿Estás escuchando Unión Radio Cultural? Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Somos Unión Radio Cultural. Estamos de regreso con Venezolanos. Somos Unión Radio Cultural.
 
-Bueno, en el municipio Baruta los alcaldes han sido... La primera alcaldesa fue Gloria Lizárraga de Capriles, desde 1990 a 1993. Después fue alcalde Ángel Zambrano del año 93 al año 96, después Bonatas del año 1996 al año 2000. Después, Enrique Capriles Radonski el año 2000-2004 y 2008 lo sucedió Gerardo Blyde 2008-2013-2017, y Darwin González 2017-2021-2025.
+Bueno, en el municipio Baruta los alcaldes han sido... La primera alcaldesa fue Gloria Lizárraga de Capriles, desde 1990 a 1993. Después fue alcalde Ángel Zambrano del año 93 al año 96, después Ivonne Attas del año 1996 al año 2000. Después, Enrique Capriles Radonski el año 2000-2004 y 2008 lo sucedió Gerardo Blyde 2008-2013-2017, y Darwin González 2017-2021-2025.
 
 Con base en el Censo Nacional del 2011 y proyecciones que se han hecho en el 2016, Baruta cuenta con 531.627 habitantes. Y en el municipio El Hatillo los alcaldes han sido Mercedes Hernández de Silva 1992-1995, Flora Aranguren 1995-2000, Alfredo Catalán 2000-2004-2008, Miriam Do Nascimento 2008-2013, David Smolansky 2013-2017 y Elías Sayegh 2017-2021-2025. El Hatillo suma 69.643 habitantes.
 

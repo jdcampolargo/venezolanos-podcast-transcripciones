@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/3-escritores-princip
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/3-Escritores-principales-Rufino-Blanco-Fombona--Ana-Teresa-Torres-y-Francisco-Suniaga-e7saph"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7268593/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F6366b78678fc45bb309bbe6d3aef8f69.m4a"
 palabras: 4428
-sha256_transcripcion: "2af3c08f3bfa3b42a4449f7b95ae5f238008a6bcc07397f93be8cd3bae085ce6"
+sha256_transcripcion: "a810e0d16026ed4588ccc7edaa57a4dcc141951a555e116731f1c59f9ba0489a"
 ---
 
 # 3 Escritores principales: Rufino Blanco Fombona, Ana Teresa Torres y Francisco Suniaga.
@@ -78,7 +78,7 @@ Y esto último, en verdad, es un hallazgo, ya que la primera alucinación de Esc
 
 Y el embajador Escalante juraba haber visto al expresidente López Contreras llegar a la Casa Blanca justo después de que él salía de allí, una vez concluida la visita que le había prodigado al presidente Truman. Esto es extraordinariamente interesante y, cuando Orozco le demuestra que López Contreras estaba en Caracas, Escalante se lleva las manos a la cabeza y dice: "Me va a pasar lo mismo que Ananías". ¿Quién es Ananías? Un hermano de Escalante que penetró en la selva de la esquizofrenia con apenas 14 años. Y Escalante se lleva las manos a la cabeza y dice eso.
 
-Si la enfermedad de Escalante no hubiese dividido la historia de Venezuela en dos, pues no tendría significación pública. Pero ocurre que era el candidato de consenso para conducir al país a una reforma constitucional que permitiera elecciones universales, directas y secretas, de acuerdo con lo dialogado, pactado y acordado con Acción Democrática y Escalante. Pero bueno, cuando la cabeza de Escalante se pierde en el mar de los sargazos, la conspiración para poner a Medina se reactiva y el país va a llegar entonces a la fecha clave del siglo XX venezolano, el 18 de octubre de 1945. Y en el epicentro de esa fecha está Diógenes Escalante, el pasajero de Truman, que es como lo denomina Francisco Suniaga en su novela.
+Si la enfermedad de Escalante no hubiese dividido la historia de Venezuela en dos, pues no tendría significación pública. Pero ocurre que era el candidato de consenso para conducir al país a una reforma constitucional que permitiera elecciones universales, directas y secretas, de acuerdo con lo dialogado, pactado y acordado con Acción Democrática y Escalante. Pero bueno, cuando la cabeza de Escalante se pierde en el mar de los sargazos, la conspiración para deponer a Medina se reactiva y el país va a llegar entonces a la fecha clave del siglo XX venezolano, el 18 de octubre de 1945. Y en el epicentro de esa fecha está Diógenes Escalante, el pasajero de Truman, que es como lo denomina Francisco Suniaga en su novela.
 
 No huelga señalar que el trato que le prodiga Suniaga a la figura histórica de Escalante es sumamente respetuoso; no incurre en ningún exceso en búsqueda de notoriedad literaria o periodística. Incluso habría que decir más: hay que decir que va tratando al personaje con justicia. Más aún, yo diría que se encariñó con Escalante y esto suele sucederle a los novelistas con los personajes en el proceso de investigación y escritura, y uno lo nota en la novela. Suniaga está encariñado con Escalante, de tanto investigarlo, de tanto intentar desentrañar sus motivos, de tanto pensar de dónde y cómo, y por qué llegó a ese desenlace de la locura o la pérdida de las facultades mentales, vamos a decirlo como un eufemismo.
 

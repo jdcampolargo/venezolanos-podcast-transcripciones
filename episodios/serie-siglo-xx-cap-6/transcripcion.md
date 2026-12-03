@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-siglo-xx-cap-6
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Siglo-XX--Cap-6-e1eqd87"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/48100039/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F48100039%2Fa7d16ee1ce5087be46e5f2f0bcbc4ea4.m4a"
 palabras: 5455
-sha256_transcripcion: "79ec1ce4c435f78ee325482868d028f3b74bb84018f3cfdbb9c5bdf19ec23561"
+sha256_transcripcion: "f3f99fbc7c5c99746b87d8c51375738b9870a39e3d6e46ae345c87ea9be2fe01"
 ---
 
 # Serie Siglo XX. Cap 6.
@@ -58,7 +58,7 @@ En breve continúa Venezolanos. Somos Unión Radio Cultural, un espacio donde la
 
 Somos Unión Radiocultural. ¿Ustedes escuchan? ¡Venezolanos!
 
-Somos Unión Radiocultural. En el programa anterior, hablábamos de los desafíos bélicos que va a enfrentar Betancourt en ese segundo gobierno, ya que las sublevaciones no cesan. El 20 de febrero el coronel Edicto Ramírez se levanta con los suyos en la Academia Militar e intentó tomar el Palacio de Miraflores, cosa que no alcanzó a materializar. Estamos hablando del 20 de febrero de 1961; luego, el 25 de junio, se alza un conjunto de oficiales en Barcelona, se le llamó el Barcelonazo, pero a las pocas horas las Fuerzas Militares Institucionales dominaron la situación.
+Somos Unión Radiocultural. En el programa anterior, hablábamos de los desafíos bélicos que va a enfrentar Betancourt en ese segundo gobierno, ya que las sublevaciones no cesan. El 20 de febrero el coronel Edito Ramírez se levanta con los suyos en la Academia Militar e intentó tomar el Palacio de Miraflores, cosa que no alcanzó a materializar. Estamos hablando del 20 de febrero de 1961; luego, el 25 de junio, se alza un conjunto de oficiales en Barcelona, se le llamó el Barcelonazo, pero a las pocas horas las Fuerzas Militares Institucionales dominaron la situación.
 
 Por otra parte, el Congreso del Partido Comunista de Venezuela decide enfrentar al gobierno por el camino de las armas, rechazando el rumbo electoral. Entonces comienzan a prepararse para la clandestinidad y la lucha armada.
 

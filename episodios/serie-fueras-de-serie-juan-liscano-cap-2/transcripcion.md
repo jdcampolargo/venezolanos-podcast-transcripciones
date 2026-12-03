@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-fueras-de-seri
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Fueras-de-Serie--Juan-Liscano--Cap-2-e2f5kmh"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/82022545/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-31%2F7f72263b-c4a5-2916-3060-f5f73e273ae2.mp3"
 palabras: 5430
-sha256_transcripcion: "c44d0ebd4f8bde8496fbc1817c4bbaf3fc0405d00dec01bd3f476b98ca6e10b2"
+sha256_transcripcion: "f8db2d440ac157f14bdf1a6d70d35e4ec2c935a99e6a76606bd45cf42fb68288"
 ---
 
 # Serie Fueras de Serie. Juan Liscano. Cap 2.
@@ -96,7 +96,7 @@ Se vuelve a formar alrededor del mundo cultural venezolano y él, con muy pocas 
 
 Aparece en septiembre del año 1964, acompañan al director dos jóvenes escritores en la redacción, Guillermo Sucre y Luis García Morales. Al año siguiente se suma al equipo Baica Dávalos en condición de diagramador y en aquel primer número fija una posición en una editorial signada por la sinceridad, la densidad, siempre enfrentados a totalitarismos de cualquier signo que sea. A lo largo de tres etapas la publicación, el director fue Liscano; en un momento particular Guillermo Sucre se separa de la revista a mitad de primera etapa, García Morales continúa durante algunos años y, en la próxima parte del programa, vamos a seguir viendo esta historia de Zona Franca y su desarrollo.
 
-Veníamos hablando de la revista Zona Franca, varios escritores venezolanos pasaron por sus páginas: Oscar Rodríguez Ortiz, Pascuale Stradaznar, Carlos Tosco, Blanca Streponi. Una revista que tuvo una importancia muy grande para la literatura venezolana hasta que dejó de salir en el año 1983, de modo que estuvo 20 años saliendo regularmente financiada y promovida por Juan Liscano. En el año 64 también el poeta recoge una cantidad de ensayos y los recoge bajo el título De tiempo desandado.
+Veníamos hablando de la revista Zona Franca, varios escritores venezolanos pasaron por sus páginas: Oscar Rodríguez Ortiz, Pascual Estrada Aznar, Carlos Tosco, Blanca Strepponi. Una revista que tuvo una importancia muy grande para la literatura venezolana hasta que dejó de salir en el año 1983, de modo que estuvo 20 años saliendo regularmente financiada y promovida por Juan Liscano. En el año 64 también el poeta recoge una cantidad de ensayos y los recoge bajo el título De tiempo desandado.
 
 Allí están las polémicas que ha tenido, allí hay otros artículos, hay un trabajo muy particular que se titulaba Un intelectual venezolano frente a la lucha armada. Y bueno, llega el año 1965, allí va a estar también participando en todas las polémicas de época hasta que en el año 66, concluida la alianza matrimonial con Carmen Cárdenas, Liscano publicó el libro Cármenes. En La máscara y la transparencia, ese libro extraordinario de Guillermo Sucre, sin duda uno de sus mejores libros, dice lo siguiente de este libro.
 
@@ -152,7 +152,7 @@ Cierra la revista Zona Franca y el año 84 le entrega la Dirección General de M
 
 El dios de la intemperie, de Armando Rojas Guardia, Erotía, de Alejandro Salas, y Terrenos de quien les habla, de Rafael Arráiz Lucca. Y en estos años también Liscano retoma su veta de gran polemista, pero esta vez ya no es contra la izquierda, sino contra algunas expresiones de la cultura popular. Por ejemplo, escribe un trabajo contra Michael Jackson y los jóvenes le van respondiendo muy duramente.
 
-Pareciera que Liscano no está leyendo los signos del tiempo juveniles; él ve en Michael Jackson una suerte de engendro diabólico y no lo que verdaderamente Michael Jackson era. Entonces publica Liscano un libro que se titula Reflexiones para jóvenes capaces del E. R., ya por sí vemos en una actitud muy dura frente a la juventud, frente a los medios o mass media. Pareciera que no estaba comprendiendo el fenómeno o que, comprendiéndolo, lo adversaba muy, muy profundamente.
+Pareciera que Liscano no está leyendo los signos del tiempo juveniles; él ve en Michael Jackson una suerte de engendro diabólico y no lo que verdaderamente Michael Jackson era. Entonces publica Liscano un libro que se titula Reflexiones para jóvenes capaces de leer, ya por sí vemos en una actitud muy dura frente a la juventud, frente a los medios o mass media. Pareciera que no estaba comprendiendo el fenómeno o que, comprendiéndolo, lo adversaba muy, muy profundamente.
 
 De modo que por allí vemos un cambio importante en la posición de Liscano. El año 1985 va a ser el libro Lecturas de poetas y poesía, ahí recoge muchísimos trabajos que había publicado en revistas. En un libro se salvan de esa dispersión hemerográfica y han quedado este libro como un documento importante para el estudio de la poesía venezolana.
 

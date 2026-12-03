@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "arte-y-musica-en-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-el-sistema-50-anos-cap-5-ultimo"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-El-Sistema--50-aos--Cap-5-ltimo-e32ecqc"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/102232332/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-5%2F399671595-44100-2-6d78b05c37ab8.m4a"
-palabras: 5761
-sha256_transcripcion: "9506b2915ee7ed9984651658bf8635f70f9ef3fea8b1794f4267f12aabd51703"
+palabras: 5762
+sha256_transcripcion: "5aad9faa5c591c0bdd0bc15e629a46f7f61e7f10bb317ca3e6503a4251137cff"
 ---
 
 # Serie El Sistema, 50 años. Cap 5 (último).
@@ -148,4 +148,4 @@ Bueno, y medio siglo es mucho y poco. Es mucho porque uno ve todo lo que han hec
 
 Él decía: todo el que viene por acá tiene que dejar algo, tiene que permear ese conocimiento e incorporarlo a la metodología y luego lo traslada a todos, cada uno de sus trabajadores, alumnos, músicos. Y eso es lo que ha permitido que hoy el Sistema sea un modelo. Y además dice Méndez: nosotros estructuramos un modelo de trabajo que el maestro Abreu ideó desde sus inicios y fue desarrollando, se fue completando día a día. Se fue enriqueciendo con las experiencias vividas de los maestros que venían, como la gente que nos apoyó de distintas áreas de conocimiento, al sector privado y en público, cuando nos ayudaron con créditos.
 
-Por ejemplo, el Banco Interamericano de Desarrollo, el BID, cuando se construyeron los edificios se aprendió mucho. Hemos aprendido mucho de modelos de gestión del ACAF, la banca privada venezolana apoya al Sistema. Se ha aprendido mucho en modelos de gestión, se ha aprendido mucho de los maestros de la Filarmónica de Berlín y de los maestros de la Filarmónica de Los Ángeles, del Conservatorio de París, del Conservatorio de New England, etcétera. Hasta aquí entonces esta historia, 50 años, terminamos con estas palabras de Eduardo Méndez, el actual director ejecutivo del Sistema: han sido cinco programas dedicados a relatar 50 años de trabajo desde 1975 hasta el 2025. Hasta nuestro próximo encuentro, como siempre ha sido un placer muy grande hablar para ustedes.
+Por ejemplo, el Banco Interamericano de Desarrollo, el BID, cuando se construyeron los edificios se aprendió mucho. Hemos aprendido mucho de modelos de gestión de la CAF, la banca privada venezolana apoya al Sistema. Se ha aprendido mucho en modelos de gestión, se ha aprendido mucho de los maestros de la Filarmónica de Berlín y de los maestros de la Filarmónica de Los Ángeles, del Conservatorio de París, del Conservatorio de New England, etcétera. Hasta aquí entonces esta historia, 50 años, terminamos con estas palabras de Eduardo Méndez, el actual director ejecutivo del Sistema: han sido cinco programas dedicados a relatar 50 años de trabajo desde 1975 hasta el 2025. Hasta nuestro próximo encuentro, como siempre ha sido un placer muy grande hablar para ustedes.

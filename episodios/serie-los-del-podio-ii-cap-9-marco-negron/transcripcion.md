@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-II--Cap-9--Marco-Negrn-e2c82au"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/78956318/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-21%2F1eeb5dc2-f0d4-8c9e-7784-606c07944c82.mp3"
 palabras: 5669
-sha256_transcripcion: "df2fe97c3362cef9572c64e9f57acf2de079fb599a5386b776ee0050da40d9bb"
+sha256_transcripcion: "64258201b57f1f1906c27bc43413169e44bff118cba1cb70ec01b2686f95d6ae"
 ---
 
 # Serie Los del podio II. Cap 9. Marco Negrón
@@ -76,7 +76,7 @@ Somos Unión Radio Cultural. ¿Estás escuchando Unión Radio Cultural? Este y o
 
 Somos Unión Radio Cultural. Estamos de regreso con Venezolanos. Somos Unión Radio Cultural. Estamos conversando con Marco Negrón sobre su vida y obra y estamos en este momento en su ingreso a la Facultad de Arquitectura y Urbanismo de la Universidad Central de Venezuela en el año 55 o 56. ¿Te preguntaba por tus primeros maestros?
 
-Primeros maestros... Bueno, el decano era Vilio Osust, que también era vicerrector de la Central al mismo tiempo. Teníamos a Eduardo Crema en Historia del Arte, muy italiano, ¡qué maravilloso profesor! Creo que era muy buen profesor de literatura, eso sí lo recuerdo. Como profesor para la Historia del Arte nunca me gustó demasiado.
+Primeros maestros... Bueno, el decano era Willy Ossott, que también era vicerrector de la Central al mismo tiempo. Teníamos a Eduardo Crema en Historia del Arte, muy italiano, ¡qué maravilloso profesor! Creo que era muy buen profesor de literatura, eso sí lo recuerdo. Como profesor para la Historia del Arte nunca me gustó demasiado.
 
 Claro, me imagino. Recuerdo que su biblia era una enciclopedia del arte de un catalán, Pijoan. ¡Claro! José Pijoan. Y no aceptaba ningún otro texto.
 

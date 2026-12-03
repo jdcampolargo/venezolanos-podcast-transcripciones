@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "empresas-e-industria-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/pedro-tinoco-cap2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Pedro-Tinoco--Cap2-e1i03b6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/51432230/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F51432230%2Fcb62369fcd020ebc138b5615a43eca81.m4a"
-palabras: 5387
-sha256_transcripcion: "4858d757226fdd06d6ebba9c825a5f7f6a92160215c3ada6066d2412f93366d0"
+palabras: 5388
+sha256_transcripcion: "9c4908843e5636be3f7fdbefad24550a37205a529b744fcac17e9eeb8b5864d6"
 ---
 
 # Pedro Tinoco. Cap2.
@@ -26,7 +26,7 @@ En el programa anterior estábamos hablando de las agrupaciones independientes q
 
 Y allí estuvieron, ¿verdad?, una... Trataron de hacerse alianzas entre distintos partidos buscando un candidato independiente. Hubo una alianza entre URD, que era el partido de Jóvito Villalba; FND, el partido de Arturo Uslar Pietri; y el FDP, el partido de Jorge Dáger. Estos partidos lideraban y aspiraban a la candidatura única y constituyeron el llamado Frente de la Victoria.
 
-Entonces estaban sobre la mesa las candidaturas de Ramón J. Velázquez, Emilio Condellán, Rafael Pizani, Tomás Enrique Carrillo Batalla y Alejandro Hernández. Y por su parte, el Movimiento Nacional de Independientes estaba integrado por Rodolfo Rojas, Pedro Tinoco, José Antonio Cordido Freites, Óscar Machado Zuloaga, Rafael Heredia, Ernesto Vallenilla Díaz y Bandarío Maldonado, César Casas Rincón, Miguel Alfonso Rabar y Virgilio Lovera. Y en el seno de esta organización se deliberaba acerca de a quién apoyar.
+Entonces estaban sobre la mesa las candidaturas de Ramón J. Velázquez, Emilio Condellán, Rafael Pizani, Tomás Enrique Carrillo Batalla y Alejandro Hernández. Y por su parte, el Movimiento Nacional de Independientes estaba integrado por Rodolfo Rojas, Pedro Tinoco, José Antonio Cordido Freites, Óscar Machado Zuloaga, Rafael Heredia, Ernesto Vallenilla Díaz y Iván Darío Maldonado, César Casas Rincón, Miguel Alfonso Rabar y Virgilio Lovera. Y en el seno de esta organización se deliberaba acerca de a quién apoyar.
 
 Tinoco lideró al grupo dentro del Movimiento Nacional de Independientes que respaldaba la candidatura de Ramón J. Velázquez, y esta candidatura creció mucho hasta que los integrantes del Frente de la Victoria no la apoyaron y se decantaron por la candidatura de Miguel Ángel Bureli-Rivas. Entonces el MNI decidió apoyar la candidatura de Rafael Caldera, entre ellos Tinoco.
 

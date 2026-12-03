@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "literatura-venezolana"
 url_canonica: "https://www.venezolanospodcast.com/episodios/joaquin-marta-sosa"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Joaqun-Marta-Sosa-e7s7gr"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7265243/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fb7f98bc8f71b22c82b8fe1975cca6014.m4a"
-palabras: 4574
-sha256_transcripcion: "f97b06cb59f9801d3322bf190dd583b3c60798e94a459493a825be1176b4a80a"
+palabras: 4576
+sha256_transcripcion: "7bfaefd40ed27ea0ed0aa125d523077ccade304b5da9acb770a519ce898a1f5f"
 ---
 
 # Joaquín Marta Sosa
@@ -174,7 +174,7 @@ Y yo ahora voy a leerles, para concluir, algunos poemas de Joaquín Marta Sosa. 
 
 “La primera vez que habitó la casa fue aquella en que nos sorprendimos oyéndolo hablar con todas las plantas del jardín y cada uno de los pájaros del aire. Hasta entonces, plantas y pájaros eran un silencio, voces, territorios, formas ignoradas, invisibles para cada sentido nuestro.
 
-“Después fue la luna, que apareció una noche de claridad imposible, inundando todas las sombras de la tierra”, dijimos, “luna”, y él agarró en la punta su dedo.
+“Después fue la luna, que apareció una noche de claridad imposible, inundando todas las sombras de la tierra”, dijimos, “luna”, y él la agarró en la punta de su dedo.
 
 Como digo, estos descubrimientos fueron su primer poblamiento del mundo y también su manera de abrirnos un mapa de la vida, hasta entonces incompleto. Descubriéndose en el mundo nos descubrió que existía, y luna, árboles, pájaros volvieron a entrar en nuestra vida.
 

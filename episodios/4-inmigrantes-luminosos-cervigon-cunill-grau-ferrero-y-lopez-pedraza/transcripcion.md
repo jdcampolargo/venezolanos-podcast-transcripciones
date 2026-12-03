@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/4-inmigrantes-luminosos-cervigon-cunill-grau-ferrero-y-lopez-pedraza"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/4-inmigrantes-luminosos--Cervign--Cunill-Grau--Ferrero-y-Lpez-Pedraza-e7s86p"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7265945/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fa9c34a38c619e3b66058fc0e60c39095.m4a"
-palabras: 4620
-sha256_transcripcion: "b489d42d7afc307c03c8fab3d84efec75903092a36dc3fb550f6cc839fdfdc8c"
+palabras: 4621
+sha256_transcripcion: "375e20f87c54ec739a4d0ddbf077266f104df9e0e2247506fc15faba6270ad5d"
 ---
 
 # 4 inmigrantes luminosos. Cervigón, Cunill Grau, Ferrero y López Pedraza
@@ -90,7 +90,7 @@ Ese paso por la vida de Mari Ferrero fue fértil; habiendo nacido en La Plata, A
 
 Y es muy interesante porque la obra de López Pedraza va a hacer eclosión en los últimos años de su vida, me refiero a la obra escrita, porque la obra profesional de López Pedraza, imagínense, comenzó en los años 60 cuando él regresó a Venezuela doctorado por el Instituto Jung, en Zúrich, y comenzó su ejercicio profesional en Caracas.
 
-Y también formó parte de su obra los muchos años que sostuvo en la Escuela de Letras de la Universidad Central de Venezuela su cátedra, a la que no sólo acudían los alumnos en un contingente de oyentes que llevaban cursos formales, pero que entraban a oír hablar al sabio Rafael López Pedraza. En la última parte del programa hablaremos en detalle de una obra que particularmente me gusta, se titula Emociones. Una lista. De ella hablaremos y de otros aspectos en la vida de Rafael López Pedraza. Ya regresamos. Les decía en el programa anterior que en esta nos referiríamos a ese libro de Rafael López Pedraza titulado Emociones. Una lista, uno de sus últimos libros, y este libro parte de la lista de emociones que estableció Aristóteles en la retórica.
+Y también formó parte de su obra los muchos años que sostuvo en la Escuela de Letras de la Universidad Central de Venezuela su cátedra, a la que no solo acudían los alumnos, sino un contingente de oyentes que no llevaban cursos formales, pero que entraban a oír hablar al sabio Rafael López Pedraza. En la última parte del programa hablaremos en detalle de una obra que particularmente me gusta, se titula Emociones. Una lista. De ella hablaremos y de otros aspectos en la vida de Rafael López Pedraza. Ya regresamos. Les decía en el programa anterior que en esta nos referiríamos a ese libro de Rafael López Pedraza titulado Emociones. Una lista, uno de sus últimos libros, y este libro parte de la lista de emociones que estableció Aristóteles en la retórica.
 
 Y además de comentarlas desde una perspectiva clásica griega, naturalmente de raigambre junguiana en el caso de López Pedraza, López añade otras emociones que guardan relación con su experiencia psicoterapéutica. Recordemos que las emociones aristotélicas son cólera, satisfacción, vergüenza, envidia, indignación, miedo, gratitud, amor, odio y pena. Y López Pedraza añade otras, ¿cuáles añade? Alegría, tristeza, resentimiento y sufrimiento. Y de esta última, sufrimiento, López Pedraza considera que se trata, voy a citar lo que dice, una emoción esencial y básica: "Siento el sufrir como la función por excelencia de nuestra psique", fin de la cita.
 

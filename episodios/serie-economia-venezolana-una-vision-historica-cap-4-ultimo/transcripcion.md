@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-economia-venez
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Economa-Venezolana-una-visin-histrica--Cap-4-ltimo-e1jk9rv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/53142847/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F53142847%2F729c0524495d52d06e2f064b3785fe37.m4a"
 palabras: 5457
-sha256_transcripcion: "1de48d526e88115cc42aa0486834ade235071403aebee9b1fa2c78a000d4fe02"
+sha256_transcripcion: "7857d2ec0b4ebc0f480f3ed757598c9d9eec2b5c8aebaa88938b78db4f703974"
 ---
 
 # Serie Economía Venezolana: Una Visión Histórica. Cap 4 (último)
 
 ## Transcripción
 
-Rafael Arráiz Lucca en la transmisión en vivo en www.mundourr.com, debes buscar la pestaña de Radio en Vivo, bajar y darle click en Unión Radio 90.3. Recuerda que nos pueden seguir en arroba mundourweb, en arrobaradioscuelaUR y en arrobarrafaelaraiz en Twitter. Mi número de productor nacional independiente 30.720.
+Rafael Arráiz Lucca en la transmisión en vivo en www.mundour.com, debes buscar la pestaña de Radio en Vivo, bajar y darle click en Unión Radio 90.3. Recuerda que nos pueden seguir en arroba mundourweb, en arrobaradioscuelaUR y en arrobarrafaelaraiz en Twitter. Mi número de productor nacional independiente 30.720.
 
 ¡Bien! En este cuarto y último capítulo de la serie Economía Venezolana: una visión histórica vamos a comenzar revisando el financiamiento del desarrollo industrial en Venezuela. Recordemos que el 29 de mayo de 1946, en el primer gobierno de Rómulo Betancourt, se creó la Corporación Venezolana de Fomento, CVF. Esta venía a sustituir a la Junta de Fomento de Producción Nacional, que se había creado en 1944 durante el gobierno del general Isaías Medina Angarita.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1728-1830-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1728-1830--Guipuzcoana-e-Independencia--Cap-16-y-ltimo-e78keg"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6623120/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F697eb2a791f89abe4872abab2dd9508e.m4a"
 palabras: 4983
-sha256_transcripcion: "440f0393c513b011c44c183a37bcbafba5160ea5f350e13f4d724c887dd579e5"
+sha256_transcripcion: "428fb7071ab68c75b85f43400ec0134bc33d63c9d0ba946ed04ec3a41c0d9de5"
 ---
 
 # Venezuela: 1728-1830. Guipuzcoana e Independencia. Cap 16 y último
@@ -42,7 +42,7 @@ Es así como Bolívar, el Libertador Presidente, asume el mando con base en la i
 
 La derrota sufrida en la Convención de Ocaña la convierte en las razones de la asunción de poderes dictatoriales y la centralización absoluta del poder en su persona. Por supuesto, sus opositores, que no eran pocos ni indefensos, reaccionaron rápido y en menos de un mes vimos las consecuencias: un atentado contra la vida del Libertador. Este va a ocurrir el 25 de septiembre de 1828. ¿Quiénes son?
 
-Unos conjurados toman la decisión de asesinar a Bolívar. Entre ellos estaban, de manera comprobada, Pedro Carujo, Ramón Guerra, Luis Vargas Tejada, Florentino González, Rudecindo Silva, Agustín Ormento, Enselado Sulaíbar, José Ignacio López y Pedro Asuero. A todos los que he mencionado se les comprobó su participación; fueron los que ejecutaron la acción en la noche del 25 de septiembre, en el Palacio de San Carlos, en la ciudad de Bogotá.
+Unos conjurados toman la decisión de asesinar a Bolívar. Entre ellos estaban, de manera comprobada, Pedro Carujo, Ramón Guerra, Luis Vargas Tejada, Florentino González, Rudecindo Silva, Agustín Horment, Wenceslao Zuláibar, José Ignacio López y Pedro Azuero. A todos los que he mencionado se les comprobó su participación; fueron los que ejecutaron la acción en la noche del 25 de septiembre, en el Palacio de San Carlos, en la ciudad de Bogotá.
 
 La acción fue de la siguiente manera: este grupo irrumpe en el Palacio de San Carlos y se topa con el edecán del Libertador, Andrés Ibarra, quien iba en camino hacia la alcoba, hacia el cuarto de Bolívar.
 

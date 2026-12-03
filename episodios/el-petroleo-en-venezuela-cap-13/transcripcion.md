@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venez
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Petrleo-en-Venezuela--Cap-13-e7mb0k"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7072212/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F01811084dd4109d7b3090af4e4678bd2.m4a"
 palabras: 4936
-sha256_transcripcion: "333745824699b6cced588c26f202839725b4c066d65168b4fb2a9c0db299c937"
+sha256_transcripcion: "998d96668aa5a328833effe1d337e936d36a75c3eca7d2353e00ff89f8e952d9"
 ---
 
 # El Petróleo en Venezuela. Cap 13
@@ -130,4 +130,4 @@ Por otra parte, la exploración a toda máquina dio resultados muy pronto. Seña
 
 Trajo como consecuencia mayores exploraciones y hallazgos y trajo como consecuencia el desarrollo de nuevas tecnologías; por cierto, lo mismo ocurrió hace pocos años cuando los precios llegaron a 140 dólares por barril y se activó una nueva investigación tecnológica, y surgió el fracking, que veremos en su momento en uno de los últimos programas de esta serie. En nuestro próximo programa entonces abordaremos el gobierno de Jaime Lusinchi, donde hay un cambio en el criterio gerencial para PDVSA. Ese cambio estaba anunciado desde la campaña electoral del año 83, que era restituir la meritocracia petrolera, hecho que habían ofrecido tanto el candidato Lusinchi como el candidato Caldera.
 
-Bueno, esto es Venezolanos, un programa sobre el país y su historia. Ha sido un gusto hablar para ustedes. Me acompañan en la producción Inmaculada Sebastiano y Víctor Hugo Rodríguez. En la dirección técnica, Víctor Hugo Rodríguez y Fernando Camacho. A mí me consiguen por mi correo electrónico rafaelarice arroba hotmail.com, por Twitter, arroba rafaelarice. Como siempre ha sido un gusto hablar para ustedes, nos escuchamos en nuestro próximo encuentro.
+Bueno, esto es Venezolanos, un programa sobre el país y su historia. Ha sido un gusto hablar para ustedes. Me acompañan en la producción Inmaculada Sebastiano y Víctor Hugo Rodríguez. En la dirección técnica, Víctor Hugo Rodríguez y Fernando Camacho. A mí me consiguen por mi correo electrónico rafaelarraiz arroba hotmail.com, por Twitter, arroba rafaelarraiz. Como siempre ha sido un gusto hablar para ustedes, nos escuchamos en nuestro próximo encuentro.

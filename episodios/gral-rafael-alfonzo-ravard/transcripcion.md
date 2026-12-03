@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/gral-rafael-alfonzo-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Gral--Rafael-Alfonzo-Ravard-e5rprh"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5154097/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F07c5096d9370a83cade41aba3a6d6e68.m4a"
 palabras: 4963
-sha256_transcripcion: "708cee0e6fa6284c0285bf71047a6e5d4245b5dd3a53d50c961c431f6c5216fd"
+sha256_transcripcion: "5cc4ee06a4be537caf3a0841e61c3d065d749bf09b4092c0e0a2f2cfd5844342"
 ---
 
 # Gral. Rafael Alfonzo Ravard
@@ -94,7 +94,7 @@ En la CVG, el coronel Alfonzo Ravard va a tener un desafío inmediato, además d
 
 El representante de la CVG en el lugar del proyecto va a ser el arquitecto Juan Andrés Vegas, y así comienza la planificación de Ciudad Guayana. El organismo coordinador va a ser la CVG, siempre pensando en que la ciudad que se está planificando y construyendo va a estar vinculada directamente con el desarrollo industrial que allí va a tener lugar. Estamos en 1961: apenas comienza a planificarse la construcción de la siderúrgica y de las dos fábricas de aluminio.
 
-Bueno, finalmente se inaugura Ciudad Guayana, que comúnmente se conoce como Puerto Ordaz, pero esa es la designación correcta. Estoy seguro de que el presidente Betancourt y el coronel Alfonzo, cuando cortan la cinta de esta nueva ciudad, situada a 13 metros sobre el nivel del mar, no sospechaban que iba a llegar a ser la sexta ciudad más poblada del país: Caracas, Maracaibo, Valencia, Barquisimeto, Maracay y Ciudad Guayana.
+Bueno, finalmente se inaugura Ciudad Guayana, que comúnmente se conoce como Puerto Ordaz, pero la designación correcta es esa. Estoy seguro de que el presidente Betancourt y el coronel Alfonzo, cuando cortan la cinta de esta nueva ciudad, situada a 13 metros sobre el nivel del mar, no sospechaban que iba a llegar a ser la sexta ciudad más poblada del país: Caracas, Maracaibo, Valencia, Barquisimeto, Maracay y Ciudad Guayana.
 
 Eso ha pasado muy rápidamente. Es la ciudad de mayor crecimiento en los últimos 50 años en Venezuela. Naturalmente, al día de hoy el Instituto Nacional de Estadística dice que Santo Tomé de Guayana, su nombre original, tiene alrededor de 1.050.000 habitantes. Puede que sean un poco más o un poco menos, pero esa cifra ya es muy grande.
 

@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-13"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-13-e3ko5jg"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/121426992/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-13%2F426071919-44100-2-1542bb4c37f.m4a"
-palabras: 4560
-sha256_transcripcion: "b7f9625324bfae613052c7c8592fb02572f9fa5fa065c0cadfc4680c3c57b710"
+palabras: 4559
+sha256_transcripcion: "284a1f0072892b91d13f3fb41920a54bde1f4c1f75ae08a7c2bb44ee66bbe9b7"
 ---
 
 # Serie Cronología republicana 1810-2010. Cap 13
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como arroba pisolacultural y también puedes seguir la transmisión en vivo en www.mundour.com.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melanie Pieruzzi, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @_lacultural y también puedes seguir la transmisión en vivo en www.mundour.com.
 
 Bienvenidos todos al capítulo 13 de esta serie que venimos desarrollando, titulada Cronología republicana 1810-2010. Hoy comenzamos con el año 1988, cuando el profesor José Rafael Lovera publica su Historia de la alimentación en Venezuela.
 

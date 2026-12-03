@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-7-luz-y-sombra-de-la-democracia-1945-1958"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-La-democracia-en-Venezuela--Cap-7--Luz-y-sombra-de-la-democracia-1945-1958-e25uhqn"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/72353047/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F72353047%2Fc6beb778be1cd8412028f3f40b2a086a.m4a"
-palabras: 5740
-sha256_transcripcion: "86e7aaf281b79dd9cfd216d5611eb007d3e39478fff21f269fd2c6e96e4d3791"
+palabras: 5742
+sha256_transcripcion: "91b466b900b099f99ceda0016e0ac14b43513fe22acb0b05a1c3df41f2fc1c1f"
 ---
 
 # Serie La Democracia en Venezuela. Cap 7. Luz y sombra de la democracia (1945-1958)
@@ -42,7 +42,7 @@ Así como AD se constituyó en 1941 y el Partido Comunista de Venezuela fue lega
 
 Y muy pronto pasa a dirigir URD Jóvito Villalba. Estos fueron los partidos concurrentes de la convocatoria a elecciones de la Asamblea Nacional Constituyente, que se instaló el 17 de diciembre de 1946 con Andrés Eloy Blanco en la presidencia. Una vez en funciones, investida de soberanía popular, la Asamblea procedió a ratificar la Junta Revolucionaria de Gobierno que presidía Betancourt. La Asamblea designó una comisión redactora de la nueva Carta Magna, que tomaría como base los trabajos preliminares de la anterior comisión.
 
-Esta comisión... voy a nombrarla porque son personajes históricos: Gustavo Machado, Juan Bautista Fuenmayor, Lorenzo Fernández, Miguel Ángel Landáez, José Rafael Pulido Méndez, Edecio Larribaraujo, José Desiderio Gómez Mora, Cecilio Terifee, Jesús Enrique Lozada, Luis Eduardo Vera, Martín Pérez Guevara, Elbano Provençali, Heredia Panchita Sublet Saluso, Mercedes Carbajal de Arrocha, Luis Augusto Dubuc, Sigomón Gómez Malaret, Octavio Andrade Delgado, Ramón Quijada, Alcides Rondón, César Morales Carrero, Edo y Saúra Zavedra. Y comenzó a trabajar el 30 de enero de 1947.
+Esta comisión... voy a nombrarla porque son personajes históricos: Gustavo Machado, Juan Bautista Fuenmayor, Lorenzo Fernández, Miguel Ángel Landáez, José Rafael Pulido Méndez, Edecio La Riva Araujo, José Desiderio Gómez Mora, Cecilio Terife, Jesús Enrique Lossada, Luis Eduardo Vera, Martín Pérez Guevara, Elbano Provenzali Heredia, Panchita Soublette Saluzzo, Mercedes Carvajal de Arocha, Luis Augusto Dubuc, Simón Gómez Malaret, Octavio Andrade Delgado, Ramón Quijada, Alcides Rondón, César Morales Carrero e Isaura Saavedra. Y comenzó a trabajar el 30 de enero de 1947.
 
 La carta magna se sancionó el 5 de julio de ese mismo año, quedando derogada la Constitución Nacional de 1936, que había sido levemente modificada en 1945. Los debates para la redacción de la nueva Constitución duraron seis meses y se transmitieron por radio.
 
@@ -108,7 +108,7 @@ La primera alocución del presidente de la Junta Militar, de Delgado Chalbaud, e
 
 Bueno, esta argumentación se cae por su propio peso. En el fondo lo que estaba en marcha era la ambición de un sector preponderante de los militares por el mando y por ello dieron lo que se llamó un golpe frío, es decir sin armas ni resistencias, sin heridos ni enfrentamientos.
 
-El partido político que llevó a Gallegos a la presidencia, AD, no tenía cómo enfrentar a los hombres armados. Concluía así un período de tres años en el que dos fuerzas convivieron enfrentándose subrepticiamente: los militares que dieron el golpe del 18 de octubre de 1945 y los civiles de Acción Democrática, que también participaron del mismo hecho. Se imponían otra vez las tendencias militaristas en contra de los civilistas, dándose la extraña paradoja de ser el comandante Delgado Chalbaud un militar civilista. En este sentido y otros, el hijo, Román Delgado Chalbaud, será un personaje trágico de nuestra historia.
+El partido político que llevó a Gallegos a la presidencia, AD, no tenía cómo enfrentar a los hombres armados. Concluía así un período de tres años en el que dos fuerzas convivieron enfrentándose subrepticiamente: los militares que dieron el golpe del 18 de octubre de 1945 y los civiles de Acción Democrática, que también participaron del mismo hecho. Se imponían otra vez las tendencias militaristas en contra de los civilistas, dándose la extraña paradoja de ser el comandante Delgado Chalbaud un militar civilista. En este sentido y otros, el hijo de Román Delgado Chalbaud, será un personaje trágico de nuestra historia.
 
 Con la extraña aclaratoria, según la cual la Junta Militar sustituye un gobierno electo democráticamente para disponerse a convocar elecciones en lo sucesivo, comienza el gobierno de Carlos Delgado Chalbaud. Entre sus primeras medidas está la de invalidar los juicios del tribunal que condenó por peculado a los funcionarios de los gobiernos de López Contreras y Medina Angarita. Muchos de ellos, entre otros, Uslar Pietri, recuperaron sus casas de inmediato. Además se ilegalizó Acción Democrática y muchos de sus dirigentes salieron al exilio o pasaron a la clandestinidad; al año siguiente la Junta ordenó la disolución de la CTV, Confederación de Trabajadores de Venezuela, y la de las federaciones sectoriales, con lo que se le asestaba un duro golpe a una de las instituciones fundamentales del proyecto político de AD.
 

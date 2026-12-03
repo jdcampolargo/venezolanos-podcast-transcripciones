@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "arquitectura-e-infraestructura-en-venezuela", 
 url_canonica: "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-lutowski-meneses-urdaneta-y-hurtado-manrique-cap-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arquitectos-venezolanos--Lutowski--Meneses--Urdaneta-y-Hurtado-Manrique--Cap-1-e8e7vc"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7855532/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2Fe6e578a79ac7187e70232a265603fc3a.m4a"
-palabras: 4791
-sha256_transcripcion: "66bbc0cdb582ba52078cca28a671f3b71c3ef58f55a45689e510f17b80af37f3"
+palabras: 4790
+sha256_transcripcion: "4454b664aabbaf2e1a8ce1e476be2bf322c88917c45efbbe1cdf933804ed73ac"
 ---
 
 # Arquitectos Venezolanos. Lutowski, Meneses, Urdaneta y Hurtado Manrique. Cap 1
 
 ## Transcripción
 
-Rafael Arráiz Lucca narra Hispanoamérica, Iglesia católica, hasta llegar a los arquitectos contemporáneos y la arquitectura en Venezuela, como se sabe, es una disciplina recientemente ofrecida por los centros de educación superior venezolanos, ya que la primera Facultad de Arquitectura y Urbanismo, que fue la Universidad Central de Venezuela, se creó apenas en 1941. De modo que estamos hablando de una profesión reciente. Eso nos lleva a señalar que los arquitectos del siglo XIX en su totalidad eran ingenieros con sensibilidad arquitectónica que diseñaron, pero no tenían una formación profesional de arquitectos, como sí los que vinieron después. Y también los arquitectos en la primera parte del siglo XX venezolano —como pueden ser Villanueva, Euguali y Zinán, Sanabria— muchos no estudiaron arquitectura en Venezuela porque no se podía.
+Rafael Arráiz Lucca narra Hispanoamérica, Iglesia católica, hasta llegar a los arquitectos contemporáneos y la arquitectura en Venezuela, como se sabe, es una disciplina recientemente ofrecida por los centros de educación superior venezolanos, ya que la primera Facultad de Arquitectura y Urbanismo, que fue la Universidad Central de Venezuela, se creó apenas en 1941. De modo que estamos hablando de una profesión reciente. Eso nos lleva a señalar que los arquitectos del siglo XIX en su totalidad eran ingenieros con sensibilidad arquitectónica que diseñaron, pero no tenían una formación profesional de arquitectos, como sí los que vinieron después. Y también los arquitectos en la primera parte del siglo XX venezolano —como pueden ser Villanueva, Wallis, Guinand, Sanabria— muchos no estudiaron arquitectura en Venezuela porque no se podía.
 
 No existían esos estudios, de modo que se formaron fuera y regresaron a su país para desarrollar su obra arquitectónica. Veremos entonces cómo estos ingenieros, devenidos en arquitectos, construyeron a lo largo del siglo XIX buena parte de las obras públicas de la época. Vamos a comenzar con el más antiguo, que es Alberto Lutowski. Nació en Polonia, en la provincia de Randon, en 1809, y falleció en Ciudad Bolívar en 1871.
 

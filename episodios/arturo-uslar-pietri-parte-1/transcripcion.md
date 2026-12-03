@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/arturo-uslar-pietri-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arturo-Uslar-Pietri--Parte-1-e5rk6j"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5148307/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Ff8c7b5ae3fde1a9180b85a7ac5fe72a3.m4a"
 palabras: 5293
-sha256_transcripcion: "da8f5e4204e1f88ea024036c13451389e06d31000db53922420ad30e7be4ea2c"
+sha256_transcripcion: "d3373356f2a32846c168ae6e4e4b19f725a438ecf746b278b86952b62501d5ec"
 ---
 
 # Arturo Uslar Pietri. Parte 1
@@ -74,7 +74,7 @@ Y refieren sus compañeros que son infinidad de campañas publicitarias, de jing
 
 ¿Por qué permanece hasta el año 63 y no continúa esa tarea en ARS, siendo accionista, como era de la empresa? Por la sencilla razón de que en el 63 Uslar —como dijimos antes— abraza la candidatura presidencial y se entrega completamente, y abandona muchas de sus otras tareas.
 
-Revisemos ahora precisamente esa faceta, la de hombre de Estado. ¿Cuándo comienza Uslar a trabajar en el Estado venezolano? Comienza cuando regresa a París en 1934, porque su actuación como agregado civil en la embajada de Venezuela en Francia, aunque es el trabajo de un funcionario público, es una participación ínfima o menor. Entonces era muy joven y no estaba propiamente haciendo una carrera diplomática, sino que tenía esa posibilidad de ayudarse para subsistir en París con el respaldo del Estado.
+Revisemos ahora precisamente esa faceta, la de hombre de Estado. ¿Cuándo comienza Uslar a trabajar en el Estado venezolano? Comienza cuando regresa de París en 1934, porque su actuación como agregado civil en la embajada de Venezuela en Francia, aunque es el trabajo de un funcionario público, es una participación ínfima o menor. Entonces era muy joven y no estaba propiamente haciendo una carrera diplomática, sino que tenía esa posibilidad de ayudarse para subsistir en París con el respaldo del Estado.
 
 Por eso es que hablamos de 1934 cuando comienza su vida como funcionario público. Lo designa el entonces gobierno de Juan Vicente Gómez presidente de la Corte Suprema de Justicia del estado Aragua. Allí está muy poco tiempo; realmente la vocación jurídica de Uslar no era como para ejercer de juez o de abogado, tareas que nunca más desempeña.
 

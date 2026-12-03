@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-2-presidentes-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-2-presidentes--Carlos-Andrs-Prez--Cap-1-e1gnsu0"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/50114944/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F50114944%2F1a58e04549c8b330f9deaaeb40450ac3.m4a"
 palabras: 5189
-sha256_transcripcion: "acb20c56401d9baa95cdf21db6c946caffa31d4c7e4546fa43f85362db8adc11"
+sha256_transcripcion: "7ed54193dc9132d0866cc351eb90eefab04bced9869216ac9afc26f259bfd775"
 ---
 
 # Serie 2 Presidentes. Carlos Andrés Pérez. Cap 1.
@@ -50,7 +50,7 @@ Así fue cómo ganó Carlos Andrés Pérez esas elecciones y ya presidente de la
 
 En todo caso, el gobierno comenzó a hacer uso de estos poderes y administrar la alza inusitada de los precios del petróleo que había comenzado en septiembre de 1973 después de los sucesos en la guerra de Yom Kippur en el Medio Oriente. Y ya cuando Pérez asume en marzo del 74 los ingresos petroleros habían crecido sustancialmente. Él manifestó al asumir lo siguiente, que iba a ser su lema: administrar la riqueza con criterios de escasez.
 
-Muy buen lema, pero la verdad es que eso no fue lo que ocurrió en la Venezuela de entonces, como veremos en la próxima parte del programa. En breve continúa Venezolanos. Somos Unión Radio Cultural. La vida y obra de los más relevantes personajes de la historia en grandes biografías con Jonas Burua, un hombre que ha hecho de la difusión cultural, y a esta realidad naturalmente aplica algunos elementos fantásticos que actúan.
+Muy buen lema, pero la verdad es que eso no fue lo que ocurrió en la Venezuela de entonces, como veremos en la próxima parte del programa. En breve continúa Venezolanos. Somos Unión Radio Cultural. La vida y obra de los más relevantes personajes de la historia en grandes biografías con Jon Aizpúrua, un hombre que ha hecho de la difusión cultural, y a esta realidad naturalmente aplica algunos elementos fantásticos que actúan.
 
 Bien, el 1 de enero de 1975 el gobierno de Pérez nacionaliza la industria de la explotación del mineral de hierro, con un acto en Ciudad Guayana, aquella ciudad fundada por Rómulo Betancourt y por el general Rafael Alfonzo Ravard en 1960. Así concluía un proceso que se había iniciado en mayo de 1974 mediante el cual las concesiones que detentaban las empresas extranjeras expiraron el 31 de diciembre de ese año 1974. En paralelo, el gobierno fue adelantando la estatización de la industria petrolera, que dadas las dimensiones que tenía presentaba mayores desafíos para el Estado que la industria del hierro, por supuesto.
 

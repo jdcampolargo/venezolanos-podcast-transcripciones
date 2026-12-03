@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-6-e8cbcr"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7793499/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F1ad9d77212261364927b1b341a66ffa3.m4a"
 palabras: 5026
-sha256_transcripcion: "242b489d214948b8f45d8b5ec13d1ba4af34ff461c709ff5aabe619bc5e61d86"
+sha256_transcripcion: "3db28767b5e12ee708ff99e5b789842eb07c03c87c4a3317ccf737ed8ed09b53"
 ---
 
 # Siglo XIX Venezolano. Cap 6.
@@ -150,4 +150,4 @@ Las dos versiones coinciden perfectamente y señalan que los realistas estaban b
 
 Bueno, ustedes salieron ilesos los cuatro: Bolívar, Santander, Briseño Méndez e Ibarra. Felizmente. Y hasta aquí nos va a traer el río hoy.
 
-En la próxima... En el próximo programa vamos a trabajar la llegada de la legión británica a Margarita y Angostura. Bien, como siempre ha sido un gusto hablar para ustedes. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la dirección técnica Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelaraysarrobahotmail.com y en Twitter arroba Rafael Arráiz, como siempre ha sido un gusto hablar para ustedes hasta nuestro próximo encuentro.
+En la próxima... En el próximo programa vamos a trabajar la llegada de la legión británica a Margarita y Angostura. Bien, como siempre ha sido un gusto hablar para ustedes. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la dirección técnica Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter arroba Rafael Arráiz, como siempre ha sido un gusto hablar para ustedes hasta nuestro próximo encuentro.

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-4-los-monagas-la-guerra-federal-y-el-federalismo"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-La-democracia-en-Venezuela--Cap-4--Los-Monagas--La-Guerra-Federal-y-el-Federalismo-e2502iq"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/71354394/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F71354394%2F4c868463e9e3269e28a7ddedfd3780fb.m4a"
-palabras: 5618
-sha256_transcripcion: "02e985d5cbb417a78d8cf0d7382251092604df3e3e912e8385c5562bbb78ae42"
+palabras: 5619
+sha256_transcripcion: "ee6414f40854e5b2b8a1c5d2f475e49f4fadb4acb945b72d7e32fecb95a7a6a7"
 ---
 
 # Serie La Democracia en Venezuela. Cap 4. Los Monagas. La Guerra Federal y el Federalismo.
@@ -66,7 +66,7 @@ El 1 de agosto de 1859 Castro es hecho preso por órdenes del comandante Manuel 
 
 La prisión de Castro por traición se alegó y hacía innecesaria su renuncia, ya que no ejercía la autoridad, con lo que esta encarnaba en la figura del doctor Gual. Sin embargo, Gual insistió en la necesidad de la renuncia de Castro, que no quería firmar la renuncia porque eso lo indignaba. La intercesión del general Soublette surtió efecto y Castro redactó y firmó su renuncia enviándosela al Congreso Nacional.
 
-La discusión se trasladó al poder legislativo, mientras en las calles de Caracas se significaba un combate entre la Fuerza Empúgna. El 2 de agosto de 1859 el designado Pedro Gual asumía interinamente la presidencia de la República. Julián Castro es juzgado por delito de traición entre abril y julio de 1860 y finalmente es desterrado en ese mismo mes de julio. Pasará una década antes de que vuelva a aparecer en escena, un caso curiosísimo, el del general Julián Castro.
+La discusión se trasladó al poder legislativo, mientras en las calles de Caracas se escenificaba un combate entre las fuerzas en pugna. El 2 de agosto de 1859 el designado Pedro Gual asumía interinamente la presidencia de la República. Julián Castro es juzgado por delito de traición entre abril y julio de 1860 y finalmente es desterrado en ese mismo mes de julio. Pasará una década antes de que vuelva a aparecer en escena, un caso curiosísimo, el del general Julián Castro.
 
 Pedro Gual va a gobernar entre el 2 de agosto y el 29 de septiembre. Ese día, Manuel Felipe de Tobar, vicepresidente de la República, que ha regresado a Caracas, asume la presidencia. Estos dos meses igual son de grandes convulsiones para el país: tanto Zamora como Falcón van librando batallas y la Nación vive en el mayor caos. Al punto tal que el vicepresidente Tobar no pudo asumir su cargo por hallarse escondido en La Guaira y luego llega a Caracas vía Puerto Cabello y Valencia, sorteando infinidad de dificultades.
 
@@ -94,11 +94,11 @@ De inmediato Páez salió a los valles de Aragua a pregonar su política de paz 
 
 El presidente Gual intenta apaciguar las aguas, pero no lo logra. El país estaba fracturado en tres: los constitucionalistas que seguían a Gual, los federalistas que buscaban el poder por las armas y los que impulsaban al general Páez para hacer algo de lo que él mismo estaba convencido. La necesidad de su dictadura para enfrentar la guerra y la crisis política.
 
-Ya regresamos. En medio de la crisis política, el coronel José Hechessuría hace preso al presidente Gual en su casa el 29 de agosto de 1861, de acuerdo con lo pautado como el mayor instigador de la causa dictatorial. Me refiero a Pedro José Rojas. Después del golpe de Estado ejecutado por el coronel Hechessuría al hacer preso a Gual, Páez recibe las primeras manifestaciones en Valencia y continúa recibiéndolas en camino hacia Caracas. En su residencia de la capital, llamada La Viñeta, también recibe el respaldo de sus seguidores.
+Ya regresamos. En medio de la crisis política, el coronel José Echezuría hace preso al presidente Gual en su casa el 29 de agosto de 1861, de acuerdo con lo pautado como el mayor instigador de la causa dictatorial. Me refiero a Pedro José Rojas. Después del golpe de Estado ejecutado por el coronel Echezuría al hacer preso a Gual, Páez recibe las primeras manifestaciones en Valencia y continúa recibiéndolas en camino hacia Caracas. En su residencia de la capital, llamada La Viñeta, también recibe el respaldo de sus seguidores.
 
-El 10 de septiembre expide una alocución al país en que asume la dictadura y la Constitución vigente ordenaba que, ante las renuncias del presidente Tobar, asumía el vicepresidente Gual y, ante la renuncia de Gual, asumía el designado Quintero. Pues bien, Tobar renunció y asumió Gual; Quintero se ausentó del país y Gual estaba preso. Si Páez hubiese querido mantenerse dentro de lo pautado por la Constitución, pues simplemente dejaba libre a Gual y le devolvía el mando, pero ocurre que ¿quién hace preso a Gual? El coronel Hechessuría.
+El 10 de septiembre expide una alocución al país en que asume la dictadura y la Constitución vigente ordenaba que, ante las renuncias del presidente Tobar, asumía el vicepresidente Gual y, ante la renuncia de Gual, asumía el designado Quintero. Pues bien, Tobar renunció y asumió Gual; Quintero se ausentó del país y Gual estaba preso. Si Páez hubiese querido mantenerse dentro de lo pautado por la Constitución, pues simplemente dejaba libre a Gual y le devolvía el mando, pero ocurre que ¿quién hace preso a Gual? El coronel Echezuría.
 
-¿Y de quién respondió a órdenes el coronel Hechessuría? De Páez. De modo que la culebra se muerde la cola. Esta breve explicación deja en evidencia que Páez optó por obviar la Constitución vigente y asumir el mando al margen de ella. Por eso se califica este período de dictadura. Al final de la alocución, antes señalada, emite un decreto donde se declara al general Páez Jefe Supremo Civil y Militar de la República.
+¿Y de quién respondió a órdenes el coronel Echezuría? De Páez. De modo que la culebra se muerde la cola. Esta breve explicación deja en evidencia que Páez optó por obviar la Constitución vigente y asumir el mando al margen de ella. Por eso se califica este período de dictadura. Al final de la alocución, antes señalada, emite un decreto donde se declara al general Páez Jefe Supremo Civil y Militar de la República.
 
 En septiembre de 1862, por su parte, el general Guzmán Blanco es designado por Falcón como jefe de los ejércitos del Centro y entrega una proclama en Guatire. El nerviosismo en Caracas iba en ascenso ante la cercanía del ejército de Guzmán Blanco, mientras la facción conservadora-constitucionalista no perdía oportunidad de adversar a la dictadura. Guzmán Blanco rodeaba y se acercaba a Caracas; se abrían dos posibilidades: una batalla o un avenimiento.
 

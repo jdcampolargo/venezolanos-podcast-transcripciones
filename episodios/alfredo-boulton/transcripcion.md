@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "arte-y-musica-en-venezuela", "personajes-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/alfredo-boulton"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Alfredo-Boulton-e6el7i"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5771954/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2Fbed5a92b5f31fd542ed491fcd237e2f2.m4a"
-palabras: 4836
-sha256_transcripcion: "06e554b6f5a31e72e5e388b6f19aca556df1706d7b13235344d0926c9c111914"
+palabras: 4837
+sha256_transcripcion: "a260037452d74aa3fdc14a6e09ce3ac1953c2704fe87d9bf35ca88292ceb60da"
 ---
 
 # Alfredo Boulton
@@ -98,7 +98,7 @@ Y de allí surgen unos cuantos libros que luego daremos sus títulos sobre la ic
 
 Esa historia le toma varios años. Fue un proyecto de vida que lo fue combinando con la tarea del crítico, pero la tarea del crítico se desprendía o iba de la mano con las tareas del historiador. ¿Qué quiere decir esto? Que de pronto en la investigación le aparecía un personaje, un pintor que le importaba mucho, detenía la investigación y trabajaba ese pintor de manera monográfica, exclusiva, durante meses y a veces años, como es el caso de Reverón, por citar un solo ejemplo.
 
-De modo que el crítico y el historiador comenzaron a encontrar un camino. Ese camino no se detuvo hasta el final de los días de Boulton. El fotógrafo quedó en el pasado. Por supuesto él era quien negaba su condición de fotógrafo. De hecho, reeditó varios libros de fotografía suyos, pero la tarea del historiador y las artes plásticas le había tomado toda la libido, toda su pasión, todo su entusiasmo. Y en eso estuvo durante varios años, como veremos con detenimiento en la próxima parte del programa. Ya regresamos.
+De modo que el crítico y el historiador comenzaron a encontrar un camino. Ese camino no se detuvo hasta el final de los días de Boulton. El fotógrafo quedó en el pasado. Por supuesto, él no era que negaba su condición de fotógrafo. De hecho, reeditó varios libros de fotografía suyos, pero la tarea del historiador y las artes plásticas le había tomado toda la libido, toda su pasión, todo su entusiasmo. Y en eso estuvo durante varios años, como veremos con detenimiento en la próxima parte del programa. Ya regresamos.
 
 ## Historia del arte e iconografía
 

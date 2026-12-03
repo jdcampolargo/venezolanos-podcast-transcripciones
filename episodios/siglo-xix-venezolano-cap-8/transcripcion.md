@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-8"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-8-e8cbgj"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7793619/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F1ce0a3f1b93b4962643efbedcdc1f20b.m4a"
-palabras: 5152
-sha256_transcripcion: "51e2ad0d54a1454b3c68cfabdc9d7568b8a22193cc052159816dcdda747afa95"
+palabras: 5155
+sha256_transcripcion: "40ab28094a8e309e740df2441ff2c77a42b6f8965a19a399f0eff3488fb284d5"
 ---
 
 # Siglo XIX Venezolano. Cap 8.
@@ -32,7 +32,7 @@ Que no los va a recibir, y ese es el que está resistiendo la investida del ejé
 
 Bueno, ¿cómo estaba formado el ejército de Bolívar? ¿Cómo era su estado mayor general? Además de él estaba Pedro Briceño Méndez, Santiago Mariño y Bartolomé Salom. También están presentes, por supuesto, los edecanes del Libertador Diego Ibarra y Daniel Florencio O'Leary, entre otros. Y el ejército consta de tres divisiones: la primera división es la que tiene a Páez al frente, la segunda está con Sedeño al frente y la tercera con Ambrosio Plaza.
 
-Los batallones y las brigadas van a estar al mando de Ferrear, Conde, Rangel, Delaceras, Flegel, Gravete, Manrique, Sández Vélez, Ujlar y Argíndegui. Y murieron en el combate Sedeño como Plaza. Pedro Camejo, por supuesto, también falleció, Bruno, falleció Oliveirao y Arias, Ferriar y Scott, Meyao y Valero. Y fueron heridos de gravedad los coroneles Arraíz, Abreu, Elíma y Martín, entre otros.
+Los batallones y las brigadas van a estar al mando de Ferriar, Conde, Rangel, de las Heras, Flegel, Gravete, Manrique, Sandes, Vélez, Uslar y Arguíndegui. Y murieron en el combate Sedeño como Plaza. Pedro Camejo, por supuesto, también falleció, Bruno, falleció Oliveirao y Arias, Ferriar y Scott, Meyao y Valero. Y fueron heridos de gravedad los coroneles Arraíz, Abreu, Elíma y Martín, entre otros.
 
 Al frente del ejército realista está De la Torre, junto con Morales y Montenegro Colón. La mayoría de los soldados, escuchen bien, la mayoría de los soldados son venezolanos del ejército realista, ya que de los que llegaron en 1815 con Morillo quedan pocos. El ejército realista suma cinco mil hombres, mientras el ejército patriota cuenta con más, aunque las cifras van a variar de autor en autor. El número de efectivos del ejército patriota está cerca de 7.000.
 
@@ -134,6 +134,6 @@ Bueno, pero no obstante eso la proposición de Bolívar se impuso y aprobó la C
 
 Por cierto, que hay una cantidad de cartas donde Sucre se queja frente a Bolívar que le haya enviado a Simón Rodríguez a organizarle la educación en la nueva República y que tiene aquello hecho un verdadero desorden, una locura. Sucre es un hombre muy serio y le pide por favor que busque la manera de no perturbarle el sistema educativo que está tratando de construir Simón Rodríguez.
 
-Bien, estos y otros temas los vamos a ver en nuestro próximo programa porque hasta aquí nos trajo el río, no tenemos más tiempo. Es un tema fascinante, lo continuaremos del programa 9 de esta serie. Habló para ustedes Rafael Arráiz Lucca, me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la Dirección Técnica Giancarlos Caraballo.
+Bien, estos y otros temas los vamos a ver en nuestro próximo programa porque hasta aquí nos trajo el río, no tenemos más tiempo. Es un tema fascinante, lo continuaremos del programa 9 de esta serie. Habló para ustedes Rafael Arráiz Lucca, me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la Dirección Técnica Jean Carlos Caraballo.
 
 A mí me consiguen en mi correo electrónico rafaelarice arroba hotmail o en Twitter arroba rafaelarraiz. Como siempre, un gusto discurrir y hablar para ustedes, hasta nuestro próximo encuentro.

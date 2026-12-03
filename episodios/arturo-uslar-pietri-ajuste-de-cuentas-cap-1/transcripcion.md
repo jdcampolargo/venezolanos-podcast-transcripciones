@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/arturo-uslar-pietri-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arturo-Uslar-Pietri-ajuste-de-cuentas--Cap-1-ecpvjj"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/12434483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-04-15%2F34167b823ba9d07071b89477d5867556.m4a"
 palabras: 5794
-sha256_transcripcion: "6840ddd655050127bc4ed6b92ee752d0b2e10a98bc6f201c2872af0604383e6a"
+sha256_transcripcion: "48dbf4e117912dd56e03963b78cb083b67166298c6d3fbe9ec22a9505d551ef1"
 ---
 
 # Arturo Uslar Pietri: ajuste de cuentas. Cap 1.
@@ -98,7 +98,7 @@ Los años de la infancia y la adolescencia, digo yo, que suelen ser los de la pr
 
 “Mi formación fue muy pobre. Crecí en una aldea y mi primera apertura al mundo fue cuando fui a Francia el año 1929, cuando pude quedarme allá a lo largo de cuatro años. La mayor parte de mi formación tuvo lugar en colegios públicos de poco vuelo. Y no fui un estudiante brillante, nunca lo fui”.
 
-Le pregunto: ¿algún maestro además del bachiller Rodríguez López en la ciencia le enseñó el camino de la literatura? “No. En verdad mi educación fue muy mala y fallé toda en colegios públicos”. De modo que usted se educó a sí mismo. “Bueno, sí, gracias a la vida y la curiosidad, por mi cuenta”.
+Le pregunto: ¿algún maestro además del bachiller Rodríguez López en la ciencia le enseñó el camino de la literatura? “No. En verdad mi educación fue muy mala, muy falla, toda en colegios públicos”. De modo que usted se educó a sí mismo. “Bueno, sí, gracias a la vida y la curiosidad, por mi cuenta”.
 
 Y ahora digo yo: pero el joven Uslar no va a terminar el bachillerato en Maracay. Primero pasa seis meses estudiando en Valencia, en el colegio salesiano interno. Luego se muda a Los Teques con su familia en 1923 y estudia en el Colegio San José. Y él va a explicar por qué.
 
@@ -138,7 +138,7 @@ Allá surgió la idea de escribir Las lanzas coloradas. Le pregunto si surgió s
 
 No es poca cosa. Le digo yo. Me dice Uslar: “Sí, la escribí en tres meses. En esos tres meses no hice otra cosa”. Y me dice Uslar: “Sí, trabajaba en la delegación venezolana con César Zumeta, un hombre muy fino con quien estuve en estupendas relaciones. Le servía de secretario”.
 
-Él medita cartas y otros documentos, conoce a fondo la historia de Venezuela. Después de aquella primavera en que escribe su primera novela, Uslar viaja a Italia. Al año siguiente hace un alto en sus labores y viaja a España, busca un editor para su primer fruto novelístico. Lo consigue: editorial Zeus, Madrid. Y el éxito es inmediato. Se pone en marcha el mecanismo de la traducción y en años siguientes salen a la calle las versiones francesas y alemanas.
+«Él me dictaba cartas y otros documentos. Conocía a fondo la historia de Venezuela». Después de aquella primavera en que escribe su primera novela, Uslar viaja a Italia. Al año siguiente hace un alto en sus labores y viaja a España, busca un editor para su primer fruto novelístico. Lo consigue: editorial Zeus, Madrid. Y el éxito es inmediato. Se pone en marcha el mecanismo de la traducción y en años siguientes salen a la calle las versiones francesas y alemanas.
 
 Se detiene al mismo año con sus amigos Asturias enfrente de las pirámides de Guiza, en Egipto, un viaje que para él fue inolvidable. Su vida parisina sigue en marcha, pero ya no es un autor inédito y, por el contrario, el aprecio de los hispanoamericanos residentes en París va en ascenso.
 
@@ -182,7 +182,7 @@ Para entonces, digo yo, ya el general López ha advertido que este colaborador p
 
 Interesante esta anécdota. Y hacia mediados de año, nombrado ministro de Educación —tiene 33 años Uslar—, él acepta el reto que le ofrece el general tachirense y él va a referirnos lo siguiente:
 
-“Cuando a mí me nombraron ministro de Educación yo no me había casado todavía, vivía con mis padres. Un día me llamó López Contreras, pero antes había ido a casa de Diógenes Escalante a verme, y me dijo que me iban a ofrecer el ministerio, que lo aceptara. En efecto, en la tarde llamó el presidente López Contreras y me trasladé hasta su casa en La Quebradita y me preguntó: ‘¿Escalante habló con usted?’ ‘Sí’, le respondí, pero le digo lo mismo: yo no tengo el premio de ser ministro. Ya habían pasado varios ministros por allí y habían fracasado. A lo que el general me respondió: ‘Es cierto, pero no he sido yo quien ha quitado a esos ministros. A ellos se les cayeron los pantalones’. Acepté el cargo”.
+“Cuando a mí me nombraron ministro de Educación yo no me había casado todavía, vivía con mis padres. Un día me llamó López Contreras, pero antes había ido a casa de Diógenes Escalante a verme, y me dijo que me iban a ofrecer el ministerio, que lo aceptara. En efecto, en la tarde llamó el presidente López Contreras y me trasladé hasta su casa en La Quebradita y me preguntó: ‘¿Escalante habló con usted?’ ‘Sí’, le respondí, pero le digo lo mismo: yo no tengo apremio en ser ministro. Ya habían pasado varios ministros por allí y habían fracasado. A lo que el general me respondió: ‘Es cierto, pero no he sido yo quien ha quitado a esos ministros. A ellos se les cayeron los pantalones’. Acepté el cargo”.
 
 “Un ministro entonces ganaba 5.000 bolívares y 1.500 en gastos de representación. Lo primero que hice fue hacer un viaje por el país para pulsar la situación de la educación. En mi gestión al frente del ministerio conté con gente estupenda. Le debo mucho a la ayuda de Augusto Mijares, un hombre valiosísimo que ha sido olvidado lamentablemente. También estuvo un tiempo conmigo Mariano Picón Salas y hizo una labor estupenda en el Pedagógico trayendo a los profesores chilenos”.
 

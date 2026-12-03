@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "economia-en-venezuela", "petroleo-y-energia-en
 url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venezuela-cap-15"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-petrleo-en-Venezuela--Cap-15-e7mb6v"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7072415/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F2fe399aead3cde59d793c6de5286c162.m4a"
-palabras: 5135
-sha256_transcripcion: "8e7eaf2d459cacfc73a48a9be405e9adb94535700a079c1d943e349b89bfc29b"
+palabras: 5136
+sha256_transcripcion: "d0b73e3dbafb8886a50341986332c07d6a7ef76fcd48f1d8ab5af2b80f94d2ba"
 ---
 
 # El Petróleo en Venezuela. Cap 15
@@ -92,7 +92,7 @@ Se puede de alguna manera predecir, pero no hay manera de ponderar unos factores
 
 Hugo Chávez llega al poder por la vía electoral, después de haberlo intentado en el año 92 por la vía de las armas y haber fracasado, y llega entonces al poder por la vía electoral. Y en materia petrolera la nueva junta de PDVSA que designa Chávez va a estar presidida por Roberto Mandini y van a figurar como directores y vicepresidentes Eduardo López Quevedo, Héctor Chavaldini, Eduardo Prasel, Osvaldo Contreras Maza y Alfredo Carneiro Campos. Como directores laborales, Vladimir Oblanco y Rafael Castellín Ozuna. Si bien Mandini, López Quevedo, Chavaldini y Prasel habían hecho carrera dentro de la industria petrolera, no era el caso de los coroneles Contreras Maza y Carneiro Campos.
 
-Y salvo al general Rafael Alfonzo Ravard, que no fue designado por su condición militar sino por sus habilidades gerenciales en PDVSA, no habían trabajado oficiales de las Fuerzas Armadas en cargos tan destacados. Señalamos la decepción durante el gobierno de Luis Herrera Campins, donde hubo un militar en la junta directiva.
+Y salvo al general Rafael Alfonzo Ravard, que no fue designado por su condición militar sino por sus habilidades gerenciales en PDVSA, no habían trabajado oficiales de las Fuerzas Armadas en cargos tan destacados. Señalamos la excepción durante el gobierno de Luis Herrera Campins, donde hubo un militar en la junta directiva.
 
 Sobre la pertinencia de Mandini, hubo debate en el sector petrolero, ya que venía a desempeñarse como vicepresidente de Citgo desde 1995 y, según los entendidos en meritocracia petrolera, no le correspondía el ascenso, aunque hay que señalar que no era un ignorante del tema petrolero, todo lo contrario. También extrañó la inclusión de Chavaldini, quien había abandonado la industria petrolera venezolana en 1995 estando con cargo de menor jerarquía en Bariven. En general puede afirmarse que las designaciones principales eran de funcionarios que provenían del universo petrolero, pero a quienes no les correspondía el nombramiento de acuerdo con las pautas profesionales internas de PDVSA.
 
@@ -128,7 +128,7 @@ En octubre del año 2000 el presidente Chávez da otra vuelta de tuerca, en su e
 
 Sin embargo, no provenía de la industria petrolera. No obstante, los 16 meses que estuvo al frente de la casa matriz son recordados porque respetó a los profesionales y técnicos petroleros y por la sensatez en medio de las presiones que recibía para desmontar la meritocracia petrolera.
 
-Me explico: él recibía presiones para desmontar la meritocracia petrolera y de alguna manera morigeraba, amortiguaba esas presiones porque entendía que la meritocracia petrolera formaba parte de los parámetros profesionales de la empresa. Acompañaron a Lameda en la junta directiva de la casa matriz Jorge Kamkoff-Miller, Karmaseika, Vincenzo Paglione y Eduardo Prasel, y como director externo Arnoldo Rodríguez Ochoa. Será durante la presidencia del general Lameda cuando se apruebe la nueva Ley de Hidrocarburos, que fue promulgada el 13 de noviembre del año 2001.
+Me explico: él recibía presiones para desmontar la meritocracia petrolera y de alguna manera morigeraba, amortiguaba esas presiones porque entendía que la meritocracia petrolera formaba parte de los parámetros profesionales de la empresa. Acompañaron a Lameda en la junta directiva de la casa matriz Jorge Kamkoff-Miller, Karl Mazeika, Vincenzo Paglione y Eduardo Praselj, y como director externo Arnoldo Rodríguez Ochoa. Será durante la presidencia del general Lameda cuando se apruebe la nueva Ley de Hidrocarburos, que fue promulgada el 13 de noviembre del año 2001.
 
 Y no obstante, será aprobada durante la presidencia de PDVSA por parte de Lameda. Lameda abrigaba reservas con algunos aspectos de la nueva ley, lo que incidió en alguna medida en que fue destituido por Chávez en febrero 2002 y sustituido por Gastón Parra Luzardo, quien durará poco a la cabeza de la empresa estatal, ya que será muy rápidamente sustituido por Alí Rodríguez Araque en julio del año 2002.
 

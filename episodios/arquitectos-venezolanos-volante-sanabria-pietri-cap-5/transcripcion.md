@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/arquitectos-venezola
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arquitectos-venezolanos--Volante--Sanabria--Pietri--Cap-5-e8osuv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/8204703/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-28%2F09d4fb0ba6c3f9ef51eb0d88fef681cc.m4a"
 palabras: 5041
-sha256_transcripcion: "2840903b280fb063358945330db1cdb96cd7559295e61a55833d454712726f99"
+sha256_transcripcion: "2c74b0698165bc27c51eeb7ffa23dbd397132be0041d2e175841a2597e9b3b4d"
 ---
 
 # Arquitectos Venezolanos. Volante, Sanabria, Pietri. Cap 5.
@@ -178,7 +178,7 @@ Es un edificio muy particular, cómo describirlo, pues no hay manera de ignorarl
 
 Lo mismo ocurre con el Edificio Park Avenue en la urbanización Los Palos Grandes, en la avenida Santiago de León, y con el edificio Valencia, en la avenida principal de La Carlota, en el cruce con la Francisco de Miranda. Son edificios que llevan su sello muy particularmente, según los conocedores.
 
-El hotel El Escorial en la calle, el colegio en la urbanización San Antonio, en Sabana Grande. También lo fue, porque esta casa creo que desapareció con el deslave de Vargas, que es la casa del platillo volador en la urbanización Los Corales, en el litoral.
+El hotel El Escorial en la calle del Colegio, en la urbanización San Antonio, en Sabana Grande. También lo fue, porque esta casa creo que desapareció con el deslave de Vargas, que es la casa del platillo volador en la urbanización Los Corales, en el litoral.
 
 Era una casa que imitaba, que recogía, que interpretaba la forma de un platillo volador, al menos tal como se conocían en aquel entonces; estamos hablando de una obra de los años 60. Yo recuerdo de niño haber ido expresamente a ver esta casa porque era algo totalmente inusual que una casa fuese un platillo volador y tenía que ser de Alejandro Pietri.
 

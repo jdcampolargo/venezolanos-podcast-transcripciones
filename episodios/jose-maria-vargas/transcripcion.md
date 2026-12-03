@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/jose-maria-vargas"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Jos-Mara-Vargas-e6el2d"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5771789/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2F903b64250d35001faa90ddfd4e98104c.m4a"
 palabras: 5136
-sha256_transcripcion: "aa24ed8a3da48bbad37ef4229664e2f724bcfd2240fbcbd63b9827e1f5645ca8"
+sha256_transcripcion: "70a86a09d9a5baa5c822fe7770047a1bebab97d9325d9181219c494c314b8501"
 ---
 
 # José María Vargas
@@ -122,7 +122,7 @@ Pero desde el mismo momento en que Vargas asume la presidencia se va creando una
 
 Lo van saboteando hasta que, finalmente, en unas diatribas parlamentarias, Vargas presenta su renuncia el 29 de abril de 1835. No le es aceptada la renuncia, pero esta renuncia fue interpretada por sus adversarios, Mariño y compañía, como una muestra de debilidad. Y es por eso que estructuran lo que se llamó la Revolución de las Reformas, que no es otra cosa que un golpe de Estado contra el doctor Vargas.
 
-¿Quiénes integraban esta supuesta Revolución de las Reformas? Mariño, Diego Ibarra, Luis Perú de la Croix, Pedro Briceño Méndez, José Tadeo Monagas, Tanislado Rendón, Andrés Level de Goda y el famoso Pedro Carujo. El 8 de julio, en Caracas, entra violentamente Carujo a la casa del doctor Vargas y lo detienen.
+¿Quiénes integraban esta supuesta Revolución de las Reformas? Mariño, Diego Ibarra, Luis Perú de la Croix, Pedro Briceño Méndez, José Tadeo Monagas, Estanislao Rendón, Andrés Level de Goda y el famoso Pedro Carujo. El 8 de julio, en Caracas, entra violentamente Carujo a la casa del doctor Vargas y lo detienen.
 
 Y allí se consigue un intercambio de palabras no comprobado, pero que ha pasado a la historia como cierto, en el que supuestamente Carujo le dijo a Vargas: “Doctor Vargas, el mundo es de los valientes”, y Vargas le respondió serenamente: “El mundo es del hombre justo”.
 

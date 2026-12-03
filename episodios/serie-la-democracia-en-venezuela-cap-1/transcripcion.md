@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-la-democracia-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-La-democracia-en-Venezuela--Cap-1-e23qmos"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/70129884/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F70129884%2Fcbf1b42d3a8a384f759c85ea84c9c651.m4a"
 palabras: 5179
-sha256_transcripcion: "31020f1d3656d1bf2a4d0721f8f1dbac6dfb6477a4f2ba9915fd1cd953c89b5e"
+sha256_transcripcion: "b3e15355dc1fce092ada81becfc92a4910bc0dd36ba001a652c4407e2029b5d4"
 ---
 
 # Serie La Democracia en Venezuela. Cap 1.
@@ -40,7 +40,7 @@ En sus orígenes americanos, en los cabildos participaban todos los vecinos cuan
 
 Recordemos, el cabildo es una institución de origen castellano, de la Edad Media. Concentrado en el gobierno urbano y se trasladó a América y aquí experimentó un auge que ya había perdido. Según Pedro Manuel Arcaya Urrutia en su libro El Cabildo de Caracas, dice lo siguiente.
 
-Los orígenes de los cabildos en la península se remontan al fuero del bravo, era el año 821, y en el privilegio de Carlos el Calvo otorgado a la ciudad de Barcelona en el año 844, hasta aquí la cita de Arcaya. Los primeros cabildos venezolanos fueron los de Nueva Cádiz, de Cubagua y Coro, ambos de 1527.
+Los orígenes de los cabildos en la península se remontan al fuero de Bravosera, en el año 821, y en el privilegio de Carlos el Calvo otorgado a la ciudad de Barcelona en el año 844, hasta aquí la cita de Arcaya. Los primeros cabildos venezolanos fueron los de Nueva Cádiz, de Cubagua y Coro, ambos de 1527.
 
 Luego se establecieron junto con la fundación de las ciudades, muchas de ellas creadas desde el epicentro fundacional de El Tocuyo, fundado en 1545. Será desde allí, desde donde salgan las huestes que van a fundar Borburata 1548, Barquisimeto 1552, Valencia 1555, Trujillo 1557, Caracas 1567, Caraballeda 1567 y Carora 1569. No así Mérida y San Cristóbal, que fue la tarea fundacional de los pamploneses.
 
@@ -112,7 +112,7 @@ Fin de la cita. Lo primero: este sesgo confesional en la creación de la Repúbl
 
 Entonces el constituyente no invocó a Cristo como sí lo hace Roscio tanto en el acta de la independencia, como en la primera Constitución Nacional de la República, la aprobada por el Congreso Nacional el 21 de diciembre del 1811, redactada por Francisco Javier Ustáriz y Francisco Isnardi. Lo segundo que debo observar es la expresión provincias unidas de Venezuela, es claramente federal. No podía ser de otra manera, ya que las provincias gozaban de una notable autonomía entre ellas.
 
-Más allá de que a partir de 1777, con la creación de la Capitanía General de Venezuela, se fundara una instancia superior e integradora para cada una de ellas, entre ellas no podía haber preeminencia alguna. De tal modo que el federalismo, como bien lo apuntó el gran historiador caraqueño, Loparra Pérez, forma parte de nuestra tradición histórica provincial y no, como algunos han creído, que el centralismo autoritario es el único sol de nuestro pasado hispánico, el federalismo también.
+Más allá de que a partir de 1777, con la creación de la Capitanía General de Venezuela, se fundara una instancia superior e integradora para cada una de ellas, entre ellas no podía haber preeminencia alguna. De tal modo que el federalismo, como bien lo apuntó el gran historiador Caracciolo Parra Pérez, forma parte de nuestra tradición histórica provincial y no, como algunos han creído, que el centralismo autoritario es el único sol de nuestro pasado hispánico, el federalismo también.
 
 Es fácil inferir que siendo una monarquía el sistema de gobierno que tuvimos durante tres siglos en Venezuela, por supuesto invocando al derecho divino de los reyes, el centralismo autoritario estaba a la orden del día, cuando en verdad los gobernadores de provincia gozaban una significativa autonomía y además estaban obligados a hacer vida política con los cabildos, donde los criollos llevaban la voz cantante y no pocas veces le torcían el brazo al gobernador imponiendo sus criterios. Esto ocurrió y ocurrió muchas veces.
 

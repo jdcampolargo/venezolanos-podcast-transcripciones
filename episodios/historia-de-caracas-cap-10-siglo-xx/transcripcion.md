@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "historia-de-caracas"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-cap-10-siglo-xx"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-10--Siglo-XX-e2s40dv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/95600511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-9%2F391268574-44100-2-5658507e50ceb.m4a"
-palabras: 4926
-sha256_transcripcion: "00aacd001ce7433c333f66ee468e70113e0797179579fc2975d258fd47042782"
+palabras: 4925
+sha256_transcripcion: "ddcd732189ea04961e75144de71fe46d6aa01c1bc19736dfc3a4144d4b6232df"
 ---
 
 # Historia de Caracas. Cap 10. Siglo XX.
@@ -142,7 +142,7 @@ Se pagaron 22 mil bolívares por 10 hectáreas y una vez reunidos entre muchos a
 
 Lo acompañaba el factor esencial para aquel acontecimiento, Gustavo Sanabria, así como el entonces vicepresidente de la República, Juan Vicente Gómez. Quienes formaban la junta directiva del Jockey Club: José Gil Fortoul, Manuel Vicente Lander Gallegos, Celestino Martínez, Diego Guzmán Blanco, Eduardo Sucre, Germán Stelling, Félix Galaviz y Manuel Corao. Bueno, ahí empieza esa gran aventura.
 
-El Hipódromo del Paraíso estuvo en funciones hasta el año 1959, cuando se inauguró el Hipódromo de La Rinconada y el Hipódromo del Paraíso. Sus instalaciones pasaron a ser la sede del Liceo de Aplicación y luego, años después, se construyó el Parque Naciones Unidas. Pero volvamos a 1908, cuando Alejandro y Barrea abre las puertas del Club Paraíso, un club urbano que estaba situado en el Monte de Elena.
+El Hipódromo del Paraíso estuvo en funciones hasta el año 1959, cuando se inauguró el Hipódromo de La Rinconada y el Hipódromo del Paraíso. Sus instalaciones pasaron a ser la sede del Liceo de Aplicación y luego, años después, se construyó el Parque Naciones Unidas. Pero volvamos a 1908, cuando Alejandro Ibarra abre las puertas del Club Paraíso, un club urbano que estaba situado en el Monte de Elena.
 
 Esto está, para que nos ubiquemos, justo enfrente de la Plaza Páez en El Paraíso, justo al lado del Colegio San José de Tarbes. Allí estuvo desde 1908 a 1924, cuando se mudó a la nueva sede diseñada con salones de baile, piscina, canchas de tenis y un diseño arquitectónico de Alfredo Jahn. Y esa sede del Club Paraíso funcionó como Club Paraíso hasta 1969 cuando fue comprada la sede por el Hogar Canario Venezolano.
 

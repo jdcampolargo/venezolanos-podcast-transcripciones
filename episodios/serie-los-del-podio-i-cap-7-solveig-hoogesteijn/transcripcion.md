@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-7--Solveig-Hoogesteijn-e208c8d"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/66383565/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F66383565%2Fadde349812e27091a2bf1e63a7138a39.m4a"
 palabras: 5577
-sha256_transcripcion: "81a297578778c91de87d336b1803a66d2059a48820bd11e480dbb1bb9da74e9c"
+sha256_transcripcion: "70a96ca938473feabd2c1af6e5258d5e8154af05e6f7b5502a465a72904b4bb3"
 ---
 
 # Serie Los del podio I. Cap 7. Solveig Hoogesteijn
@@ -90,7 +90,7 @@ Porque tu primera película me parece que es Puerto Colombia, de 1975; eso es un
 
 Pero aquí en Venezuela me encontré con un grupo maravilloso que lideraban Alfredo Anzola y Juan Santana, que se llamaba Pepeca Cine. Ese es el anterior a Cine 6-8 de Alfredo Anzola, claro. Así es. Y allí había equipos, había un espíritu muy cooperativo, muy horizontal.
 
-Allí conocí a colegas como Jacob Penso, Andrés Agüsti, Mariona Soa... ¿A quién más conocí? Bueno, Alfredo, por supuesto, Olegario Barrera. Era un grupo muy activo y abierto y me dieron mucho apoyo.
+Allí conocí a colegas como Jacob Penso, Andrés Agüsti, Mario Nazoa... ¿A quién más conocí? Bueno, Alfredo, por supuesto, Olegario Barrera. Era un grupo muy activo y abierto y me dieron mucho apoyo.
 
 Con la cámara, ese documental lo hicimos entre cuatro personas, con una en dieciséis milímetros. ¿Qué tal? Y, mal, y después... Con ese trabajo yo logro entrar en la televisión alemana; es un documental de 65 minutos el cual retrata la filosofía de vida y los pescadores de Puerto Colombia. En Choroní, claro, que además es un pueblo bellísimo, bellísimo, y además con mucha personalidad.
 

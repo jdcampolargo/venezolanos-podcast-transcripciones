@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/teresa-carreno"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Teresa-Carreo-e5rq28"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5154312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F09217e5bcebcabcd4d62868cc334687a.m4a"
 palabras: 4926
-sha256_transcripcion: "c703d07269609a31b9a488f6b1a1a4d7f3ceb57e216e3cee3d4b735efa3ada60"
+sha256_transcripcion: "7934d717606c7523914e37e8cb592ffafe069f6e0ccb2540c7390e5fb0cba89b"
 ---
 
 # Teresa Carreño
@@ -70,7 +70,7 @@ Y ese suceso es importante; entonces, cuando la situación de los Carreño mejor
 
 De modo que Teresa Carreño tiene 13 años cuando muere su madre. Su mamá va a morir en París. Y la vida continúa hasta que, teniendo 19 años, en 1872, Teresa decide casarse con quien se ha enamorado, que es un violinista.
 
-Un violinista de apellido Soré, cuyo desempeño musical no es particularmente excepcional y cuya prestancia tampoco lo es, pero ella se enamora de Emil Soré, violinista francés, flaco, un tanto desaliñado, pero ese es el hombre del que se enamora Teresa, y van a tener una hija Emilia. Cuando tienen su hija, la situación económica de la pareja ya no es la mejor. El padre a su vez ha muerto en 1874, cuando Teresa tiene 21 años.
+Un violinista de apellido Soré, cuyo desempeño musical no es particularmente excepcional y cuya prestancia tampoco lo es, pero ella se enamora de Émile Sauret, violinista francés, flaco, un tanto desaliñado, pero ese es el hombre del que se enamora Teresa, y van a tener una hija Emilia. Cuando tienen su hija, la situación económica de la pareja ya no es la mejor. El padre a su vez ha muerto en 1874, cuando Teresa tiene 21 años.
 
 Muere quien fue su maestro y su gran gerente y su gran promotor. Fue un padre que sintió devoción por aquella hija prodigio que tuvo. Muere muy temprano en la vida de ella.
 

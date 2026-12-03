@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/los-del-podio-4-elisa-vegas"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-del-podio-4--Elisa-Vegas-e3phnuh"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/126459281/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-29%2F432867001-44100-2-bfb03ef892a75.m4a"
-palabras: 7020
-sha256_transcripcion: "b88bd0c7925f013b1fa9b2ce0870090ccf61218b5e4e3b1f0fbd5c4cfc9f6f78"
+palabras: 7021
+sha256_transcripcion: "6ec1eee473219a4671a89bed88d975848a08692260dd57f3c84369f2df57f198"
 ---
 
 # Los del podio 4. Elisa Vegas
@@ -26,7 +26,7 @@ En esta cuarta temporada de la serie Los del Podio, hoy tenemos el gusto de tene
 
 Es un placer, muchas gracias, profesora. Encantada, me siento honrada de estar en estos perfiles tuyos. Muchas gracias. Vamos a comenzar por el principio: tú naciste en 1988.
 
-Es correcto. Y eres hija de un melómano, Guillermo Vegas, a quien se le conoce más como Federico Paganins. Entiendo que a tu mamá también le gusta la música, o sea, que tú llegaste a una casa donde estaba claro que, en el 88, estaba sonando un CD que ya no existe.
+Es correcto. Y eres hija de un melómano, Guillermo Vegas, a quien se le conoce más como Federico Pacanins. Entiendo que a tu mamá también le gusta la música, o sea, que tú llegaste a una casa donde estaba claro que, en el 88, estaba sonando un CD que ya no existe.
 
 Claro, bueno, y discos de pasta y también cassettes; tuvimos muchos cassettes también. O sea, que llegaste a una casa donde siempre estaba sonando la música. ¿Cómo fue eso?
 
@@ -108,7 +108,7 @@ Como Sanz y su esposa, María Antonia Palacios. María Antonia Palacios, que la 
 
 Bueno, Elisa, entonces te tenemos ahora graduada de la Central. Terminaste la formación de clarinete. Sí. ¿Cómo es el paso a la dirección de orquesta? ¿Cómo pasó eso? Ya estabas dentro de la Orquesta Gran Mariscal de Ayacucho.
 
-Este paso mío del clarinete a la dirección ocurre antes, en todo este momento. Yo me estoy graduando del clarinete, voy a entrar a la Universidad Central y en el medio está ocurriendo esto. O sea, yo estoy estudiando también en un lugar que se llama Ars Nova, donde complemento mis estudios con la maestra Menoginia Tilano, fabulosa; coloquialmente, las lagunas de la música popular las llenamos allí.
+Este paso mío del clarinete a la dirección ocurre antes, en todo este momento. Yo me estoy graduando del clarinete, voy a entrar a la Universidad Central y en el medio está ocurriendo esto. O sea, yo estoy estudiando también en un lugar que se llama Ars Nova, donde complemento mis estudios con la maestra María Eugenia Atilano, fabulosa; coloquialmente, las lagunas de la música popular las llenamos allí.
 
 Y a mí lo que me pasó es que yo estaba en el IUDEM, que en ese momento se llamaba el Instituto Universitario de Música. Estudiando allá también, entraba a las clases de dirección como oyente, para aprender más desde mi rol como clarinetista. Ah, eras clarinetista. Pero tú entrabas a las clases de dirección. De oyente.
 

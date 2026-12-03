@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "ciencia-medicina-y-educacion-en-venezuela", "p
 url_canonica: "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-imber-mendez-castellanos-beaujon-granier-cap-10"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Mdicos-venezolanos--mber--Mndez-Castellanos--Beaujon--Granier--Cap-10-e8amab"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7739147/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2Fdce2876d89bea63b302c51c34559e234.m4a"
-palabras: 4491
-sha256_transcripcion: "90034efa007be6d23c625bf63a60b3355b3444f9c329a44fe40d63109170f773"
+palabras: 4492
+sha256_transcripcion: "6710700a5c474112557bf6bb9804393e5fe54c52296311a9a9da82ac433895f1"
 ---
 
 # Médicos Venezolanos. Ímber, Méndez Castellanos, Beaujon, Granier. Cap 10
@@ -46,7 +46,7 @@ De hecho, por ejemplo, en el momento de su muerte, María Teresa Castillo dijo e
 
 Y bueno, además goza ese hecho histórico de ser primera mujer egresada en la Facultad de Medicina de la Universidad Central de Venezuela. Yo me imagino lo complejo que ha debido ser ir durante cinco, seis años a clase y ser la única mujer en el salón. Realmente esto se dice fácilmente pero no es así, coser y cantar. Y ella se sobrepuso a todas esas circunstancias y alcanzó el título universitario y tuvo la suerte de que se le fueran abriendo las puertas con base en su talento, en su profesión, en su calidad humana. De modo que esta fue la vida y la obra muy sucinta de Lía Ímber de Coronil en el área de su especialidad médica, la pediatría y la puericultura, y lo que pudo hacer a través de instituciones públicas, privadas, en Venezuela para el mejoramiento de nuestra infancia. Vale.
 
-En la próxima parte del programa continuamos con otros médicos venezolanos. Ya regresamos. Vamos a hablar ahora de otro distinguido médico venezolano que nació en 1914 y falleció en 1990, a la edad de 76 años. Me refiero a Óscar Boyón Gratterol, nacido en Coro, estado Falcón, el 8 de septiembre de 1914 y hijo también del doctor José Dolores Boyón, médico a su vez, y de doña Clara Aurora Gratterol.
+En la próxima parte del programa continuamos con otros médicos venezolanos. Ya regresamos. Vamos a hablar ahora de otro distinguido médico venezolano que nació en 1914 y falleció en 1990, a la edad de 76 años. Me refiero a Óscar Beaujón Graterol, nacido en Coro, estado Falcón, el 8 de septiembre de 1914 y hijo también del doctor José Dolores Beaujón, médico a su vez, y de doña Clara Aurora Graterol.
 
 El doctor Óscar Boyón ingresó a la Universidad Central de Venezuela para estudiar medicina en 1932 y recibe el título de doctor en Ciencias Médicas en 1938 con la tesis doctoral "Extracción intracapsular de catarata", en el Hospital Vargas. Fue a su vez profesor de anatomía humana, de técnica anatómica y patología quirúrgica. Fue jefe de cátedra de Anatomía en la Facultad de Odontología de la Universidad Central de Venezuela y profesor de anatomía del ojo y sus anexos y de patología ocular en el primer curso de posgrado de oftalmología de la UCV.
 
@@ -72,7 +72,7 @@ Examinemos ahora la vida y obra del doctor Hernán Méndez Castellano, nacido en
 
 El posgrado lo hace en Kinderspital Zúrich, Suiza, en 1949 y 1950. Es de los pocos, todos los médicos que hemos visto a lo largo de estos 10 programas, que hace un posgrado en Suiza, yo no recuerdo ningún otro. También está en París, como la inmensa mayoría, está en París en el Centro Internacional de la Infancia, allí va a estar en el año 56 especializándose, pero también va a estar en Puerto Rico trabajando en el Hospital Infantil de Puerto Rico, en el Servicio de Bienestar Infantil de Policía Juvenil y de Educación de la Comunidad en el año 58. Y también lo vamos a tener en el Hospital Infantil de México, de modo que tuvo oportunidades importantes para trabajar y formarse en distintos lugares a Venezuela y muy variados, porque estamos hablando de México, de Puerto Rico, París, Zúrich, Suiza.
 
-Tengo que una formación poliédrica, muy completa. Llegó a ser profesor titular de la Universidad Central de Venezuela en la Facultad de Medicina, en la Cátedra Clínica de Pediatría y Puericultura. Hablando del pediatra, bien, y fue electo para el puesto 44 como miembro correspondiente nacional por el Distrito Federal en 1955 de la Academia Nacional de Medicina, donde luego se va a incorporar como individuo de número en mayo de 1997 y se va a incorporar con un trabajo titulado "Ecosistema de la salud, morbilidad y mortalidad según estratos".
+De modo que una formación poliédrica, muy completa. Llegó a ser profesor titular de la Universidad Central de Venezuela en la Facultad de Medicina, en la Cátedra Clínica de Pediatría y Puericultura. Hablando del pediatra, bien, y fue electo para el puesto 44 como miembro correspondiente nacional por el Distrito Federal en 1955 de la Academia Nacional de Medicina, donde luego se va a incorporar como individuo de número en mayo de 1997 y se va a incorporar con un trabajo titulado "Ecosistema de la salud, morbilidad y mortalidad según estratos".
 
 En la próxima parte del programa vamos a seguir viendo esta hoja de vida extraordinaria del doctor Hernán Méndez Castellano. Ya regresamos.
 

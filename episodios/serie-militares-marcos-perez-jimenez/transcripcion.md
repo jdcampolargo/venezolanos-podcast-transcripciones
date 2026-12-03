@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-marc
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Marcos-Prez-Jimnez-e1bcki3"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/44503043/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-12-08%2F7b27a2cfdd96eb91304683da268d4d0a.m4a"
 palabras: 5225
-sha256_transcripcion: "a6144d986cb34d24fde9ab62422bfc8718f02b6879951dcabae6ec2202ab13e6"
+sha256_transcripcion: "41b12db33abc93c1b23bdc3d57ba768c4fb9c27152d3fc8d3bf9769c13f45ca7"
 ---
 
 # Serie Militares. Marcos Pérez Jiménez
@@ -32,7 +32,7 @@ Esto es importante: allí va a estar poco tiempo, pero allí va a tener contacto
 
 Allí dicen sus biógrafos, entre quienes está Carlos Aráiz Gómez, que Pérez Jiménez entró en contacto con muchos otros militares de América Latina y fue formándose una suerte de red; hoy en día dirían un network o una suerte de red entre militares jóvenes en América Latina, con criterios, vamos a decir, desarrollistas, que le asignaban un papel protagónico a las Fuerzas Armadas en sus países. Había una suerte de orgullo particular por la pertenencia a las Fuerzas Armadas y se cultivaba muy particularmente en esa Escuela de Chorrillos en Perú. Cuando él regresa en 1943 ya ha estado dos veces formándose, completando su formación en Perú, y en 1943 vamos a tenerlo en Caracas.
 
-Y en 1945 es cuando crea la UPM, Unión Patriótica Militar. ¿Qué era esta organización? Era una organización de oficiales jóvenes dentro del Ejército venezolano descontentos con las Fuerzas Armadas que tenían un proyecto de poder propio, y en la que formaban parte, además de Pérez Jiménez, y la capitaneaba Mario Vargas, Edicto Ramírez, Martín Márquez Añez, Óscar Tamayo Suárez y Julio César Vargas. Esa Unión Patriótica Militar va a ser importante por lo que veremos luego en relación con el golpe del 18 de octubre de 1945.
+Y en 1945 es cuando crea la UPM, Unión Patriótica Militar. ¿Qué era esta organización? Era una organización de oficiales jóvenes dentro del Ejército venezolano descontentos con las Fuerzas Armadas que tenían un proyecto de poder propio, y en la que formaban parte, además de Pérez Jiménez, y la capitaneaba Mario Vargas, Edito Ramírez, Martín Márquez Añez, Óscar Tamayo Suárez y Julio César Vargas. Esa Unión Patriótica Militar va a ser importante por lo que veremos luego en relación con el golpe del 18 de octubre de 1945.
 
 Antes señalemos que Marcos Pérez Jiménez se va a casar con Flor Chalbaud, era hija de un general muy prestigioso que era el general Chalbaud Cardona. Él se va a casar con ella en 1945; era frecuente que oficiales se casaran con hijas de otros oficiales dentro del estamento militar, esto era una suerte de ascenso paralelo. Casarse con la hija del general Chalbaud Cardona no eran conchas de ajo: era entrar por las puertas grandes en esa sociedad militar que se había formado en Venezuela y que formaba parte, valga la redundancia, de lo natural dentro de las sociedades profesionales donde se crean unas élites, unas familias preponderantes. El prestigio a esas familias preponderantes viene dado por los desempeños de los generales o almirantes que formaban parte de esa familia, de modo que no tenía nada extraño que eso hubiese ocurrido así.
 

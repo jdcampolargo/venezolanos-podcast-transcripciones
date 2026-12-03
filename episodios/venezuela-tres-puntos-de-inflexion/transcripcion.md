@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-tres-punto
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-tres-puntos-de-inflexin-e3s736l"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/129256085/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485377-44100-2-49f0eeb50e467.m4a"
 palabras: 4954
-sha256_transcripcion: "7a9e27c7e4a252b02d8ba9a28eb4fcd5ed927181224bbc48734a0646bad43e74"
+sha256_transcripcion: "d62a9ac538fadbe01f53c32974b6c540e2f30d06c02a84b5656fe84d0b094640"
 ---
 
 # Venezuela: tres puntos de inflexión
@@ -62,7 +62,7 @@ Advertida de la realidad petrolera nacional, la Standard Oil de la familia Rocke
 
 Vamos a una pausa y regresamos con este primer punto de inflexión. En breve continúa Venezolanos; somos Unión Radio Cultural.
 
-Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarais@hotmail.com. Somos Unión Radio Cultural.
+Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Somos Unión Radio Cultural.
 
 Estamos de regreso con Venezolanos. Somos Unión Radio Cultural. Comenzamos con este primer punto de inflexión en el desarrollo de Venezuela, referido a la industria petrolera.
 
@@ -148,7 +148,7 @@ En la última parte del programa veremos algunas conclusiones sobre estos tres p
 
 Ya regresamos. En breve continúa Venezolanos; somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural.
 
-Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarais@hotmail.com. Somos Unión Radio Cultural.
+Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Somos Unión Radio Cultural.
 
 Estamos de regreso con Venezolanos. Somos Unión Radio Cultural. Estos tres momentos, puntos de inflexión, coyunturas, hitos que hemos venido trabajando a lo largo del programa, apuntan a un objetivo pendiente: industrializar al país.
 

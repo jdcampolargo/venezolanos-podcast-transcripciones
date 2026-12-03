@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/el-recuerdo-de-venec
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-recuerdo-de-Venecia-e3s73j5"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/129256485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485878-44100-2-d6cd1462f4d47.m4a"
 palabras: 5072
-sha256_transcripcion: "3e9a6a9a59d7bd4176d8f5a7a25efa230a2bf5cd9ac913ab8d43052f653b9b53"
+sha256_transcripcion: "14b5746f60debb078e9c5fb63bd8adc3894e8aaf6115dd55bd257d478db3c636"
 ---
 
 # El recuerdo de Venecia
@@ -118,7 +118,7 @@ Y la historia nos enseña que las uniones alrededor de un programa son trabajosa
 
 Eso es lo que nos demuestra la historia muy, muy claramente. La segunda mitad del siglo XIX nos ofrece disparidades exóticas. Por una parte, el interior del país sigue fraccionado por los partidos y sus respectivos caudillos y, por la otra, Caracas es objeto de los afanes modernizadores del general Guzmán Blanco a partir de 1870, empeñado a toda costa en hacer de la capital un remedo de París.
 
-Como vemos, otra vez se nos quiere hacer emulación de algo. Ya no es París, ahora es París, la ciudad que hipnotizó al hijo de Antonio Leocadio Guzmán. Bueno, y con todo lo paródico que puede ser Guzmán Blanco, todo lo paródico que puede resultar su afrancesamiento, lo cierto es que su fuerza modernizadora fue beneficiosa para la nación, sobre todo en materia educativa y cultural.
+Como vemos, otra vez se nos quiere hacer emulación de algo. Ya no es Venecia, ahora es París, la ciudad que hipnotizó al hijo de Antonio Leocadio Guzmán. Bueno, y con todo lo paródico que puede ser Guzmán Blanco, todo lo paródico que puede resultar su afrancesamiento, lo cierto es que su fuerza modernizadora fue beneficiosa para la nación, sobre todo en materia educativa y cultural.
 
 Y la discreta monumentalidad de la capital se le debe al furor guzmancista, y así como esta, hay otras deudas con el general Guzmán Blanco. Al margen del balance que puede hacerse de su gestión, queda claro que su paso por el poder hizo evidentísimo el abismo entre la modernidad europea y nuestra condición periférica. Su obra cosmopolita ponía de manifiesto la distancia entre la realidad venezolana y el presente europeo.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/arquitectos-venezola
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arquitectos-venezolanos--Cap-10-y-ltimo--Benacerraf--Gmez-de-Llarena--Tenreiro-e9fr6e"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/8956558/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-04%2F6545acfa22b77d27f767fdc447124093.m4a"
 palabras: 5095
-sha256_transcripcion: "7d80c3ab1ff47aee3a58bf417c5663b64dd0b4008b48f2773410eef2ff2fc5d5"
+sha256_transcripcion: "2bf57799ed0e2fc1a64f105be23fdc303a92570c622fd2a1401e8340ccdf32fb"
 ---
 
 # Arquitectos Venezolanos. Cap 10 y último. Benacerraf, Gómez de Llarena, Tenreiro.
@@ -28,7 +28,7 @@ Es una historia larga con muchas realizaciones, realmente con mucha, mucha reali
 
 Fue amigo personal de Calder, de Miró, fue discípulo de Herbert Read y amigo personal de Elia Kazan y de T. S. Eliot, según nos informa Niño Araque en su entrada sobre Benacerraf. Por cierto, Moisés Benacerraf es hermano de Margot Benacerraf, esa gran cineasta venezolana autora de la película sobre Reverón y la de Araya, que son unos clásicos de la filmografía nacional. Va a fundar un taller de arquitectura Guinand-Benacerraf con Carlos Guinand. De ese período van a ser los edificios, a ver, que por cierto están en pie las residencias Montserrat en Altamira Sur.
 
-Eso está en la esquina sur, al lado de una de las entradas del metro; allí estuvo durante años la autoescuela Rossini y hace pocos años estuvo un tiempo la librería Lugar Común, en el edificio al lado. Esa es una edición muy particular; también de estos tiempos son el edificio de Seguros Caracas del Bancounión en la sucursal del este, el edificio de los Cauchos General y la capilla del colegio La Salle. Esa se ve muy claramente desde la Cota Mil, y es un edificio imponente y hermoso.
+Eso está en la esquina sur, al lado de una de las entradas del metro; allí estuvo durante años la autoescuela Rossini y hace pocos años estuvo un tiempo la librería Lugar Común, en el edificio al lado. Ese es un edificio muy particular; también de estos tiempos son el edificio de Seguros Caracas del Bancounión en la sucursal del este, el edificio de los Cauchos General y la capilla del colegio La Salle. Esa se ve muy claramente desde la Cota Mil, y es un edificio imponente y hermoso.
 
 Seguramente muy poca gente sabe que es arquitectura de Moisés Benacerraf. También el edificio de la Gran Avenida, bueno, ya inexistente. Fue un edificio bastante apaisado; yo lo recuerdo, a lo sumo tenía dos pisos y tenía un estacionamiento. Fue un edificio clásico que comenzó a girar en su actividad comercial alrededor, prosperaba la Gran Avenida.
 

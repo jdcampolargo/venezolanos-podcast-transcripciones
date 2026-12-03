@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela", "independ
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-francisco-de-miranda-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Francisco-de-Miranda--Cap-2-esobf6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/29158310/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-03-16%2F5590f029a2595ef4f6d3c656d8f9d59a.m4a"
-palabras: 5569
-sha256_transcripcion: "972e5ddaacc0c7d135928b8f5928a704b80199e114a850e0561cc14fefd450f4"
+palabras: 5570
+sha256_transcripcion: "83b4a223026047bad457ec9df101b6b5eeb21bbfdcea66b4cf26025a25ceab10"
 ---
 
 # Serie Militares. Francisco de Miranda. Cap 2.
@@ -120,7 +120,7 @@ El 3 de mayo está en Valencia, el 12 de junio está en Huayca y el 18 llega a M
 
 Y este es un tema importante en las discusiones de los conocedores de estrategias militares, por qué Miranda hizo eso, etcétera. El 30 de junio los presidiarios españoles realistas del Castillo de Puerto Cabello se han apoderado del castillo. El jefe de la plaza es el coronel Bolívar y Bolívar le escribe desesperado a Miranda. Bolívar y su plana mayor se embarcan en el bergantín Celoso, con rumbo de La Guaira, para salvarse.
 
-Lo que ha pasado en Puerto Cabello, una vez que la plaza se ha perdido, por supuesto, Miranda no tiene cómo respaldarlos. Entonces esto trajo un desánimo en las fuerzas patriotas que las dejaron prácticamente de brazos caídos y Miranda optó por firmar una capitulación, un armisticio con Monteverde. Y el 16 de julio comisiona a José de Zata Ibusi y a Manuela Aldao para que negocien con los enviados de Monteverde una capitulación.
+Lo que ha pasado en Puerto Cabello, una vez que la plaza se ha perdido, por supuesto, Miranda no tiene cómo respaldarlos. Entonces esto trajo un desánimo en las fuerzas patriotas que las dejaron prácticamente de brazos caídos y Miranda optó por firmar una capitulación, un armisticio con Monteverde. Y el 16 de julio comisiona a José de Sata y Bussy y a Manuel Aldao para que negocien con los enviados de Monteverde una capitulación.
 
 Y estas noticias van a contribuir todavía más por las deserciones de los patriotas; al desertarse pasaban al ejército enemigo, de modo que Monteverde seguía engrosando su tropa. El 24 de julio Miranda vuelve a ofrecer capitulaciones, esta vez lo hace a través del marqués de Casalión y se logran firmar. El 29 de julio Monteverde entra a Antímano, de modo que la ocupación de Caracas era inminente.
 

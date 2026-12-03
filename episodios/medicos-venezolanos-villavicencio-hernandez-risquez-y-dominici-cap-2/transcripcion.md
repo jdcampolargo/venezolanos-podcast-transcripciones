@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Mdicos-venezolanos--Villavicencio--Hernndez--Rsquez-y-Dominici--Cap-2-e7vf4p"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7371353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F17f34aca882ab3b8c9fededa36dfec93.m4a"
 palabras: 4425
-sha256_transcripcion: "e242b524ebb50818369c0f56099e4bef0638880aeea312f4f5ca245daf71414f"
+sha256_transcripcion: "ab359d583edf86971a830ba6aa111d3d47e5a770146a2bb22b80bb91fea695c4"
 ---
 
 # Médicos Venezolanos. Villavicencio, Hernández, Rísquez y Dominici. Cap 2
@@ -60,7 +60,7 @@ Un espacio propicio, y durante el período de independencia más allá de eso fu
 
 Y fíjense ustedes que un masón como Antonio Guzmán Blanco construye el templo masónico que ahí está en pie. Y también lo fue Rafael Villavicencio, pero lo distingue es haber sido junto con Ernst el introductor del positivismo en Venezuela, que fue importante no solo para los estudios médicos, sino para los estudios de derecho en aquel tiempo. Para la literatura en aquel tiempo, para quienes se dedicaban a la historia de aquella época.
 
-Fue toda una corriente filosófica, política y científica que tuvo tal irradiación que pudiéramos decir que fue un acontecimiento cultural que se extendió en el tiempo. Recordemos que muchos de los ministros y embajadores de Juan Vicente Gómez eran positivistas que se habían formado a la vera de estos dos grandes maestros. Me refiero a Arkayas, Sumeta, José Gilford Tull, etcétera.
+Fue toda una corriente filosófica, política y científica que tuvo tal irradiación que pudiéramos decir que fue un acontecimiento cultural que se extendió en el tiempo. Recordemos que muchos de los ministros y embajadores de Juan Vicente Gómez eran positivistas que se habían formado a la vera de estos dos grandes maestros. Me refiero a Arcaya, Zumeta, José Gil Fortoul, etcétera.
 
 En la próxima parte del programa veremos otro gran médico venezolano. Ya regresamos.
 
@@ -70,7 +70,7 @@ Pero sí porque me voy a referir a José Gregorio Hernández, médico fundamenta
 
 También conocido como el médico de los pobres. Bueno, José Gregorio Hernández se gradúa en la Universidad Central de Venezuela en 1888, tiene 24 años. Y muy pronto consigue una beca para hacer un posgrado en París. En el siglo XIX, el sol, la estrella y el foco de atención de la medicina era París.
 
-Esto por supuesto hoy en día ha cambiado mucho, pero durante buena parte del siglo XIX y en su totalidad fue así, y allá va a estar en París haciendo un posgrado entre 1889 y 1891. Va a estudiar en Francia microscopía, embriología e histología. Todo esto lo hace con el maestro Mathias Duval, y va a estudiar fisiología con Charles Riedier, quien si mi memoria no falla llegó a ganar el premio Nobel de Medicina.
+Esto por supuesto hoy en día ha cambiado mucho, pero durante buena parte del siglo XIX y en su totalidad fue así, y allá va a estar en París haciendo un posgrado entre 1889 y 1891. Va a estudiar en Francia microscopía, embriología e histología. Todo esto lo hace con el maestro Mathias Duval, y va a estudiar fisiología con Charles Richet, quien si mi memoria no falla llegó a ganar el premio Nobel de Medicina.
 
 También va a estudiar allá bacteriología con Isidor Straus. De modo que esta nómina nos habla de unos profesores del primer orden en el mundo más desarrollado de la medicina de entonces, que es París. Y finalmente, después de dos años becado, regresa.
 

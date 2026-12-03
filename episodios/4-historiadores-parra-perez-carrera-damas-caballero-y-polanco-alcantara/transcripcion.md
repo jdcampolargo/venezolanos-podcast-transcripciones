@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/4-historiadores-parra-perez-carrera-damas-caballero-y-polanco-alcantara"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/4-historiadores--Parra-Prez--Carrera-Damas--Caballero-y-Polanco-Alcntara-e7sa25"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7267845/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Ff9115b7798c8504f60b603947630607d.m4a"
-palabras: 4529
-sha256_transcripcion: "92f2ee617fd0576538a691ce6a5014e94ece7e243d3e7dbb73a1739cc9548250"
+palabras: 4530
+sha256_transcripcion: "1ad906752b299e0ab42a3f63aeadcdb4f9ed90640a1a9cfa4ade6af944f25c13"
 ---
 
 # 4 historiadores. Parra Pérez, Carrera Damas, Caballero y Polanco Alcántara.
@@ -62,7 +62,7 @@ Por ejemplo, dice lo siguiente: "Con todo el respeto que le tengo en otros aspec
 
 Duro, muy duro, el juicio que tiene Carrera sobre Uslar, muy discutible, pero muy interesante también. Y tiene una opinión sobre Ramón Escobar Salom que prefiero que ustedes la busquen directamente en el libro. Lo mismo prefiero que lo busquen directamente en este libro, lo que piensa el profesor Carrera sobre Edmundo Chirinos, de modo que las opiniones aquí son claras, contundentes, sin remilgos de ninguna especie y estas opiniones sobre personas tienen el valor de ser dichas libremente sin que medie la hipocresía, pero no son más importantes estas opiniones que los análisis históricos que Carrera logra expresar con claridad.
 
-En el fondo, el libro puede ser leído como una interpretación del país, de sus causas y su destino. Y en un momento dado al libro un giro al que lo conducen las preguntas pertinentes y precisas de Ramón Hernández, el propio Carrera se formula una pregunta y alguna respuesta. Voy a citarles este párrafo, dice Carrera: "¿Qué régimen socialista ha logrado crear riqueza? ¿Cuál de todos, incluido el nazismo o el fascismo, ha logrado crear la riqueza requerida para resolver los problemas de la sociedad?" Y él mismo se responde: "Los únicos que lo han hecho son los regímenes en los que la socialdemocracia ha logrado establecer un puente entre un propósito social y un esquema de producción de riqueza que no es socialista".
+En el fondo, el libro puede ser leído como una interpretación del país, de sus causas y su destino. Y en un momento dado del libro, en un giro al que lo conducen las preguntas pertinentes y precisas de Ramón Hernández, el propio Carrera se formula una pregunta y alguna respuesta. Voy a citarles este párrafo, dice Carrera: "¿Qué régimen socialista ha logrado crear riqueza? ¿Cuál de todos, incluido el nazismo o el fascismo, ha logrado crear la riqueza requerida para resolver los problemas de la sociedad?" Y él mismo se responde: "Los únicos que lo han hecho son los regímenes en los que la socialdemocracia ha logrado establecer un puente entre un propósito social y un esquema de producción de riqueza que no es socialista".
 
 Fin de la cita. Interesante cómo Carrera aboga claramente por la socialdemocracia en este párrafo donde se pregunta y responde. Muchas respuestas son como esta, es una de las virtudes del libro, que en la respuesta también hay preguntas.
 
@@ -102,7 +102,7 @@ De modo que en el mundo académico se desempeñó entre ellas donde fue reconoci
 
 Digamos que tuvo una tenacidad particular para biografiar el periplo de nuestros próceres, pero antes del periplo de nuestros próceres Polanco se fue ejercitando en las labores del investigador. Hay unos primeros trabajos que no son grandes biografías, pero sí son las primeras aproximaciones biográficas de Polanco. Esos trabajos son los que escribió sobre José Gil Fortoul, sobre Caracciolo Parra Pérez, sobre Caracciolo Parra León y sobre Pedro Emilio Coll, caso curioso, un escritor con una obra muy exigua pero que despertó muchas simpatías en Venezuela de su tiempo.
 
-Antes había publicado el propio Polanco un ensayo breve en 1970 y se titula Seis ciclos en dos ciclos de historia venezolana. Ese trabajo lo continúa otro que se titula Perspectiva histórica de Venezuela en 1974 y después viene una brevísima historia de Caracas en 1983. Fíjense que en sus primeros trabajos hay unos ensayos biográficos y hay estos ensayos breves en los que él va ya bordeando el tema de la investigación histórica, va adentrándose en lo que va a ser su gran proyecto, son las biografías. Esto lo veremos en la última parte del programa. Ya regresamos.
+Antes había publicado el propio Polanco un ensayo breve en 1970 y se titula Seis ciclos en dos siglos de historia venezolana. Ese trabajo lo continúa otro que se titula Perspectiva histórica de Venezuela en 1974 y después viene una brevísima historia de Caracas en 1983. Fíjense que en sus primeros trabajos hay unos ensayos biográficos y hay estos ensayos breves en los que él va ya bordeando el tema de la investigación histórica, va adentrándose en lo que va a ser su gran proyecto, son las biografías. Esto lo veremos en la última parte del programa. Ya regresamos.
 
 Decíamos en la parte anterior del programa que Tomás Polanco Alcántara va publicando una tras otra sus biografías. Vamos a tener la de Eleazar López Contreras en 1985, la de Juan Vicente Gómez en 1990, la de Antonio Guzmán Blanco en 1992, la de Simón Bolívar en 1994, la de Francisco de Miranda en 1997 y la de José Antonio Páez en el año 2000. Un trabajo incesante, valioso, entre la publicación de López Contreras, el año 85, y la de Páez del 2000, pues hay quince años de trabajo incesante prácticamente dedicado, yo diría, que casi en exclusividad a esa labor.
 

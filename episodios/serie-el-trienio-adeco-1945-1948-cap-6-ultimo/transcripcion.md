@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-el-trienio-ade
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-El-trienio-adeco-1945-1948--Cap-6-ltimo-e35g2ib"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/105433099/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-13%2F403824093-44100-2-e49f332aa2718.m4a"
 palabras: 5246
-sha256_transcripcion: "5c4cf588fd8ce76ed1a78b4fd12cf8a69c048835899aab811319eab7a7b57f4b"
+sha256_transcripcion: "92fed1e6a90a5a44ddf307cee2ee1a943ab164ef6cbae952179ef5bfcfcea707"
 ---
 
 # Serie El Trienio Adeco (1945-1948). Cap 6 (último)
@@ -68,7 +68,7 @@ Pero ¿deber encomendado por quién, cuándo o cómo?, podría preguntarse cualq
 
 Bueno, aquí surge por primera vez esta proposición, y han pasado dos días. Conviene recordar que habla Delgado Chalbaud, no sus compañeros de la Junta Militar, quienes en verdad con el tiempo se demostró que no estuvieron de acuerdo con esta posición del presidente Delgado. El 27 de enero de 1949, los tres integrantes de la Junta Militar dan a conocer un texto amplio y detallado que por otra parte no añade aspectos de importancia a lo ya dicho. Lo mismo ocurre con el Saludo de Fin de Año a la Nación del presidente Delgado Chalbaud y una entrevista por escrito, sostenida entre la Junta Militar y el corresponsal de la revista Tiempo de México.
 
-Lo que sí merece atención es el Memorándum del 3 de diciembre de 1948, muy secreto, que envía el embajador Donnelly a los Estados Unidos de Norteamérica de una entrevista que él sostiene con Delgado Chalbaud, por solicitud personal del propio presidente de la Junta Militar. ¿Qué dice allí Donnelly? Le dice Delgado a Donnelly que el propósito era apoderarse del ejército, organizar sus propias fuerzas armadas e imponer un gobierno tipo marxista en Venezuela. Bueno, esto no lo dijo en público; nunca se lo dijo a Donnelly, bien porque lo consideraba imprudente o bien porque se lo estaba diciendo a la única persona indicada para decírselo, el embajador de los Estados Unidos.
+Lo que sí merece atención es el Memorándum del 3 de diciembre de 1948, muy secreto, que envía el embajador Donnelly a los Estados Unidos de Norteamérica de una entrevista que él sostiene con Delgado Chalbaud, por solicitud personal del propio presidente de la Junta Militar. ¿Qué dice allí Donnelly? Le dice Delgado a Donnelly que el propósito era apoderarse del ejército, organizar sus propias fuerzas armadas e imponer un gobierno tipo marxista en Venezuela. Bueno, esto no lo dijo en público nunca. Se lo dijo a Donnelly, bien porque lo consideraba imprudente o bien porque se lo estaba diciendo a la única persona indicada para decírselo, el embajador de los Estados Unidos.
 
 Sigue diciendo Donnelly: afirmó Delgado que el Ejército no había hecho demandas políticas a Gallegos, pero que sí había solicitado varios cambios para lograr un sistema de gobierno más democrático y representativo. Bueno, si el pliego de peticiones redactado por Pérez Jiménez y presentado por Delgado a Gallegos no son demandas políticas, bueno, ya uno sabe de qué está hablando el comandante Delgado Chalbaud; incurren en muchas contradicciones. Y luego señala la celebración del 18 de octubre en el mitin del Silencio como el punto de inflexión que causó un malestar muy grande en las Fuerzas Armadas, como si la asistencia de Gallegos hubiese sido interpretada como una opción del presidente por AD y no por los militares.
 

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "arquitectura-e-infraestructura-en-venezuela", 
 url_canonica: "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-cap-7-tabora-stoddart-y-legorburu"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arquitectos-Venezolanos---Cap-7---Tbora--Stoddart-y-Legrburu-e9fnke"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/8952910/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-04%2Fa67ccf797038b0fedfa82638dbcfbac7.m4a"
-palabras: 5054
-sha256_transcripcion: "632c79ddf8ecbf1e446fdb8459643aeae14910311f5bc3e0df4efc568c760aab"
+palabras: 5055
+sha256_transcripcion: "006e9cd731c3198f7d74edacaf1ae475b8f0f9fe13ab3fd86b6157ad422bc31f"
 ---
 
 # Arquitectos Venezolanos . Cap 7 . Tábora, Stoddart y Legórburu.
@@ -58,11 +58,11 @@ Y también hicieron paisajismo en plazas: la Plaza de la Independencia en Puerto
 
 Hay que añadir también en el Zulia el paisajismo de la Universidad Rafael Urdaneta, URU, en Maracaibo, y en Caracas la Plaza del Rectorado de la Universidad Simón Bolívar, que es verdaderamente una belleza. También intervenciones en urbanizaciones como la Organización La Alameda en Caracas y la Organización Lomas de Vallarrida también, el proyecto urbanístico y la planificación ambiental para el parcelamiento de La Carolina en Río Chico. Bueno, como ustedes verán, son muchas y el acondicionamiento ambiental en instituciones, en edificios. Está lo de INTEVEP que ya señalamos, en el Banco Central de Venezuela hicieron intervención, en el Banco de Maracaibo, la sede principal.
 
-En el Centro Polar en Caracas y en el Centro Médico Docente La Trinidad. El Instituto Venezolano de los Seguros Sociales en la sede principal, Ministerio de Defensa en Caracas. En Maraven, el edificio administrativo de Lagunillas, en Lagoven, el centro de control en Amuay, donde está la refinería. En la Escuela Industrial de Maracaibo y en las Escuelas de Artesanías de San Félix y en las escuelas de Minas de Maracaibo e Instituto de Obras Sanitarias Helinos de Valencia. Es una lista muy larga, en el Museo Jesús Soto de Ciudad Bolívar hicieron intervención paisajística, en el Complejo Cultural y la I Feria Internacional de Valencia también intervinieron.
+En el Centro Polar en Caracas y en el Centro Médico Docente La Trinidad. El Instituto Venezolano de los Seguros Sociales en la sede principal, Ministerio de Defensa en Caracas. En Maraven, el edificio administrativo de Lagunillas, en Lagoven, el centro de control en Amuay, donde está la refinería. En la Escuela Industrial de Maracaibo y en las Escuelas de Artesanías de San Félix y en las escuelas de Minas de Maracaibo e Instituto de Obras Sanitarias, el INOS de Valencia. Es una lista muy larga, en el Museo Jesús Soto de Ciudad Bolívar hicieron intervención paisajística, en el Complejo Cultural y la I Feria Internacional de Valencia también intervinieron.
 
 En muchos hoteles: el Hotel Arauca en San Fernando de Apure, El Jirajara en Barquisimeto, El Holiday Inn en Caracas, El Holiday Inn Maracaibo y el Holiday Inn Margarita. Hoy en día estos hoteles han cambiado de cadena, estamos hablando del Holiday Inn de Caracas, es el Hotel del Paseo Las Mercedes. El Jirajara en Barquisimeto sigue siendo el mismo, el Hotel Caracas Hilton, hoy en día Alba Caracas. En el Hotel Meliá Caracas también y en el Meliá Caribe que está en recuperación, eso es al lado del Macuto Sheraton de Caraballeda.
 
-El Hotel Cumanagoto en Cumaná, el Intercontinental de Valencia que hoy en día es de otra cadena, creo que Venetur. En el propio Hotel Macuto Sheraton, al año 63 hicieron el paisajismo, fue uno de sus primeros trabajos en Venezuela más allá del Parque del Este. También la lista de clubes es interesante, todo lo que han hecho. Hicieron en Pueblo Viejo, esto es el Morro de Puerto La Cruz, y la isla de Italcala hicieron ellos. Hicieron el paisajismo del Monte Claro Country Club en las afueras de Caracas.
+El Hotel Cumanagoto en Cumaná, el Intercontinental de Valencia que hoy en día es de otra cadena, creo que Venetur. En el propio Hotel Macuto Sheraton, al año 63 hicieron el paisajismo, fue uno de sus primeros trabajos en Venezuela más allá del Parque del Este. También la lista de clubes es interesante, todo lo que han hecho. Hicieron en Pueblo Viejo, esto es el Morro de Puerto La Cruz, la isla de Ítaca la hicieron ellos. Hicieron el paisajismo del Monte Claro Country Club en las afueras de Caracas.
 
 Esto es un club que tiene unas 102 hectáreas, El Dorado Country Club en Paracotos también es más pequeño pero también fue hecho por ellos. En el club El Almendrón, en Barlovento. En el Club Camurí Mar, en el litoral aquí y en el estado Vargas. En el Caracas Sport Club y en el Club Sheraton del Hotel Sheraton también hicieron. Ah, y por supuesto el emblemático club náutico de Maracaibo, hicieron el paisajismo.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-III--Javier-Vidal--Cap-5-e2j3nja"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/86154282/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-4-1%2F376154946-44100-2-151838f7fe903.m4a"
 palabras: 6525
-sha256_transcripcion: "ec62e32ba37aeac4389a16833b41cc77c720638b456ef06973806048b3d2307f"
+sha256_transcripcion: "95c26c671809516265e63e107d71ac19e85ed89406435e576b03a9ade8910384"
 ---
 
 # Serie Los del podio III. Javier Vidal. Cap 5.
@@ -86,17 +86,17 @@ En ese momento, bueno, vamos a una pausa y regresamos en esta conversación con 
 
 Estamos conversando con Javier Vidal, estamos recorriendo su vida, del hombre de teatro y de televisión, y veo una primera actuación tuya en el Nuevo Grupo, que ya era un grupo importantísimo. Era entrar al templo... eran dos: el Ateneo y el Nuevo Grupo. Eso fue en el año 76, trabajaste en una obra se titula Arlequín, Servidor de Dos Patrones.
 
-Antes ya había hecho una de J. C. Martín que se llamaba J. C. Martín, ¿no? Sí. Y esta Arlequín, Servidor de Dos Patrones, que bueno, dirigido por Hugo Libé la primera vez... nada menos... que estaba con Hugo Libé, y para qué entonces yo era noviecito de Pilar Romero, bueno novio, éramos novios Pilar Romero y...
+Antes ya había hecho una de J. C. Martín que se llamaba J. C. Martín, ¿no? Sí. Y esta Arlequín, Servidor de Dos Patrones, que bueno, dirigido por Ugo Ulive la primera vez... nada menos... que estaba con Ugo Ulive, y para qué entonces yo era noviecito de Pilar Romero, bueno novio, éramos novios Pilar Romero y...
 
 Claro, no hay que disminuirme: noviecito, noviecita, ¿no? Éramos novios, novio, esto es la moderna. Claro, claro que sí.
 
-Y vivíamos juntos y estuvimos viviendo juntos... Y claro, Hugo pues se enamoró también de nosotros y quiso montar, eso fue Conectoclotey, una comedia del arte de Goldoni, una pieza preciosa, así que me marcó. Yo con Hugo Libé he hecho dos trabajos sobre la comedia, ¿no? Esta de Goldoni, años después, en principios de los 90, La pulga en la oreja de Georges Feydeau, otro gran comediógrafo francés.
+Y vivíamos juntos y estuvimos viviendo juntos... Y claro, Hugo pues se enamoró también de nosotros y quiso montar, eso fue Conectoclotey, una comedia del arte de Goldoni, una pieza preciosa, así que me marcó. Yo con Ugo Ulive he hecho dos trabajos sobre la comedia, ¿no? Esta de Goldoni, años después, en principios de los 90, La pulga en la oreja de Georges Feydeau, otro gran comediógrafo francés.
 
 Yo es la primera vez que te vi actuar creo que fue en Lástima que sea una P. En el año 78, en El Nuevo Grupo. Había un desnudo tuyo y otro de Pilar.
 
 Fue la primera vez que te vi actuar y su primera obra dirigida, entiendo, fue La Londra en el año 79, en TUCAP. Sí, yo regresaba de un viaje quizá a Nueva York donde venía con la cabeza, la vanguardia, y cuando llegué yo venía de Lástima que sea una P, perdón es que así se llama.
 
-This is war, Lástima que sea una P, así se presentó y quería... no quería seguir con el teatro profesional, quería estar en el Teatro Universitario porque era donde yo creo que podía experimentar. Entonces claro sale este Autoteatro, primero se estrena como TUCAP, pero claro entre Virginia y yo veníamos con otras ideas. Virginia con otras, entonces para no pelearnos dice: "Mira, sigue tú con el TUCAP y yo creamos el Autoteatro de la Escuela de Comunicación Social", es decir, en la Escuela de Comunicación nos amparó en ese momento, que es cuando recuerdo perfectamente a Carlota Sosa, Corina Sopardo, Marco Antoni Tecky, a Julie, Carlos de Mobono, también estaba Ramón Herrera, que en gloria esté, que también creo que era compañero tuyo de Herrera, sí ciertamente.
+This is war, Lástima que sea una P, así se presentó y quería... no quería seguir con el teatro profesional, quería estar en el Teatro Universitario porque era donde yo creo que podía experimentar. Entonces claro sale este Autoteatro, primero se estrena como TUCAP, pero claro entre Virginia y yo veníamos con otras ideas. Virginia con otras, entonces para no pelearnos dice: "Mira, sigue tú con el TUCAP y yo creamos el Autoteatro de la Escuela de Comunicación Social", es decir, en la Escuela de Comunicación nos amparó en ese momento, que es cuando recuerdo perfectamente a Carlota Sosa, Corina Azopardo, Marco Antonio Ettedgui, a Julie, Carlos de Mobono, también estaba Ramón Herrera, que en gloria esté, que también creo que era compañero tuyo de Herrera, sí ciertamente.
 
 Era muy amigo del poeta Zapata, ¿no? Sí, bueno hicieron varias obras, hicieron La Londra, Galileo Galilei, Veladas dadá, Eclipse, La Casa Grande y después aparece el Grupo Teja en 1982. ¿Ya te asocias con José Simón?
 

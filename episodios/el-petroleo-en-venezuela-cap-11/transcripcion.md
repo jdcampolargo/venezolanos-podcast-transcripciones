@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "economia-en-venezuela", "petroleo-y-energia-en
 url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venezuela-cap-11"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Petrleo-en-Venezuela--Cap-11-e7l015"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7028197/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F334899f2d2577ce21b5ce0e133f67e16.m4a"
-palabras: 4881
-sha256_transcripcion: "dc66a64c528a244b79666c8350a10ad42ff9fd3a8c2c053435d4ac19f9a46fc4"
+palabras: 4880
+sha256_transcripcion: "457e75a3c11a7ae4d4cc51888376ae0f15706507074388f5f397470d479b82db"
 ---
 
 # El Petróleo en Venezuela. Cap 11
@@ -32,7 +32,7 @@ De modo que es a partir de 1956 cuando tenemos a Libia en el mapa petrolero. ¿Q
 
 Las primeras exploraciones petroleras en Alaska ocurren en 1956 y se mantienen hasta 1959, pero los resultados fueron exiguos. Sin embargo, como una empresa californiana, la Richfield, insistía en la búsqueda, le sonó la flauta en 1965 cuando se une con Atlantic Refining y crean ARCO, Atlantic Richfield Company. Para 1967 no habían hallado nada de importancia hasta que ese año dieron con un pozo de significación. Ese pozo se denominó Prudhoe Bay State Number One.
 
-Un año después, la firma de ingeniería de Gauilier certificó que el campo era un elefante, de tal magnitud que era el más grande descubierto en Norteamérica. Y allí comenzó un tema interesante y complejo porque el medio que se escogió para transportar el petróleo desde Alaska hacia otras regiones de los Estados Unidos fue un oleoducto. Pero los ambientalistas y los abogados detuvieron el proyecto durante varios años, hasta que se llegó a un acuerdo en 1974 y se inició la construcción del Trans-Alaska Pipeline. Para 1977 ya ese oleoducto unía la bahía de Prudhoe y Puerto Valdez, pasando a través de él 1 millón de barriles diarios.
+Un año después, la firma de ingeniería DeGolyer certificó que el campo era un elefante, de tal magnitud que era el más grande descubierto en Norteamérica. Y allí comenzó un tema interesante y complejo porque el medio que se escogió para transportar el petróleo desde Alaska hacia otras regiones de los Estados Unidos fue un oleoducto. Pero los ambientalistas y los abogados detuvieron el proyecto durante varios años, hasta que se llegó a un acuerdo en 1974 y se inició la construcción del Trans-Alaska Pipeline. Para 1977 ya ese oleoducto unía la bahía de Prudhoe y Puerto Valdez, pasando a través de él 1 millón de barriles diarios.
 
 Pocos años después la producción alcanzó 2 millones de barriles diarios; para entonces eso ya era el 30% de la producción norteamericana. De modo que en estos años vamos a tener en el mapa dos fuentes productoras de gran importancia: Libia con cerca de 3 millones de barriles diarios y Alaska con 2 millones diarios. Veamos ahora el gobierno de Betancourt. Este segundo gobierno, que tuvo como el primero a Juan Pablo Pérez Alfonso al mando de la política petrolera, ya en este caso como ministro de Minas e Hidrocarburos, asume esta cartera el 13 de febrero del 59 y renuncia al ministerio el 23 de enero de 1963, aduciendo razones de salud.
 

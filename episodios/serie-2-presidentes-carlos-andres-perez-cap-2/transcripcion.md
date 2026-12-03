@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-2-presidentes-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-2-presidentes--Carlos-Andrs-Prez--Cap-2-e1ha08v"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/50708191/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F50708191%2Fd3ee94804bc84bc48d1a2e8268405085.m4a"
 palabras: 5593
-sha256_transcripcion: "0b192bfc08edbc9bb42638b39572beb8bc3709ddeddc05362c7b0f65a4821a77"
+sha256_transcripcion: "ceb329da392b44faf45b011d48f765d7497f47090493f02f718bcf22de353fd3"
 ---
 
 # Serie 2 Presidentes. Carlos Andrés Pérez. Cap 2.
@@ -48,7 +48,7 @@ El continente entero había asumido estas políticas a partir de 1946, en el cas
 
 Eso es lo que va a desmontarse a partir de 1989 en prácticamente todos los países de América Latina, y Venezuela no fue la excepción. En la próxima parte del programa veremos entonces otros acontecimientos más allá del programa económico, veremos entonces lo que representó el Caracazo para un gobierno que estaba comenzando en febrero de 1989. Ya regresamos.
 
-En breve continúa Venezolanos. Somos Unión Radio Cultural. Geografía del paladar, con un ser y disfrutar nuestra cultura gastronómica, será un placer. En el estado Bolívar hacen un laulado paumado tremendamente delicioso, además con los tips que no te puedes perder, de 0800 Víctor. Muchas veces me preguntan cuál es el mejor aliño acá en Venezuela y, bueno, obviamente mi corazón se entrega por completo y el mejor aliño en Venezuela para mí es de las Idulces. Geografía del paladar con Víctor y Víctor Moreno, sábados 10 de la mañana y domingos 3 de la tarde. Somos Unión Radio Cultural.
+En breve continúa Venezolanos. Somos Unión Radio Cultural. Geografía del paladar, con un ser y disfrutar nuestra cultura gastronómica, será un placer. En el estado Bolívar hacen un laulau ahumado tremendamente delicioso, además con los tips que no te puedes perder, de 0800 Víctor. Muchas veces me preguntan cuál es el mejor aliño acá en Venezuela y, bueno, obviamente mi corazón se entrega por completo y el mejor aliño en Venezuela para mí es de las Idulces. Geografía del paladar con Víctor y Víctor Moreno, sábados 10 de la mañana y domingos 3 de la tarde. Somos Unión Radio Cultural.
 
 Ustedes escuchan Venezolanos. Somos Unión Radio Cultural. Decíamos en la parte anterior del programa que en esta veríamos lo que representó el estallido social de Caracas, y comencemos por decir: la medida que tocó más sensiblemente el bolsillo de la gente, dentro de aquel programa de reformas económicas, fue el aumento del precio de la gasolina, que incidió de inmediato en el costo del pasaje del transporte colectivo. En Guarenas-Guatire se produjeron las primeras protestas en la mañana del 27 de febrero, pero muy pronto se extendieron a toda Caracas y otras ciudades del país. Ya en la tarde los saqueos de comercios habían comenzado y la televisión retransmitía las escenas de vandalismo y violencia en la noche.
 

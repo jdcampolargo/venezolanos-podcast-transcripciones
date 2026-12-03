@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-7-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales--Cap-7--Jess-Soto-2-ea5gpb"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/9666795/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-10%2F4c0fb78b3e0e4d12c6aa2c4ae14a4426.m4a"
 palabras: 6019
-sha256_transcripcion: "42e3d7be68900525bba97f0829e2258ba0df91d5b40e7219299c03d144128a18"
+sha256_transcripcion: "4989f1d97b05070978677c06d94dbaded5b8e10d7a5df7b6e7d3ac79b6fd2bf6"
 ---
 
 # Excepcionales. Cap 7. Jesús Soto (2)
@@ -36,7 +36,7 @@ De ahí Villanueva va en el 56 a París y me va a buscar. En ese momento yo esto
 
 "Yo te voy a mandar tu camarote y yo te voy a mandar al agente que me manda las obras. Todas esas obras que mandaron de Francia para la Ciudad Universitaria, una compañía muy seria, que venga a recoger todas las obras tuyas; me das todo lo que tienes, vamos a hacer una gran exposición en Caracas". Eso fue lo que le dijo Villanueva y entonces dice Soto: él me paga el viaje de ida y vuelta. Por eso yo vengo a Caracas y él pide la sala del Museo de Bellas Artes, que la tenían ya preparada para otra muestra, y él les dice: "Tenemos que darle la sala nueva a Soto".
 
-Por fin él convenció al agente del museo y se hizo la exposición en 1957; vendí casi todo, además él me consigue que yo haga tres obras grandes para el pabellón de Venezuela en Bruselas. Y Dante Sabino, que era alumno de él, estuvo muy contento y me dio luz verde: "Mira, Soto, yo quisiera en esa gran pared hacer algo".
+Por fin él convenció al agente del museo y se hizo la exposición en 1957; vendí casi todo, además él me consigue que yo haga tres obras grandes para el pabellón de Venezuela en Bruselas. Y Dante Savino, que era alumno de él, estuvo muy contento y me dio luz verde: "Mira, Soto, yo quisiera en esa gran pared hacer algo".
 
 En la pared del fondo, y tal vez una escultura. Entonces le dije yo: me ocupo de eso, y me fui con el dinero que había ganado allí a trabajar, a trabajar, y hacer esas tres obras. Yo les digo: el mural de Bruselas está ahora en la GAN, es gigantesca, probablemente la obra más grande en mural suya, y él responde: "Cuando terminó eso, la obra se había quedado, el pabellón debía venirse a Venezuela como de costumbre, terminan las cosas y después las dejan". Y el doctor, que era el director del IVIC en aquella época, Marcel Roche, me dice: "Soto, yo estoy muy interesado en esas tres obras para llevármelas al IVIC. Nosotros no tenemos mucho dinero, pero yo te puedo pagar el pasaje para que vayas y me las restaures allá en el sitio y me las coloques".
 

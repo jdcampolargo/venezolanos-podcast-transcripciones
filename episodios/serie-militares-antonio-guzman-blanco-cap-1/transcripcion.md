@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-anto
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Antonio-Guzmn-Blanco--Cap-1-e18biar"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/41322267/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-10-05%2Fef244f5f476dc731f2c6590454310a91.m4a"
 palabras: 5345
-sha256_transcripcion: "57b12d5fdebe87cbfe1b854556837f1253b8f66ab69de27dffbd0f6a2d98bff2"
+sha256_transcripcion: "99f2982d7bc556bcaddea0a5af7796d9a0d559721b2953747739e6b18e22b300"
 ---
 
 # Serie Militares. Antonio Guzmán Blanco. Cap 1.
@@ -138,4 +138,4 @@ De modo que Guzmán Blanco se fue por dos caminos. Por una parte les proponía u
 
 En ese primer gobierno de Guzmán Blanco va a comenzar también el forcejeo con la Iglesia Católica por el Decreto de Instrucción Pública gratuita y obligatoria, firmado el 27 de junio de 1870. Esto es un decreto histórico inspirado en la educación francesa que Guzmán Blanco conocía muy bien; desde entonces la educación en Venezuela se rige por este principio de ser pública, gratuita y obligatoria. Por supuesto, hacer bueno esto es una circunstancia muchísimo más exigente y más difícil.
 
-Bien, hoy llegamos hasta aquí; en el próximo programa veremos la finalización del primer gobierno de Guzmán Blanco, el segundo gobierno de Guzmán Blanco llamado el Quinquenio y el tercer gobierno de Guzmán Blanco, llamado por los aduladores la Aclamación. Y también veremos el exilio y las muertes del general Guzmán Blanco. Como siempre ha sido un gusto hablar para ustedes; me acompañan en la producción Inmaculada, Sebastiano y Fernando Camacho. En la dirección técnica, Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com o en Twitter arroba Rafael Arraiz; hasta nuestro próximo encuentro y como siempre un gusto hablar.
+Bien, hoy llegamos hasta aquí; en el próximo programa veremos la finalización del primer gobierno de Guzmán Blanco, el segundo gobierno de Guzmán Blanco llamado el Quinquenio y el tercer gobierno de Guzmán Blanco, llamado por los aduladores la Aclamación. Y también veremos el exilio y las muertes del general Guzmán Blanco. Como siempre ha sido un gusto hablar para ustedes; me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho. En la dirección técnica, Giancarlos Caraballo. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com o en Twitter arroba Rafael Arraiz; hasta nuestro próximo encuentro y como siempre un gusto hablar.

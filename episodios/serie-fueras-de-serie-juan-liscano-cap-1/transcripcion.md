@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-fueras-de-seri
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Fueras-de-Serie--Juan-Liscano--Cap-1-e2euq0h"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/81798609/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-25%2F364978165-44100-2-587fa2713a0b1.m4a"
 palabras: 4831
-sha256_transcripcion: "28ca2a91e30c9cb3cf2f6c1dbdd5a2df55d109195fc49e0fb9045351f00a6fe8"
+sha256_transcripcion: "449754ad3bbc05ebb47d53e6d3d91c4468f320cb336133ba419225b6cb722119"
 ---
 
 # Serie Fueras de Serie. Juan Liscano. Cap 1
 
 ## Transcripción
 
-Rafael Arráiz Lucca. Recuerda que nos puede seguir en @MundoURWeb y @RadioEscuelaUR. Bien, estamos en Venezolanos, un programa sobre el país y su historia, y vamos a iniciar hoy una serie sobre la vida y obra de Juan Liscano, un venezolano excepcional que nació en 1915 y falleció en el año 2001. De tal modo que vivió 86 años. Juan Liscano Belutini se llamaba y nació en una casa cerca de la esquina de Jaguno, eso es en la parroquia Altagracia.
+Rafael Arráiz Lucca. Recuerda que nos puede seguir en @MundoURWeb y @RadioEscuelaUR. Bien, estamos en Venezolanos, un programa sobre el país y su historia, y vamos a iniciar hoy una serie sobre la vida y obra de Juan Liscano, un venezolano excepcional que nació en 1915 y falleció en el año 2001. De tal modo que vivió 86 años. Juan Liscano Velutini se llamaba y nació en una casa cerca de la esquina de Llaguno, eso es en la parroquia Altagracia.
 
 Faltando minutos para la medianoche del 7 de julio del año 1915, era hijo de Juan Liscano, también, que a su vez era hijo del general Carlos Liscano, que había sido gobernador del estado Lara. Los Liscanos provenían del estado Lara y este general Carlos Liscano había combatido junto al prócer Jacinto Lara, el epónimo del estado. El padre de Juan Liscano era abogado, escribía, había desempeñado algunos cargos públicos y se enamora de Clementina Belutini Couturier.
 
@@ -76,7 +76,7 @@ Un poema lorenciano inspirado en estas poéticas. Bien, en el año 1938, regresa
 
 Y allí estuvo entre tambores con los afrodescendientes, bailando o bebiendo hasta el amanecer del 24 de junio, cuando el grupo completo se adentraba en el río, en un baño colectivo, esperando que la paloma del Espíritu Santo volara sobre sus cabezas, limpiándolos de culpa, como creía la conseja popular. Y ahí estaba un anuncio del folclorólogo, el etnomusicólogo que vamos a ver más adelante en su vida.
 
-Y llegamos a 1940 cuando Liscano tiene 25 años, estamos en plena Segunda Guerra Mundial. Aquí descubre la obra de Juan Larea, Rendición de espíritu, y también descubre la obra americanista de Waldo Frank, The Cazerling. Y bueno, por allí decide tomar un vehículo e irse manejando a Bogotá y luego a Quito. Y en el camino va grabando, con una grabadora que había adquirido, va grabando canciones, música, danzas, bailes de los pueblos que él va encontrando en el camino hacia Bogotá y luego hacia Quito.
+Y llegamos a 1940 cuando Liscano tiene 25 años, estamos en plena Segunda Guerra Mundial. Aquí descubre la obra de Juan Larrea, Rendición de espíritu, y también descubre la obra americanista de Waldo Frank, de Keyserling. Y bueno, por allí decide tomar un vehículo e irse manejando a Bogotá y luego a Quito. Y en el camino va grabando, con una grabadora que había adquirido, va grabando canciones, música, danzas, bailes de los pueblos que él va encontrando en el camino hacia Bogotá y luego hacia Quito.
 
 Ya había llegado, estamos en 1940, además tomaba fotografías, había convertido una suerte de reportero cultural y además tomaba notas para sus poemas. De modo que aquí se va a abrir un gran mundo para él. Regresa de Quito y desde este año de 1940 datan los primeros encuentros de Liscano con el pintor Armando Reverón, que va a ser muy importante en su vida. Va a dormir al castillete con Reverón y Juanita o pasar temporadas allí.
 

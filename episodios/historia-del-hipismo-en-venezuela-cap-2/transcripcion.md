@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-hipismo-en-venezuela-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Hipismo-en-Venezuela--Cap-2-e7vddb"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7369579/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-26%2Fe0d95ef97e55555487cc7a4207ec61f9.m4a"
-palabras: 4931
-sha256_transcripcion: "d82f2ee1795ca1d387965f6bdc416cf0044dc39260b7738aa501f7ca23b51e30"
+palabras: 4930
+sha256_transcripcion: "80966d5e64eff2f0850eb645b5891c3d7cc028183e7066761f60b2ff9b03ca2c"
 ---
 
 # Historia del Hipismo en Venezuela. Cap 2
@@ -78,7 +78,7 @@ Era un programa, un paseo, irse muy temprano y ver las carreras al almorzar y re
 
 Lo lógico es que estuviese participando junto con otros en la creación de aquel hipódromo rústico o rudimentario como lo hemos venido señalando. Este segundo hipódromo de Sabana Grande, el de 1896, es obra ya de una nueva asociación civil que se ha creado, el Jockey Club de Venezuela. Conozcamos primero algunos datos de esta organización, que por cierto ha sobrevivido en el tiempo y existe hoy en día. Y es ya más que centenaria, estamos hablando de una organización ya de muchos años.
 
-Lo primero, hubo un intento inicial de construcción del hipódromo por parte de la Gobernación del Distrito Federal y un señor que se llamaba Sebastián de la Cavalerie. Que siendo un apellido tan particular me atrevo a afirmar que ha debido ser el abuelo o el bisabuelo del Museu la Cavalerie, queridísimo venezolano. Sebastián de la Cavalerie firma un contrato para tal fin en 1893 pero no logra recaudar el dinero necesario y el proyecto queda en el aire.
+Lo primero, hubo un intento inicial de construcción del hipódromo por parte de la Gobernación del Distrito Federal y un señor que se llamaba Sebastián de la Cavalerie. Que siendo un apellido tan particular me atrevo a afirmar que ha debido ser el abuelo o el bisabuelo del Musiú Lacavalerie, queridísimo venezolano. Sebastián de la Cavalerie firma un contrato para tal fin en 1893 pero no logra recaudar el dinero necesario y el proyecto queda en el aire.
 
 Hay otro, en paralelo, que lo motoriza otro corso que se llamaba Mathieu Valery. Valery le propone al gobierno de Crespo la creación de una red de hipódromos nacionales. Bueno, esto es verdaderamente fantasioso para la época pero muy interesante como proyecto y daba una idea del empuje que tenía el hipismo y el señor Mathieu Valery, ¿no? Y pues ante la imposibilidad de un proyecto que motorizó la Cavalerie, la Gobernación del Distrito Federal firma contrato con Mathieu Valery.
 

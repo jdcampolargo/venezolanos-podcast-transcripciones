@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-ben-ami-fihman-cap-9"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-los-del-podio-III--Ben-Am-Fihman--Cap-9-e2k3lcq"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/87200602/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-4-25%2F378738128-44100-2-fadc486b4ffb7.m4a"
-palabras: 5072
-sha256_transcripcion: "52bf3f9fd2d23d4a6f6a34f2fdb72fca4e7951080ec869fdc389b9184d717bd7"
+palabras: 5079
+sha256_transcripcion: "277afec9c7b5de66eabf9e8825b8b4e9d8944cd75e4530b9fff93e761ab61da9"
 ---
 
 # Serie los del podio III. Ben Amí Fihman. Cap 9.
 
 ## Transcripción
 
-Recuerda que nos puede seguir en arroba MundoURWeb y arroba RadioEscuelaUR. Bien, estamos en el programa Venezolanos, en esta serie Los del Podio 3, y hoy tenemos el gran gusto, el placer de recibir en el estudio a Benamí Fihman. Un venezolano con una carrera, con una vida variada, multifacética, y vamos a invitar a Ben a recorrer su vida desde su nacimiento. ¿Tú naciste aquí en Caracas?
+Recuerda que nos puede seguir en arroba MundoURWeb y arroba RadioEscuelaUR. Bien, estamos en el programa Venezolanos, en esta serie Los del Podio 3, y hoy tenemos el gran gusto, el placer de recibir en el estudio a Ben Amí Fihman. Un venezolano con una carrera, con una vida variada, multifacética, y vamos a invitar a Ben a recorrer su vida desde su nacimiento. ¿Tú naciste aquí en Caracas?
 
 En 1949, en La Candelaria.
 
@@ -56,7 +56,7 @@ Eso no es un invento, eso está en documentos desclasificados de la CIA porque P
 
 Bueno, tú en París te estás codeando permanentemente con ese tipo de sorpresas. Claro, y de hecho tú coordinas, promueves, editas primera publicación, porque tú eres un hombre de medios y hablaremos de eso en la próxima parte del programa. Allí publicas una revista trimestral de literatura fantástica que se llamaba L'Oeil de Golem, correcto, L'Oeil de Golem, y la sostuviste durante un tiempo, par de años, y te vamos a tener después, cosa que nos vas a referir en la próxima parte del programa, en una mudanza curiosa de París a Bogotá.
 
-Pero ya regresamos. Estamos conversando con Benamí Fihman, un extraordinario editor, narrador y hombre del espectáculo, y hombre de la radio y de la televisión también en Venezuela. Ya regresamos. En breve continúa Venezolanos, somos Unión Radio Cultural. ¿Estás escuchando Unión Radio Cultural?
+Pero ya regresamos. Estamos conversando con Ben Amí Fihman, un extraordinario editor, narrador y hombre del espectáculo, y hombre de la radio y de la televisión también en Venezuela. Ya regresamos. En breve continúa Venezolanos, somos Unión Radio Cultural. ¿Estás escuchando Unión Radio Cultural?
 
 Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com y en Twitter, arroba RafaelArraiz. Somos Unión Radio Cultural. Estamos de regreso con Venezolanos, somos Unión Radio Cultural.
 
@@ -74,7 +74,7 @@ Por supuesto no estaba 100% convencido de eso, porque si no me hubiera suicidado
 
 Y en ese momento en que yo estaba más bien triste tenía una novela empezada, la cual se publicó un capítulo en la revista Escandaladas, llamada La bifurcación, la novela, proyecto de novela, La bifurcación de las faldas. Esa novela la interrumpí al llegar a Venezuela, es decir, que me quedé prácticamente en el limbo. Bueno, de hecho ya había publicado dos libros de relatos.
 
-Mi nombre es Rufo Galó, que es tu primer libro del año 1973, y Los recursos el limbo, que es de 1981. Correcto, ese libro, el segundo, fue un espaldarazo que justificaba en parte mi presencia en Venezuela y, no me equivoco, el director era Juan Liscano, Monte Ávila Editores, la editorial donde se publicó, que es la editorial que había publicado a Cioran en Venezuela, por cierto. Sí, sí lo vimos, La Margura, y creo que era Caída en el tiempo, pero vamos a corroborarlo después. Yo perdí la inspiración, vamos a...
+Mi nombre es Rufo Galó, que es tu primer libro del año 1973, y Los recursos del limbo, que es de 1981. Correcto, ese libro, el segundo, fue un espaldarazo que justificaba en parte mi presencia en Venezuela y, no me equivoco, el director era Juan Liscano, Monte Ávila Editores, la editorial donde se publicó, que es la editorial que había publicado a Cioran en Venezuela, por cierto. Sí, sí lo vimos, La Margura, y creo que era Caída en el tiempo, pero vamos a corroborarlo después. Yo perdí la inspiración, vamos a...
 
 Muy bien. En relación a esa novela, ¿y la abandonaste? La puse en remojo, no la he retomado. No la retomé nunca. Muy bien, en ese momento Miguel Otero Silva decide crear un semanario dentro de un suplemento, dentro del periódico El Nacional, llamado Feriado, y por lo que yo tengo entendido se le ocurrió que hubiera en Feriado una crónica gastronómica.
 
@@ -92,9 +92,9 @@ Y es la narración de esa especie de secuestro que el éxito público ejecuta so
 
 Y me citó una frase genial de Grimod para estimularme. Él sabía que yo venía desde la enfermedad y en lugar de decirme no, ni se le ocurra, eso es un escándalo para un escritor o intelectual, cómo se va a dedicar a eso. No me estimuló, pero ante otras personas muy cercanas yo tuve que defenderme o defender la decisión, les dije: mira, yo voy a probar porque me voy a probar de cerca lo que es el periodismo, es decir, yo tenía de alguna manera, había publicado ya la revista en París.
 
-¿Pero no habías hecho periodismo como tal? Exactamente, pero yo creo que ya la crónica gastronómica durante siete años me permitió asomarme a ese mundo, su fragor. Estamos conversando con Benamí Fihman, en Los del Podio, tercera temporada, en nuestro programa Venezolanos. Vamos a una pausa y ya regresamos.
+¿Pero no habías hecho periodismo como tal? Exactamente, pero yo creo que ya la crónica gastronómica durante siete años me permitió asomarme a ese mundo, su fragor. Estamos conversando con Ben Amí Fihman, en Los del Podio, tercera temporada, en nuestro programa Venezolanos. Vamos a una pausa y ya regresamos.
 
-Estamos conversando con el escritor y editor venezolano Benamí Fihman. Antes de entrar en Exceso no quiero que se me quede un cabo suelto, que es La Guacharaca y tu incursión como promotor en el mundo del espectáculo, lo que hoy en día llaman el stand up comedy. ¿Tú fuiste un precursor de ese mundo aquí en Caracas? Sí, pero es lo mismo por azar. En realidad la crónica semanal no me ocupaba todo el tiempo libre, puesto que yo había llegado a Caracas sin ocupación, sin empleo.
+Estamos conversando con el escritor y editor venezolano Ben Amí Fihman. Antes de entrar en Exceso no quiero que se me quede un cabo suelto, que es La Guacharaca y tu incursión como promotor en el mundo del espectáculo, lo que hoy en día llaman el stand up comedy. ¿Tú fuiste un precursor de ese mundo aquí en Caracas? Sí, pero es lo mismo por azar. En realidad la crónica semanal no me ocupaba todo el tiempo libre, puesto que yo había llegado a Caracas sin ocupación, sin empleo.
 
 Rechacé una oferta en el papel literario por razones diversas y se me ocurrió montar un grupo de espectáculos de variedades. Sin saber muy bien lo que tenía en mente, se me ocurrió proponerle bajo la denominación de Café Concert a Tania Sarabia que ayudara a montar un grupo de Café Concert. ¿Y quiénes estuvieron allí?
 
@@ -128,11 +128,11 @@ Así es. El siguiente que lo produjo, fíjate que Exceso desde su inicio, porque
 
 El medio de la radio, y ella quedó enganchada en el mundo de la radio. Yo me retiré, ella quedó con el programa un tiempo, siempre producido por Exceso, después se independizó y continuó, no sé si hasta hoy, pero sí. Hasta hoy tiene un programa de radio y ya nació para eso, mira qué bien se reveló ahí. Bueno, Ben, en la próxima parte del programa que es la última, vamos a que nos refieras los últimos 20 años de tu vida cuando ya vendes Exceso, Cocina y Vino, te vas a vivir a París donde tienes ya muchos años viviendo, y retomas tu veta de escritor.
 
-Tu veta literaria, y has estado entregando novelas, libros de crónica, de entrevistas como este Casa Mayor. Estamos conversando con Benamí Fihman. ¡Y ya regresamos! En breve continúa Venezolanos. Somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural.
+Tu veta literaria, y has estado entregando novelas, libros de crónica, de entrevistas como este Casa Mayor. Estamos conversando con Ben Amí Fihman. ¡Y ya regresamos! En breve continúa Venezolanos. Somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural.
 
 Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre el espacio pueden escribirnos al correo rafaelarraiz@hotmail.com y en Twitter, arroba RafaelArraiz. Somos Unión Radio Cultural. Estamos de regreso con Venezolanos.
 
-Somos Unión Radio Cultural. Estamos conversando con Benamí Fihman y hemos intentado recorrer su vida, una vida riquísima de muchísimas realizaciones en el mundo cultural, literario y periodístico. Hay un punto de inflexión importante, ¿Ben? Y es cuando tú decides irte a París, te instalas allá y retomas tu veta de escritor.
+Somos Unión Radio Cultural. Estamos conversando con Ben Amí Fihman y hemos intentado recorrer su vida, una vida riquísima de muchísimas realizaciones en el mundo cultural, literario y periodístico. Hay un punto de inflexión importante, ¿Ben? Y es cuando tú decides irte a París, te instalas allá y retomas tu veta de escritor.
 
 ¿Cómo fue ese proceso? Bueno, yo creo que la lucidez en mi casa la tiene mi esposa María Solpe de Schell y ella tiene una innata capacidad de vislumbrar el futuro, solo con los datos que la realidad le ofrece. Ella se dio cuenta de que el medio impreso se estaba aproximando a una suerte de abismo e hizo todo lo posible porque las revistas, la editorial Exceso, pudiera conseguir un comprador, temiendo que no tuviéramos nosotros los riñones necesarios para aguantar lo que se venía encima.
 
@@ -162,4 +162,4 @@ Esa persona obstaculizó esa publicación y tuvo realmente Todman que a través.
 
 Y ahora después de Casa Mayor ¿qué viene? Ben, un minuto que nos queda del programa, que se nos ha hecho cortísimo... Yo no soy brujo, pero estás trabajando en el horno. Tengo como tres cosas, no en el horno porque eso es demasiado avanzado, tengo en la mesa de trabajo, cortado ya en pedacitos los ingredientes para volver a metáfora gastronómica o culinaria. Varias cosas, una de ellas sería el segundo volumen de Casa Mayor y tengo un título provisional para empaparme, lo podría citar, que es Las 15 letras.
 
-Ah, ¿el hotel de allá de Macuto? No, no, es el título del libro, no tiene nada que ver con el Hotel de Macuto. Bueno, muchísimas gracias, Benamí Fihman, ha sido un gusto, un placer que en esta visita a Venezuela hayas accedido a conversar con nosotros. En este programa Los del Podio 3, en esta tercera temporada, muchas gracias Benamí y nosotros nos despedimos hasta nuestro próximo encuentro.
+Ah, ¿el hotel de allá de Macuto? No, no, es el título del libro, no tiene nada que ver con el Hotel de Macuto. Bueno, muchísimas gracias, Ben Amí Fihman, ha sido un gusto, un placer que en esta visita a Venezuela hayas accedido a conversar con nosotros. En este programa Los del Podio 3, en esta tercera temporada, muchas gracias Benamí y nosotros nos despedimos hasta nuestro próximo encuentro.

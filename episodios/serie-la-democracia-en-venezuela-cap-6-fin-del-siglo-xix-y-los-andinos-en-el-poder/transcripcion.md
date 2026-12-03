@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-6-fin-del-siglo-xix-y-los-andinos-en-el-poder"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-La-democracia-en-Venezuela--Cap-6--Fin-del-siglo-XIX-y-los-andinos-en-el-poder-e25mo0t"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/72097245/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F72097245%2F03b63c62f73569aa163507b08691ee48.m4a"
-palabras: 5360
-sha256_transcripcion: "8fe8e2807368c925c72dbcc759d7abe1c863eb6134afc1691c2bd004c0b926be"
+palabras: 5362
+sha256_transcripcion: "79d6bf3b8e1e2d69bd6d56b5efe07c804e507e39ebbfa730565143e5db7d38a3"
 ---
 
 # Serie La Democracia en Venezuela. Cap 6. Fin del siglo XIX y los andinos en el poder
@@ -96,7 +96,7 @@ También es cierto que construyó vías de comunicación entre regiones aisladas
 
 Habiendo vencido a todos los caudillos que buscaron derrotarlo, no supo o no quiso abrir el país hacia las formas democráticas que la juventud estaba solicitando y prefirió la cárcel o el exilio para nuevas generaciones. Fue implacable con sus adversarios y sumamente generoso con sus amigos. Venezuela bullía durante su gobierno, tanto es así que al apenas morir Gómez el país exigió las reformas a las que el dictador no accedía.
 
-A la muerte del general Gómez, el 17 de diciembre de 1935, se desataron los demonios del poder sucesoral: algunos miembros de sus familias aspiraban a sucederlo, pero el Ejército Nacional y su jefe, el general Eleazar López Contreras, dispusieron de manera distinta. El general Eustoquio Gómez, primo del Benemérito, que era como se hacía llamar el longevo presidente Gómez, en connivencia con el edecán del dictador, Eloy Tarazona, intentó tomar el poder, pero López Contreras y los ministros del Gabinete Ejecutivo actuaron con mano firme e invitaron a irse acorazado en condición de prisionero. Eustoquio Gómez se resiste y muere en la refriega.
+A la muerte del general Gómez, el 17 de diciembre de 1935, se desataron los demonios del poder sucesoral: algunos miembros de sus familias aspiraban a sucederlo, pero el Ejército Nacional y su jefe, el general Eleazar López Contreras, dispusieron de manera distinta. El general Eustoquio Gómez, primo del Benemérito, que era como se hacía llamar el longevo presidente Gómez, en connivencia con el edecán del dictador, Eloy Tarazona, intentó tomar el poder, pero López Contreras y los ministros del Gabinete Ejecutivo actuaron con mano firme y lo invitaron a irse a Curazao en condición de prisionero. Eustoquio Gómez se resiste y muere en la refriega.
 
 Mientras tanto, el Gabinete Ejecutivo designa al ministro de Guerra y Marina López Contreras, el 18 de diciembre de 1935, presidente encargado del Poder Ejecutivo para concluir el período presidencial que vence el 19 de abril de 1936. Luego, el 31 de diciembre de 1935, López Contreras es ratificado en su cargo provisorio por el Congreso Nacional, pero no solo tuvo que lidiar López Contreras con las aspiraciones continuistas de la familia Gómez, sino que la población, al enterarse de la muerte del dictador, procedió a saquear las viviendas de los gomecistas más notorios sin que la respuesta por parte del gobierno fuese contundente en lo inmediato. Esto ocurrió contemporáneamente con la invitación, el 18 de diciembre de 1935, por parte del general López, a los exiliados a regresar al país y a los presos a abandonar las cárceles.
 

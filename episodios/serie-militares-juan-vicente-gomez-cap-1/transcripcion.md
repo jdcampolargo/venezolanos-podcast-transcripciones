@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-juan-vicente-gomez-cap-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Juan-Vicente-Gmez--Cap-1-e19m2sr"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/42715483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-11-02%2F48406d51c23a1a7d31d580372c2be1e8.m4a"
-palabras: 5315
-sha256_transcripcion: "25605e67e26ddd7ff4775e88ab09223ada12c886f196e0000f15a3ee63f671f6"
+palabras: 5316
+sha256_transcripcion: "ec62a8246c4aacd96914b7bad47a935d267cf84040c807dd38af70f3716bbcf8"
 ---
 
 # Serie Militares. Juan Vicente Gómez. Cap 1.
@@ -90,7 +90,7 @@ Decíamos en la parte anterior del programa que Gómez de inmediato destituye a 
 
 De modo que el golpe de Estado está perfectamente investido en las formalidades legales. Dicho de otra manera, el vicepresidente ha reaccionado contra el presidente que ha ordenado matarlo, de modo que al asumir la presidencia no se rompe el hilo constitucional. Esa es la línea argumental, lo que no está claro es si el presidente Castro de verdad ordenó matar a Gómez, cosa que todo indica que fue falso. En todo caso, esta es la trama legal que envuelve el hecho. Por otra parte, muchos venezolanos, hartos de la personalidad y del gobierno de Cipriano Castro, festejan la llegada de Gómez al poder.
 
-Él invita a los exiliados a regresar al país, abre las puertas de las cárceles para los presos políticos y acepta la libertad de prensa. No disuelve el Congreso Nacional, sino que le pide al Congreso constituido que redacte un nuevo texto constitucional. Digamos que en algunos sectores del país la asunción de Gómez fue también recibida, e incluso el grupo literario La Alborada, que se llamaba así precisamente por eso, porque veían en Gómez la alborada, un amanecer, estuvo integrado por nada menos que los jóvenes Rómulo Gallegos, Salustio González Rincones, Enrique Sublett, Julio Planchart y Julio Horacio Rosales.
+Él invita a los exiliados a regresar al país, abre las puertas de las cárceles para los presos políticos y acepta la libertad de prensa. No disuelve el Congreso Nacional, sino que le pide al Congreso constituido que redacte un nuevo texto constitucional. Digamos que en algunos sectores del país la asunción de Gómez fue tan bien recibida, e incluso el grupo literario La Alborada, que se llamaba así precisamente por eso, porque veían en Gómez la alborada, un amanecer, estuvo integrado por nada menos que los jóvenes Rómulo Gallegos, Salustio González Rincones, Enrique Sublett, Julio Planchart y Julio Horacio Rosales.
 
 Y acuñaron este nombre por el entusiasmo que significaba la llegada de Gómez y él haber pasado la página de Castro. Bueno, ya veremos más adelante cómo estos mismos personajes se desencantan del nuevo presidente. Y entonces señalábamos que hay en marcha una nueva Constitución. Esa reforma de la Constitución Nacional devuelve a la República los 20 estados fijados en la Carta Magna de 1864. Esto, a todas luces, fue razonable, reduce el período presidencial a cuatro años y crea un consejo de gobierno.
 

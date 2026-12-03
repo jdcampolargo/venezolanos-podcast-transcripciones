@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/jose-gil-fortoul"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Jos-Gil-Fortoul-e631u0"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5391744/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F393b1bc6faf76b6af407fb833e7af6a4.m4a"
-palabras: 5268
-sha256_transcripcion: "2d87bfb08a8f346ac95fae707192a71220d39738cff754b61f3bf1ede53e1372"
+palabras: 5266
+sha256_transcripcion: "cb1c646b916618e2a762697cf9284142a0d26995887a621a021dfbb00f6f9a5d"
 ---
 
 # José Gil Fortoul
@@ -40,7 +40,7 @@ La verdad es que durante el período del hombre público fue muy poco o casi nad
 
 Y cuando quiso retomar ese tercer tomo que se prometió ya no tenía fuerzas. Ya la labor de investigación es muy exigente, no pudo ser abarcada por él, aunque ya veremos más adelante donde él deja testimonios de que sí avanzó mucho, pero finalmente no la publicó. ¿Qué ha publicado Gil Fortoul antes de irse a Europa?
 
-Muy poco, pero hay algo que señalar. Hay un texto que se llama Un canto realmente, dedicado a la obra de Cristóbal Colón, que se titula La obra de Colón y su influencia en los destinos del mundo, 1883. También un poemario sin fecha conocida, En la infancia de Mimusa, y ya en París publica Recuerdos de París en 1883, la novela Julián en 1887, Filosofía constitucional en 1890, Filosofía penal en 1891.
+Muy poco, pero hay algo que señalar. Hay un texto que se llama Un canto realmente, dedicado a la obra de Cristóbal Colón, que se titula La obra de Colón y su influencia en los destinos del mundo, 1883. También un poemario sin fecha conocida, La infancia de mi musa, y ya en París publica Recuerdos de París en 1883, la novela Julián en 1887, Filosofía constitucional en 1890, Filosofía penal en 1891.
 
 El humo de mi pipa en 1892. Fíjense que aquí ya el positivista está en funciones. En esa órbita de pensamiento es que publica Filosofía constitucional y Filosofía penal.
 
@@ -98,7 +98,7 @@ Se esmera en ubicar los hechos civiles y trabaja muy poco o casi nada los temas 
 
 Él, en los prólogos de 1909 y 1930, me refiero a las ediciones de esos años, establece el lindero de su tarea. Entonces va a afirmar Gil Fortoul: "Yo buscaré inspiración en otras fuentes y caminaré por otra senda. Me fijaré más en las obras del ingenio y los trabajos de la paz. En medio de los innumerables combates hubo siempre hombres que pensasen, escribiesen, hablasen y legislasen. Y una parte del pueblo cultivó los campos, abrió caminos, transportó y exportó productos, conservó en suma los elementos constitutivos de la patria".
 
-Está colocándolo como contraste: mientras hay una parte de la patria en las tareas destructoras de la guerra, terribles de la guerra, hay otra parte que está ocupada en sus tareas, en sus trabajos productivos, constructivos y hermosos. Luego el prólogo de 1930 da otra vuelta de tuerca sobre el mismo tema y señala lo siguiente: "La República Venezolana nació en el cerebro de sus próceres criollos, la propaganda europea y panamericana de Miranda, el programa de la rebelión de Gual y España y sus compañeros de prisión, en el destierro y la horca. La diplomacia revolucionaria desde 1808 a 1810, las teorías constitucionales del Congreso de 1800 son y significan mucho más que las guerras posteriores, como que en todas aquellas ideas estaban ya el alma y el impulso de las sucesivas batallas y victorias".
+Está colocándolo como contraste: mientras hay una parte de la patria en las tareas destructoras de la guerra, terribles de la guerra, hay otra parte que está ocupada en sus tareas, en sus trabajos productivos, constructivos y hermosos. Luego el prólogo de 1930 da otra vuelta de tuerca sobre el mismo tema y señala lo siguiente: "La República Venezolana nació en el cerebro de sus próceres criollos, la propaganda europea y panamericana de Miranda, el programa de la rebelión de Gual y España y sus compañeros de prisión, en el destierro y la horca. La diplomacia revolucionaria desde 1808 a 1810, las teorías constitucionales del Congreso de 1811 significan mucho más que las guerras posteriores, como que en todas aquellas ideas estaban ya el alma y el impulso de las sucesivas batallas y victorias".
 
 Esto es hermoso, bellísimo: colocar, destacar la tarea civil por encima en la tarea de la guerra o la tarea militar en un momento que muy poca gente, por no decir nadie, hacía esto en Venezuela. Ya hoy en día la situación es diferente, hay muchas versiones civiles de la historia de Venezuela, pero en este sentido Gil Fortoul va a ser un adalid, uno de los primeros que se esmera en ese aspecto. Como vemos, nuestro autor se aparta enfáticamente de la historiografía militarista y escoge un derrotero que lo distingue, señaladamente, como venimos diciendo, busca las trazas de civilidad en medio del fragor de las innumerables batallas. La exaltación de la heroicidad guerrera, como hemos dicho, abundaba para entonces, mientras el análisis de la faena civil escaseaba, él mismo lo dice.
 

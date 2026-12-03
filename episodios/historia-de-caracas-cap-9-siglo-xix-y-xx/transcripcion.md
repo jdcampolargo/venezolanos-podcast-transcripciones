@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-9--Siglo-XIX-y-XX-e2ru40e"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/95407566/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-5%2F391032667-44100-2-1ce327ad15a9c.m4a"
 palabras: 4751
-sha256_transcripcion: "87cbb66ea7d57d6fcce705dcdeb6b409763a32a372f779b07d512ba91bf56f5d"
+sha256_transcripcion: "9cad3af092cf72aa1160576c7b9caad4fd82b6bf35eda37d9ecee4919a4d9889"
 ---
 
 # Historia de Caracas. Cap 9. Siglo XIX y XX
@@ -90,7 +90,7 @@ Muy interesante, no sólo Guzmán era masón, Carlos Sublett, Diego Bautista Urb
 
 Claro, la importancia política de la masonería hoy en día es muchísimo menor a la que tuvo en el siglo XIX y en el XVIII también.
 
-En 1876 vamos a tener un gran poema de Juan Antonio Pérez Bonalde, que se titula Vuelta a la patria, y allí hay una descripción muy hermosa de la ciudad de Caracas. No puedo leerles el poema completo porque es muy largo, pero voy a leerles una, dos, tres, cuatro, cuatro sí, y cuatro estrofas, dice Juan Antonio Pérez Bonalde: "De pronto, al descender de un hondo nado, Caracas, allí está, dice Laura, y súbito el espíritu despierta ante la dicha cierta de ver la tierra amiga. Caracas, allí está: sus techos rojos, su blanca torre, sus azules lomas y sus bandas de tímidas palomas hacen nublar de lágrimas mis ojos. Caracas, allí está: vedla atendida a las faldas de Ávila empinada, odalisca rendida a los pies del sultán enamorado.
+En 1876 vamos a tener un gran poema de Juan Antonio Pérez Bonalde, que se titula Vuelta a la patria, y allí hay una descripción muy hermosa de la ciudad de Caracas. No puedo leerles el poema completo porque es muy largo, pero voy a leerles una, dos, tres, cuatro, cuatro sí, y cuatro estrofas, dice Juan Antonio Pérez Bonalde: "De pronto, al descender de una hondonada, «¡Caracas, allí está!», dice el auriga, y súbito el espíritu despierta ante la dicha cierta de ver la tierra amiga. Caracas, allí está: sus techos rojos, su blanca torre, sus azules lomas y sus bandas de tímidas palomas hacen nublar de lágrimas mis ojos. Caracas, allí está: vedla tendida a las faldas del Ávila empinado, odalisca rendida a los pies del sultán enamorado.
 
 Hay fiesta en el espacio y la campiña, fiesta de paz y amores. Acarician los vientos la montaña. Del bosque los alados trovadores su dulce canturía dejan oír; en la alameda umbría los menudos insectos en las flores a los dorados pistilos se abrazan. Besa el aura amorosa al manso Guaire y con los rayos de la luz enlazan los impalpables átomos del aire". ¡Qué belleza! ¡Qué gran poema es La vuelta a la patria de Pérez Bonalde, un bellísimo, bellísimo poema! Él está regresando después de un exilio y está muy conmovido porque su madre ha muerto mientras él está en el exilio. Y entonces volver a Caracas no es sólo ver la ciudad, sino notar las ausencias de la madre, se va directo al cementerio, ponerle unas flores y recordarla.
 

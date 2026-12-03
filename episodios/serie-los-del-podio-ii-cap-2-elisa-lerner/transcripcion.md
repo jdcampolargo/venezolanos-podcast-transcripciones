@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-II--Cap-2--Elisa-Lerner-e2a7hd5"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/76841829/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-9-5%2Fa9b7ff93-6e08-97ab-bf6f-b8c0ec2c2afa.mp3"
 palabras: 5344
-sha256_transcripcion: "b7627bafb9a1d98bfb79d96b7585c72b89f22e7c2b21e4aece53b28d42dfa9e5"
+sha256_transcripcion: "84e427ddab3f69c68bed7e2e89214af6e94c734764dcfc7b51879f049ba79f69"
 ---
 
 # Serie Los del podio II. Cap 2. Elisa Lerner
@@ -100,7 +100,7 @@ Pienso que era muy duro ese momento. Por supuesto, lo entiendo perfectamente. En
 
 Billiken hizo mucho por mí, tanto que un momento dado se lo oí decir a Vargas Llosa: yo quería ser una niña argentina porque me encantaban esas... yo no conocía muy bien la botánica venezolana, insolana, y entonces me encantaban esos árboles que aparecían en la revista, de las calles exactas.
 
-Volvamos a los años 80, que empiezas a publicar tus libros de crónica, Carriel número 5, después vienen Las crónicas inecológicas. Y hay un momento en tu vida interesante e importante, es cuando te vas a vivir a Madrid, Simón Alberto Consalvi te nombra agregado cultural con Enrique Tejera París y allá pasaste cinco años, creo que coincidiste con los años que también estuvo Adriano González León en la embajada, con Salvador Garmendia. ¿Cómo fueron esos años en Madrid? ¿Escribiste? ¿De allá trajiste algunas ideas?
+Volvamos a los años 80, que empiezas a publicar tus libros de crónica, Carriel número 5, después vienen las Crónicas ginecológicas. Y hay un momento en tu vida interesante e importante, es cuando te vas a vivir a Madrid, Simón Alberto Consalvi te nombra agregado cultural con Enrique Tejera París y allá pasaste cinco años, creo que coincidiste con los años que también estuvo Adriano González León en la embajada, con Salvador Garmendia. ¿Cómo fueron esos años en Madrid? ¿Escribiste? ¿De allá trajiste algunas ideas?
 
 Bueno, creo que aprendí realmente el español porque aprendí el español de Castilla, porque creo que nosotros los venezolanos no nos dimos cuenta que con la independencia, que fue muy rápido, desaparecieron los españoles de Venezuela. Y por un siglo los españoles de España no vivieron en Venezuela, cosa que no pasó, por ejemplo, en otros países.
 

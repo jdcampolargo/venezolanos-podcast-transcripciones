@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-simo
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Simn-Bolvar--Cap-4-y-ltimo-evum6r"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/32511643/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-04-29%2Fe50f07cbcabf5697c5b2b129fa698126.m4a"
 palabras: 6526
-sha256_transcripcion: "362c40df4daafcfacd7b1d0d725ea6682914e2c4752478ea7b45a048633f9273"
+sha256_transcripcion: "2da62a1356eb6942e015aaaad5a2b79039ff4e5bb0a74ad18fb37c7a3e3534ee"
 ---
 
 # Serie Militares. Simón Bolívar. Cap 4 y último
@@ -120,7 +120,7 @@ Fue intenso hasta que la única solución que iba asomando fue la de ratificar l
 
 Y el 27 de agosto de 1828, Bolívar sustituye la Constitución de Cúcuta de 1821 por un decreto orgánico firmado por sí mismo, que consagró la dictadura. De modo que el Libertador Presidente asumió el mando con base en la imposibilidad de la Convención de Ocaña de llegar a un acuerdo modificatorio de la Constitución.
 
-Por otra parte, unos conjurados tomaron la decisión de asesinar a Bolívar el 25 de septiembre de 1828 en Bogotá. Allí estaban Pedro Carujo, Ramón Guerra, Luis Vargas Tejada, Florentino González, Rudecindo Silva, Agustín Orméndez, Wenceslao Sulaíbar, José Ignacio López, Pedro Azuero y todos de comprobada participación; fueron los que ejecutaron el atentado del 25 de septiembre en el Palacio San Carlos en Bogotá.
+Por otra parte, unos conjurados tomaron la decisión de asesinar a Bolívar el 25 de septiembre de 1828 en Bogotá. Allí estaban Pedro Carujo, Ramón Guerra, Luis Vargas Tejada, Florentino González, Rudecindo Silva, Agustín Horment, Wenceslao Zuláibar, José Ignacio López, Pedro Azuero y todos de comprobada participación; fueron los que ejecutaron el atentado del 25 de septiembre en el Palacio San Carlos en Bogotá.
 
 Ellos irrumpieron al palacio, hallaron primero a Andrés Ibarra en camino hacia la alcoba de Bolívar, la que compartía con Manuela Sáenz. Y Manuela, al advertir lo que estaba pasando, le sugirió al Libertador que escapara por la ventana mientras ella distraía a los conjurados. Así fue, y al irrumpir en la habitación ella estaba sola. La maltrataron y esperaban que dijera dónde estaba Bolívar. Bolívar se había lanzado por la ventana, había corrido hacia el arroyo de las quebradas San Agustín y se había escondido debajo de un puente, y allí estuvo tiritando de frío tres horas hasta que los conjurados fueron derrotados y pudo salir a la superficie.
 
@@ -154,4 +154,4 @@ Bueno, pero la realidad era terrible. No obstante, en lo anterior, durante toda 
 
 Bien, dos procesos paralelos llegaban al fin: la enfermedad de Bolívar, que lo lleva a la muerte, y la enfermedad de Colombia, que la lleva a su disolución. Por supuesto, la enfermedad de Colombia comenzó casi desde el mismo momento de nacer, podría decirse. Hemos llegado al final del momento en el que muere el hombre de las dificultades, como se llamó a sí mismo. En una carta a Santander el 9 de febrero de 1825, Bolívar dijo: "Yo soy el Hombre de las Dificultades, usted es el Hombre de las Leyes y Sucre el Hombre de la Guerra. Creo que cada uno debe estar contento con su lote y Colombia con los tres".
 
-Fin de la cita. Bien, hemos llegado al final del programa: cuatro capítulos dedicados a Simón Bolívar, su vida y su obra. Habló para ustedes Rafael Arráiz Lucca y esto es Venezolanos. Un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastián; hoy, Fernando Camacho y en la dirección técnica Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter, arroba Rafael Arráiz. Como siempre, un gran placer hablar para ustedes, hasta nuestro próximo encuentro.
+Fin de la cita. Bien, hemos llegado al final del programa: cuatro capítulos dedicados a Simón Bolívar, su vida y su obra. Habló para ustedes Rafael Arráiz Lucca y esto es Venezolanos. Un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho y en la dirección técnica Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter, arroba Rafael Arráiz. Como siempre, un gran placer hablar para ustedes, hasta nuestro próximo encuentro.

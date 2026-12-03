@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/la-energia-electrica
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-energa-elctrica-en-Venezuela--Cap-3-y-ltimo-e7s0sm"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7258454/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F088947bd47661beadff8cc70cb7df524.m4a"
 palabras: 4294
-sha256_transcripcion: "321356261051605de7f0a3c1b512fe2c05e614dc199b2651b9597e43d6322428"
+sha256_transcripcion: "d90b674f1f88edfa9373ded4f95c93a85b3eb1d017ca02627ef098d2b677c38f"
 ---
 
 # La Energía Eléctrica en Venezuela. Cap 3 y último
@@ -32,7 +32,7 @@ Esto tomó mucho tiempo y en 1954 comenzaron los trabajos y en 1956 se pone en f
 
 Como vemos, a lo largo de sus sucesivas ampliaciones ambas centrales, tanto Arrecifes como Tacoa, llegaron a generar un millón setecientos quince mil kilovatios. Por otra parte, en 1958 fue necesario reforzar la generación de energía en Caracas por el crecimiento de la década de los años 50, que fue la década del crecimiento exponencial de la producción petrolera. Es entonces en esa década que se pone en funcionamiento la central del Convento, en la urbanización El Marqués.
 
-En 1966, en la década siguiente, se termina de construir otra central termoeléctrica, la Oscar Augusto Machado, y es hasta cerca de la urbanización Caricuao. En 1978 quedó en funcionamiento la última turbina prevista para este complejo, que comenzó en el 66 como les dije antes. Luego en 1993 se repotenció esta central completamente y llegó a alcanzar una generación de 400 megavatios.
+En 1966, en la década siguiente, se termina de construir otra central termoeléctrica, la Oscar Augusto Machado, y esa está cerca de la urbanización Caricuao. En 1978 quedó en funcionamiento la última turbina prevista para este complejo, que comenzó en el 66 como les dije antes. Luego en 1993 se repotenció esta central completamente y llegó a alcanzar una generación de 400 megavatios.
 
 Es un hecho que entre 1985 y el año 2000 la empresa Electricidad de Caracas crece notablemente y se diversifica tanto en Venezuela como en el exterior. En Colombia, la EDC era, como se le llamaba en sus siglas, llegó a tener una participación importante. En El Salvador casi la totalidad de las generaciones eléctricas llegó a estar en manos de la empresa caraqueña, es decir que la Electricidad de Caracas tenía una participación accionaria mayoritaria en esa empresa de generación eléctrica en El Salvador.
 

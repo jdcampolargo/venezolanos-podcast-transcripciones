@@ -12,15 +12,15 @@ temas: ["historia-de-venezuela", "literatura-venezolana", "personajes-venezolano
 url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-5-jose-ignacio-cabrujas"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales--Cap-5--Jos-Ignacio-Cabrujas-ea3lvq"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/9606586/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-10%2F770a302cce8803e78ef753e192c1b3e6.m4a"
-palabras: 5406
-sha256_transcripcion: "07e35ffc8783d23aeff721486cf68082c06089e44428b26c8c939480b4d36eeb"
+palabras: 5430
+sha256_transcripcion: "2ff749bb24368dfc36cbd084688eee574174b01fe061e0423cccb0c386db8008"
 ---
 
 # Excepcionales. Cap 5. José Ignacio Cabrujas.
 
 ## Transcripción
 
-Rafael Arráiz Lucca. Hispanoamérica, Iglesia católica, jesuita de Ramón J. Velásquez y el tercero y el cuarto a la vida y obra de Carlos Cruz-Diez. Y en este nos vamos a dedicar a José Ignacio Cabrujas, basados en una entrevista que yo sostuve con él en el año 1986. Es una entrevista que ustedes la juzgarán, pero les adelanto lo que trajo como consecuencia una de las polémicas públicas más largas que ha habido en la historia de Venezuela, que se recogió en un libro que lo tengo aquí con mi mano y que se llama La Polémica sobre Simón Bolívar. Ya llegaremos allí; el momento en que lleguemos a la entrevista les referiré más profundamente de qué se trata. Bien, yo comienzo el texto diciendo: esta conversación tuvo lugar en la casa que Cabrujas compartía con su esposa, Isabel Palacios, en la urbanización Los Rosales.
+Rafael Arráiz Lucca. Y hoy estamos en la continuación de la serie Venezolanos excepcionales. Este es el quinto programa. Los cuatro primeros fueron dos programas dedicados a la vida y obra de Ramón J. Velásquez y el tercero y el cuarto a la vida y obra de Carlos Cruz-Diez. Y en este nos vamos a dedicar a José Ignacio Cabrujas, basados en una entrevista que yo sostuve con él en el año 1986. Es una entrevista que ustedes la juzgarán, pero les adelanto lo que trajo como consecuencia una de las polémicas públicas más largas que ha habido en la historia de Venezuela, que se recogió en un libro que lo tengo aquí con mi mano y que se llama La Polémica sobre Simón Bolívar. Ya llegaremos allí; el momento en que lleguemos a la entrevista les referiré más profundamente de qué se trata. Bien, yo comienzo el texto diciendo: esta conversación tuvo lugar en la casa que Cabrujas compartía con su esposa, Isabel Palacios, en la urbanización Los Rosales.
 
 En la parte de atrás del pequeño jardín de la casa había un estudio donde el maestro escribía y fumaba sin cesar. Me recibió amablemente una tarde de junio de 1986. Yo le comienzo preguntándole, este era un tema muy de la época, que era la televisión venezolana, y le pregunto: ¿la producción independiente parece ser el futuro de la televisión venezolana? A usted, como hombre del medio, ¿qué comentario le suscita esta nueva modalidad? Y dice Cabrujas, incluso cuando lea sus palabras voy a recordar su tono de voz profundo y sus giros tan particulares. Dice: yo desearía profundamente, vehementemente, eso fuese así, que en efecto hubieran aparecido unos productores independientes con criterio independiente dispuestos a transformar la televisión venezolana sin perder las raíces reales del negocio de la televisión.
 

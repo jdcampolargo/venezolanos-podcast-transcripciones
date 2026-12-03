@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-4--Edgardo-Mondolfi-Gudat-e3n2g9u"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/123862782/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-6%2F429345595-44100-2-9c6c82afd97a3.m4a"
 palabras: 6321
-sha256_transcripcion: "41b1231f73ae6c6b4214c788973419e6b3a196152e7a15ec1ed77a19fd146de5"
+sha256_transcripcion: "10216124662b8f29f23a96bdde3b3182093caf600b3ac75b82be90f7691ad52d"
 ---
 
 # Serie Los del Podio I 4. Edgardo Mondolfi Gudat
@@ -172,7 +172,7 @@ Por la Universidad Metropolitana y la Academia Nacional de la Historia. Bueno, p
 
 Si ya estabas metido en ese tema, ¿verdad? Claro, sí, y sin duda, digamos, traje mucho material de vuelta de la investigación en los archivos británicos, porque esa oportunidad de estar en Oxford y sobre todo en Kew Gardens, que es la sede de los archivos británicos, aparte de las colecciones en los propios colleges de Oxford, como el All Souls College, la biblioteca Bodleian, me permitió recabar más material de lo que necesitaba para la tesis doctoral y eso me permitió por ejemplo, derivar materiales para hacer mi discurso de incorporación sobre el tema de esa polémica entre Fray Servando Teresa de Mier y José María Blanco White en Londres, ¿no?
 
-Claro. Sobre el tema de la Declaración de Independencia de Venezuela. Y también de ahí derivé materiales para el libro siguiente, que fue "El lago oscuro de una epopeya", los legionarios británicos de Venezuela, por la mucha prensa británica que pude copiar estando allá en Londres referido al tema de la leva de voluntarios británicos.
+Claro. Sobre el tema de la Declaración de Independencia de Venezuela. Y también de ahí derivé materiales para el libro siguiente, que fue "El lado oscuro de una epopeya", los legionarios británicos de Venezuela, por la mucha prensa británica que pude copiar estando allá en Londres referido al tema de la leva de voluntarios británicos.
 
 Y una vez que te incorporas a la Academia Nacional de la Historia, recuerdo que fuiste primero bibliotecario, secretario, ahí pasaste unos años en funciones administrativas. Sí, estuve un largo tiempo. Son exigentes, ¿no?
 

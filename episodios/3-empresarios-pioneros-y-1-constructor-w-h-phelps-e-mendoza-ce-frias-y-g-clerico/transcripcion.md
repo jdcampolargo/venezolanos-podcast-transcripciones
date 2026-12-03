@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/3-empresarios-pioner
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/3-empresarios-pioneros-y-1-constructor--W-H--Phelps--E--Mendoza--C-E--Fras-y-G--Clrico-e7s9tl"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7267701/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fdcf200518e74ce333e5ea6145aa016d5.m4a"
 palabras: 4678
-sha256_transcripcion: "b28492527ba336fe80798da49097fc591d2996690a59ecb662e41dc671114d7f"
+sha256_transcripcion: "0304c3c9a6f1a5c67f0aaf2d37c6b66263a9ed86a3958b9f0aaee1fcb812a148"
 ---
 
 # 3 empresarios pioneros y 1 constructor. W H. Phelps, E. Mendoza, C.E. Frías y G. Clérico.
@@ -30,7 +30,7 @@ También pasó otro alemán, Anton Goering. Se quedó en Venezuela otro alemán,
 
 Él llegó a Venezuela siendo egresado de la Universidad de Harvard en estudios científicos, y quería demostrar la tesis según la cual las aves de una misma especie eran distintas en Trinidad y en la tierra firme. Para eso se hacía indispensable que él hiciera una investigación in situ, como se llama en términos académicos, en latín. Y por eso este muchacho, William H. Phelps, se establece en San Antonio de Maturín y allí se instala hasta que concluye su proyecto.
 
-Al terminar su investigación regresa a Boston a defender su tesis, pero había quedado prendado no solo del país sino de una muchacha que se llamaba Alicia Elvira Tocher Cotón, a quien conoció allá en San Antonio de Maturín, y se casó con ella. Tuvo un largo matrimonio de 30 años hasta que ella fallece. De modo que él llega como naturalista, se casa, regresa a vivir en Venezuela y comienzan a nacer los hijos. Nacen John William, Luisa y Alberto Phelps Tocher.
+Al terminar su investigación regresa a Boston a defender su tesis, pero había quedado prendado no solo del país sino de una muchacha que se llamaba Alicia Elvira Tucker Cotton, a quien conoció allá en San Antonio de Maturín, y se casó con ella. Tuvo un largo matrimonio de 30 años hasta que ella fallece. De modo que él llega como naturalista, se casa, regresa a vivir en Venezuela y comienzan a nacer los hijos. Nacen John William, Luisa y Alberto Phelps Tucker.
 
 Las necesidades se hacen evidentes y decide hacer un paréntesis en su trabajo como naturalista para hacerse empresario. Allí comienza esta vida dual entre el naturalismo, el interés por las aves, y su vocación empresarial, que fue extraordinaria. ¿Cómo comenzó William Phelps? Comenzó a importar lo que hoy llamamos línea blanca y también los primeros automóviles que circularon por las calles de tierra o macadamizadas, o incipientemente asfaltadas, de Venezuela.
 
@@ -98,7 +98,7 @@ Pero eso es una experiencia efímera; ahí mismo se da cuenta Carlos Eduardo Fr�
 
 Y muy pronto cambió denominación, dice Olivieri, y pasa a llamarse Publicitas. Y finalmente vuelve a cambiar de denominación para asumir la que tiene hoy en día, el acertadísimo nombre ARS. No hay duda de que fue la primera empresa publicitaria moderna del país. En ella Frías, que por supuesto no tenía un pelo de tonto, tuvo el acierto de agrupar las mentes más agudas de su tiempo y, como Mendoza, se rodeó de los mejores.
 
-Y cuando uno revisa la lista de gente que trabajó en ARS, pues se queda asombrado y entiende por qué esa publicidad llegó a hacer lo que fue. Allí trabajaron durante años y en distintos momentos: Arturo Uslar Pietri, Mariano Picón Salas, Alejo Carpentier, el gran narrador cubano, Guillermo Meneses, Isaac Pardo, Eduardo Arcila Farías, historiador extraordinario, Luis Alfredo López Méndez, nuestro pintor Oswaldo Trejo, un narrador excepcional, Mercedes Pardo, la gran pintora, Roberto Guevara, Alfredo Silva Estrada, Raúl Fuentes y Enrique Lazo. Nuestro compañero aquí en la radio, entre otros, trabajó allí en ARS en algún momento de su vida.
+Y cuando uno revisa la lista de gente que trabajó en ARS, pues se queda asombrado y entiende por qué esa publicidad llegó a hacer lo que fue. Allí trabajaron durante años y en distintos momentos: Arturo Uslar Pietri, Mariano Picón Salas, Alejo Carpentier, el gran narrador cubano, Guillermo Meneses, Isaac Pardo, Eduardo Arcila Farías, historiador extraordinario, Luis Alfredo López Méndez, nuestro pintor, Oswaldo Trejo, un narrador excepcional, Mercedes Pardo, la gran pintora, Roberto Guevara, Alfredo Silva Estrada, Raúl Fuentes y Enrique Lazo. Nuestro compañero aquí en la radio, entre otros, trabajó allí en ARS en algún momento de su vida.
 
 Y bueno, la radio le da un impulso grande al negocio publicitario cuando aparece; ARS se funda hacia 1938, unos pocos años después de la radio. Pero luego lo que va a catapultar todavía más a ARS es la aparición de la televisión. Hay varios programas de la televisión venezolana de los años 50 que fueron invenciones de ARS. Por ejemplo, El torneo del saber, que lo había ideado Alejo Carpentier para la radio, luego pasó a la televisión.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-el-trienio-ade
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Trienio-adeco-1945-1948--Cap-2-e34bj5d"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/104237677/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-17%2F402296297-44100-2-1105f9d9da8c4.m4a"
 palabras: 5538
-sha256_transcripcion: "2d06bc5258960db6a7f8e1e72f5b110f43ba4dfc7b35388087a4532785e4558d"
+sha256_transcripcion: "44d186f8145778657898ba86624e936bbeaab12063ba3a3e28924860da9ca62c"
 ---
 
 # Serie El Trienio Adeco (1945-1948). Cap 2.
@@ -116,7 +116,7 @@ Bueno, por primera vez se consigna en el debate una razón casuística que la ve
 
 La verdad es que la intervención es más confusa que cristalina. Es decir, no añade nada nuevo salvo la invocación bolivariana y abona la impresión de Andrés Eloy, eso sí, del tema espinoso y complejo, bueno, eso es evidente. Después la intervención del diputado Martín Pérez Guevara es sumamente ponderada y toma en cuenta las aristas doctrinales del derecho constitucional que ofrece el tema, propone que dada su importancia se postergue para ser analizado en profundidad.
 
-Y aclara Pérez Guevara que él respalda la proposición federal y llama a la reflexión de Acción Democrática. Le responde el diputado Luis Lander, advirtiendo que la proposición conduciría a un debate demasiado largo. En la diatriba interviene el diputado Albano Provenzali Heredia respaldando la proposición de Pérez Guevara, que señala que dada la importancia del tema se designe una comisión especial.
+Y aclara Pérez Guevara que él respalda la proposición federal y llama a la reflexión de Acción Democrática. Le responde el diputado Luis Lander, advirtiendo que la proposición conduciría a un debate demasiado largo. En la diatriba interviene el diputado Elbano Provenzali Heredia respaldando la proposición de Pérez Guevara, que señala que dada la importancia del tema se designe una comisión especial.
 
 Y luego pide la palabra el diputado Rafael Caldera y va al fondo de la doctrina constitucional. Caldera señala lo siguiente, voy a citar: "Esta inconsecuencia es lo que no me explico. Expresar como principio de un programa político, como lo hace Acción Democrática, que se defenderá el sistema federal, y tengo el texto del programa impreso en 1941, decir que se defiende la efectividad al régimen federativo, aceptar la inclusión de toda la terminología y de todas las definiciones de principios conforme al régimen federal y venir a establecer una institución que es neta y sencillamente centralista, es algo que verdaderamente no entiendo". Así termina el diputado Caldera.
 

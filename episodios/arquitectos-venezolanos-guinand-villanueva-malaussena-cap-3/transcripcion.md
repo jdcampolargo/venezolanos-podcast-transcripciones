@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "arquitectura-e-infraestructura-en-venezuela", 
 url_canonica: "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-guinand-villanueva-malaussena-cap-3"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arquitectos-venezolanos--Guinand--Villanueva--Malaussena--Cap-3-e8edpu"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7861502/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2Fd6f4fa37ffd64f13565145d87f90684b.m4a"
-palabras: 4934
-sha256_transcripcion: "10adcc31d29cf6e6e35e6e70bb5216a82bd3854c5ee8349147c52e7b7957a1bf"
+palabras: 4931
+sha256_transcripcion: "5903c0bbeb1a78c18e6e98744699cd69ba2b71c3fa37ed7b7484b1a474da409d"
 ---
 
 # Arquitectos Venezolanos. Guinand, Villanueva, Malaussena. Cap 3
@@ -22,7 +22,7 @@ sha256_transcripcion: "10adcc31d29cf6e6e35e6e70bb5216a82bd3854c5ee8349147c52e7b7
 
 Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos, un programa sobre el país y su historia, en número de productor nacional independiente 30.720. Este es el tercer capítulo de la serie que estamos desarrollando sobre grandes arquitectos venezolanos y hoy comenzamos con Carlos Guinand Sandoz, un caraqueño que nace en 1889 y fallece también en Caracas, en 1963, a los 74 años. Los Guinand llegan a Venezuela procedentes de Suiza alrededor de la mitad del siglo XIX, una familia ilustre de extraordinarios profesionales que han sido de gran utilidad para el país; comienzan los primeros que llegan dedicándose a la importación de maquinarias y equipos industriales.
 
-Carlos Guinand estudia primaria y secundaria aquí en Caracas, en el entonces legendario colegio alemán donde estudiaron muchos venezolanos de bien, y luego estudia también parte de su secundaria en el show de phone, un colegio en Suiza. Sus estudios superiores universitarios los lleva adelante y los concluye en Alemania, en la Technische Hochschule de Múnich. Allá se va a graduar el 7 de agosto de 1913; de todo esto nos informa el historiador de la arquitectura venezolana, Saguisa.
+Carlos Guinand estudia primaria y secundaria aquí en Caracas, en el entonces legendario colegio alemán donde estudiaron muchos venezolanos de bien, y luego estudia también parte de su secundaria en Chaux-de-Fonds, un colegio en Suiza. Sus estudios superiores universitarios los lleva adelante y los concluye en Alemania, en la Technische Hochschule de Múnich. Allá se va a graduar el 7 de agosto de 1913; de todo esto nos informa el historiador de la arquitectura venezolana, Saguisa.
 
 Se va a quedar un tiempo allá breve, dos años en París, ejerciendo como arquitecto y formándose en la profesión de la que acaba de licenciarse. Va a regresar a Caracas en 1915 y abre una oficina de proyectos y construcciones. En 1936, 21 años después, revalida su título en la Universidad Central de Venezuela.
 

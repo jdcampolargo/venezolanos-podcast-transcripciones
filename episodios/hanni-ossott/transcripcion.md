@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos", "cultura-en-venezuela
 url_canonica: "https://www.venezolanospodcast.com/episodios/hanni-ossott"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Hanni-Ossott-e631jb"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5391403/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F56ee383bb900e362a7436ac1db4e5b28.m4a"
-palabras: 5276
-sha256_transcripcion: "4fec6f66f59bd1c39d089ee6c1993d5b56edee759aa8664e271a099373dbb38a"
+palabras: 5275
+sha256_transcripcion: "4707a420784a48c7cb9ee868f817ed7fbb40d54355d64c84e3e14b4a5ff4c7bc"
 ---
 
 # Hanni Ossott
@@ -166,7 +166,7 @@ agua bañada de luz,
 
 soy un cuerpo cansado
 
-De tanta herrancia.
+de tanta errancia.
 
 “Un cuerpo y una alma cansados del miedo.
 
@@ -204,7 +204,7 @@ mas no la cura de la más antigua herida.
 
 “Veo barcos enfermos, antiguos, dolientes,
 
-y adentro muletas, invalidez de sazón.
+y adentro muletas, invalidez, desazón.
 
 ¿Quién soy?
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-hipismo
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-hipismo-en-Venezuela--Cap-1-e7vd23"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7369219/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F23b3a18b080eeccac7b0ddfeda02f223.m4a"
 palabras: 4786
-sha256_transcripcion: "443cfc4e6a0f1a3f88c097bff2f2487995aad87edd59809ca63eb43d1fc25382"
+sha256_transcripcion: "9d7feb8f3c80c941827b59ae30a5e1ac9fdd06df5c2e2bcfadf92cdbde95a8fa"
 ---
 
 # Historia del Hipismo en Venezuela. Cap 1
@@ -74,7 +74,7 @@ De allí descienden centenares de miles de caballos, y por eso se pudo ir hacien
 
 Sobre esto vamos a citar un párrafo de Jane Kidd que explica el tema. Ella dice: "La importación de un creciente número de caballos de origen oriental tuvo un gran impacto en la cría del pura sangre. Sin embargo, lo que constituye un fenómeno aparentemente incomprensible: solo se mantuvieron algunas líneas de sementales de los ciento tres sementales inscritos en el General Stud Book como fundadores de la raza purasangre; solo tres líneas sanguíneas se han conservado hasta la actualidad". ¿Por qué ocurrió esto? Yo no tengo respuesta, no sé, y ella tampoco. Ella señala que de manera incomprensible eso fue lo que ocurrió y por eso es que nosotros podemos hablar de tres caballos, que fueron los que citamos antes: Darley, Byerly y Godolphin.
 
-Por ejemplo, de Darley se sabe que engendró al primer caballo de carrera famoso de la historia, me refiero al invencible Flying Childers de 1715; engendró a Bartless Childers, que fue el bisabuelo de Eclipse, y Eclipse estuvo invicto en 18 carreras. Godolphin creó la famosa línea Matchem y Byerly las líneas Herod, que son líneas en las que incluso se encuentran caballos ganadores en tiempos cercanos. Hace muy pocos años había caballos de esta línea.
+Por ejemplo, de Darley se sabe que engendró al primer caballo de carrera famoso de la historia, me refiero al invencible Flying Childers de 1715; engendró a Bartlett’s Childers, que fue el bisabuelo de Eclipse, y Eclipse estuvo invicto en 18 carreras. Godolphin creó la famosa línea Matchem y Byerly las líneas Herod, que son líneas en las que incluso se encuentran caballos ganadores en tiempos cercanos. Hace muy pocos años había caballos de esta línea.
 
 Veamos ahora lo que afirma en su tesis de grado Esperanza Torrealba de Miglietti sobre la condición pura sangre. Miglietti afirma: "El caballo pura sangre tiene bien claro sus orígenes, dado que se puede llegar fácilmente al ancestro de cada uno ascendiendo hasta encontrar los tres padrillos importados de Oriente". Manera de comprobar si un caballo es verdaderamente pura sangre de carrera hoy en día: con las pruebas del blood typing y ADN no queda lugar a ninguna duda. Esto no debe ser asombroso, que cualquier caballo purasangre que ustedes consiguen por allí se hacen estas pruebas de sangre y el ADN y consiguen que descienden de uno de estos tres caballos árabes turcos en Inglaterra, a finales del siglo XVII y comienzos del XVIII.
 

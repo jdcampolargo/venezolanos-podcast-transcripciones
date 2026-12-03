@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos", "independencia-de-ven
 url_canonica: "https://www.venezolanospodcast.com/episodios/la-batalla-de-carabobo-24-de-junio-de-1821"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-Batalla-de-Carabobo--24-de-junio-de-1821-e637vu"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5397950/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F54f1b3a028833585c5c9d8627cc26aba.m4a"
-palabras: 4931
-sha256_transcripcion: "59549c9a3325eab0979a984e46c801f8d9c942c68a691976681ddd2ed04c7d2f"
+palabras: 4935
+sha256_transcripcion: "1a0602c3e6ae7c7d4d4cfc9c578ab8db267df4d9d94a93f8bd23ebe197111f79"
 ---
 
 # La Batalla de Carabobo. 24 de junio de 1821.
@@ -32,7 +32,7 @@ El contexto en que vamos a ir avanzando hacia la Batalla de Carabobo pudiéramos
 
 Bolívar, entre otros destinos, le tocó el exilio en Haití y en Jamaica, pero en 1819 podemos decir que comienza a sonarle la flauta al proyecto bolivariano. No solo se reúne el Congreso donde Bolívar pronuncia su célebre discurso, sino que se reconstituye la República de Venezuela sobre la base de una nueva Constitución. Voy a leerles un fragmento del discurso porque es un fragmento importante; dice Bolívar: "La continuación de autoridad en un mismo individuo frecuentemente ha sido el término de los gobiernos democráticos".
 
-"Las repetidas elecciones son esenciales en los sistemas populares, porque nada está peligroso como dejar permanecer largo tiempo un mismo ciudadano el poder. El pueblo se acostumbra a obedecerle y él se acostumbra a mandarlo, de donde se origina la usurpación y la tiranía. Un justo celo es la garantía de la libertad republicana, y nuestros ciudadanos deben temer con sobrada justicia que el mismo magistrado que los ha mandado mucho tiempo los mande perpetuamente". Un párrafo luminoso, brillante, del Libertador que conviene recordar muy bien.
+"Las repetidas elecciones son esenciales en los sistemas populares, porque nada es tan peligroso como dejar permanecer largo tiempo en un mismo ciudadano el poder. El pueblo se acostumbra a obedecerle y él se acostumbra a mandarlo, de donde se origina la usurpación y la tiranía. Un justo celo es la garantía de la libertad republicana, y nuestros ciudadanos deben temer con sobrada justicia que el mismo magistrado que los ha mandado mucho tiempo los mande perpetuamente". Un párrafo luminoso, brillante, del Libertador que conviene recordar muy bien.
 
 Una vez ya instalado el Congreso y reconstituida la República, al menos en el sur del país, porque todo el centro del país y el occidente y parte de oriente están en manos de los realistas, pues Bolívar dispone la campaña para la conquista de Nueva Granada, que es un punto de inflexión de gran importancia.
 
@@ -88,7 +88,7 @@ Todos estos movimientos que se vienen dando, incluido el de Urdaneta, que tambi�
 
 El estado mayor general de Bolívar en la batalla de Carabobo está integrado entonces por Briceño Méndez, Santiago Mariño y el general Salom. Allí van a estar también los edecanes del Libertador, Ibarra y Daniel Florencio O'Leary, como debe decirse en la lengua de su apellido. El ejército que da la batalla consta de tres divisiones, la primera de todas con el general Páez al frente, uno de los factores esenciales en las victorias de Carabobo. En la segunda división está Sedeño, Manuel Sedeño, y la tercera división la encabeza Ambrosio Plaza.
 
-Los batallones y las brigadas van a estar al mando de Ferrear, que es el británico, de Conde, Rangel, de Laceras, Flegel, Gravete, Manrique Sández, Vélez, Úslar, Yargíndige. Mueren en combate, lamentablemente, Sedeño y Plaza. También mueren el legendario Pedro Camejo, muere Bruno, muere Olivera y muere Arias, y muere Ferrear y Scott, los británicos también mueren. Meyado y Valero son heridos de gravedad.
+Los batallones y las brigadas van a estar al mando de Ferriar, que es el británico, de Conde, Rangel, de las Heras, Flegel, Gravete, Manrique, Sandes, Vélez, Uslar y Arguíndegui. Mueren en combate, lamentablemente, Sedeño y Plaza. También mueren el legendario Pedro Camejo, muere Bruno, muere Olivera y muere Arias, y muere Ferriar y Scott, los británicos también mueren. Meyado y Valero son heridos de gravedad.
 
 Los coroneles José Manuel Arraíz Abreu, el IMA, el brasileño, Martín, entre otros. Por el sector realista va a estar al frente De la Torre, secundado por Morales y Montenegro Colón. Por cierto, la mayoría de los soldados son venezolanos, porque de los que llegaron con Morillo en 1815, como dijimos antes, ya quedan pocos. El ejército realista tiene alrededor de cinco mil efectivos; el ejército patriota, dependiendo del autor al que citemos, va a tener un número de soldados u otro.
 
@@ -104,7 +104,7 @@ Recordemos que en medio del euforio por la victoria Bolívar hace bueno lo que p
 
 Una Constitución con un espíritu centralista similar al de la Constitución de Angostura de 1819. Aquí Bolívar ya está cercano o iniciando el camino de su apogeo, de su cúspide. Parte de su ejército se va con él hacia el sur a la conquista del sur. La Conquista del Sur, me estoy refiriendo a la conquista de Ecuador y de Perú, donde el personaje bélico central va a ser a quien Bolívar llamaba el Hombre de la Guerra, que es el mariscal Sucre.
 
-Allí entonces se dan las batallas de Bomboná, de Pichincha; el 24 de mayo de 1822 se da finalmente la batalla de Ayacucho cuando es derrotado el último ejército grande que les queda a los españoles en América, el ejército del virrey del Perú. Es interesante ver cómo estaba formado el ejército patriota comandado por Antonio José de Sucre, fíjense. El mariscal todavía no era mariscal, es posterior a la victoria, por supuesto.
+Allí entonces se dan las batallas de Bomboná, de Pichincha, el 24 de mayo de 1822. Se da finalmente la batalla de Ayacucho cuando es derrotado el último ejército grande que les queda a los españoles en América, el ejército del virrey del Perú. Es interesante ver cómo estaba formado el ejército patriota comandado por Antonio José de Sucre, fíjense. El mariscal todavía no era mariscal, es posterior a la victoria, por supuesto.
 
 Sucre contaba como jefe del estado mayor a Agustín Gamarra, que era peruano, y como jefe de la caballería a Guillermo Miller, uno de los ingleses que había venido con la legión británica. Al frente de las tres divisiones estarían José María Córdoba, un neogranadino paisa de Medellín, José del Amar, que nació en Cuenca, en Ecuador, pero se consideraba peruano, y el jefe de la tercera división es un venezolano, Jacinto Lara. De modo que fíjense qué interesante: cómo las divisiones estaban en manos de un neogranadino, de un peruano y de un venezolano.
 

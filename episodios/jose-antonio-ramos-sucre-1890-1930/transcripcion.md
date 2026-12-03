@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "literatura-venezolana", "personajes-venezolano
 url_canonica: "https://www.venezolanospodcast.com/episodios/jose-antonio-ramos-sucre-1890-1930"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Jos-Antonio-Ramos-Sucre-1890-1930-ef71tg"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/14959984/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-01-30%2F3a82675937030b46a0f75d39b98c3c9a.m4a"
-palabras: 5194
-sha256_transcripcion: "e98cd0919779a19008127a96a2c9f39ba854460e6a021783cbdd8926497377d3"
+palabras: 5196
+sha256_transcripcion: "0c53c0efae343a5f067dcd959ad7e71b782cfebd5a72f507178dc50aac01318d"
 ---
 
 # José Antonio Ramos Sucre (1890-1930)
@@ -26,7 +26,7 @@ En este caso me estoy refiriendo a Rafael Cadenas y a Francisco Pérez Perdomo. 
 
 De Ana María del Rey, de Alberto Silva Aristiguieta. De modo que la crítica, los autores y los poetas de los años 60, nucleados alrededor del grupo Sardio, El Techo de la Ballena, Tabla Redonda, van a hacerle un homenaje unánime a la obra deslumbrante de José Antonio Ramos Sucre.
 
-No quiere decir que antes no se hubiese leído su trabajo. De hecho, hay trabajos y comentarios más bien de Pedro Sotillo del Bisco Rea, de Enrique Bernardo Núñez, Fernando Paz Castillo, Carlos Augusto León, Julián Padrón y de Augusto Mijares. Pero ciertamente eran más trabajos sobre la personalidad de Ramos Sucre, que era una personalidad muy atractiva, y en algunos casos abordaban su obra, pero no con la destreza y el profesionalismo que lo hicieron las generaciones de los años 60.
+No quiere decir que antes no se hubiese leído su trabajo. De hecho, hay trabajos y comentarios más bien de Pedro Sotillo, de Luis Correa, de Enrique Bernardo Núñez, Fernando Paz Castillo, Carlos Augusto León, Julián Padrón y de Augusto Mijares. Pero ciertamente eran más trabajos sobre la personalidad de Ramos Sucre, que era una personalidad muy atractiva, y en algunos casos abordaban su obra, pero no con la destreza y el profesionalismo que lo hicieron las generaciones de los años 60.
 
 A ver, José Antonio Ramos Sucre cuando nace, nace en Cumaná el 9 de junio de 1890 y muere en Ginebra, en 1930, cuando decide quitarse la vida. Ramos Sucre muere por suicidio. Tenía el nombre largo, se llamaba José Antonio Primo Feliciano Ramos-Sucre. Por parte de madre, su madre se llamó Rita Sucre Mora de Ramos y su padre Jerónimo Ramos Martínez.
 
@@ -78,7 +78,7 @@ En 1923, dos años después, publica Sobre las huellas de Humboldt y allí ya as
 
 Se considera que su primera obra es esta, que incluye los dos intentos anteriores. De esta época también es una carta extraordinariamente importante que le escribe a su hermano Lorenzo, donde le manifiesta consejos en relación con su formación. Esta carta está del 24 de marzo de 1921; esta carta cualquier escritor venezolano y cualquier lector venezolano, no necesariamente escritor, debe tenerla presente. Escuchen lo que Ramos Sucre le recomienda a su hermano que lea para que tenga una formación completa.
 
-Le dice: la Ilíada, la Odisea, Plutarco y Virgilio, el Edda, o sea la mitología escandinava; este último libro te lo consigue Francois Jahan en la Jude Sécol ou j'en Béat en l'Ajú d'Anton. Él le está dando consejos de dónde comprarlos allá en París. La Divina Comedia, Orlando Furioso por Ariosto, Don Quijote en español, el Fausto de Goethe, el Telémaco, Las mil y una noches. Leer teatro inglés: Shakespeare; teatro español: Lope de Vega, Calderón, Tirso de Molina y Alarcón; teatro griego: Esquilo, Sófocles, Eurípides; teatro francés: Molière, Racine, Corneille.
+Le dice: la Ilíada, la Odisea, Plutarco y Virgilio, el Edda, o sea la mitología escandinava; este último libro te lo consigue François Jarnin en la rue des Écoles o J. Gamber en la rue Danton. Él le está dando consejos de dónde comprarlos allá en París. La Divina Comedia, Orlando Furioso por Ariosto, Don Quijote en español, el Fausto de Goethe, el Telémaco, Las mil y una noches. Leer teatro inglés: Shakespeare; teatro español: Lope de Vega, Calderón, Tirso de Molina y Alarcón; teatro griego: Esquilo, Sófocles, Eurípides; teatro francés: Molière, Racine, Corneille.
 
 "Con leer algún drama de cada autor te basta", le dice. "¿Te basta leer algún ejemplar de cada tipo de novela?" Escuchen bien: novela picaresca, Gil Blas; novelas de casualidades inverosímiles, Tres mosqueteros; novela histórica, Walter Scott; novelas típicas de Inglaterra, Dickens, George Eliot, que es mujer; novela típica de Francia, Balzac; novela típica de Rusia, Dostoyevsky; novela típica de España moderna, Galdós, Pedro Antonio de Alarcón. Y le aclara: "El dramático es Ruiz de Alarcón, que es otro".
 
@@ -102,7 +102,7 @@ Quizá en nombre de la impersonalidad buscada, simplemente como consecuencia fin
 
 Por otra parte, en los datos biográficos del autor encontramos: nunca contrajo matrimonio. Nadie da testimonio de algún amor que haya tenido, ni siquiera el propio autor lo refiere. En este sentido su vida es un misterio, misterio para todos aquellos que intenten un ensayo biográfico, y no puede eludirse a este hecho porque allí hay una clave de su personalidad y de su obra: es un hombre que no materializó su vida amorosa, evidentemente.
 
-Sin embargo, él le va a decir años después, ya acerca de su decisión de quitarse la vida, a su gran amiga Dolores Emilia Madrid. Le dice lo siguiente por carta: "Te ruego que no permitas la leyenda que soy antropófago y salvaje y enemigo de la humanidad y de las mujeres. Esa leyenda es obra de mis enemigos, tú sabes que al contrario soy muy accesible e indulgente y jamás he estimado a una mujer".
+Sin embargo, él le va a decir años después, ya acerca de su decisión de quitarse la vida, a su gran amiga Dolores Emilia Madrid. Le dice lo siguiente por carta: "Te ruego que no permitas la leyenda que soy antropófago y salvaje y enemigo de la humanidad y de las mujeres. Esa leyenda es obra de mis enemigos, tú sabes que al contrario soy muy accesible e indulgente y jamás he lastimado a una mujer".
 
 De modo que el tema a él le preocupaba porque se había creado la leyenda de que era misógino y él le escribe a su pariente, a su prima y amiga Dolores Emilia Madrid, que impida que eso pueda correr y tener vida propia como una leyenda que en ninguna manera lo representa. Estos últimos años de su vida Ramos Sucre escribe sin cesar, acude puntual al trabajo en la cancillería donde se desempeña como traductor, y va escribiendo y escribiéndose. Y por supuesto su fama de uraño, de personaje solitario, enigmático, y misógino según algunos, va creciendo también.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venez
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-petrleo-en-Venezuela--Cap-1-e7kbp5"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7007461/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F9f8ec3d118e9029b92cd2048a544cb18.m4a"
 palabras: 4938
-sha256_transcripcion: "d6ddfa0e4baeeb4045832ddb4280e502549434bcfd8aeda54245b4208cbc4026"
+sha256_transcripcion: "ff5625aeb46e45f90bf0f9055f2cae559fffac4cb0c4f4531f32327496fc53c6"
 ---
 
 # El Petróleo en Venezuela. Cap 1
@@ -48,7 +48,7 @@ Petroleum, en latín, es la combinación de petra y oleum: aceite de piedra es l
 
 También se le llamó betún o bitumen, que es también un vocablo latino que viene de Vitus y proviene de la madera resinosa del pino. También se le llamó asfalto, del latín asfaltus; también se le ha llamado nafta, que viene del acadio naptu, también en Mesopotamia, o una voz babilónica napata. En México, por su parte, los aborígenes lo llamaban chapopote y en Venezuela nuestros aborígenes lo llaman mene.
 
-Por cierto, mene es una voz indígena guajira. Originalmente el vocablo era mena y derivó en mene, esto lo dicen dos estupendos lingüistas venezolanos, Huyazú y el padre Olsa. Mene fue el título de la novela de Ramón Díaz Sánchez, acaso lo mejor que se ha escrito en la novelística venezolana sobre el petróleo, junto con la novela de Miguel Otero Silva, Oficina número uno.
+Por cierto, mene es una voz indígena guajira. Originalmente el vocablo era mena y derivó en mene, esto lo dicen dos estupendos lingüistas venezolanos, Jusayú y el padre Olza. Mene fue el título de la novela de Ramón Díaz Sánchez, acaso lo mejor que se ha escrito en la novelística venezolana sobre el petróleo, junto con la novela de Miguel Otero Silva, Oficina número uno.
 
 Tenemos constancia de que los griegos conocían el petróleo. Homero, en el siglo VIII a. C., en la Ilíada, lo refiere en el canto XVI, diciendo lo siguiente: “El intachable ánimo de Ayante se dio cuenta y le estremeció esta obra de los dioses porque truncaba sus planes de lucha del altisonante Zeus y planeaba dar la victoria a los troyanos y se puso al abrigo de sus dardos, prendieron infatigable fuego en la veloz nave que al punto brotó llama inextinguible”. Se está refiriendo al llamado fuego griego que lo veremos más adelante.
 

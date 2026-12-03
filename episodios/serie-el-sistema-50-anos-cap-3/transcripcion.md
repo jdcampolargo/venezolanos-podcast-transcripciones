@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "arte-y-musica-en-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-el-sistema-50-anos-cap-3"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-El-Sistema--50-aos--Cap-3-e32ec4d"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/102231629/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-5%2F399670736-44100-2-9e2266e64cabe.m4a"
-palabras: 4798
-sha256_transcripcion: "a0caaaf595ab6f58e8621e740d106d37ef6694ea85f91f57619354e39b116270"
+palabras: 4795
+sha256_transcripcion: "b704b67e36d5963bf241083b1b63b8aec6c26d24c30e435ff34a2345f02e26d4"
 ---
 
 # Serie El Sistema, 50 años. Cap 3.
@@ -24,9 +24,9 @@ Hernández Viergüez. Escuela UR y arroba rafaelarraiz en X y arroba rafaelarrai
 
 En este tercer capítulo de la historia del Sistema, vamos a comenzar con las giras internacionales de la Orquesta Sinfónica Simón Bolívar y la Sinfónica Nacional Infantil de Venezuela en esta etapa que va de 1990 al año 2005. Estas giras van a ser en México y Japón en el año 91; en España en 1992; Francia, España y Estados Unidos en 1995; Brasil y Chile en 1996; México y Brasil en 1997; Francia e Italia en 1998; Italia en 1999; Alemania, Jamaica y Brasil en el año 2000; Argentina, Chile y Uruguay en el año 2001.
 
-Italia, Alemania y Austria en el 2002; Argentina, Chile, Uruguay y Alemania en 2005. También se incrementa un proceso de internacionalización en otro sentido: no viaja la orquesta, pero vienen grandes directores a conducirla. Bueno, este es un formato que le trajo grandes beneficios a la orquesta del Sistema porque los músicos se van a nutrir de notables batutas y, además, estas advierten en la calidad de las orquestas hasta su muerte.
+Italia, Alemania y Austria en el 2002; Argentina, Chile, Uruguay y Alemania en 2005. También se incrementa un proceso de internacionalización en otro sentido: no viaja la orquesta, pero vienen grandes directores a conducirla. Bueno, este es un formato que le trajo grandes beneficios a la orquesta del Sistema porque los músicos se van a nutrir de notables batutas y, además, estas advierten en la calidad de las orquestas.
 
-En 1995, el gran director mexicano Eduardo Mata vino a conducirla con mucha frecuencia y, por su parte, Zubin Mehta dijo lo siguiente: "A mi llegada a Caracas, luego del primer ensayo con ustedes, declaré que la Sinfónica Simón Bolívar había sido la sorpresa de mi vida. Al despedirme de la orquesta, quiero manifestarles mi felicitación y mi afecto por el excelente nivel y el alto profesionalismo que han demostrado poseer. Ratifico mis votos porque muy pronto Europa y Estados Unidos de América puedan conocer de cerca esta magnífica representación de la juventud latinoamericana, de la cual pueden estar orgullosos".
+Hasta su muerte, en 1995, el gran director mexicano Eduardo Mata vino a conducirla con mucha frecuencia y, por su parte, Zubin Mehta dijo lo siguiente: "A mi llegada a Caracas, luego del primer ensayo con ustedes, declaré que la Sinfónica Simón Bolívar había sido la sorpresa de mi vida. Al despedirme de la orquesta, quiero manifestarles mi felicitación y mi afecto por el excelente nivel y el alto profesionalismo que han demostrado poseer. Ratifico mis votos porque muy pronto Europa y Estados Unidos de América puedan conocer de cerca esta magnífica representación de la juventud latinoamericana, de la cual pueden estar orgullosos".
 
 Y eso dijo Zubin Mehta. Más adelante, en el año 2004, tuvo lugar un hito dentro de la trayectoria del Sistema. Vamos a ver de qué se trata. El 23 de julio, en la sala Ríos Reyna del Teatro Teresa Carreño, la Orquesta Sinfónica Simón Bolívar de Venezuela, junto a las solistas Kate Royal, soprano, e Isabel Palacios, mezzosoprano, y la coral dirigida por María Guinand, interpretaron la Resurrección de Gustav Mahler, todos dirigidos nada menos que por sir Simon Rattle.
 
@@ -70,7 +70,7 @@ Esto fue un punto de inflexión extraordinario porque está pasando en Alemania,
 
 Y digamos, pues, que la carrera de Dudamel es la confirmación del método de enseñanza del Sistema. No se necesita mayor demostración que esta. Pero no solo Dudamel confirma el método, también lo hacen las carreras de Edicson Ruiz, el contrabajista y ejecutante más joven de la Filarmónica de Berlín, a la que entró por un concurso. A estas orquestas no se entra sino de esa manera.
 
-Están también los directores Cristian Vázquez, Diego Mateus, Rafael Pallares, Andrés David Ascáneo Abreu, Luis Montes Olivar, Glas Marcano, Jesús Cátegui, Juo Xua Dos Santos, Diego Busman, Dietrich Paredes, Manuel Jurado y Manuel López. También están Giancarlo Castro, Cesare Iván Lara, Andrés Rivas, Domingo Indoyan, Francisco Pacho Flores, Gerald Chippy Chacón, Fernando Escalón Escalona, Ámbar Arias, José Olivetti, José Ángel Salazar, Joanna Sierra Alta, Gonzalo Hidalgo, Rodolfo Barraes, Andrés González, Ron Davis Álvarez, Gustavo Castillo, Jorge Puerta, Andrés Ulvarán, Javier Roseto y Génesis Moreno. Son algunos de los directores formados en el Sistema que destacan en el mundo.
+Están también los directores Cristian Vázquez, Diego Mateus, Rafael Pallares, Andrés David Ascáneo Abreu, Luis Montes Olivar, Glas Marcano, Jesús Cátegui, Joshua Dos Santos, Diego Guzmán, Dietrich Paredes, Manuel Jurado y Manuel López. También están Giancarlo Castro, Cesare Iván Lara, Andrés Rivas, Domingo Indoyan, Francisco Pacho Flores, Gerald Chippy Chacón, Fernando Escalón Escalona, Ámbar Arias, José Olivetti, José Ángel Salazar, Joanna Sierra Alta, Gonzalo Hidalgo, Rodolfo Barraes, Andrés González, Ron Davis Álvarez, Gustavo Castillo, Jorge Puerta, Andrés Ulvarán, Javier Roseto y Génesis Moreno. Son algunos de los directores formados en el Sistema que destacan en el mundo.
 
 Bien, de modo que no solo Dudamel comprueba las bondades del método pedagógico. Para el año 2004, el crecimiento del Sistema en todo el territorio nacional era ya ostensible. Si en 1990, cuando hablamos de ese año, el Sistema cumplía 15 años de existencia, en aquel entonces había 82 orquestas y coros; ahora, 15 años después, en el año 2005, hay 210 orquestas y coros a nivel nacional, con 96 núcleos distribuidos de la siguiente manera.
 
@@ -144,7 +144,7 @@ Allí se cuenta con 90 salas de ensayo simultáneo, 2 salas de conciertos: la sa
 
 Además, el piso de acceso, la planta baja, es obra del artista cinético Carlos Cruz-Diez, así como el diseño del estampado de la tela de las butacas de la sala Simón Bolívar, obra de Cruz-Diez. En la entrada de la sede del Sistema pende, cuelga, un móvil del maestro Jesús Soto titulado Gran Virtual Amarillo o Esfera de los Músicos y La Llovizna. Y además hay un vitral del artista Carlos Serpa.
 
-Y en cuanto a las especificaciones propiamente técnicas, cuenta con tres campanas de la Royal Aegis Ace Boats, donadas por la Hilti Foundation, y un órgano tubular de la casa Klais Orgelbau, donado por la Fundación Polar. En este Centro Nacional de Acción Social por la Música reside la Dirección Audiovisual del Sistema, que fue creada por Frandi Polo y Beatriz Abreu. Allí se documentan audiovisualmente todas las actividades del Sistema.
+Y en cuanto a las especificaciones propiamente técnicas, cuenta con tres campanas de la Royal Eijsbouts, donadas por la Hilti Foundation, y un órgano tubular de la casa Klais Orgelbau, donado por la Fundación Polar. En este Centro Nacional de Acción Social por la Música reside la Dirección Audiovisual del Sistema, que fue creada por Frandi Polo y Beatriz Abreu. Allí se documentan audiovisualmente todas las actividades del Sistema.
 
 Allí está la memoria fotográfica, preservada y documentada al detalle por un equipo dirigido por Noelí Oliveros. Y esta obra extraordinaria abrió sus puertas el 12 de febrero del 2011, después de varios años de construcción, y es una joya musical y arquitectónica de la ciudad de Caracas y patrimonio de todos los venezolanos. Un lugar extraordinario del que uno se llena de alegría y orgullo. Veamos ahora algunas alianzas con organismos multilaterales que ha tenido el Sistema desde hace ya varios años.
 

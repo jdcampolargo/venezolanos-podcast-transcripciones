@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-deporte-en-venezuela-cap-5"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Deporte-en-Venezuela--Cap-5-e7tcqn"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7303447/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F5aa5f6b32d5f9f053b672830d1f9be61.m4a"
-palabras: 4709
-sha256_transcripcion: "1c1715ddcfc1ea0a5a34354e98afacc4972abbe2b0e6d4a1585e71f92cc55286"
+palabras: 4710
+sha256_transcripcion: "11883d0d85ac5984df480a65fffb164a99bfab575baa64772cf79faecc691233"
 ---
 
 # Historia del Deporte en Venezuela. Cap 5
@@ -36,7 +36,7 @@ De modo que vemos que en esa Caracas de fin del siglo XIX hay un todo fervor alr
 
 El florete femenino se va a incluir a partir de 1924 en las Olimpíadas de París y, en 1913, se crea la Federación Internacional de Esgrima. Y en 1956 tienen lugar los primeros campeonatos mundiales de esgrima. Vayamos ahora al ámbito nacional.
 
-En Venezuela se funda la Federación Venezolana de Esgrima en 1948, y al año siguiente es reconocida por la Federación Internacional de Esgrima. El primer presidente de la FVE va a ser Santiago Aguereverey, lo sucede el entonces teniente coronel Alfredo Monch. En el ejército, naturalmente, la esgrima se practicaba regularmente y contaba con muy buenos instructores.
+En Venezuela se funda la Federación Venezolana de Esgrima en 1948, y al año siguiente es reconocida por la Federación Internacional de Esgrima. El primer presidente de la FVE va a ser Santiago Aguerrevere y lo va a suceder el entonces teniente coronel Alfredo Monch. En el ejército, naturalmente, la esgrima se practicaba regularmente y contaba con muy buenos instructores.
 
 En la Universidad Central de Venezuela, en 1940, todavía en su sede del centro de Caracas, allá hoy día el Palacio de las Academias, el profesor Béla Muraközy forma un pequeño grupo que logra incorporar al profesor Rodolfo Bartha y se forma el club de esgrima de la UCV, donde han surgido algunos de los mejores esgrimistas venezolanos. La primera generación destacada de la esgrima deportiva estuvo integrada por Úrsula Selle, nacida en 1935, Josefina Navarro también del 35, Jesús Gruber de 1936, Belkis Leal de 1940 y Silvio Fernández Guerra en 1946. Esa va a ser la primera generación destacada de la esgrima deportiva venezolana y todos ellos integraron la Selección Nacional; tuvieron destacadas actuaciones en el ámbito suramericano y panamericano.
 
@@ -70,9 +70,9 @@ Para luego incorporarse Higuerote, sus canales naturales, y Río Chico, por sus 
 
 ¿Cuándo fueron los primeros campeonatos nacionales? Pues hasta donde nuestras pesquisas alcanzan esos campeonatos son desde la década de los años 60 y entonces la figura estelar era una joven que se llamaba Willy Stahl. Willy Stahle fue campeona nacional en 1964, 65 y 66. En esos años la práctica del esquí se había adueñado de la bahía de Buche, al lado de Carenero, en el estado Miranda, a tal punto que ese sitio fue reservado para las prácticas del esquí y la selección nacional.
 
-Y se fueron sumando deportistas al fervor por el esquí; entre ellos se recuerdan los hermanos La Caballería, los hijos del museo La Caballerie, también se recuerdan los hermanos Roló y a Alejandro Rotundo, que fue el primero que sepamos en participar en un campeonato mundial. El primer venezolano en participar de un campeonato mundial fue Rotundo en 1967 y será a partir de 1973 cuando empieza la leyenda, la historia legendaria de las hermanas Carrasco. La mayor de ellas, María Victoria, nacida en 1953, gana el campeonato mundial de esquí en Bogotá.
+Y se fueron sumando deportistas al fervor por el esquí; entre ellos se recuerdan los hermanos Lacavalerie, los hijos del Musiú Lacavalerie, también se recuerdan los hermanos Roló y a Alejandro Rotundo, que fue el primero que sepamos en participar en un campeonato mundial. El primer venezolano en participar de un campeonato mundial fue Rotundo en 1967 y será a partir de 1973 cuando empieza la leyenda, la historia legendaria de las hermanas Carrasco. La mayor de ellas, María Victoria, nacida en 1953, gana el campeonato mundial de esquí en Bogotá.
 
-Campeonato mundial de esquí en Bogotá. Le sigue en la dinastía campeona María Esperanza, nacida en el año 56, y le sigue Ana María de Amenor, nacida en 1963. Estas hermanas Carrasco son hijas de inmigrantes madrileños que se establecen en Caracas y la historia de las Carrasco es bellísima porque es la historia del respaldo de sus padres, a pulso, para que todas llegaran a ser campeonas mundiales de esquí. Cuando digo el respaldo es que los señores Carrasco financiaron esto, las entrenaban, ponían devoción a toda la vida deportiva de sus hijas.
+Campeonato mundial de esquí en Bogotá. Le sigue en la dinastía campeona María Esperanza, nacida en el año 56, y le sigue Ana María, la menor, nacida en 1963. Estas hermanas Carrasco son hijas de inmigrantes madrileños que se establecen en Caracas y la historia de las Carrasco es bellísima porque es la historia del respaldo de sus padres, a pulso, para que todas llegaran a ser campeonas mundiales de esquí. Cuando digo el respaldo es que los señores Carrasco financiaron esto, las entrenaban, ponían devoción a toda la vida deportiva de sus hijas.
 
 María Victoria fue campeona mundial de esquí en figuras entre 1973 y 1979; el primero en Bogotá, después en Milán y después en Londres. Y después se retira de las competencias. En Milán la subcampeona mundial fue su hermana María Esperanza en el año 79, y a partir del año 1981 la campeona mundial fue la menor de ellas, Ana María. De modo que estamos hablando de la dinastía de las hermanas Carrasco, que es única en la historia de los deportes acuáticos en el mundo, y en el caso de María Victoria tuvo el récord mundial nueve veces, abatiéndolo siempre contra sus propias marcas; esto es un hecho increíble, un hecho notabilísimo.
 

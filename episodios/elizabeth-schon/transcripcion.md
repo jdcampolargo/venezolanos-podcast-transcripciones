@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/elizabeth-schon"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Elizabeth-Schn-e6a7nu"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5627070/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F144b91c1d31f1f7e3460b8b09c0b4189.m4a"
-palabras: 5129
-sha256_transcripcion: "1b2efd45d61db06eb03430a257238726b9e7404d053e1bcde7c0d204994408a6"
+palabras: 5135
+sha256_transcripcion: "679ac51de45ccc3a525292f19379011dda9e8cceda5b81fe78dad4a1c0e2a3dd"
 ---
 
 # Elizabeth Schön
@@ -56,7 +56,7 @@ Veamos ahora otro texto de ese libro precioso, El abuelo, la cesta y el mar. Les
 
 "Una vez más caminábamos por la playa. Le pregunté al abuelo qué era la mansedumbre. Me respondió que la mansedumbre era una de las virtudes más difíciles. Después calló y, al cabo de unos instantes, agregó: cuando se posee la mansedumbre el alma no teme, sino que lo contrario: se siente segura, plena, colmada de una estabilidad que impide las heridas de todas las espinas.
 
-"Reía, estaba alegre, ya no tenía dudas. Acerca a las espinas la mansedumbre, la estabilidad eran necesarias para tocarlas sin necesidad de que sus puntas se enterrasen en la piel".
+"Reía, estaba alegre, ya no tenía dudas acerca de las espinas. La mansedumbre, la estabilidad eran necesarias para tocarlas sin necesidad de que sus puntas se enterrasen en la piel".
 
 Bello texto. El tema de la mansedumbre va a ser recurrente en su poesía; es una suerte de serenidad que buscan los budistas o de nirvana que buscan los hinduistas. Para Elizabeth Schön la mansedumbre era ese estado de paz y de serenidad al que ella aspiraba, un estado donde las cosas, el mundo, la realidad se ve mucho más claramente.
 
@@ -114,7 +114,7 @@ Hablábamos antes de la poesía de Elizabeth Schön y debemos decir que su poes�
 
 Pero veníamos hablando de su poesía que se lee con meticulosidad y silencio. Es una poesía de orfebre y para orfebres de lectura. Hay que leerla sin prisa, ninguna prisa. Como les dije antes, está fundada en su formación filosófica y en sus angustias y además intereses en relación con la naturaleza del ser. Está fundada también en el conocimiento del alma humana. A medida que la autora fue avanzando en vida, madurándose, su poesía fue haciéndose cada vez más honda, más profunda.
 
-Les leo unos versos bellísimos de Elizabeth Schön, dice: "La desolación tritura el banco largo de los tiempos. Solo el punto y la línea. Solo es el hombre y su hambre. El amor y calma intensidad de lo que comienza concluye".
+Les leo unos versos bellísimos de Elizabeth Schön, dice: "La desolación tritura el banco largo de los tiempos. Solos el punto y la línea. Solos el hombre y su hambre. El amor y la calma. Solo el círculo en la vibrante intensidad de lo que comienza concluye".
 
 Les repito: "Solo el círculo en la vibrante intensidad de lo que comienza concluye". Esto tiene que ver con esa sabiduría atávica, mitológica, circular en la que Elizabeth trabaja buena parte de su obra.
 

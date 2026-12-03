@@ -13,14 +13,14 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-esencial"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-esencial-e3s73b6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/129256230/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485548-44100-2-fb9afc3344442.m4a"
 palabras: 5120
-sha256_transcripcion: "c98cd700fd72b8b3cbd6602e13c112c07a144248ecc6db202751e034faa1b7df"
+sha256_transcripcion: "a2e51d9399c7f3c4d92ba06f668e67876cd26bd4074a06b39c7bcca9c8693d94"
 ---
 
 # Venezuela esencial
 
 ## Transcripción
 
-Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundovr.com. Bienvenidos todos a "Venezolanos", un programa sobre el país y su historia.
+Este programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Carlos Javier Virgüez y Giancarlos Caraballo. Recuerda que nos puedes seguir en Instagram como @PisoLaCultural y también puedes seguir la transmisión en vivo en www.mundour.com. Bienvenidos todos a "Venezolanos", un programa sobre el país y su historia.
 
 Este programa de hoy no forma parte de una serie; es un programa solitario que se titula "Venezuela, actividad económica esencial" y el programa es, en cierto sentido, pretencioso, porque estoy tratando de resumir el devenir de la actividad económica de 528 años en Venezuela. ¿Desde cuándo? Desde el momento en que Cristóbal Colón se detuvo en el delta del Orinoco en 1498 y hasta nuestros días, en 2026.
 

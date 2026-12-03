@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-hispanoamerica
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Hispanoamrica--Cap-3-e2lkmut"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/88807837/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-6-4%2F382377301-44100-2-55612f548a013.m4a"
 palabras: 4750
-sha256_transcripcion: "ebb22b1998a084d88fb3296e312c95c57b990a4fbfa8971d6888c25768340d86"
+sha256_transcripcion: "d9404d2326524db6749243472599ccc7c012b5c5095dd6ddee01caf9fe494ecd"
 ---
 
 # Serie Hispanoamérica. Cap 3.
@@ -52,7 +52,7 @@ Y ese Congreso, en sus deliberaciones entre marzo y julio, se va acercando a la 
 
 De modo que es evidente que van a ser los sucesos políticos de Europa los que abren la puerta de una crisis en el mundo hispánico. Esos sucesos políticos son estos que vengo señalando desde el principio: la invasión napoleónica de la península ibérica, el cautiverio de Carlos IV y Fernando VII, y la coyuntura que se crea en América.
 
-Quien mejor explica este proceso en el caso venezolano es Juan Germán Roscio, porque Roscio explica lo siguiente. Roscio era un doctor en Derecho y además un teólogo, un doctor en Teología. Él explica lo siguiente. Esta es su línea argumental. Dice: nosotros le entregamos nuestra soberanía a Fernando VII. Fernando VII está en cautiverio. No aceptamos el gobierno de Francia, la soberanía vuelve a nosotros. Ese nosotros, ¿dónde está expresado? En el cabildo. Quienes hacen vida en el cabildo, los criollos principales. Entonces esa soberanía en el cabildo articula un gobierno que es ese primer gobierno que preside José de las Lamosas, cuyo canciller va a ser precisamente Juan Germán Roscio, y ese primer gobierno manda embajadas a explicar la situación venezolana.
+Quien mejor explica este proceso en el caso venezolano es Juan Germán Roscio, porque Roscio explica lo siguiente. Roscio era un doctor en Derecho y además un teólogo, un doctor en Teología. Él explica lo siguiente. Esta es su línea argumental. Dice: nosotros le entregamos nuestra soberanía a Fernando VII. Fernando VII está en cautiverio. No aceptamos el gobierno de Francia, la soberanía vuelve a nosotros. Ese nosotros, ¿dónde está expresado? En el cabildo. Quienes hacen vida en el cabildo, los criollos principales. Entonces esa soberanía en el cabildo articula un gobierno que es ese primer gobierno que preside José de las Llamozas, cuyo canciller va a ser precisamente Juan Germán Roscio, y ese primer gobierno manda embajadas a explicar la situación venezolana.
 
 Esas embajadas van a Bogotá. A los Estados Unidos va José Cortés de Madariaga; va Vicente Bolívar; va uno de los hermanos Montilla; y a Londres van los jóvenes Simón Bolívar y Andrés Bello.
 
@@ -114,7 +114,7 @@ Pero veamos antes las guerras de independencia, cómo se van sucediendo en Hispa
 
 En la próxima parte del programa veremos en cada uno de los casos cómo fueron ocurriendo estas guerras de independencia, pero como tenemos tiempo comencemos por el caso venezolano. Recordemos que el 5 de julio de 1811 nace la República de Venezuela y la guerra comienza en 1812.
 
-Hay que aclarar que todavía estaba preso Fernando VII. Entonces, ¿quién decide la recuperación del territorio de Venezuela? El Consejo de Regencia, que actuaba autónomamente en nombre de Fernando VII e interpretando que él quería conquistar sus territorios de nuevo, como es natural. Entonces, cuando desembarca Domingo de Monteverde en Venezuela en marzo de 1812, ¿quién lo ha enviado? Bueno, lo ha enviado el Consejo de Regencia. Y ¿dónde está acantonando ese ejército de Domingo de Monteverde? En Cuba. Recordemos que Cuba los españoles la perdieron hacia finales del siglo XIX; entonces ese ejército va a desembarcar aquí.
+Hay que aclarar que todavía estaba preso Fernando VII. Entonces, ¿quién decide la recuperación del territorio de Venezuela? El Consejo de Regencia, que actuaba autónomamente en nombre de Fernando VII e interpretando que él quería conquistar sus territorios de nuevo, como es natural. Entonces, cuando desembarca Domingo de Monteverde en Venezuela en marzo de 1812, ¿quién lo ha enviado? Bueno, lo ha enviado el Consejo de Regencia. Y ¿dónde está acantonado ese ejército de Domingo de Monteverde? En Cuba. Recordemos que Cuba los españoles la perdieron hacia finales del siglo XIX; entonces ese ejército va a desembarcar aquí.
 
 Vienen entonces las respuestas de la República de Venezuela, que las encabeza Francisco de Miranda, y viene la derrota del ejército venezolano. Firma una capitulación por parte de Miranda en julio de 1812 y la pérdida de esa república que se ha creado en julio de 1811, que ha tenido una Constitución en diciembre de 1811. Y ya para julio de 1812 ejércitos españoles han recuperado. De modo que en el caso venezolano esos serían los primeros episodios de la guerra de Independencia.
 

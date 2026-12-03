@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/2-poetas-guillermo-s
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/2-poetas--Guillermo-Sucre-y-Yolanda-Pantin-e7sb3m"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7268918/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F366ca26007b71936c44b949a2fb4b800.m4a"
 palabras: 4947
-sha256_transcripcion: "bf5aecc7319066e04405d7c998749634ba88f56ae0f1938ab2d08151afcff5af"
+sha256_transcripcion: "fd58fc74c37100cad3e84acadbf4799bd5245543c82f8861d4b3cb1270bde3c4"
 ---
 
 # 2 poetas. Guillermo Sucre y Yolanda Pantin
@@ -102,7 +102,7 @@ Para ver el conjunto, parece decir Yolanda Pantín, es necesaria la separación 
 
 La distancia que ella establece, más que una distancia en sí misma, es un horror frente a la cursilería, frente a la autocompasión y frente al narcisismo; esto es obvio que molesta mucho a la poeta. Y esta distancia y frialdad no son sino estrategias ordenadas por la aspiración de serenidad, que es un imperativo en Yolanda Pantín. Es como si en ella cualquier grito o cualquier otra manifestación sucedánea de la histeria fuese un ruido, un estorbo, y allí su palabra está regida por la urgencia de una visión clara, prístina. De modo que ver claro es el mayor anhelo de Yolanda.
 
-Pero su anhelo también está matizado por una fuerza contraria, el hastío. De allí que la obra de Pantín sea un compendio de sus fuerzas interiores y pase del convenio a la dentellada con gran facilidad. El lector advierte que entre líneas bulle una atención que solo la serenidad ha logrado dominar, mitigar.
+Pero su anhelo también está matizado por una fuerza contraria, el hastío. De allí que la obra de Pantín sea un compendio de sus fuerzas interiores y pase del convenio a la dentellada con gran facilidad. El lector advierte que entre líneas bulle una tensión que solo la serenidad ha logrado dominar, mitigar.
 
 Allí dice en Poema del escritor lo siguiente; les leo: "El escritor descubre el mundo, ha salido de sí con penosa tarea; nada lo agobia tanto como desprenderse de su interioridad y sus cálidas materias". Y luego vamos a tener en 1993 su libro Los bajos sentimientos, donde se profundiza aún más lo que es más que una opción escenográfica; es una estrategia. Me refiero al viaje, que forma parte esencial y buena parte de la obra poética de Yolanda Pantín. De allí que su poesía ha ido haciéndose cosmopolita en sus espacios, como si el relato del poeta fuese el del caracol, que sale de su concha a caminar y mirar el mundo.
 

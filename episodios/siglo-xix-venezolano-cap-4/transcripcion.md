@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-4"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-4-e8ca95"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7792357/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F4fd25b5d837e4e807950b142a8ed7d73.m4a"
-palabras: 5271
-sha256_transcripcion: "64ee9d88d76cf49641e3e6570df25fdc314fc166715ae3e1baef013113ad6856"
+palabras: 5270
+sha256_transcripcion: "4ca6aed0af3993a2118c3ffb242d0162eafe9891db1a8f62090e8e290840aba0"
 ---
 
 # Siglo XIX Venezolano. Cap 4.
@@ -34,7 +34,7 @@ A Bolívar lo destinan al puerto de Barrancas, a orillas del río Magdalena. Y a
 
 Ya en febrero lo vamos a tener recibiendo la invitación del coronel Manuel Castillo para ayudarlo a combatir al general Ramón Correa. Bolívar sale hacia allá el 9 y el 28 de febrero vence en Cúcuta a Correa. Y se granjea más apoyo del gobierno neogranadino para esta vez seguir a Venezuela. ¿Y qué ocurre? Lo autorizan: el 7 de mayo de 1813 lo nombran brigadier y le entregan el mando de un batallón comandado entonces por Francisco de Paula Santander.
 
-Aquí comienza la larga relación de Santander y Bolívar, una relación que duró 17 años. De 1813 hasta el momento de la muerte de Bolívar, en 1830. Ese batallón comandado por Francisco de Paula Santander va a estar integrado por otros neogranadinos: Atanasio Girardot, Antonio Ricaurte, José Luciano del Uyar, José María Ortega, Hermógenes Maza y Joaquín París. Y el inseparable de Bolívar, el zuliano Rafael Urdaneta.
+Aquí comienza la larga relación de Santander y Bolívar, una relación que duró 17 años. De 1813 hasta el momento de la muerte de Bolívar, en 1830. Ese batallón comandado por Francisco de Paula Santander va a estar integrado por otros neogranadinos: Atanasio Girardot, Antonio Ricaurte, José Luciano D'Elhuyar, José María Ortega, Hermógenes Maza y Joaquín París. Y el inseparable de Bolívar, el zuliano Rafael Urdaneta.
 
 Estos van a ser los factores claves de la campaña que va a iniciarse, que se va a conocer en nuestra historiografía como la Campaña Admirable. Esa campaña concluirá el 7 de agosto de 1813 con la entrada triunfal de Bolívar a Caracas. Ahora, fíjense, veamos lo sustancial del Manifiesto de Cartagena, vayamos un poco atrás. Lo primero es que todo el texto se fundamenta en hallar las causas de la pérdida de la República de Venezuela, la de 1811.
 

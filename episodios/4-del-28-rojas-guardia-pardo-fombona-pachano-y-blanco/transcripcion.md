@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/4-del-28-rojas-guardia-pardo-fombona-pachano-y-blanco"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/4-del-28--Rojas-Guardia--Pardo--Fombona-Pachano-y-Blanco-e7s81p"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7265785/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F3ebb42f9b8178b4b961a765f28ad0229.m4a"
-palabras: 4522
-sha256_transcripcion: "4581c2faf4be44d3ab20935de67489c233998f87c864b0e1a800e1b9c44acbba"
+palabras: 4523
+sha256_transcripcion: "841be7cb305a1ba2137f4f2a35cc5711369c398e40f13d94bdcd557a71b5c032"
 ---
 
 # 4 del 28. Rojas Guardia, Pardo, Fombona Pachano y Blanco.
@@ -82,7 +82,7 @@ Y cada estado, de alguna manera, al menos en el papel, tenía una autonomía fre
 
 Y ya su última incursión en la vida pública tiene lugar cuando su íntimo amigo, su gran amigo Andrés Eloy Blanco es designado canciller, y es entonces cuando Andrés Eloy lo designa director general de la Cancillería, o vicecanciller, como también se le denominaba. Esto va a ser durante el gobierno de Rómulo Gallegos, que comienza en febrero de 1948 y termina en noviembre de ese mismo año, gobierno lamentablemente efímero. Su muerte va a ocurrir el 6 de febrero de 1951, cuando apenas tiene 50 años.
 
-Su obra poética como tal, digamos que no alcanza a cerrar el círculo completamente, pero hay libros allí importantes como Las torres desprevenidas, un poemario de 1940, y otro poemario que se titula Balcón, que es de 1938. Y el crítico literario y gran poeta Fernando Paz Castillo encontró en la poesía de Fombona rasgos modernistas, influencia norteamericana e influencia clásica. Y sobre todo a él le interesa que nosotros también veamos que hay una gran influencia de los versos de Whitman, sobre todo cuando Fombona va a trabajar la blanca del invierno en los Estados Unidos, justo antes de la Guerra Mundial.
+Su obra poética como tal, digamos que no alcanza a cerrar el círculo completamente, pero hay libros allí importantes como Las torres desprevenidas, un poemario de 1940, y otro poemario que se titula Balcón, que es de 1938. Y el crítico literario y gran poeta Fernando Paz Castillo encontró en la poesía de Fombona rasgos modernistas, influencia norteamericana e influencia clásica. Y sobre todo a él le interesa que nosotros también veamos que hay una gran influencia de los versos de Whitman, sobre todo cuando Fombona va a trabajar La blanca desnudez del invierno en los Estados Unidos, justo antes de la Guerra Mundial.
 
 Eso es lo que se va a recoger en ese poemario titulado Las torres desprevenidas, que es de 1940, y la Guerra Mundial está ya en 1939. Y allí hay un poema muy hermoso en el que Fombona dice lo siguiente: "Yo soy el que no sabe dónde asentar los pies. Soy el de 1940, soy el atado, soy esa pared de aire que divide la conjunción de dos extremos, y ya he perdido el tacto de mis manos, pero guardo mis ojos".
 

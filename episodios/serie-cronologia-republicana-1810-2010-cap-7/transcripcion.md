@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-7"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-7-e3iop6f"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/119349903/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-1%2F41907df9-b976-6a86-ca02-96221e108e66.mp3"
-palabras: 5435
-sha256_transcripcion: "44ae378514fd47436a95efee6d83f55761aab4c80087bcd59e5603932e05f6a2"
+palabras: 5434
+sha256_transcripcion: "7d7ff1518bb9b46668f57c21eb4800e2f9514c43832079d54447f33c31399091"
 ---
 
 # Serie Cronología republicana 1810-2010. Cap 7.
@@ -148,7 +148,7 @@ Y así llegamos al 8 de abril de 1904, cuando se funda la Academia Nacional de M
 
 ¿Quiénes son estos académicos fundadores de la Academia Nacional de Medicina? ¿Quiénes están allí en la nómina inicial? Es importante señalarlos, porque los médicos son verdaderos próceres civiles en cualquier nación.
 
-José Antonio Baldó, Simón Bamond de Vesblá, Elías Rodríguez, Emilio Ochoa, Rafael Medina Jiménez, Manuel Antonio Fonseca, Francisco Hermógenes Rivero, Enrique Meyer Flegel, Francisco de Paula Ruiz Miraval, Eduardo Fernández, Bernardo Herrera Vegas, Manuel Pérez Díaz, Luis Razetti, David Lobo, Juan de Dios Villegas Ruiz, José Ignacio Cardoso, Bernardino Mosquera, Alfredo Machado, Arturo Ayala.
+José Antonio Baldó, Simón Vaamonde Blesbois, Elías Rodríguez, Emilio Ochoa, Rafael Medina Jiménez, Manuel Antonio Fonseca, Francisco Hermógenes Rivero, Enrique Meyer Flegel, Francisco de Paula Ruiz Miraval, Eduardo Fernández, Bernardo Herrera Vegas, Manuel Pérez Díaz, Luis Razetti, David Lobo, Juan de Dios Villegas Ruiz, José Ignacio Cardoso, Bernardino Mosquera, Alfredo Machado, Arturo Ayala.
 
 Guillermo Delgado Palacios, Tomás Aguerrevere Pacanins, Pablo Acosta Ortiz, Andrés Sánchez, Andrés Herrera Vegas, Miguel Antonio Seco, Pedro Herrera Tobar, José Rafael Revenga, José Gregorio Hernández, Manuel Antonio Dagnino, Juan Pablo Tamayo, José Antonio Díaz, Miguel Ruiz, Francisco Antonio Rísquez, Martín Herrera y Narciso López Camacho.
 

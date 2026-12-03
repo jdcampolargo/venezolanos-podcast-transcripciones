@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-la-banca
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-la-Banca-en-Venezuela--Cap-1-e6em24"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5772804/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2Fb67e4f50549e683816ab34a5e0d6a8a8.m4a"
 palabras: 4828
-sha256_transcripcion: "e437b2ac1ca84e65d2441745fd2d33b31c56d0dcef51f9b45f8fb884359b4a9a"
+sha256_transcripcion: "45a14face243f3551ec050ce35f1a13046b0ede22ec7b3a9e763f830882465a9"
 ---
 
 # Historia de la Banca en Venezuela. Cap 1
@@ -38,7 +38,7 @@ Muchas veces, el silencio del rey tenía que ser interpretado por algún motivo.
 
 Pero no tenemos noticias de que haya tenido una existencia efectiva más allá de estas formalidades, que sí constan, pues la creación del banco y las designaciones de un representante en Venezuela. Es probable que sí lo haya tenido, nosotros lo ignoremos, pero en todo caso no abundan las noticias sobre el trabajo eficiente, efectivo y real del Banco de San Carlos en las provincias españolas, en América. Suponemos por la fecha de 1782 que tuvo muchísimos problemas para implementarse un proyecto bancario peninsular en las provincias americanas en el período ya republicano o de comienzos de la República.
 
-Vamos a tener que, después del 19 de abril de 1810, William Bork, un irlandés que vivía en Caracas y era muy rico, con mucha influencia, propone al Congreso Constituyente que desemboca en la Constitución Federal de 1811, que se firma en diciembre de 1812. Bork propone a ese Congreso constituyente que se constituya un banco para dar créditos, emitir monedas, etcétera, y el Congreso aprueba la proposición, pero en julio de 1812 esa república recién creada se pierde y el territorio vuelve a manos españolas por obra de la victoria de Domingo de Monteverde sobre el general Francisco de Miranda y sus coroneles, entre ellos Simón Bolívar. De modo que hasta ahí llega ese primer intento de William Bork.
+Vamos a tener que, después del 19 de abril de 1810, William Burke, un irlandés que vivía en Caracas y era muy rico, con mucha influencia, propone al Congreso Constituyente que desemboca en la Constitución Federal de 1811, que se firma en diciembre de 1811. Burke propone a ese Congreso constituyente que se constituya un banco para dar créditos, emitir monedas, etcétera, y el Congreso aprueba la proposición, pero en julio de 1812 esa república recién creada se pierde y el territorio vuelve a manos españolas por obra de la victoria de Domingo de Monteverde sobre el general Francisco de Miranda y sus coroneles, entre ellos Simón Bolívar. De modo que hasta ahí llega ese primer intento de William Burke.
 
 Los constituyentes del Congreso de Angostura en 1819 retoman este proyecto y proponen que se haya creado un banco nacional, pero esto es en 1819 y el banco no llegó a constituirse como tal en medio de las escaramuzas guerreras de estos años. Realmente la República de Colombia recién creada en diciembre de 1819 y las campañas del Libertador hacia el sur de América dejaron poco espacio para que esto se hiciese realidad. Pero consignamos el hecho de que tanto en el Congreso Constituyente de 1811 como en el Congreso de Angostura, también constituyente desde 1819, se planteó la creación de un Banco Nacional.
 

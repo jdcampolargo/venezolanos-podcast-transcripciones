@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "independencia-de-venezuela", "economia-en-vene
 url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1728-1830-guipuzcoana-e-independencia-cap-14"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1728-1830--Guipuzcoana-e-Independencia--Cap-14-e78k8t"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/6622941/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fc87d609176986e655a4a8727b4ebe68f.m4a"
-palabras: 5412
-sha256_transcripcion: "02cafbb90f1a675fcd15151e205b59c15230d79d75420171aa826678ea4bcaa4"
+palabras: 5413
+sha256_transcripcion: "90b0f65bbb029e01701b33132ef30946564efe44d6a24d458c46518c6d183b3b"
 ---
 
 # Venezuela: 1728-1830. Guipuzcoana e Independencia. Cap 14
@@ -64,7 +64,7 @@ Por su parte, Urdaneta toma Barquisimeto y avanza hacia San Carlos. Todo indica 
 
 Sin embargo, pasemos revista a quienes integraban el estado mayor. Además de Bolívar, en ese estado mayor general estaban Briseño Méndez, Santiago Mariño y Bartolomé Salom. Los edecanes del Libertador están presentes, por supuesto, Diego Ibarra y Daniel Florencio O'Leary, como se pronuncia su apellido irlandés. El ejército consta de tres divisiones: la primera con Páez al frente, por supuesto; la segunda con Sedeño; la tercera con Ambrosio Plaza.
 
-Los batallones y brigadas van a estar al mando de Farrear, Conde, Rangel de Laceras, Flegel, Gravete, Manrique, Sandes, Vélez, Úslar, Yargín, Digue; mueren en combate Sedeño y Plaza. Pedro Camejo, Bruno, Oliveira y Arias también mueren en combate. Ferriar y Scott, los británicos, mueren en combate; Meyao y Valero también. Y son heridos de gravedad a raíz Abreu, Lima y Martín, entre otros coroneles.
+Los batallones y brigadas van a estar al mando de Ferriar, Conde, Rangel, de las Heras, Flegel, Gravete, Manrique, Sandes, Vélez, Uslar y Arguíndegui; mueren en combate Sedeño y Plaza. Pedro Camejo, Bruno, Oliveira y Arias también mueren en combate. Ferriar y Scott, los británicos, mueren en combate; Meyao y Valero también. Y son heridos de gravedad a raíz Abreu, Lima y Martín, entre otros coroneles.
 
 Por su parte, al frente del ejército realista estaba De la Torre, con Morales y Montenegro Colón. La mayoría de los soldados realistas son venezolanos; de los que llegaron con Morillo en 1815 quedan muy pocos. El ejército realista suma alrededor de 5 mil hombres mientras el ejército patriota cuenta con algunos más. Las cifras del ejército patriota varían de un autor a otro, pero casi todas las cifras están alrededor de 7.000 efectivos.
 
@@ -110,7 +110,7 @@ Al punto en el que Bolívar se ve en la necesidad de detener la marcha y no part
 
 Por otra parte, en la batalla de Pichincha, que también referíamos, Sucre tiene una victoria completa. Ha tenido apenas 400 bajas mientras las bajas de los españoles llegan a 600 y alcanza la rendición de mil soldados. En esa batalla de Pichincha se destacan particularmente el neogranadino José María Córdoba y el ecuatoriano Abdón Calderón. De esta batalla emerge, surge una característica de su personalidad de Sucre extraordinaria, que es su magnanimidad.
 
-Allí Sucre le concede una capitulación honrosa al mariscal de campo Melchor Aimerich y, bueno, así queda libre el territorio en que en el futuro muy próximo se fundaría la República de Ecuador. Basilio García, por su parte, el que había comandado la batalla de Bomboná contra Bolívar, en lo que se entera de la derrota realista en Pichincha, capitula y Bolívar, una vez que sabe que ya ha logrado la conquista de Quito, sale hacia allá y entra en junio de 1822, y es entonces, entrando aquí, donde va a conocer al amor más importante de su vida, Manuela Sáenz Aizpuru.
+Allí Sucre le concede una capitulación honrosa al mariscal de campo Melchor Aymerich y, bueno, así queda libre el territorio en que en el futuro muy próximo se fundaría la República de Ecuador. Basilio García, por su parte, el que había comandado la batalla de Bomboná contra Bolívar, en lo que se entera de la derrota realista en Pichincha, capitula y Bolívar, una vez que sabe que ya ha logrado la conquista de Quito, sale hacia allá y entra en junio de 1822, y es entonces, entrando aquí, donde va a conocer al amor más importante de su vida, Manuela Sáenz Aizpuru.
 
 Es decir, la esposa del médico inglés llamado James Thorne. Manuelita Sáenz se enamora de Bolívar en tal manera que abandona a su esposo y se va con Bolívar. Esto lo relata muy bien un novelista venezolano excepcional como fue Denzil Romero en una novela que se titula La esposa del Dr. Thorne, donde trabaja este amor, pero apasionadísimo, entre Simón Bolívar y Manuela Sáenz Aizpuru. Entonces, bueno, Bolívar ya enamorado viaja a Guayaquil, la famosa entrevista con José de San Martín, el libertador del sur de América.
 

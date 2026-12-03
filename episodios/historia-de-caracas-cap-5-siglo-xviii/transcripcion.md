@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-5--Siglo-XVIII-e2qlcd7"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/94072679/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-6%2F389381649-44100-2-4b0b242f6e79c.m4a"
 palabras: 5108
-sha256_transcripcion: "3fadee297d76e967a6f8cd45602cc3e3dba7aeb638a716bcf28192a99bcc6c22"
+sha256_transcripcion: "aa25141c5614bfe36f63f8be080139fe799c4c6aa56265572374fb3adf6882c5"
 ---
 
 # Historia de Caracas. Cap 5. Siglo XVIII.
@@ -116,7 +116,7 @@ El 9,7 % eran negros esclavos. El 2 % eran negros cimarrones. El 8,4 % eran indi
 
 Volvamos a nuestro siglo y veamos el plano de Caracas que hizo, mandó hacer, Juan Vicente Bolívar y Ponte, el padre de Simón, de María Antonia, de Juana y de Juan Vicente Bolívar Palacios. El gobernador José Carlos de Agüero explica en una carta por qué escoge a Juan Vicente Bolívar para hacer el plano y dice lo siguiente: "Y de no tener el conocimiento de toda ella por el poco tiempo que me hallo mandándole, determiné pasar un oficio al oficial real don Juan Vicente Bolívar, que como práctico natural y vecino de esta ciudad debía tener el conocimiento que se requiere". Bueno, recordemos que el primer plano es el de Pimentel en 1578.
 
-Ahora estamos en 1772, 294 años después entre un plano y otro, y está en medio la nomenclatura de Diez Madroñero. Y este gobernador Agüero también es el que recomienda la creación de los alcaldes de barrio para la mejor atención en sus departamentos, y entonces Caracas para 1774 tenía cuatro barrios señalados: Altagracia, La Candelaria, San Pablo y Santa Rosalía. Y el gobernador Agüero envió una carta al rey con un reglamento para los alcaldes de barrio y el plano del 31 de enero de 1775; el rey le dice que consulte con los cabildos y que llegue a un acuerdo.
+Ahora estamos en 1772, 194 años después entre un plano y otro, y está en medio la nomenclatura de Diez Madroñero. Y este gobernador Agüero también es el que recomienda la creación de los alcaldes de barrio para la mejor atención en sus departamentos, y entonces Caracas para 1774 tenía cuatro barrios señalados: Altagracia, La Candelaria, San Pablo y Santa Rosalía. Y el gobernador Agüero envió una carta al rey con un reglamento para los alcaldes de barrio y el plano del 31 de enero de 1775; el rey le dice que consulte con los cabildos y que llegue a un acuerdo.
 
 Pero esto lo vamos a ver en la última parte. Venezolanos, los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Somos Unión Radio Cultural.
 

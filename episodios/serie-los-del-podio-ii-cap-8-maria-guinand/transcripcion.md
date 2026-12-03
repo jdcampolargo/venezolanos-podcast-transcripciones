@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-II--Cap-8--Mara-Guinand-e2c1n0d"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/78748109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-16%2F355947399-44100-2-1635f949f27bd.m4a"
 palabras: 5977
-sha256_transcripcion: "2ee9e98f57bb98815555bfa9f11264d6803d75973fe6481fea74ffd2a9d8ee81"
+sha256_transcripcion: "178be7a755f2490ee99c3ad0dfdbd74aa925b2c3253f3ca34aa8a50c24a5cc57"
 ---
 
 # Serie Los del podio II. Cap 8. María Guinand
@@ -122,7 +122,7 @@ Así es. ¿Cómo aún...? Es decir, yo, un niño de 10 años que tiene buena voz
 
 Claro, hay niños que tienen una inclinación desde muy jóvenes hacia un instrumento musical. El instrumento le exige mucho porque es algo donde tú tienes que demostrar una destreza. La voz, como todos tenemos voz, digamos, tú sientes que bueno, que todos pueden más o menos cantar. Yo pienso que la educación de la voz y la educación del coro no está pensada para que tú te dediques después profesionalmente a ser cantante y educar tu voz.
 
-El coro es un espacio de compartir con otros la música en los niveles que tú quieras, a los que tú quieres llegar, por ejemplo los coros universitarios están hechos en la mayor parte de profesionales no músicos, y que están allí porque les gusta el gran placer. Es un gran placer eso, sino que crea unos lazos extraordinarios de afecto y de camaradería que duran toda la vida. Nosotros estamos viviendo eso ahora porque después de 50 años en la Universidad Simón Bolívar se ha forjado una asociación civil que se llama QCIP Global, Coralistas de la Universidad Simón Bolívar Global, porque están por todo el mundo. Y todos ellos se venían encontrando y escribiendo o carteándose, pero dijeron, quizás a raíz de la pandemia, tenemos que volvernos a ver y tenemos que seguir cantando juntos, y hacer algo para que la gente siga cantando juntas.
+El coro es un espacio de compartir con otros la música en los niveles que tú quieras, a los que tú quieres llegar, por ejemplo los coros universitarios están hechos en la mayor parte de profesionales no músicos, y que están allí porque les gusta el gran placer. Es un gran placer eso, sino que crea unos lazos extraordinarios de afecto y de camaradería que duran toda la vida. Nosotros estamos viviendo eso ahora porque después de 50 años en la Universidad Simón Bolívar se ha forjado una asociación civil que se llama CUSIB Global, Coralistas de la Universidad Simón Bolívar Global, porque están por todo el mundo. Y todos ellos se venían encontrando y escribiendo o carteándose, pero dijeron, quizás a raíz de la pandemia, tenemos que volvernos a ver y tenemos que seguir cantando juntos, y hacer algo para que la gente siga cantando juntas.
 
 Entonces esos lazos son la esencia del canto coral. Eso va a ocurrir en febrero del año que viene, en 2024, en Florida International University de Miami. Y ha ocurrido dos veces en Madrid, ha ocurrido en la Universidad Complutense y otro en la Escuela Coral de Madrid. Y por ejemplo, en alguno de esos coros donde hay una mujer o un hombre que tienen particularidades, singularidades, dotes para el canto, de allí han pasado a otros estadios del canto lírico; muchos, muchos han ido a la ópera, y sí, sí.
 

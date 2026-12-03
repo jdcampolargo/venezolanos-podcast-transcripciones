@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "historia-de-caracas"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-cap-12-siglo-xx"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-12--Siglo-XX-e2ters0"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/97004864/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-13%2F393016580-44100-2-0cfaa2f9b2ac8.m4a"
-palabras: 5264
-sha256_transcripcion: "350ff2256c440aae1bd3c01ea77e7c11dd556d4f1c7f1726a2a634727e83783f"
+palabras: 5262
+sha256_transcripcion: "66c39b09f950f438d23bbd08bdc64dd28d0d7ae28a18283a16624dcb74240802"
 ---
 
 # Historia de Caracas. Cap 12. Siglo XX
@@ -90,7 +90,7 @@ Ya en 1951, cuando Rotival regresa, se da cuenta de que la influencia de Francis
 
 Además diseña el puente Bolívar, hermosísimo puente que no existe; tanto las fuentes como el puente no existen. El puente fue sustituido por otro acorde con la avenida Libertador y a las fuentes se las llevó el paso del tiempo. En 1941 la urbanización está terminada, y según informa su hijo Marcel Roche se vendieron los terrenos muy rápidamente. Y al extremo sur de la avenida principal de Los Caobos, o avenida La Salle, va a estar la Plaza Venezuela.
 
-Pero no hemos precisado en qué momento comenzó a denominarse de esta manera; sí sabemos que Roche celebraba que este nódulo estaba en el punto más estrecho del valle de Caracas, acotando allí entre el Ávila y La Entonso es Hacienda y Barra. Además se le tenía por centro geográfico del valle y quizás se le denominó así por ese motivo. Lo que sí sabemos con certeza es que la Fuente Venezuela, del escultor Ernesto Maragall, fue puesta en el centro de la redoma e inaugurada en el año 1954. También sabemos que fue mudada al parque Los Caobos en 1967.
+Pero no hemos precisado en qué momento comenzó a denominarse de esta manera; sí sabemos que Roche celebraba que este nódulo estaba en el punto más estrecho del valle de Caracas, acotado allí entre el Ávila y la entonces hacienda Ibarra. Además se le tenía por centro geográfico del valle y quizás se le denominó así por ese motivo. Lo que sí sabemos con certeza es que la Fuente Venezuela, del escultor Ernesto Maragall, fue puesta en el centro de la redoma e inaugurada en el año 1954. También sabemos que fue mudada al parque Los Caobos en 1967.
 
 La ubicación de la Fuente Maragall allí se debió a una remodelación que se le hizo a la plaza en 1954 con motivo de una Conferencia Interamericana que tendría lugar en Caracas, en tiempo de la dictadura de Marcos Pérez Jiménez.
 

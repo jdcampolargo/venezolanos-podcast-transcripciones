@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "arte-y-musica-en-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-el-sistema-50-anos-cap-4"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-El-Sistema--50-aos--Cap-4-e32eca4"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/102231812/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-5%2F399671180-44100-2-6782ff3aa195.m4a"
-palabras: 5058
-sha256_transcripcion: "40827a748bd68d10c86d3d52ab470a80103f6ed8f2e4731c29d22eb47f9647cf"
+palabras: 5061
+sha256_transcripcion: "c10db021dd418356c48d0acc8fdfe1a69ab66a9cdd97b53cd82687821781a0c4"
 ---
 
 # Serie El Sistema, 50 años. Cap 4.
@@ -100,7 +100,7 @@ Bueno, y el destacadísimo economista y melómano Pedro Palma, quien conoció a 
 
 "La partida del amigo me llena de tristeza, pero a la vez me reconforta saber que aquella predicción que manifestábamos sus amigos hace ya más de 50 años no solo se hizo realidad, sino que la obra que creó y fomentó al dedicar todo su esfuerzo y razón de vida a la educación musical, además excepcional, lo inmortalizó, pues su nombre ya está y perdurará en la lista de los grandes propulsores universales de la música".
 
-Todo lo escribió Pedro Palma en 2018, en el momento de la muerte de Abreu. Me mortificó. Y al cumplirse cuatro años del fallecimiento del maestro, Carolina Jaimes Brangé escribió un melodioso emocionado. Dijo Carolina: "Los venezolanos nunca estaremos lo suficientemente agradecidos con José Antonio Abreu por la obra de vida, esperanza y amor que nos legó.
+Esto lo escribió Pedro Palma en el año 2018, en el momento de la muerte de Abreu, en un artículo. Y al cumplirse cuatro años del fallecimiento del maestro, Carolina Jaimes Branger escribió un elogio emocionado. Dijo Carolina: "Los venezolanos nunca estaremos lo suficientemente agradecidos con José Antonio Abreu por la obra de vida, esperanza y amor que nos legó.
 
 Porque la música es vida, es esperanza… y es amor. Son justamente esas orquestas las que reflejan el país en que nos merecemos todos, un país de excelencia y conocimientos de cultura. Un país de todos y para todos en el que realmente quepamos TODOS".
 
@@ -134,7 +134,7 @@ Muy importante. Una voz masculina: Luciano Pavarotti. Una voz femenina: Edita Gr
 
 Las otras horas del día estudiando de verdad. Lo más difícil, los primeros pasos, el sistema muy difícil, pocos recursos, poca comprensión. La política indispensable, en el buen sentido, para construir un país, para construirlo que sea. ¿Qué hay después de la muerte? Y responde Abreu: más trabajo, mucho trabajo. Estas fueron las últimas palabras del maestro Abreu dadas a la prensa.
 
-Después se hizo el silencio y hay un homenaje póstumo también en el Poliedro de Caracas, en 2018. En ese congregaron centenares, miles de músicos realmente, un evento de grandes dimensiones. Bien, veamos ahora el Guinness World Record del año 2021, cómo ocurrió esto, pues el 13 de noviembre del año 2020, en el Patio de Honor de la Academia Militar en Caracas, se reunió la Orquesta Más Grande del Mundo, compuesta por 8.573 músicos provenientes de todos los núcleos del sistema en el país.
+Después se hizo el silencio y hay un homenaje póstumo también en el Poliedro de Caracas, en 2018. En ese congregaron centenares, miles de músicos realmente, un evento de grandes dimensiones. Bien, veamos ahora el Guinness World Record del año 2021, cómo ocurrió esto, pues el 13 de noviembre del año 2021, en el Patio de Honor de la Academia Militar en Caracas, se reunió la Orquesta Más Grande del Mundo, compuesta por 8.573 músicos provenientes de todos los núcleos del sistema en el país.
 
 Luego, el 20 de noviembre, siete días después, llegó la certificación otorgada por el Guinness World Record, después de la verificación de la empresa de auditoría KPMG, y tuvo lugar un acto solemne en la Sala Simón Bolívar del Centro Nacional de Acción Social por la Música. Y allí hay una nota de prensa donde se lee lo siguiente: "La apertura estuvo a cargo del Ensemble de Metales en Venezuela, bajo la dirección de Andrés David Ascanio Abreu. Posteriormente entró en escena la Orquesta Sinfónica Simón Bolívar de Venezuela, integrada para la ocasión por jóvenes y maestros fundadores del sistema.
 

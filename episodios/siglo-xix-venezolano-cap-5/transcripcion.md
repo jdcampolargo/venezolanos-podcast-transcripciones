@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-5"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-5-e8cac6"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7792454/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F6ff1f166018392e54a983919eb44f8e8.m4a"
-palabras: 5087
-sha256_transcripcion: "40453079bcc4a4048685c92713f15e465652180c9afffb2e605a76597e77b593"
+palabras: 5088
+sha256_transcripcion: "09258fe85d9748b078853ebc7967e8802bf2f2c6598661c92de2cd849cf8e909"
 ---
 
 # Siglo XIX Venezolano. Cap 5.
@@ -158,6 +158,6 @@ Recoge sus pasos y se va de nuevo a Haití. Los fracasos del Libertador fueron m
 
 La enemistad entre Bolívar y Bermúdez llegó a este punto. Y bueno, hay una junta que se reúne, decide en la expulsión de Bolívar, y esa junta nombra a Mariño como jefe supremo y a Bermúdez como segundo, una nueva vuelta de tuerca en las rivalidades, en el mando patriota. Y una nueva humillación para Bolívar.
 
-En nuestro próximo programa seguiremos viendo todos estos hechos que nos dan cuenta de lo difícil que fue todo este proceso, que no fue un camino y que a Bolívar le costó mucho trabajo imponerse sobre los otros caudillos, sobre los otros líderes militares de su tiempo, quienes le discutían la supremacía por muchos motivos. Bien, hasta aquí nos trajo el río; hoy me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la dirección técnica, Giancarlos Caraballo.
+En nuestro próximo programa seguiremos viendo todos estos hechos que nos dan cuenta de lo difícil que fue todo este proceso, que no fue un camino y que a Bolívar le costó mucho trabajo imponerse sobre los otros caudillos, sobre los otros líderes militares de su tiempo, quienes le discutían la supremacía por muchos motivos. Bien, hasta aquí nos trajo el río; hoy me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, en la dirección técnica, Jean Carlos Caraballo.
 
 A mí me consiguen en mi correo electrónico rafaelarraizarrobahotmail.com o en Twitter arroba rafaelarraíz. Ha sido un gusto hablar para ustedes este programa tan movido, tan bélico y tan atravesado de fracasos para los patriotas, pero ya vendrán tiempos mejores, sobre todo en el programa que viene donde se anuncia ya la recuperación. Hasta nuestro próximo encuentro.

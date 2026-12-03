@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venez
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Petrleo-en-Venezuela--Cap-3-e7kp2m"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7021078/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F8295a18e7e4c2d99bc4b36bba63068ca.m4a"
 palabras: 4813
-sha256_transcripcion: "de42cb303e5a38b2ffe4a5fdf3ae7f8020b1b220f8f0f012d684ad9041e7c9a6"
+sha256_transcripcion: "a889928cc7ba82daa62a92662d793d2b2fda9b9834d94d40720754f3219210ec"
 ---
 
 # El Petróleo en Venezuela. Cap 3
@@ -28,7 +28,7 @@ Se dice que lo crearon por el sentimiento de culpa por haber sido los inventores
 
 Ese primer buque cisterna se va a llamar Zoroaster o Zoroastro y fue el primero que prestó servicios al mundo: estamos hablando del año 1878 en el mar Caspio. Luego, en 1882, años después, se prueba con éxito el buque cisterna del océano Atlántico. Se produce entonces una revolución mundial en transporte y comercio de crudo. Para este año ya había alrededor de Bakú 200 pequeñas refinerías que servían al imperio zarista, pero los mercados fuera de Rusia brillaban por su ausencia, y allí vamos a colocar la lupa en los minutos que siguen.
 
-Otros productores rusos como Bunguey y Palashkovsky comenzaron a construir un ferrocarril que les permitiría vender petróleo al mar Negro, que estaba desasistido. Pero no contaban con suficientes recursos. Entonces se produjo la entrada en el mundo del petróleo de la legendaria casa Rothschild de París.
+Otros productores rusos como Bunge y Palashkovsky comenzaron a construir un ferrocarril que les permitiría vender petróleo al mar Negro, que estaba desasistido. Pero no contaban con suficientes recursos. Entonces se produjo la entrada en el mundo del petróleo de la legendaria casa Rothschild de París.
 
 La rama de los Rothschild parisina, presidida por el barón Alphonse, fue ese el motivo por el que entraron en el negocio petrolero. Prestaron los recursos, adquirieron acciones y, para 1883, el puerto de Batum, en el mar Negro, era de los principales puertos del mundo en materia petrolera. Se construyó entonces el ferrocarril Bakú-Batum, que le abre al petróleo ruso el mercado occidental.
 
@@ -70,7 +70,7 @@ Número 44. Bien, Petrolia llegó a contar con 14 pozos productores, pero para s
 
 Los costos eran muy altos y las dificultades del transporte eran mayúsculas también. Pero bueno, queda la historia. En su mejor momento, en la década final del siglo XIX y las dos primeras décadas del siglo XX, los productos de petróleo se distribuían a la zona andina y en los pueblos y ciudades fronterizas de Colombia. Cuando llegaron incluso los primeros automóviles a San Cristóbal en la década de los años 20, se surtieron con gasolina de petróleo distribuida en un camión al que denominaban el Putumayo, como la región selvática fronteriza entre Colombia y Ecuador.
 
-Como vemos, esta primera empresa petrolera venezolana fue de capital e iniciativa privadas, bajo el régimen de concesión. Logró modestos alcances, pero los tuvo. Le faltó capital para seguir explotando los pozos y explorando más, y apenas llegó a abastecer gasolina a los primeros vehículos. Por eso no acompañó el auge del transporte en Venezuela cuando se comenzaron a construir carreteras y se intentaron automóviles a escala verdaderamente comercial; cuando eso comenzó a ocurrir ya Petrolia languidecía.
+Como vemos, esta primera empresa petrolera venezolana fue de capital e iniciativa privadas, bajo el régimen de concesión. Logró modestos alcances, pero los tuvo. Le faltó capital para seguir explotando los pozos y explorando más, y apenas llegó a abastecer gasolina a los primeros vehículos. Por eso no acompañó el auge del transporte en Venezuela cuando se comenzaron a construir carreteras y se importaron automóviles a escala verdaderamente comercial; cuando eso comenzó a ocurrir ya Petrolia languidecía.
 
 Petrolia del Táchira, 1878: hacendados, médicos y empresarios tachirenses, Manuel Antonio Pulido, José Antonio Valdó, Carlos González Bona, José Gregorio Villafañe, Rafael María Maldonado y Pedro Rafael Rincones. Ahora, veamos otro episodio interesante que es el lago de asfalto de Guanoco y unas nuevas concesiones que van a otorgarse. ¿Cuándo comienza a extraerse asfalto del lago de Guanoco? Eso comienza en 1883 cuando Antonio Guzmán Blanco le otorga la concesión del lago de asfalto al norteamericano Horacio Hamilton.
 

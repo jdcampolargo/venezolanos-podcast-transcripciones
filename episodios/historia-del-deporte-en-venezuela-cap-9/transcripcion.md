@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-deporte
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Deporte-en-Venezuela--Cap-9-e7tdiv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7304223/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F9e43050423bde68ceea26990eea09b25.m4a"
 palabras: 4504
-sha256_transcripcion: "b761721a4430646ac2e2e8d20aa114c96920a3c916a9a3965f28df8c9d745119"
+sha256_transcripcion: "0ca529509bbca4d0368790f61f0a9801bcf4815ec42ea29070fd365d1be858e1"
 ---
 
 # Historia del Deporte en Venezuela. Cap 9
@@ -106,7 +106,7 @@ Sin embargo, ya había una afición y unos jugadores de polo y entonces la famil
 
 Decíamos en la parte anterior del programa que de Las Mercedes los jugadores de polo se mudaron a una cancha en el valle de Sartenejas y allí estuvo esa cancha hasta que la hacienda es vendida en 1961. Y Caracas se queda sin cancha, pero en Barquisimeto se fundó el Barquisimeto Polo Club, iniciativa de Jorge Délano y de los hermanos Sigala. Eso va a ocurrir en el año 1966. Por su parte, en Maracaibo, Carlos Ignacio Mendoza acondicionó una cancha y luego en 1968 se acondiciona otra cancha en el Hotel Maracay.
 
-Cuando yo digo acondiciona es que, bueno, son unas canchas en las que se puede jugar pero no son canchas estrictamente profesionales con todas las reglas, de modo que si recapitulamos, para el año 68 se jugaba polo en Maracaibo, en Barquisimeto y en Maracay, pero no en Caracas. Y es entonces cuando Eugenio Mendoza Goiticoa, Enrique Machado Suluaga y Guillermo Azeo Mendoza respaldan la construcción de la cancha del Club de Campo, en los Altos Mirandinos. Y en 1972 ya se están dando encuentros internacionales en esta sede del polo venezolano.
+Cuando yo digo acondiciona es que, bueno, son unas canchas en las que se puede jugar pero no son canchas estrictamente profesionales con todas las reglas, de modo que si recapitulamos, para el año 68 se jugaba polo en Maracaibo, en Barquisimeto y en Maracay, pero no en Caracas. Y es entonces cuando Eugenio Mendoza Goiticoa, Enrique Machado Suluaga y Guillermo Acedo Mendoza respaldan la construcción de la cancha del Club de Campo, en los Altos Mirandinos. Y en 1972 ya se están dando encuentros internacionales en esta sede del polo venezolano.
 
 Hoy en día, esta cancha lleva el nombre de Eugenio Mendoza Goiticoa en recuerdo y homenaje a este empresario y filántropo venezolano que jugaba polo y le gustaba, y fue un factor importante para el desarrollo del polo en Venezuela. El polo tuvo una edad de oro en los años 70-80 y a partir de los años 90 la afición por el polo va a decaer. Y en el siglo XXI ha tenido un repunte con las canchas construidas en las haciendas en Tucacas, pero de alguna manera ha sido privatizado, digamos porque estas haciendas son determinados propietarios y no están abiertos al público.
 

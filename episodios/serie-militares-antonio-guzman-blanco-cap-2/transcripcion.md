@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-antonio-guzman-blanco-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Antonio-Guzmn-Blanco--Cap-2-e18r910"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/41837024/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-10-15%2F7e7b3fc6a66ce4298034b1ebda27850e.m4a"
-palabras: 5273
-sha256_transcripcion: "1fe673c4ed3aab1fbee87154d5d148147d768f5c931a7caa3ef743883470d171"
+palabras: 5274
+sha256_transcripcion: "6cf0a27a3ee40577d87d64f685653fda01c9e0102b937be9eac714afed4ebe7a"
 ---
 
 # Serie Militares. Antonio Guzmán Blanco. Cap 2.
@@ -142,7 +142,7 @@ En abril Guzmán hace pública su incomodidad ante el gobierno de Rojas Paul ya 
 
 Esto termina con que el 5 de junio de 1889 el ilustre americano, con todas las comillas del caso, renunció a su cargo de ministro plenipotenciario y agente fiscal de Venezuela en Europa mediante una carta enviada al Ministerio de Relaciones Exteriores. Ya la ruptura era total, a partir de allí empiezan a ocurrir otros sucesos. Después de la ruptura, los estudiantes en octubre de 1889 vuelven a tumbar las estatuas de Guzmán Blanco y además asaltan y saquean la casa de Guzmán Blanco en Macuto.
 
-De modo que esta era la ruptura total, entre tanto Guzmán Blanco va a vivir en los Champs-Élysées, en esa avenida imperial y bellísima de París, en la Rue Pérus número 25. En un pequeño palacete allá va a permanecer el exilio, que al principio fue un exilio dorado pero después se fue poniendo, yo no diría que dorado sino gris y terminó siendo negro porque él fue consumiendo sus ahorros, va perdiendo su fortuna. No quería cambiar su ritmo de vida. Su ritmo de vida era evidentemente una especie de príncipe europeo, pero los ingresos de Venezuela comenzaban a mermar, los intereses que tenía en Venezuela comenzaron a dejar de producirle remesas y comenzó el general Guzmán Blanco a padecer unas cuantas penurias en la medida que iba perdiendo su fortuna.
+De modo que esta era la ruptura total, entre tanto Guzmán Blanco va a vivir en los Champs-Élysées, en esa avenida imperial y bellísima de París, en la rue La Pérouse número 25. En un pequeño palacete allá va a permanecer el exilio, que al principio fue un exilio dorado pero después se fue poniendo, yo no diría que dorado sino gris y terminó siendo negro porque él fue consumiendo sus ahorros, va perdiendo su fortuna. No quería cambiar su ritmo de vida. Su ritmo de vida era evidentemente una especie de príncipe europeo, pero los ingresos de Venezuela comenzaban a mermar, los intereses que tenía en Venezuela comenzaron a dejar de producirle remesas y comenzó el general Guzmán Blanco a padecer unas cuantas penurias en la medida que iba perdiendo su fortuna.
 
 Va a morir el 28 de julio de 1899, entonces tiene el general Guzmán Blanco exactamente 70 años, había nacido en 1829. Sus restos son trasladados al Panteón Nacional desde el cementerio de París el 7 de agosto de 1999, gracias a gestiones que hicieron el entonces canciller José Vicente Rangel en el primer gobierno de Hugo Chávez y el entonces embajador en Francia, el doctor Iram Gaviria. Bueno, llegaron los restos de Guzmán Blanco muchos años después, muchos años después, bueno, cien años después.
 

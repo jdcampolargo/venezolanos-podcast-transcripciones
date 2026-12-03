@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-8--Toms-Straka-e20eka3"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/66588419/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F66588419%2Fc85cf9d607fe937036d40ab486510b57.m4a"
 palabras: 7570
-sha256_transcripcion: "9aa6ebea49613ec33485fbd8a46d2ccf36484939f510c8d63f7534990c11d450"
+sha256_transcripcion: "7f5b4eed375a689ba4964bc1dfcaf38500d3e9196cc05211edbd3c24c87601bb"
 ---
 
 # Serie Los del podio I. Cap 8. Tomás Straka
@@ -190,7 +190,7 @@ Y este libro del cuarto era para responder a una reforma educativa, que no ocurr
 
 Y entonces ellos me dicen, mira, qué es una reforma, vamos a adelantarnos y quiero que le hables distinto, quiero que hagas una cosa distinta para los alumnos, para los muchachos. Y yo había leído Ética para Amador. Yo lo que hice fue imitar esa forma de diálogo de Savater. Es un fusil de Savater en el estilo, pero fue un exitazo, a los chamos les encantó. Qué bien. Ese libro no se ha vuelto a publicar y tú no puedes creer que por interés me escriben pidiendo, porque en el colegio donde hay tu mercado secundario este libro en fotocopias y tal. Claro, qué bien.
 
-Y después vienen Las salas de Ícaro, indagación sobre ética y ciudadanía en Venezuela. Tú revisas el período de 1800 a 1830. Bueno, dialoga con La voz de los vencidos, al menos en relación con el período. Sí, sin duda. Este no está, digamos, lo peor que siento que las la dedicaron, es un libro que no quedó tan completo, te ha realizado, pero sobre todo sí el pensamiento ético. Yo estaba en ese momento trabajando en la historia de la iglesia menzalínia, y claro, en qué me metí, una historia de la Iglesia, no voy a meter una historia eclesiástica, tiene el pensamiento de los curas siglo XIX, y por allí desarrollé las ideas, claro.
+Y después vienen Las alas de Ícaro, indagación sobre ética y ciudadanía en Venezuela. Tú revisas el período de 1800 a 1830. Bueno, dialoga con La voz de los vencidos, al menos en relación con el período. Sí, sin duda. Este no está, digamos, lo peor que siento que las la dedicaron, es un libro que no quedó tan completo, te ha realizado, pero sobre todo sí el pensamiento ético. Yo estaba en ese momento trabajando en la historia de la iglesia menzalínia, y claro, en qué me metí, una historia de la Iglesia, no voy a meter una historia eclesiástica, tiene el pensamiento de los curas siglo XIX, y por allí desarrollé las ideas, claro.
 
 Y, de hecho, el libro siguiente, Un reino para este mundo, catolicismo y republicanismo en Venezuela, publicado en 2006, continúo trabajando esa línea. Claro, ese libro es el resultado de esos años que estuve en la historia de la iglesia. No hice un libro orgánico, pero así, la iglesia ante distintos momentos de la formación de la República venezolana. Creo que el título ahora me parece un poco pomposo, pues bueno, qué es lo que tiendes por republicanismo, pero es...
 

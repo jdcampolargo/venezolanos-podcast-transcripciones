@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venez
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-Petrleo-en-Venezuela--Cap-5-e7kv3e"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7027246/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fec96f9bb44a6a11bd01f5c0532149910.m4a"
 palabras: 4901
-sha256_transcripcion: "be955797828d799f6419cc652043e4e1555c4cce193cde602d3c5d146b55268f"
+sha256_transcripcion: "bfa406f0a1a675064b43fe925ccd1de2269012c71f3eacda5892759c0e368ed8"
 ---
 
 # El Petróleo en Venezuela. Cap 5
@@ -36,7 +36,7 @@ No obstante, Pemex al día es la octava petrolera del mundo y a finales de 2013 
 
 Y ya en 1904 se publican 24 trabajos recogidos en un libro, por parte de la periodista Ida Tarbell. Ese libro se llamó La Historia de la Standard Oil Company y eso fortaleció la predisposición que tenía Teodoro Roosevelt, entonces presidente de los Estados Unidos, en contra de los trusts. Los trusts en general y en el caso del trust Rockefeller todavía más, porque se trataba del trust petrolero, que entonces ya era importante. De allí que comienza un proceso judicial en contra de los trusts y esa querella que comienza en 1906 por parte de la administración Roosevelt concluye en 1909, cuando ya no gobernaba Roosevelt y el Tribunal Federal ordenó la disolución del trust.
 
-Y ya Roosevelt había dejado de ser presidente. Entonces afirmó al presidente del tribunal que dio el fallo, dijo lo siguiente: "Ninguna mente desinteresada puede estudiar el período en cuestión desde 1870, sin verse irresistiblemente arrastrado a la conclusión de que el auténtico genio para el desarrollo y organización comercial pronto engendró una funesta decisión de excluir a los demás de su derecho a comerciar y de dividirse en varias empresas".
+Y ya Roosevelt había dejado de ser presidente. Entonces afirmó el presidente del tribunal que dio el fallo, dijo lo siguiente: "Ninguna mente desinteresada puede estudiar el período en cuestión desde 1870, sin verse irresistiblemente arrastrado a la conclusión de que el auténtico genio para el desarrollo y organización comercial pronto engendró una funesta decisión de excluir a los demás de su derecho a comerciar y de dividirse en varias empresas".
 
 Esto fue muy importante, el sentido que buscaba Teodoro Roosevelt era que no se provocaran monopolios alrededor de empresas desproporcionadamente grandes y de allí que la querella judicial y el fallo del Tribunal Federal condujeran a darle la razón a lo que pedía Roosevelt, que era la división de esas grandes empresas en varias partes. Fíjense cómo quedó: la Standard Oil of New Jersey, que fungía entonces de casa matriz, pasa a denominarse Exxon. La Standard Oil of New York después se denominó Mobil.
 
@@ -46,7 +46,7 @@ Y al ver la lista cualquiera se pregunta: ¿perjudicaron a Rockefeller? Pues par
 
 Ahora el tema venezolano, que es el informe Arnold, cuando la Shell abre la puerta de Venezuela. ¿Cómo funcionó esto? ¿Qué fue lo que ocurrió?
 
-La empresa que explotaba el asfalto en Trinidad y Venezuela se llamaba la General Asphalt Company, que recibió una licencia de exploración por parte del régimen del general Juan Vicente Gómez. Para fortuna de Venezuela, la compañía contrató a los geólogos norteamericanos Ralph Arnold, George McCreedy y Thomas Barrington, quienes estuvieron haciendo trabajos de campo en Venezuela entre 1911 y 1916. Y en verdad son los factores pioneros del inicio de la industria petrolera en Venezuela, ya que sin su estudio geológico las empresas grandes no se habrían decidido a invertir en el país, como en efecto lo hizo la Shell, que le abrió el camino a las otras que llegaron luego.
+La empresa que explotaba el asfalto en Trinidad y Venezuela se llamaba la General Asphalt Company, que recibió una licencia de exploración por parte del régimen del general Juan Vicente Gómez. Para fortuna de Venezuela, la compañía contrató a los geólogos norteamericanos Ralph Arnold, George Macready y Thomas Barrington, quienes estuvieron haciendo trabajos de campo en Venezuela entre 1911 y 1916. Y en verdad son los factores pioneros del inicio de la industria petrolera en Venezuela, ya que sin su estudio geológico las empresas grandes no se habrían decidido a invertir en el país, como en efecto lo hizo la Shell, que le abrió el camino a las otras que llegaron luego.
 
 Estos profesionales de la geología comandados por Arnold trajeron a 52 geólogos egresados de Stanford, Cornell, Yale, Harvard y Columbia. Y entre todos levantaron los primeros informes geológicos modernos del territorio venezolano con base en el primer informe de Arnold, 1912. La empresa subsidiaria de la General Asphalt, la Caribbean Petroleum Company, buscó capital para continuar con el trabajo de campo e iniciar las primeras perforaciones en los sitios señalados por Arnold y sus compañeros.
 
@@ -108,7 +108,7 @@ Veamos un poco quién es Gumercindo Torres, este venezolano tan distinguido y un
 
 Entonces lo que ocurre es que para el tema petrolero Torres se hace asistir de su gran amigo de infancia y coterráneo, el jurista Pedro Manuel Arcaya. ¿Qué había hecho Torres hasta ese momento en el universo público dentro de la dictadura del general Gómez? Bueno, esto lo sabemos gracias a la biografía de Eduardo Mayobre publicada el año 2007 y una monografía de Aníbal Martínez publicada en 1977.
 
-Aníbal Martínez es un distinguido experto petrolero. Entonces sabemos que Torres nació en Coro, que se había graduado de médico en Caracas, que procede de una familia sin bienes de fortuna pero muy distinguida del estado Falcón y que ingresa al servicio público en 1908 y que regresó a él en 1943, es decir, estuvo 35 años al servicio del Estado venezolano. Muy pocos venezolanos han tenido una hoja de servicios como la de Gumercindo Torres.
+Aníbal Martínez es un distinguido experto petrolero. Entonces sabemos que Torres nació en Coro, que se había graduado de médico en Caracas, que procede de una familia sin bienes de fortuna pero muy distinguida del estado Falcón y que ingresa al servicio público en 1908 y que egresa de él en 1943, es decir, estuvo 35 años al servicio del Estado venezolano. Muy pocos venezolanos han tenido una hoja de servicios como la de Gumercindo Torres.
 
 Curiosamente otro que se le iguala es el general Rafael Alfonso Rabar, también vinculado con el mundo petrolero, como veremos en su momento. Los cargos desempeñados por Torres vinculados con el tema petrolero van a ser dos veces ministro de Fomento, una primera entre 1917 y 1922 y otra entre 1929 y 1931, va a ser en dos oportunidades ministro de Fomento.
 

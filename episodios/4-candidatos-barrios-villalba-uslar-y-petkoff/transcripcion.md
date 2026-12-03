@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela", "personaj
 url_canonica: "https://www.venezolanospodcast.com/episodios/4-candidatos-barrios-villalba-uslar-y-petkoff"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/4-candidatos--Barrios--Villalba--Uslar-y-Petkoff-e7s8du"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7266174/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F56924916d03089fb594af66d13d26ebb.m4a"
-palabras: 4629
-sha256_transcripcion: "ce191d662f982574259d3788461dac0ea43b243664a957b36efc261652094a2b"
+palabras: 4630
+sha256_transcripcion: "27fa8b5d95843c40f116be4aaea089a553f4a60bfca204b4fbbc68c3ccced71c"
 ---
 
 # 4 candidatos. Barrios, Villalba, Uslar y Petkoff
@@ -118,7 +118,7 @@ Y que esos personajes vivían en Uslar cuando dice "Soy amplio y contengo multit
 
 Lo que está aludiendo es a esa cantidad de personajes que habitaron sus páginas y novelas, por supuesto. Es muy probable que lo que Borges hubiese leído, o lo que le hubiesen leído a Borges, porque Borges a partir de cierta edad perdió la visión y le leían sus amigas, sus compañeras. Es muy probable que lo que leyó, o le hayan leído de Uslar, son sus cuentos.
 
-Y acaso alguna novela, pero no creo en su totalidad, porque Borges era un gran lector de novelas, más bien las desdeñaba; realmente Borges desdeñaba la novela en relación con el relato o el ensayo. De hecho hay una anécdota muy simpática de Borges y García Márquez, un poco cruel también: le preguntan a Borges qué le parece Cien años de soledad y Borges respondió: "Le sobran 50". Esto lo que quiere señalar es...
+Y acaso alguna novela, pero no creo en su totalidad, porque Borges no era un gran lector de novelas, más bien las desdeñaba; realmente Borges desdeñaba la novela en relación con el relato o el ensayo. De hecho hay una anécdota muy simpática de Borges y García Márquez, un poco cruel también: le preguntan a Borges qué le parece Cien años de soledad y Borges respondió: "Le sobran 50". Esto lo que quiere señalar es...
 
 Y además Borges fue explícito en su desdén por la novela. Entonces creo que el conocimiento que tenía de Uslar iba por la vía de los cuentos; hasta aquí Uslar Pietri. En la última parte del programa, la más breve, hablaremos sucintamente de Teodoro Petkoff. Ya regresamos.
 

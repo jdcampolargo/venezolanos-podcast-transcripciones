@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/cronologia-republicana-1810-2010-cap-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Cronologa-republicana-1810-2010--Cap-1-e3gldvt"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/117142973/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-18%2F420313808-44100-2-3712c7ee19ff.m4a"
-palabras: 5239
-sha256_transcripcion: "a8471c50e9766b449ccef9ae091e4ff924a8bf9f536a29fcc484bcb3f6588c90"
+palabras: 5235
+sha256_transcripcion: "854036847aa8fcd1b3dd233a89623140fc8546d9d07725a5b3a92b199e94acd9"
 ---
 
 # Cronología republicana 1810-2010. Cap 1
@@ -58,7 +58,7 @@ Las provincias de Coro, Maracaibo y Guayana no tuvieron representación porque e
 
 De inmediato el 5 de marzo en 1811, el Congreso pasó a designar el poder ejecutivo Triumviral y escogió a Cristóbal de Mendoza, Juan Escalona y Baltasar Padrón. En la próxima parte del programa continuamos con estos hechos del 5 de julio de 1811. En breve continúa Venezolanos.
 
-Somos unión radiocultural. Ahora se escuchando unión radiocultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm.
+Somos unión radiocultural. Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm.
 
 Para alguna sugerencia sobre este espacio, pueden escribirnos al correo www. raffaelarraisarrobajotmail.com. Somos unión radiocultural.
 
@@ -92,11 +92,11 @@ Bueno, lo primero que hay que señalar es que el origen del decreto no es un cap
 
 Así pues la justicia exige la vindicta y la necesidad nos obliga a tomarla, que desaparezcan para siempre del suelo colombiano, los monstruos que lo infestan y han cubierto de sangre, que su escarmiento sea igual a la enormidad de superficie para lavar de este modo la mancha de nuestra ignomínia y mostrar a las naciones del universo que no se ofende impunemente a los hijos de América. Y luego el pone en un disparadero a los españoles y canarios, señalando que si no se suman a las fuerzas patriotas serán dados de baja, si lo hacen recibirán un indulto pleno y serán tratados como americanos. A los americanos los perdona, incluso en el caso de hallarse les culpables de colaboración con los realistas.
 
-Las oraciones que se han hecho celebre son las finales, que si no se sigue el texto y se leen los argumentos y si se lee fuera de contexto resaltan por suferosidad. ¿Cuáles fueron las oraciones, las frases que se hicieron famosas? Españoles y canarios contactan con la muerte a un siendo indiferente, si no obra exactivamente enoseció de la libertad de América, americanos contactan con la vida aún cuando sea disculpable.
+Las oraciones que se han hecho celebre son las finales, que si no se sigue el texto y se leen los argumentos y si se lee fuera de contexto resaltan por suferosidad. ¿Cuáles fueron las oraciones, las frases que se hicieron famosas? «Españoles y canarios, contad con la muerte aun siendo indiferentes, si no obráis activamente en obsequio de la libertad de América. Americanos, contad con la vida aun cuando seáis culpables».
 
 Bueno, el efecto que tuvo este decreto en la población fue contundente. A todos patriotas y realistas les quedó muy claro que volvió a arvenir en son de venganza como el Niculo dice, y con mucha fuerza. Y así fue.
 
-Y el 6 de agotos todo culmí de 1813 culmina la llamada campaña admirable. Antonio Nariño, entonces presidente de Cundinamarca y Camilo Torres, presidente del Congreso, en Tunga, deciden apoyar al joven coronel venezolano, Simón Bolívar. Lo incorporan al ejército de Nueva Granada con destacamento a Cartagena, donde gobierna el doctor Manuel Rodríguez Torises.
+Y el 6 de agosto de 1813 culmina la llamada Campaña Admirable. Antonio Nariño, entonces presidente de Cundinamarca y Camilo Torres, presidente del Congreso, en Tunga, deciden apoyar al joven coronel venezolano, Simón Bolívar. Lo incorporan al ejército de Nueva Granada con destacamento a Cartagena, donde gobierna el doctor Manuel Rodríguez Torises.
 
 Lo destina al puerto de barrancas a orillas del río Magdalena y este sin esperar autorización, emprende una campaña con un grupo reducido soldados para despejar al Magdalena de realistas. La campaña es fulgurante e inesperada y ocurre entre el 23 de diciembre y el 8 de enero de 1813, cuando toma o caña. En 15 días Bolívar ha logrado una sucesión de éxitos.
 
@@ -168,7 +168,7 @@ Su cabeza es enviada Caracas en una aula, coronada por el gorro fríjio que sol�
 
 En esta coyuntura ha debido ser imposible pensar que podían revertirse los hechos. Aparentemente todo estaba perdido. Por su parte enterado Rafael Urdaneta del desastre avanza hacia Cúcuta, salvando su ejército de Occidente y el joven paez es autorizado para trasladarse a Casanare.
 
-Volvió a la avancia, se abogotaba al frente de un ejército y la toma alcanzando a ser capitular a los realistas el 12 de diciembre de 1814. Desde allá propone un plan al Congreso neogranadino para tomar Santa Marta Río Haca y Maracallo. Pero el Congreso lo apoyan, pero él necesita el respaldo de Manuel Castillo en Cartagena para ejecutar la campaña.
+Bolívar avanza hacia Bogotá al frente de un ejército y la toma alcanzando a ser capitular a los realistas el 12 de diciembre de 1814. Desde allá propone un plan al Congreso neogranadino para tomar Santa Marta Río Haca y Maracallo. Pero el Congreso lo apoyan, pero él necesita el respaldo de Manuel Castillo en Cartagena para ejecutar la campaña.
 
 Y Manuel Castillo lenego de plano, el respaldo era un enemigo jurado de Simón Bolívar. No le quedó otro camino, el 9 de mayo de 1815 que montarse en un barco e irse a Jamaica. Todo se había perdido.
 

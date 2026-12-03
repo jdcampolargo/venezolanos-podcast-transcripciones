@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "cultura-en-venezuela", "literatura-venezolana"
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-literatura-venezolana-siglo-xix-cap-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Literatura-Venezolana--Siglo-XIX--Cap-1-e1p309d"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/58867437/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F58867437%2Fd361cd8c58bd364007e511793542f505.m4a"
-palabras: 5554
-sha256_transcripcion: "7f632f90957d38bcd13fcdc8240c32ded8f7d6f0fcff8cb2a85b49c1844209bb"
+palabras: 5553
+sha256_transcripcion: "74ac65dc0bbed3460b1aa1962b2d907874baf21c1ef135610cf145dbabd0df5d"
 ---
 
 # Serie Literatura Venezolana Siglo XIX. Cap 1.
@@ -46,7 +46,7 @@ En ese sentido, Venezuela tenía una ventaja en relación con otros países de A
 
 Eran los libros del liberalismo de la Ilustración, tanto inglesa como francesa, con autores como John Locke, como Rousseau. Fueron libros que comenzaron a ser leídos por la élite y que fueron abriéndole un mundo de posibilidades a las futuras repúblicas americanas. Por su parte, Gonzalo Picón Febres, en su libro La literatura venezolana del siglo XIX, dice lo siguiente: ningún venezolano medianamente ilustrado debe ignorar que la instrucción pública en Venezuela a finales del siglo XVIII y principios del siglo XIX era pobre, deficiente y restringida en grado sumo por las reservas preventivas que la Corona de España siempre tuvo para ilustrar a sus colonias de América y muy especialmente a Venezuela.
 
-Temía, sin duda alguna, que la propagación y lectura de los libros nuevos, la difusión copiosa de las ideas avanzadas y el espíritu revolucionario de los Estados Unidos y de Francia despertasen y luego avivorasen el deseo de la independencia hispanoamericana. Por eso procuró a todo trance mantener sus colonias en un estado de lamentable ignorancia. Esto dice Gonzalo Picón Febres.
+Temía, sin duda alguna, que la propagación y lectura de los libros nuevos, la difusión copiosa de las ideas avanzadas y el espíritu revolucionario de los Estados Unidos y de Francia despertasen y luego avigorasen el de la independencia hispanoamericana. Por eso procuró a todo trance mantener sus colonias en un estado de lamentable ignorancia. Esto dice Gonzalo Picón Febres.
 
 Hay otros motivos que podemos añadir a lo de Picón Febres, pero no es el momento para hacerlo. También coinciden con sus diagnósticos Calcaño y Picón Febres, y vamos a ver entonces el juicio de Mariano Picón Salas, que lo ofrece en su libro Formación y proceso de la literatura venezolana, un libro sumamente importante. Él dice allí lo siguiente: Venezuela no tuvo una literatura colonial que pueda compararse pálidamente, por lo menos por su volumen, con las de México, Perú o Nuevo Reino de Granada. La imprenta no llegará a Caracas hasta 1808 para convertirse en instrumento de reacción antiespañola.
 

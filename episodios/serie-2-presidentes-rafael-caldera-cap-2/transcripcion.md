@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela", "personaj
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-2-presidentes-rafael-caldera-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-2-presidentes--Rafael-Caldera--Cap-2-e1gd91t"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/49766909/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F49766909%2F5b58a43b28b0f174ff96b5fdbf488b22.m4a"
-palabras: 5228
-sha256_transcripcion: "0ff9b5ac2658f9f1c0bd3a589aaca9cec73d1de28ba42245def68703c3aa111a"
+palabras: 5227
+sha256_transcripcion: "7a5b314569d26842867dc583c12761e917b137c80d8031a0744fc06523c2c1f7"
 ---
 
 # Serie 2 Presidentes. Rafael Caldera. Cap 2.
@@ -98,7 +98,7 @@ El período iniciado en 1994, signado por un control de cambios en paralelo a la
 
 La crisis asiática causó estragos entonces, y como puede imaginarse las consecuencias para una economía petrolera como la nuestra fueron severas y se reflejaron de inmediato en el cuadro electoral. En septiembre de 1997, justo antes que comenzaran a bajar los precios del petróleo, la antipolítica tenía en la alcaldesa de Chacao, Irene Sáez, a una candidata que figuraba muy alto en las encuestas. Tan alto estaba el favor popular hacia ella y parecía imposible que perdiera las elecciones de 1998, ya que el apoyo a Irene Sáez rondaba el 70% del electorado y a partir de la caída de los precios del petróleo se desplomó su candidatura.
 
-Mientras subían las candidaturas de dos adalides de la antipolítica entonces como eran Hugo Chávez y Enrique Salas Römer. El discurso en contra de los partidos políticos fue campaña permanente de algunos medios de comunicación y había tenido resultados. A ello contribuyó decididamente también la misma conducta en los partidos políticos, no era un invento que muchos de sus dirigentes se habían distanciado de sus electores y que no estaban en cinta unida con el pueblo.
+Mientras subían las candidaturas de dos adalides de la antipolítica entonces como eran Hugo Chávez y Enrique Salas Römer. El discurso en contra de los partidos políticos fue campaña permanente de algunos medios de comunicación y había tenido resultados. A ello contribuyó decididamente también la misma conducta en los partidos políticos, no era un invento que muchos de sus dirigentes se habían distanciado de sus electores y que no estaban en sintonía con el pueblo.
 
 A Salas Römer lo respaldaba su gestión como gobernador en Carabobo y a Chávez le ofrecía convocar una Asamblea Nacional Constituyente y encabezar una revolución. Lo acompañaban entonces sectores de izquierda y la derecha militarista, algunos añorantes en las lejanas dictaduras de Pérez Jiménez, pero con el tiempo ha ido preponderando al sector socialista en un proyecto político que encabezó Hugo Chávez. El descalabro de AD y COPEI en las elecciones fue abrumador, quedando el bipartidismo en el olvido.
 

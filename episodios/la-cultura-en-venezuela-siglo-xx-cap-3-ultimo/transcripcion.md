@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/la-cultura-en-venezu
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-cultura-en-Venezuela--Siglo-XX--Cap-3-ltimo-e31326a"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/100812426/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-4%2F397788388-44100-2-a52fc627d42b.m4a"
 palabras: 4641
-sha256_transcripcion: "20bc7f87782a6a940c7919912047b445603f0ecc78c7478254abdfe4a8f05241"
+sha256_transcripcion: "63c7043168fd9849d8f9f11921e35c4d1a6efd2de215a5b3f824ddc41b6e93ef"
 ---
 
 # La cultura en Venezuela. Siglo XX. Cap 3 (último)
@@ -56,7 +56,7 @@ Bien, de modo que allí están algunos de los temas del cine venezolano en esa �
 
 Venezolanos. Los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Somos Unión Radio Cultural. Estamos de regreso con Venezolanos. Somos Unión Radio Cultural.
 
-Bien, y en esta década de los años 70 está la presencia del dibujo o las artes gráficas. Dos instituciones contribuyeron con esto: el CEGRA, Centro de Enseñanza Gráfica, y el TAGA, Taller de Artistas Gráficos Asociados. Allí van a surgir buena parte de los artistas de esta década. También es una década donde aparece nueva promoción de pintores, creadores: Miguel Fondangel, Víctor Huira Zábal, Carlos Serpa, Margot Romer, Carmelo Niño, Ángel Peña, Ender Sepeda, Henry Bermúdez, Emerio Dario Lunar en Maracaibo.
+Bien, y en esta década de los años 70 está la presencia del dibujo o las artes gráficas. Dos instituciones contribuyeron con esto: el CEGRA, Centro de Enseñanza Gráfica, y el TAGA, Taller de Artistas Gráficos Asociados. Allí van a surgir buena parte de los artistas de esta década. También es una década donde aparece nueva promoción de pintores, creadores: Miguel von Dangel, Víctor Hugo Irazábal, Carlos Serpa, Margot Romer, Carmelo Niño, Ángel Peña, Ender Cepeda, Henry Bermúdez, Emerio Darío Lunar en Maracaibo.
 
 Y también muchos creadores venezolanos, artistas venezolanos se inician en esta década. Es el caso de Pancho Quilici, Corina Briseño, Gabriela Moravetz, Felipe Herrera, Ana María Masei, por nombrar a los más significativos en este momento, aunque hay muchos otros, ¿verdad?
 
@@ -72,7 +72,7 @@ Había dos instituciones: el Ministerio de Estado para la Cultura y la instituci
 
 Y ya entramos ahora a los años 80. Ahí, entre el año 81 y el año 83, irrumpen en la escena literaria dos grupos: el Grupo Tráfico integrado por Armando Rojas Guardia, Miguel Márquez, Yolanda Pantin, Alberto Márquez, Igor Barreto y Rafael Castillo Zapata, y el grupo Guaire integrado por Luis Pérez Oramas, Leonardo Padrón, Alberto Barrera Tyszka, Nelson Rivera, Armando Coll y Javier Lasarte. ¿Y quién les habla?
 
-Bien, pero también surgieron voces en la poesía muy importantes al margen de los grupos literarios. Estoy pensando en Jarríel Mela, en María Auxiliadora Álvarez, en Santos López y en William Osuna, en Alejandro Oliveros, en Hanni Ossott.
+Bien, pero también surgieron voces en la poesía muy importantes al margen de los grupos literarios. Estoy pensando en Harry Almela, en María Auxiliadora Álvarez, en Santos López y en William Osuna, en Alejandro Oliveros, en Hanni Ossott.
 
 Y también el universo de la ficción, los narradores. En estos años va a crecer la obra de Humberto Mata, de Antonio López Ortega, Eduardo Liendo, Ángel Gustavo Infante, Gabriel Jiménez Emán. Y el ensayo va a contar con nuevas firmas, como la de Juan Carlos Santaella o la de Miguel Gómez. Así como las incursiones ensayísticas de Freddy Castillo Castellanos desde Barquisimeto o las observaciones críticas de Gustavo Guerrero desde París.
 
@@ -110,7 +110,7 @@ De modo que también hubo un movimiento dancístico muy valioso en estos años f
 
 Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio, pueden escribirnos al correo rafaelarraiz@hotmail.com. Somos Unión Radio Cultural.
 
-Bueno, este viaje ha sido largo, aunque es una serie breve de tres programas, pero hemos sobre todo mencionado las obras fundamentales en la medida de lo posible; no en todos los casos lo hemos podido hacer, tampoco pretendíamos hacerlo. Creemos que estos tres programas son como una suerte de aperitivo para otros programas donde iremos indagando probablemente en cada una de las áreas, como en efecto lo hemos hecho en otras series. Ahí me recuerda al gran poema de Constantino Kavafis traducido por Francisco Rivera, que se titula Ítaca. Dice Kavafis: "Cuando emprendas el viaje hacia Ítaca, ruega que sea largo el camino, lleno de aventuras y no de experiencias".
+Bueno, este viaje ha sido largo, aunque es una serie breve de tres programas, pero hemos sobre todo mencionado las obras fundamentales en la medida de lo posible; no en todos los casos lo hemos podido hacer, tampoco pretendíamos hacerlo. Creemos que estos tres programas son como una suerte de aperitivo para otros programas donde iremos indagando probablemente en cada una de las áreas, como en efecto lo hemos hecho en otras series. Ahí me recuerda al gran poema de Constantino Kavafis traducido por Francisco Rivera, que se titula Ítaca. Dice Kavafis: "Cuando emprendas el viaje hacia Ítaca, ruega que sea largo el camino, lleno de aventuras, lleno de experiencias".
 
 Bueno, en todo caso es un resumen muy sucinto lo intentado hacer con las naturales limitaciones de tiempo. La verdad es que la riqueza en la vida creadora venezolana requiere un estudio más largo y pormenorizado, pero en esta primera oportunidad no tenía otra pretensión que esta, que como les digo, servir de aperitivo. Bien, el desarrollo de la cultura a lo largo del siglo XX pasó por distintos ámbitos. Ámbitos donde la expresión cultural, la libertad de expresión, estaba comprometida.
 

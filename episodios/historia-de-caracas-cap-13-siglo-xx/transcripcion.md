@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "historia-de-caracas"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-cap-13-siglo-xx"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-13--Siglo-XX-e2tes5p"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/97005177/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-13%2F393016976-44100-2-159a83f9c27f3.m4a"
-palabras: 5052
-sha256_transcripcion: "934cd6bb5559b31f131fe48fb530c478521e181af294c79b1e5dc06c292b91be"
+palabras: 5050
+sha256_transcripcion: "95e041a233f6052ea2cc2b2cf06fbb42b92b3b4e2a397bea709f19fd3dee057b"
 ---
 
 # Historia de Caracas. Cap 13. Siglo XX.
@@ -118,7 +118,7 @@ Ahora, los orígenes del porcentaje de inmigrantes llegados a la capital son ilu
 
 De resonancias madrileñas, fue trazada en terrenos que fueron de la hacienda San Diego cuyo propietario más antiguo fue el padre Sojo, quien se la vendió a su hermano Francisco Palacios y Sojo, quien se la cedió a María Concepción Palacios y Blanco de Bolívar, la madre del Libertador. Luego los Bolívar le vendieron la hacienda a Martín Tovar y Ponte y en 1949 las haciendas San Diego y San Felipe fueron compradas por la compañía anónima La Castellana para construir urbanización. La empresa la presidía Werner Hoyer-Lares y para el año siguiente las parcelas unifamiliares comenzaron a venderse, de modo que tiene una avenida principal muy bien sembrada que luego entroncaría con la avenida Francisco de Miranda.
 
-Tiempo después, por supuesto, en 1954 hay una plaza o redoma que se denomina Isabel la Católica en perfecta consonancia con el nombre de urbanización y comenzó siendo una urbanización residencial, pero ya los edificios de oficinas y comercios suben hacia el norte. Es vecina por su lado este de la urbanización Altamira y por el oeste del Caracas Country Club; es una de las urbanizaciones más arboladas de la ciudad, muy, muy hermosa, y vayamos ahora a la urbanización Francisco de Miranda en Casalta del año 1950. Recordemos que el Banco Obrero, fundado en 1928, seguía trabajando y estos años con Villanueva y Martínez o La Barrilla se construyeron muchas viviendas populares, en el Nuevo Prado de María, 205 viviendas.
+Tiempo después, por supuesto, en 1954 hay una plaza o redoma que se denomina Isabel la Católica en perfecta consonancia con el nombre de urbanización y comenzó siendo una urbanización residencial, pero ya los edificios de oficinas y comercios suben hacia el norte. Es vecina por su lado este de la urbanización Altamira y por el oeste del Caracas Country Club; es una de las urbanizaciones más arboladas de la ciudad, muy, muy hermosa, y vayamos ahora a la urbanización Francisco de Miranda en Casalta del año 1950. Recordemos que el Banco Obrero, fundado en 1928, seguía trabajando y estos años con Villanueva y Martínez Olavarría se construyeron muchas viviendas populares, en el Nuevo Prado de María, 205 viviendas.
 
 En Propatria 112 viviendas y Las Fuentes del Paraíso, también todas entregadas entre 1947-1948, y habían entregado también mil unidades de vivienda en la urbanización Rafael Urdaneta, en Maracaibo. Hasta ese entonces era lo más grande construido y diseñado por Villanueva. En Casalta se entregaron 29 bloques de apartamentos y luego se denominó el conjunto Francisco de Miranda. Recordemos que el Banco Obrero diseñaba y coordinaba, y construían las empresas privadas de ingeniería que trabajaban en Venezuela; el Banco Obrero no era una empresa constructora, eso lo hacían las empresas privadas, como es natural pues.
 

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "historia-de-caracas"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-cap-15-siglo-xx"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-15--Siglo-XX-e2tt7a5"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/97475333/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-23%2F393602492-44100-2-fa2c07d15ea97.m4a"
-palabras: 5180
-sha256_transcripcion: "5742db2e92ed65dc2662f7f8ffa0f269425aea0139acc55e8613aaa079cca511"
+palabras: 5184
+sha256_transcripcion: "ee200b8b3fa421a465a3d8b83b62755abaefefd350fd54daf538cdbf362444f0"
 ---
 
 # Historia de Caracas. Cap 15. Siglo XX
@@ -98,7 +98,7 @@ Nos referimos a la Torre Mercantil de 1984 y al arquitecto Manuel Fuentes; a la 
 
 La Torre del Banco Consolidado 1982, luego CorpBanca, luego BOD y luego BNC, en la urbanización La Castellana, arquitectura de Isaac May Hilsson Kluge. Y llegamos a la residencia presidencial La Casona en 1966. El presidente Leoni consideró que era necesario que el presidente de la República contara con una residencia digna y dignificante, por ello el gobierno compró en 1964, a través del Centro Simón Bolívar, una pequeña hacienda llamada La Pastora, perteneciente a Alfredo Brand, ubicada entre las urbanizaciones Santa Cecilia y La Carlota con cerca de 50.000 metros cuadrados, son unas 5 hectáreas.
 
-De la casa original de la hacienda quedaba poco, por ello prácticamente se construyó una nueva casa siguiendo las pautas de la arquitectura colonial venezolana de hacienda: grandes pasillos techados, tejas y jardines tropicales. En 1966 la familia Leoni se mudó a La Casona con 6 mil metros cuadrados en construcción y un pequeño cuartel para la Guardia de Honor del presidente de la República. El arquitecto de la obra fue Andrés Enrique Vetan Kursilva, quien hizo todo lo posible por restaurar la casa original, pero en algunos espacios no fue posible y se construyó de nuevo La Casona.
+De la casa original de la hacienda quedaba poco, por ello prácticamente se construyó una nueva casa siguiendo las pautas de la arquitectura colonial venezolana de hacienda: grandes pasillos techados, tejas y jardines tropicales. En 1966 la familia Leoni se mudó a La Casona con 6 mil metros cuadrados en construcción y un pequeño cuartel para la Guardia de Honor del presidente de la República. El arquitecto de la obra fue Andrés Enrique Betancourt Silva, quien hizo todo lo posible por restaurar la casa original, pero en algunos espacios no fue posible y se construyó de nuevo La Casona.
 
 Además es un museo de arte venezolano importante. Hoy en día no es utilizada como residencia presidencial y se usa como casa cultural; aquí les narro que, como se denomina, durante muchos años fue un símbolo amable del poder político y un espacio amplio de venezolanos, de encuentro en aquel lugar. La Cota Mil, San Bernardino, La Castellana, esta es la primera etapa: se construye entre 1966 y 1969 durante el gobierno de Raúl Leoni, ese tramo que va desde San Bernardino a La Castellana. Recordemos que el total de esta vía expresa suma 14 kilómetros, bordeando las faldas del cerro Ávila y con varios distribuidores pequeños.
 
@@ -128,7 +128,7 @@ Estamos de regreso con Venezolanos, somos Unión Radio Cultural. Parque Central,
 
 Bueno, aunque hoy en día ha estado distinto al que tuvo durante muchos años, hay una polémica alrededor de esto: ¿fue un error construir unos edificios de esas dimensiones? Bueno, es una polémica abierta. Muchos arquitectos urbanistas piensan que sí.
 
-Veamos ahora la creación de la Universidad Simón Bolívar en 1970. Aquí hay una historia curiosa que hay que señalar: fue fundada por decreto del presidente Raúl Leoni el 18, después de que una comisión designada por su gobierno recomendara la creación de la Universidad de Caracas, que fue como se llamó originalmente. El 30 de diciembre del 68, Leoni designa sus primeras autoridades: el primer rector fue Eloy Lárez Martínez, el vicerrector Francisco Cerdel Vega y el secretario Miguel Ángel Pérez. Luego, una vez que asumió la presidencia de la República Rafael Caldera, se presentó una enconada polémica por la denominación de la universidad.
+Veamos ahora la creación de la Universidad Simón Bolívar en 1970. Aquí hay una historia curiosa que hay que señalar: fue fundada por decreto del presidente Raúl Leoni el 18 de julio de 1967, después de que una comisión designada por su gobierno recomendara la creación de la Universidad de Caracas, que fue como se llamó originalmente. El 30 de diciembre del 68, Leoni designa sus primeras autoridades: el primer rector fue Eloy Lares Martínez, el vicerrector Francisco Kerdel Vegas y el secretario Miguel Ángel Pérez. Luego, una vez que asumió la presidencia de la República Rafael Caldera, se presentó una enconada polémica por la denominación de la universidad.
 
 El rector de la Universidad Central de Venezuela de entonces, Jesús María Bianco, adujo ante el Consejo Nacional de Universidades que la denominación Universidad de Caracas era la inicial de la UCV y que en tal sentido no debía designarse así porque ese nombre pertenecía al pasado fundacional de la UCV. El argumento tuvo peso, recibió el respaldo de otras instituciones académicas y el presidente Caldera aprovechó para emitir un decreto de creación de la Universidad Simón Bolívar el 9 de julio de 1969. El 15 de julio designó rector fundador a Ernesto Maíz Vallenilla, ratificó a Francisco Cerdel Vega como vicerrector académico y nombró a Federico Rivero Palacio como vicerrector administrativo.
 

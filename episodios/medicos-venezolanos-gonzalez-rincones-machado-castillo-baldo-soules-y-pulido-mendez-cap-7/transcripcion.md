@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "ciencia-medicina-y-educacion-en-venezuela", "p
 url_canonica: "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-gonzalez-rincones-machado-castillo-baldo-soules-y-pulido-mendez-cap-7"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Mdicos-venezolanos--Gonzlez-Rincones--Machado--Castillo--Bald-Souls-y-Pulido-Mndez--Cap-7-e81b1l"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7432693/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-26%2Fcf998218a2706b93fdaafbbfc3c0a3d4.m4a"
-palabras: 4543
-sha256_transcripcion: "56184aab6c62c898a8696ca27bbd079ef8f8b8c6a7bb66a6d0c73ae2681abba2"
+palabras: 4542
+sha256_transcripcion: "becfda2099b9f89821b747629e3f1254bbd23d21f475cb10a83bd605de40868f"
 ---
 
 # Médicos Venezolanos. González Rincones, Machado, Castillo, Baldó Soulés y Pulido Méndez. Cap 7
@@ -134,4 +134,4 @@ Pulido Méndez de alguna manera representa, simboliza algo que ha sido muy comú
 
 Bien. Estos han sido los cinco médicos venezolanos de hoy: Pedro González Rincones, Gustavo H. Machado, Antonio José Castillo, José Ignacio Baldó Soulés y Manuel Antonio Pulido Méndez. Y sin habérnoslo propuesto, de los cinco que hemos trabajado, tres son tachirenses y contemporáneos, y muy conocidos entre ellos y sus familias muy vinculadas entre ellas allá en San Cristóbal y en Rubio. Los otros dos, el doctor Machado, caraqueño, aunque su padre ya era guayanés, y Antonio José Castillo, caraqueño también.
 
-Bueno, ha sido como siempre un gusto hablar para ustedes. Soy Rafael Arráiz Lucca y esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Inmaculada, Sebastián O. y Fernando Camacho, y en la dirección técnica Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarais@hotmail.com y por Twitter arroba Rafael Arraiz. Hasta nuestro próximo encuentro en el que continuaremos con esta serie de grandes médicos venezolanos.
+Bueno, ha sido como siempre un gusto hablar para ustedes. Soy Rafael Arráiz Lucca y esto es Venezolanos, un programa sobre el país y su historia. Me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho, y en la dirección técnica Fernando Camacho. A mí me consiguen en mi correo electrónico rafaelarais@hotmail.com y por Twitter arroba Rafael Arraiz. Hasta nuestro próximo encuentro en el que continuaremos con esta serie de grandes médicos venezolanos.

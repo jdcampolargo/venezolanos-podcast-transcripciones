@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-III--Ivanova-Decn-Gambs--Cap-4-e2ibu9m"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/85374710/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-3-13%2F374205045-44100-2-64138488fe02a.m4a"
 palabras: 6232
-sha256_transcripcion: "fe02acf72334b87d7992e8e4c413f91ca154b248a51d877dead0467861d955ca"
+sha256_transcripcion: "6ef76e5ec18da7b5a4fb6a16512413a4f22ac6b330a19c5131a9c533c1f7b254"
 ---
 
 # Serie Los del podio III. Ivanova Decán Gambús. Cap 4.
@@ -130,7 +130,7 @@ Ahorita vi cuando se hizo la exposición en el Centro Consolidado o el Antiguo C
 
 Trabajé con Luis Ángel... Duque? No, con Café Director, nuestro amigo que fue director de la Columi, Luis Miguel, y se hizo toda la colección. Se le hizo un programa y estaba totalmente digitalizada. Entonces se avanzó mucho. Cuando yo entregué ese museo estaba, bueno, se había hecho toda la parte de recuperación de la infraestructura física y estaba toda la colección asegurada y registrada hasta la última. Es más, encontramos obras que no habían entrado en el registro y las colocaron.
 
-Entonces se hicieron exposiciones muy importantes. La última que me tocó hacer fue por una solicitud que hizo Farruko VI a todos los museos, que las obras debían viajar, cosa no es nada nuevo porque las obras siempre viajan. Eso es una práctica común de los museos, pero que él quería que lleváramos una exposición que no fuera de arte abstracto. Soto estuvo de acuerdo y por primera vez reveró a través del Orinoco. Decidimos una exposición con obras en la Galería de Arte Nacional, que estaba Clementina Vamonde y el curador, Fredy Carreño. Fue una exposición bellísima y... ¡qué belleza!
+Entonces se hicieron exposiciones muy importantes. La última que me tocó hacer fue por una solicitud que hizo Farruco Sesto a todos los museos, que las obras debían viajar, cosa no es nada nuevo porque las obras siempre viajan. Eso es una práctica común de los museos, pero que él quería que lleváramos una exposición que no fuera de arte abstracto. Soto estuvo de acuerdo y por primera vez reveró a través del Orinoco. Decidimos una exposición con obras en la Galería de Arte Nacional, que estaba Clementina Vamonde y el curador, Fredy Carreño. Fue una exposición bellísima y... ¡qué belleza!
 
 ¿Hasta qué años tuviste en la dirección del Museo Soto? Hasta el 2004. 2004, muy bien. Y después, ¿a qué te dedicaste? Yo digo que me voy a dedicar otra vez a... no sé, alguna me decía aquí, ¿por qué no abres una galería? Pero a mí nunca esa parte de dealer me interesó sino de una manera tangencial. Bueno, y empiezo... había empezado ya a escribir sobre gastronomía, como tú sabes, claro.
 

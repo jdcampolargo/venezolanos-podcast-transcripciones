@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-juan-crisostomo-falcon"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Juan-Crisstomo-Falcn-e15e6ts"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/38263164/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-08-04%2F34e81f152a7dad7bcfd19782115b1676.m4a"
-palabras: 5557
-sha256_transcripcion: "c83a2e6c4f64f642022b98698e24a3292f98bed762e614ccdeccf40321f24e4b"
+palabras: 5556
+sha256_transcripcion: "12b981090699a0b296c4f9a0835d674fea36cb32465685155c36214484ebe1ff"
 ---
 
 # Serie Militares. Juan Crisóstomo Falcón
@@ -38,7 +38,7 @@ Luego lo vamos a tener en 1853 en Coro desempeñando la misma tarea, comandante 
 
 Y en 1857 es ascendido a general de brigada por José Tadeo Monagas, ya tiene casi 10 años en los ejércitos de los hermanos Monagas, el ejército nacional por supuesto. Y cuando estalla la revolución de Julián Castro en 1858, Falcón permanece fiel a los hermanos Monagas y le toca irse al exilio, se va expulsado a Curazao, y en el exilio comienza a hacerse del liderazgo de las fuerzas liberales que enfrentan a Julián Castro y que van a iniciar la Guerra Federal en 1859.
 
-Incluso cuando ya Castro ha sido destituido del mando y va a gobernar Manuel Felipe de Tovar y Pedro O'Wall, que los dos se turnaron en la presidencia durante unos dos años.
+Incluso cuando ya Castro ha sido destituido del mando y va a gobernar Manuel Felipe de Tovar y Pedro Gual, que los dos se turnaron en la presidencia durante unos dos años.
 
 Y entonces vamos a tener el 20 de febrero de 1859 que el comandante Tirso Salavarría toma el cuartel de Coro al frente de un contingente de hombres que abrazaban la bandera liberal. Se hace del parque que albergaba el cuartel. Al día siguiente entregaron una proclama que culminaba exclamando: "¡Viva el movimiento federalista de Coro, viva la federación de todas las provincias de la República, viva el general Juan Crisóstomo Falcón, primer jefe del movimiento federalista nacional!"
 
@@ -64,7 +64,7 @@ De Barinas va a partir el Ejército Federal hacia Guanare, donde llega el 4 de e
 
 Una bala perdida penetró por su ojo derecho y salió por el occipital. Murió de inmediato en brazos de su secretario, de su edecán o de su asistente, Antonio Guzmán Blanco. Al general Falcón lo estremeció la noticia.
 
-Zamora, natural de Cuba, contaba apenas con 42 años. El hecho no se hizo público de inmediato; hacerlo hubiese supuesto una desmoralización total del líder absoluto del Ejército Federal de Occidente. Se supo de su muerte una semana después de ocurrida. Sin embargo, para el ejército federal el general Falcón continuó su marcha hacia Caracas.
+Zamora, natural de Cúa, contaba apenas con 42 años. El hecho no se hizo público de inmediato; hacerlo hubiese supuesto una desmoralización total del líder absoluto del Ejército Federal de Occidente. Se supo de su muerte una semana después de ocurrida. Sin embargo, para el ejército federal el general Falcón continuó su marcha hacia Caracas.
 
 Se detuvo en Tinaquillo y vio hacia Valencia. Le advirtieron que el general León de Febres Cordero había salido con su ejército al encuentro y Falcón se retiró hacia Tinaco, esperando la llegada del Ejército Federal de Oriente al mando del general Sotillo. Ahora el ejército federal unificado sumaba a cerca de 5.500 hombres, pero de las deliberaciones surgió la idea de movilizarse hacia Guárico, mientras el ejército del gobierno acampaba en Carabobo con cerca de 4.400 soldados bajo las órdenes del general Febres Cordero, como dijimos antes, designado por el presidente Tovar.
 
@@ -120,7 +120,7 @@ Mantenía el sistema electoral de la Constitución de 1858, es decir, cuatro añ
 
 Guzmán Blanco regresa el 3 de noviembre de Europa, asume de nuevo la presidencia encargada de Estados Unidos de Venezuela mientras el presidente mariscal navegaba hacia Coro. Algo ya comenzaba a notarse, como ese extraño desinterés del mariscal Falcón por las funciones de gobierno, y en el fondo quien estaba gobernando era Guzmán Blanco.
 
-Finalmente el 18 de marzo de 1865 el Congreso realizó los escrutinios de las elecciones y, por supuesto, fue electo Juan Crisóstomo Falcón. Y a su vez fueron electos dos designados para suplir sus faltas, Antonio Guzmán Blanco y José de Siderio Trías. Una comisión viaja a Coro a participarle el resultado y entonces viene Falcón a asumir la primera magistratura en Caracas el 7 de junio, casi tres meses después.
+Finalmente el 18 de marzo de 1865 el Congreso realizó los escrutinios de las elecciones y, por supuesto, fue electo Juan Crisóstomo Falcón. Y a su vez fueron electos dos designados para suplir sus faltas, Antonio Guzmán Blanco y José Desiderio Trías. Una comisión viaja a Coro a participarle el resultado y entonces viene Falcón a asumir la primera magistratura en Caracas el 7 de junio, casi tres meses después.
 
 Bueno, asume la presidencia en ese Congreso Nacional presidido por Antonio Leocadio Guzmán. Bien, pues ese extraño desapego que experimentaba Falcón por la capital y por el ejercicio administrativo del poder... Y al día siguiente de tomar posesión del cargo, el mariscal Falcón se ausenta de la capital de nuevo. Esta vez se va a Maracaibo a sofocar la rebelión de Venancio Pulgar y Dehesa ha encargado la presidencia otra vez a Guzmán Blanco.
 

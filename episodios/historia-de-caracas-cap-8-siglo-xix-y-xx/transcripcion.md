@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "historia-de-caracas"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-cap-8-siglo-xix-y-xx"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-8--Siglo-XIX-y-XX-e2rjh4u"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/95060574/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-27%2F390604913-44100-2-9421c064caab3.m4a"
-palabras: 5551
-sha256_transcripcion: "a0a4423c86f006347dc5991e25a4bd55fc92ddfd45436452142ffbc17db49529"
+palabras: 5550
+sha256_transcripcion: "295f02451fa736346462484a72406ab054995c17cd0d045604916e48e551a666"
 ---
 
 # Historia de Caracas. Cap 8. Siglo XIX y XX.
@@ -30,7 +30,7 @@ Vivió en Caracas y recorrió buena parte del país. Vamos a leerles algunas de 
 
 Se refiere a la Caracas después del terremoto de 1812. Él está llegando en 1825, trece años después del terremoto, y todavía la ciudad está en ruinas. Y esa es la que está describiendo. Y luego lo vamos a tener en otro apunte, el 21 de febrero de 1826, donde nos regala una descripción de las cercanías de Caracas. Él va camino al pueblo de Petare y afirma: "No creo haber visitado nunca un lugar tan aparentemente inagotable en situaciones pintorescas".
 
-Hay un hermoso río que se desliza por los campos al pie de la altura donde está situada la población y es casi imposible mover un pie sin exclamaciones del deleite ante los hermosos puntos de vista que aparecen. Bueno, hay un cambio, ¿no? Está en las afueras de Caracas, en el valle de los Toromai, más en el camino de los españoles entre Caracas y Petare, seguramente pasando por Sabana Grande, bordeando el río Guaire. De modo que le ha cambiado el humor a Sir Robert y además coincide con el testimonio de otros viajeros que se maravillaron también en esa ruta entre Caracas y Petare, pasando por Sabana Grande y la planicie de Chacao.
+Hay un hermoso río que se desliza por los campos al pie de la altura donde está situada la población y es casi imposible mover un pie sin exclamaciones del deleite ante los hermosos puntos de vista que aparecen. Bueno, hay un cambio, ¿no? Está en las afueras de Caracas, en el valle de los toromaimas, en el camino de los españoles entre Caracas y Petare, seguramente pasando por Sabana Grande, bordeando el río Guaire. De modo que le ha cambiado el humor a Sir Robert y además coincide con el testimonio de otros viajeros que se maravillaron también en esa ruta entre Caracas y Petare, pasando por Sabana Grande y la planicie de Chacao.
 
 Bueno, el 14 de marzo de 1826 nos regala otra observación: "El vicio en esta capital se centra sobre todo en las relaciones ilícitas de todas clases. A cientos de estos pequeñuelos, producto del amor promiscuo, se les da un suave apretón de cuello al venir al mundo y no tardan en aparecer entre las columnas de la Catedral. He oído criticar a los hospitales para niños expósitos por ser alicientes para la fornicación pero, aún admitiendo esto, que no lo creo, por lo menos evitan este delito que aquí es común: el infanticidio".
 
@@ -40,7 +40,7 @@ Bueno, en todo caso, esta observación habla de una sociedad, pues, signada por 
 
 Veamos lo que dice Porter de esa entrada triunfal de los dos héroes. Dice: "Un carruaje pequeño tirado por 2 caballos, guiados, si no me equivoco, por un comerciante alemán, los recibió a él y al general Páez, ambos espléndidamente vestidos con sus uniformes más elegantes. Las ventanas, balcones y plataformas temporales estaban repletos de damas en sus más alegres y ricas ropas, lanzándoles flores de todas clases. Y no fueron pocas las botellas de agua de rosas que se vaciaron sobre los héroes y los dormanes de sus dorados uniformes".
 
-"Hacía un calor inaguantable y otros etcéteras propios de las calles estrechas, atestadas de personas que iban desde el negro azabache hasta lo que se llama blanco aquí. Fue, sin embargo, un pequeño sacrificio que hacer ante el verdadero placer de ver tan abundante alegría y entusiasmo vociferado y expresado en el comportamiento de cada una de las almas que asistí a la gloriosa y nunca tan apropiada llegada del Libertador. Eran muchas las damas que lloraban lágrimas de alegría y el mismo sentimiento rodaba incluso por las mejillas de sus hermanas más oscuras".
+"Hacía un calor inaguantable y otros etcéteras propios de las calles estrechas, atestadas de personas que iban desde el negro azabache hasta lo que se llama blanco aquí. Fue, sin embargo, un pequeño sacrificio que hacer ante el verdadero placer de ver tan abundante alegría y entusiasmo vociferado y expresado en el comportamiento de cada una de las almas que asistía a la gloriosa y nunca tan apropiada llegada del Libertador. Eran muchas las damas que lloraban lágrimas de alegría y el mismo sentimiento rodaba incluso por las mejillas de sus hermanas más oscuras".
 
 Bolívar mantuvo un semblante solemne, pero afable, inclinándose ante todos y, de vez en cuando, quitándose el sombrero. ¿Y a quiénes aludirá Kerr Porter con sus hermanas más oscuras? ¿Se referirá a María Antonia, Juana, otras? Si acaso son otras, estará refiriéndose a las hijas naturales de su padre con las esclavas. Es muy posible, será eso, no lo sabemos, un desliz enigmático de Porter. Pareciera que se refiere crípticamente a los deslices del padre del Libertador, Juan Vicente Bolívar y Ponte. En todo caso, la descripción es minuciosa, detallista, y da una idea del fervor que despertaba Bolívar en las mujeres, hecho tan evidente que ni siquiera sus biógrafos más recatados se han atrevido a negar.
 

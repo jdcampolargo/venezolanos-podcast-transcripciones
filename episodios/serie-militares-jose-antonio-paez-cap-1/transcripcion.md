@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-jose-antonio-paez-cap-1"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Jos-Antonio-Pez--Cap-1-e12onel"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/35462037/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-06-14%2F30c84c237ba5633619a158be5fe6d1e2.m4a"
-palabras: 6254
-sha256_transcripcion: "773c4b8a043f52e423a03ddf3580154df0ad427b238606c095650be39ac5e9c6"
+palabras: 6256
+sha256_transcripcion: "0093875f95ebfc480b76e9fdeb606125cb07a15e517dd56a1ce9dfd68e4f9d83"
 ---
 
 # Serie Militares. José Antonio Páez. Cap 1.
@@ -94,7 +94,7 @@ La hazaña de las Queceras del Medio fue ensalzada por Bolívar en su proclama a
 
 Para la Nueva Granada Bolívar le ordena a Páez avanzar desde Apure hacia el centro. Ambrosio Plaza ocupa Barinas antes de movilizarse también hacia el centro, vamos hacia la batalla de Carabobo. Bermúdez inicia su famosa diversión, es decir, marcha hacia Caracas, de manera tal de ocupar a parte del ejército realista en defenderla, mientras los ejércitos patriotas avanzan hacia Carabobo. Urdaneta toma Barquisimeto y avanza hacia San Carlos. Bolívar busca que los realistas se concentren en Carabobo. Finalmente, ambos ejércitos están listos para la batalla al amanecer del 24 de junio de 1821.
 
-No es necesario describir la batalla. Se ha escrito mucho sobre este episodio. En el estado mayor general, además de Bolívar, está Pedro Briseño Méndez, Santiago Mariño y Bartolomé Salom. Los edecanes del Libertador están presentes Diego Ibarra y Daniel Florencio O'Leary, entre muchos otros. El ejército consta de tres divisiones, la primera con Páez al frente, la segunda con Sedeño, la tercera con Plaza. Los batallones y brigadas están al mando de Ferrear, Conde, Rangel, Delaceras, Lejel, Gravete, Manrique, Sandés, Vélez, Úslar, Yargín, Díguez.
+No es necesario describir la batalla. Se ha escrito mucho sobre este episodio. En el estado mayor general, además de Bolívar, está Pedro Briseño Méndez, Santiago Mariño y Bartolomé Salom. Los edecanes del Libertador están presentes Diego Ibarra y Daniel Florencio O'Leary, entre muchos otros. El ejército consta de tres divisiones, la primera con Páez al frente, la segunda con Sedeño, la tercera con Plaza. Los batallones y brigadas están al mando de Ferriar, Conde, Rangel, de las Heras, Flegel, Gravete, Manrique, Sandes, Vélez, Uslar y Arguíndegui.
 
 Murieron en combate Sedeño y Plaza, Pedro Camejo, Bruno, Olivera y Arias, Ferriar y Scott, Meyao y Valera, y heridos de gravedad Raíz, Abreu Lima e Martín, entre otros. Al frente del ejército realista está de la Torre con Morales y Montenegro Colón. La mayoría de sus soldados son venezolanos de los que llegaron en 1815 con Morillo, quedan pocos. Suman cinco mil hombres y entra el ejército patriota más, aunque las cifras varían de autor en autor, el número está cerca de los 7.000 efectivos. La victoria patriota fue completa.
 

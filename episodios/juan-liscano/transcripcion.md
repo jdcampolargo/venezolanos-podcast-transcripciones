@@ -13,16 +13,16 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/juan-liscano"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Juan-Liscano-e5rnlo"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5151864/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Fb2ea2b1833bfde91764a9f54541ed503.m4a"
 palabras: 5068
-sha256_transcripcion: "2b462863734e85da7d2c979dd38a68754b074b77d648224fb5fbad2a8bdaabf2"
+sha256_transcripcion: "80e4270ebd5eba377b5c3031d920dca905b8c0675ecce75e4e73b013cb083d48"
 ---
 
 # Juan Liscano
 
 ## Transcripción
 
-Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos. Un programa sobre el país y su historia. Esquina de Yaguno, en la parroquia Altagracia de Caracas, cuando faltan minutos para la medianoche del 7 de julio de 1915, estamos hablando del poeta, intelectual y escritor Juan Liscano Belutini. Su padre, Juan Liscano; su madre, Clementina Belutini Couturier; como vemos, apellidos venezolanos pero de otros orígenes. El apellido Liscano es de origen vasco, probablemente, y el apellido Belutini es evidentemente corso, de la gran inmigración corsa a Venezuela a mediados del siglo XIX, asentada mayoritariamente en el oriente del país.
+Les habla Rafael Arráiz Lucca desde Unión Radio y esto es Venezolanos. Un programa sobre el país y su historia. Esquina de Llaguno, en la parroquia Altagracia de Caracas, cuando faltan minutos para la medianoche del 7 de julio de 1915, estamos hablando del poeta, intelectual y escritor Juan Liscano Velutini. Su padre, Juan Liscano; su madre, Clementina Velutini Couturier; como vemos, apellidos venezolanos pero de otros orígenes. El apellido Liscano es de origen vasco, probablemente, y el apellido Velutini es evidentemente corso, de la gran inmigración corsa a Venezuela a mediados del siglo XIX, asentada mayoritariamente en el oriente del país.
 
-El abuelo es Juan Liscano, va a ser un hombre importante de la política de finales del siglo XIX y principios del XX. Estamos hablando del general José Antonio Belutini-Rome, pero no es del general que venimos a hablar sino del nieto. El nieto, como les decía, va a nacer en Caracas y va a experimentar muy tempranamente la ausencia del padre. Su padre, del mismo nombre, fallece en 1918 cuando Liscano tiene apenas tres años.
+El abuelo de Juan Liscano va a ser un hombre importante de la política de finales del siglo XIX y principios del XX. Estamos hablando del general José Antonio Velutini Ron, pero no es del general que venimos a hablar sino del nieto. El nieto, como les decía, va a nacer en Caracas y va a experimentar muy tempranamente la ausencia del padre. Su padre, del mismo nombre, fallece en 1918 cuando Liscano tiene apenas tres años.
 
 De tal modo que hablamos de un huérfano de padre, lo que ya va dibujándonos un rasgo de su personalidad. Va a estudiar sus primeras letras con los hermanos de La Salle en Caracas. Poco tiempo después, siendo un niño, la madre de luto decide irse un tiempo a vivir a París y allí se lleva al niño. Esto va a ser importante porque va a aprender la lengua francesa, al igual que la lengua materna, el español, desde muy temprano.
 
@@ -86,7 +86,7 @@ Pero aquel sueño del folclore y del servicio nacional del que veníamos habland
 
 Liscano no participa en el libro, pero sí es editor, hasta que en un momento del año 53 lo cita el jefe de la Policía Política, el temible Pedro Estrada, y lo hace presentarse a su oficina durante varios días seguidos, una suerte de método psicológico de sutil tortura, hasta que le hace saber que es mejor que se ausente del país. Liscano se va al exilio en abril de 1953, va a pasar cinco años en el exilio en París. Se va con su esposa, sus hijos y aquellos años van a ser agridulces. ¿Por qué? Porque el matrimonio va a empezar a tener dificultades pero, por otra parte, va a relacionarse con todos los venezolanos que están viviendo en París, en el exilio también.
 
-Que es el caso de Manuel Caballero o René Harman, de Guillermo Sucre, de su hermano José Francisco Sucre Figarella. De Jacobo Borges, de Jesús Sanoja, de Rolf y Saguirre, muchos venezolanos que están allá y que van a formar parte de ese grupo en el exilio parisino. También va a trabar una amistad importante para el resto de sus vidas: es la amistad cercana con un joven poeta mexicano llamado Octavio Paz. Paz y Liscano serán amigos durante mucho tiempo y se frecuentarán esos cinco años en que viven los dos en París.
+Que es el caso de Manuel Caballero o René Harman, de Guillermo Sucre, de su hermano José Francisco Sucre Figarella. De Jacobo Borges, de Jesús Sanoja, de Rodolfo Izaguirre, muchos venezolanos que están allá y que van a formar parte de ese grupo en el exilio parisino. También va a trabar una amistad importante para el resto de sus vidas: es la amistad cercana con un joven poeta mexicano llamado Octavio Paz. Paz y Liscano serán amigos durante mucho tiempo y se frecuentarán esos cinco años en que viven los dos en París.
 
 Estando allá, por cierto, en 1955 Liscano recibe en su casa la visita de Rómulo Gallegos. Gallegos se queda en casa de Liscano unas semanas, algunos dicen que algunos meses. De lo que sí hay testimonio es que viajan los dos, Liscano manejando y Gallegos a su derecha, sentado, por todo el sur de Francia. Liscano le va enseñando lo que ya él conoce de Europa y Gallegos va observando y hablando poco, como al parecer era, que hablaba poco; era un hombre como sabemos muy discreto.
 

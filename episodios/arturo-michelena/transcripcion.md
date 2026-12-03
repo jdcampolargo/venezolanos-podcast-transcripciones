@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "arte-y-musica-en-venezuela", "cultura-en-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/arturo-michelena"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arturo-Michelena-e6eksp"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5771609/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2F87d44c4eab5d26d7358691ce1f01e533.m4a"
-palabras: 5105
-sha256_transcripcion: "14713aebd441989a88a5aa612c5ddacc2e7b396ce2f3e8496367facb5e87091a"
+palabras: 5107
+sha256_transcripcion: "651e58c70eaf0e4efe0fa71b13553972997406b3d6c96c649f10f3a63183f0cc"
 ---
 
 # Arturo Michelena
@@ -44,7 +44,7 @@ Son varios datos interesantes, entre otros la seriedad con que se pinta un niño
 
 Michelena, recordemos, no tiene que luchar contra una familia que no quiere que sea pintor, porque su padre lo era y su abuelo también. De modo que una persona con talento artístico que no tiene que emplear energías en batallar contra la voluntad de los padres es una persona que tiene un camino mucho más allanado que cualquier otro que tiene que insistir en su vocación contra la voluntad de los padres. Esto fue una gran ventaja de Michelena.
 
-Ese autorretrato al que venimos aludiendo le vale al niño Michelena el interés de un hombre que se convertiría en tiempo y su mecenas: nos referimos a Francisco de Sales Pérez, un empresario aficionado al arte y la literatura, que asombrado, anonadado frente al talento del niño, le propone que ilustre un libro suyo próximo a ser publicado.
+Ese autorretrato al que venimos aludiendo le vale al niño Michelena el interés de un hombre que se convertiría en el tiempo en su mecenas: nos referimos a Francisco de Sales Pérez, un empresario aficionado al arte y la literatura, que asombrado, anonadado frente al talento del niño, le propone que ilustre un libro suyo próximo a ser publicado.
 
 Así fue como el libro Costumbres venezolanas, de Francisco de Sales Pérez, que recogía artículos periódicos del empresario, está ilustrado por el niño Arturo Michelena. Ese libro va a salir en 1877, sale de imprenta en busca de lectores y tiene diez láminas, diez dibujos del niño, que el mecenas presenta con enorme entusiasmo.
 
@@ -154,7 +154,7 @@ El año de 1896 se cumplen 80 años de la muerte de Miranda y Michelena emplea l
 
 En ese momento Michelena, bañado en lágrimas de emoción, hace subir a su maestro Tovar y Tovar hacia el estrado para compartir el homenaje de los caraqueños, que tienen minutos aplaudiendo la visión de Miranda en La Carraca y Pentesilea.
 
-El modelo que posa pacientemente para Michelena es nada menos que Eduardo Blanco, un amigo cercanísimo de Michelena y, como sabemos, autor de Venezuela heroica. He oído estar Eduardo Blanco durante horas en esa posición tan incómoda en la que estaba Miranda.
+El modelo que posa pacientemente para Michelena es nada menos que Eduardo Blanco, un amigo cercanísimo de Michelena y, como sabemos, autor de Venezuela heroica. Allí ha debido estar Eduardo Blanco durante horas en esa posición tan incómoda en la que estaba Miranda.
 
 En estos años no para de pintar a pesar de la enfermedad. De ese año que venimos relacionando, 1896, son las obras Diana cazadora, el retrato de Lastenia Tello de Michelena, el retrato de Joaquín Crespo. Y vamos entonces hacia el año 1897, al que nos referiremos en la última parte del programa. Ya regresamos.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-5--Carlos-Oteyza-e1vh379"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/65620649/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F65620649%2Ff308bccbd0569900c23731f2c4f3398e.m4a"
 palabras: 7485
-sha256_transcripcion: "c85b7ffc7e8d0c74691b60efdad4ea74bdbd589a0ad39a4c74fdd93e3fe92a77"
+sha256_transcripcion: "187a1733de2e8742ac25133128bc373a2a933f11cce99b132bbf5a22d3c995e4"
 ---
 
 # Serie Los del podio I. Cap 5. Carlos Oteyza
@@ -52,7 +52,7 @@ Entonces había ese hambre del conocimiento que quizá Venezuela, ese privilegio
 
 Sí, yo empecé a trabajar en la empresa familiar Cinesa y me volví al film y empecé a hacer documentales. Estos documentales son de carácter histórico, por supuesto, ahí que conocía, no manejaba la empresa sino que estaba empezando a producir, y me acuerdo con el doctor Pedro Berroeta, presidente del Canal 8. Hablamos y me dijo: bueno, vamos a hacer unos documentales sobre las historias de los pueblos. Le dije yo: el medio perfecto, hazlo y lo pasamos aquí en el Canal 8. Entonces me metí a hacer documentales sobre la historia de los pueblos venezolanos, que creía que era esa historia regional, que en ese momento ya en Francia era como algo normal y en Venezuela estaba apenas comenzando.
 
-Estás hablando de Cuba de 1978, Chuao de 1979 y Santa Elena de Guairén de 1980, pero hay una primera película tuya que es ficción que se llama A siete notas. Es un cortometraje del año 1971.
+Estás hablando de Cúa de 1978, Chuao de 1979 y Santa Elena de Guairén de 1980, pero hay una primera película tuya que es ficción que se llama A siete notas. Es un cortometraje del año 1971.
 
 Sí, ahí estábamos estudiando en la universidad, como te dije, en Caracas, en La Católica, con un buen amigo que conociste tú bien, mi amigo Diego Rizque, y estaba también ahí Gonzalo Húngaro. Hicimos una película que se llama A siete notas, una película, aunque no tenía diálogo, un poco sobre la historia nuestra, sobre lo que habíamos vivido como muchachos. Y fue nuestra primera película, la hicimos en grupo, se llamaba el Grupo Semilla que habíamos acá. ¿Y actuaba Diego?
 
@@ -98,7 +98,7 @@ Entonces ahí fue interesante porque a mí me gustó mucho el tema y dije, bueno
 
 Y entonces arrancamos con José Ignacio y él hizo el guion.
 
-Esa película tuvo mucho éxito, fue taquillera. Sí, fue muy taquillera. Yo me acuerdo que cuando la llevé al distribuidor, bueno, aquí estas películas así de clase media eso no camina, aquí las cosas son populares, porque digo clase media, porque estaba equivocado, porque fueron centenares de miles de personas a ver la película. Ahí estaba una actriz que era amiga mía, que era Corina Sopardo, que tenía un programa de televisión, ¿no te acuerdas? Corina que tenía un programa, y Flavio Caballero, eran los dos actores principales de esa película.
+Esa película tuvo mucho éxito, fue taquillera. Sí, fue muy taquillera. Yo me acuerdo que cuando la llevé al distribuidor, bueno, aquí estas películas así de clase media eso no camina, aquí las cosas son populares, porque digo clase media, porque estaba equivocado, porque fueron centenares de miles de personas a ver la película. Ahí estaba una actriz que era amiga mía, que era Corina Azopardo, que tenía un programa de televisión, ¿no te acuerdas? Corina que tenía un programa, y Flavio Caballero, eran los dos actores principales de esa película.
 
 Bueno, vamos a hacer una pausa y regresamos conversando. Cuando regresemos, vamos a hablar del Orinoco, Señor de las aguas, es un documental de Carlos Oteyza de 1988, y ese se enlaza con otro documental de 1989 que se titula El destino de las aguas, ¿verdad? Bueno, y nos indican que tenemos tiempo de avanzar antes de ir a la pausa, Carlos.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-deporte
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Deporte-en-Venezuela--Cap-11-y-ltimo-e7tduo"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7304600/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F813cea433c9ef025abee619d7995bcb1.m4a"
 palabras: 4320
-sha256_transcripcion: "ba9a147d1f5e8adb56f07d7ef1edc1cc5f099c0de51d0a8c12513e178b4f9f67"
+sha256_transcripcion: "8289f6118e1a66a447464aed6e0fc067e8b807ba8248bf0b43a6da8e0359bb74"
 ---
 
 # Historia del Deporte en Venezuela. Cap 11 y último.
@@ -64,7 +64,7 @@ Luego, a comienzos de los años 60, Mercedes León de García se tituló campeon
 
 Forcella ganó medalla de bronce para Venezuela. De modo que ese es un dato sumamente importante porque recordemos que para las olimpíadas de Roma, la única medalla que había obtenido Venezuela había sido la de bronce que ganó Arnoldo Devonish en Helsinki en 1952. De modo, con toda propiedad, Forcella es el segundo medallista olímpico venezolano en nuestra historia. Yo ignoro si Forcella era italiano naturalizado venezolano o era hijo de inmigrantes italianos, pero con ese nombre y ese apellido pues alguna de estas dos posibilidades es la que debe imperar; no logré la información, por eso les consigno las dos posibilidades.
 
-Y bueno, ¿qué ha pasado con el tiro en Venezuela en años recientes? Pues ha avanzado, ha obtenido algunos logros. En el año 2011, David Vento y la delegación de 16 atletas venezolanos tuvieron una participación muy destacada en el Campeonato Mundial del Tiro Defensivo donde ocurrió esto, en Tulsa, Oklahoma. Es más, David Vento se coronó campeón del mundo en esta modalidad de tiro defensivo en el año 2011. Luego tenemos también que Julio Lema, su apellido se escribe Lenma, ganó medalla de plata en los Panamericanos de Toronto. Esto ocurrió en el año 2015 y, gracias a ello, pudo ir a las Olimpíadas de Río de Janeiro del 2016, siendo el único representante de este deporte olímpico por parte de Venezuela.
+Y bueno, ¿qué ha pasado con el tiro en Venezuela en años recientes? Pues ha avanzado, ha obtenido algunos logros. En el año 2011, David Vento y la delegación de 16 atletas venezolanos tuvieron una participación muy destacada en el Campeonato Mundial del Tiro Defensivo donde ocurrió esto, en Tulsa, Oklahoma. Es más, David Vento se coronó campeón del mundo en esta modalidad de tiro defensivo en el año 2011. Luego tenemos también que Julio Iemma, su apellido se escribe Iemma, ganó medalla de plata en los Panamericanos de Toronto. Esto ocurrió en el año 2015 y, gracias a ello, pudo ir a las Olimpíadas de Río de Janeiro del 2016, siendo el único representante de este deporte olímpico por parte de Venezuela.
 
 El único entonces fue Julio Lema en las Olimpíadas de Río de Janeiro. Su actuación fue destacada pero no pasó a los finales, de modo que esto deja solo a Enrico Forcella, quien ganó esa medalla de bronce en las olimpíadas de Roma, en el año 1960. De modo que hasta ahora no ha habido ningún otro practicante del tiro deportivo que haya alcanzado una medalla olímpica, a pesar de que hemos ganado varios campeonatos mundiales.
 

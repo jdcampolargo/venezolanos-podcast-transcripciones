@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/historia-del-deporte
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-del-Deporte-en-Venezuela--Cap-3-e7srto"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7286136/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Feccd08fb362b30f231044285b3c4cf71.m4a"
 palabras: 4735
-sha256_transcripcion: "344295c9b1125b9fd95def1ef31c5d03d54a4b7933db5564dbaa0017412d2c27"
+sha256_transcripcion: "04111ba340711cfe3bff1162a2663f13f366c571077a43eaa972acc099276a94"
 ---
 
 # Historia del Deporte en Venezuela. Cap 3
@@ -114,7 +114,7 @@ Junto al boxeo profesional también se desarrolló el amateur, el aficionado, ob
 
 Y pocos años después, en 1965 alcanza el título wélter júnior del mundo, siendo el primer venezolano en titularse campeón mundial. De hecho, en 2011 la Fundación Ídolos del Boxeo le otorgó el reconocimiento como mejor boxeador venezolano de todos los tiempos, Carlos Morocho Hernández. En la última parte del programa continuamos con esta historia del boxeo en Venezuela dentro de esta serie que estamos haciendo sobre la historia del deporte en nuestro país, ya regresamos.
 
-Después de Carlos Morocho Hernández, Venezuela ha tenido muchos campeones mundiales de boxeo. Voy a hacer la lista cronológica y espero que no me falte ninguno. Tenemos a Vicente Paúl Rondón, semipesado en 1971; Alfredo Marcano, ligero júnior en el 71; Antonio Gómez, pluma en el 71. Betulio González, mosca en el 72; Luis Lumumba estaba ligero en el 75; Ernesto España, ligero en 79; Rafael Pantoño Oronó, supermosca en 1980; Bernardo Piñango, supergallo en 1986; Antonio Esparragosa, pluma en el año 1987; Fulgencio Obelmejías, supermediano en el año 88; José Sanabria, supergallo en el año 88; Leo Gámez, mínimo en el año 88.
+Después de Carlos Morocho Hernández, Venezuela ha tenido muchos campeones mundiales de boxeo. Voy a hacer la lista cronológica y espero que no me falte ninguno. Tenemos a Vicente Paúl Rondón, semipesado en 1971; Alfredo Marcano, ligero júnior en el 71; Antonio Gómez, pluma en el 71. Betulio González, mosca en el 72; Luis «Lumumba» Estaba, ligero en el 75; Ernesto España, ligero en 79; Rafael Pantoño Oronó, supermosca en 1980; Bernardo Piñango, supergallo en 1986; Antonio Esparragosa, pluma en el año 1987; Fulgencio Obelmejías, supermediano en el año 88; José Sanabria, supergallo en el año 88; Leo Gámez, mínimo en el año 88.
 
 Israel Contreras, gallo en el año 89; Jesús Rojas, mosca en el año 89; Aquiles Guzmán, mosca en el año 92. Crisanto España, wélter en el año 92; David Grimán, mosca en el año 92; Eloy Rojas, pluma en el año 93. Antonio Cermeño, pluma en el 95; Alímigo Itía, supermosca en el 95; Gilbert Serrano, ligero en el 99. Félix Machado, supermosca en el año 2000; Noel Arambulet, mínimo del año 2001; José Bonilla, mosca en el año 2001; Eidi Moya, gallo en el año 2001; Jover Ortega, supergallo en el 2001; Alexander Muñoz, supermosca en el año 2002; Lorenzo Parra, mosca en el 2003; Juan Landaeta, mínimo en el 2004; Edwin El Inca Valero, superpluma del año 2006; Jorge Linares, pluma en el 2007; Miguel Acosta, ligero en el año 2010; Liborio Solís, supermosca en el 2011; Ismael Barroso, ligero del 2015 y Neomar Cermeño, supergallo en 2016.
 

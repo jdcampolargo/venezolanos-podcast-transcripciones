@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-1-e8c72e"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7789070/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2Fe918f5fcd1d146ea34942313d622a50c.m4a"
 palabras: 4772
-sha256_transcripcion: "be7f1d5f51e77fa6c7a7d2c409161fb2365c374d1a370c32da76ce20de8d4146"
+sha256_transcripcion: "6c0e479de2a92f4f6fb470f9afca92e016e9ad3903ee31f6135524422a9d0912"
 ---
 
 # Siglo XIX Venezolano. Cap 1
@@ -76,7 +76,7 @@ Baja hacia el Orinoco hasta San Carlos del Río Negro, va al Pao, Barcelona y re
 
 Bueno, ese siglo XVIII también va a ser un siglo en el que pasan muchos viajeros por acá. Muchos, y dejan escrito sus impresiones, ¿no? Es el caso de Depons, François, que pasa por aquí en el año 1801 y publica un libro en 1806, en París. Hay otros, ¿verdad?, hay otros viajeros y también informes que van a ser muy importantes: el Informe de la Barriaga de 1721, el trabajo del padre José Gumilla, que se titula El Orinoco ilustrado, de 1741.
 
-El libro de Descripción exacta de la provincia de Venezuela, de José Luis de Cisneros, este libro es de 1764. La relación del doctor Agustín Marón, de 1775, las Memorias y anécdotas del conde Louis-Philippe de Ségur, de 1783. Las Memorias de viajes de Jean-Roseb D'Ozion Lavais también es un libro importante. De modo que en relación con el siglo XVIII tenemos testimonios de viajeros muy valiosos, pero sin duda para las ciencias americanas y, en particular, las venezolanas, el paso de Alejandro de Humboldt y Aimé Bonpland fue determinante.
+El libro de Descripción exacta de la provincia de Venezuela, de José Luis de Cisneros, este libro es de 1764. La relación del doctor Agustín Marón, de 1775, las Memorias y anécdotas del conde Louis-Philippe de Ségur, de 1783. Las Memorias de viajes de Jean-Joseph Dauxion Lavaysse también es un libro importante. De modo que en relación con el siglo XVIII tenemos testimonios de viajeros muy valiosos, pero sin duda para las ciencias americanas y, en particular, las venezolanas, el paso de Alejandro de Humboldt y Aimé Bonpland fue determinante.
 
 Y así entramos propiamente en el siglo XIX y vamos a hallar el intento de Francisco de Miranda, que las llamamos las invasiones mirandinas de 1806. Sabemos, el primer proyecto de liberación de la corona española que teje Francisco de Miranda es de 1784. En ese momento él ha desertado al Ejército español y está en los Estados Unidos de Norteamérica, y se inspira en lo hecho por la nación norteña. Miranda va a vivir allá 18 meses, en este momento tiene 34 años.
 
@@ -86,7 +86,7 @@ En la parte anterior del programa estábamos hablando de los intentos de Francis
 
 Miranda participó en los tres acontecimientos políticos del mundo de su tiempo: la independencia norteamericana, la Revolución francesa y la independencia de las provincias españolas en América. Por eso muchos historiadores lo llaman el más universal de los americanos, no es exagerado decirlo. Una vida signada por el movimiento que no impidió que Miranda escribiera uno de los diarios más significativos y voluminosos; ese documento único para la historia se intitula Colombia. Y también hay que señalar que ningún personaje americano de su tiempo alcanzó una preeminencia en Europa como la que él alcanzó a través de su participación en la Revolución francesa, por supuesto.
 
-Y bien, este hombre logra que la corona británica lo respalde para invadir tierra firme y fundar una república. Se desplaza a Nueva York, donde recluta marineros para su empresa secreta, y se mueve hacia Haití. Allí está el Leander, la nave capitana de la expedición. Además, esa expedición estaba integrada por dos goletas pequeñas, la Bacus y la Bi, y a las tres naves las tenemos en Aruba el 9 de abril de 1806.
+Y bien, este hombre logra que la corona británica lo respalde para invadir tierra firme y fundar una república. Se desplaza a Nueva York, donde recluta marineros para su empresa secreta, y se mueve hacia Haití. Allí está el Leander, la nave capitana de la expedición. Además, esa expedición estaba integrada por dos goletas pequeñas, la Bacchus y la Bee, y a las tres naves las tenemos en Aruba el 9 de abril de 1806.
 
 Y el 27 de abril intentan desembarcar en Ocumare, pero los espías del capitán general de entonces, Manuel Guevara y Vasconcelos, le habían informado de las peripecias de Miranda, que sus fuerzas lo esperaban para derrotarlo. Las goletas son atrapadas por dos barcos españoles, son apresados 58 tripulantes. El Leander logra escapar y recala en Bonaire ese mismo día. Este intento de Ocumare ha fracasado: 10 de los tripulantes son ahorcados en Puerto Cabello tres meses después y el resto queda prisionero.
 

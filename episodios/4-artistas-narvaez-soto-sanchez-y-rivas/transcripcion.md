@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "arte-y-musica-en-venezuela", "personajes-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/4-artistas-narvaez-soto-sanchez-y-rivas"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/4-artistas--Narvez--Soto--Snchez-y-Rivas-e7s9gv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7267295/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fde7fd322c47b639237a37fe5fe2a8337.m4a"
-palabras: 4613
-sha256_transcripcion: "fce44807165ab81fb0361708234597237788e3a1885a81dcd3678ffe79e12211"
+palabras: 4612
+sha256_transcripcion: "8c6a5cab900e5fbbaaf6738637f51d943ff48dc2a19c2e11653889df4e009b76"
 ---
 
 # 4 artistas. Narváez, Soto, Sánchez y Rivas
@@ -36,7 +36,7 @@ Y tampoco podemos olvidar que Narváez venía de Margarita y allí hay una luz m
 
 Con solo señalar estos tenemos para advertir la importancia que ha tenido Margarita en nuestra historia. Y habría que preguntarse cómo fue aquello: venezolanos habiendo nacido en aquella isla entonces lejana, hoy en día está mucho más cerca, pues tuvieron cotas y actitudes modernas en todas las tareas que desempeñaron; de modo que allí habría que buscar las explicaciones en la educación. Ellos han debido recibir una educación muy buena, han debido crecer en ambientes familiares muy buenos también y han debido contar con unos maestros de escuela del primer orden que despertaron esos talentos.
 
-Por ejemplo, les puedo referir una experiencia que yo tuve con el maestro Inocente Carreño: hace unos años, ya damos unos cuantos, nos encargaron a él y a mí un himno. Yo tenía la tarea de escribir la letra del himno y al maestro Carreño la música. Bueno, me pasé meses yendo a casa del maestro Carreño, trabajando la letra de acuerdo con las pautas musicales que él me iba dando. Aquello fue una gran experiencia para mí, no solo profesional sino humana.
+Por ejemplo, les puedo referir una experiencia que yo tuve con el maestro Inocente Carreño: hace unos años, ya unos cuantos, nos encargaron a él y a mí un himno. Yo tenía la tarea de escribir la letra del himno y al maestro Carreño la música. Bueno, me pasé meses yendo a casa del maestro Carreño, trabajando la letra de acuerdo con las pautas musicales que él me iba dando. Aquello fue una gran experiencia para mí, no solo profesional sino humana.
 
 Conocer al maestro Carreño fue verdaderamente un tesoro en muchos sentidos. Volvamos a Narváez y el efecto de su obra en la historia de la escultura en Venezuela es similar al efecto que tiene la obra de Reverón en la pintura. Narváez abre puertas, abre ventanas, hace cosas por primera vez y le allana el horizonte a los que vienen después de él.
 

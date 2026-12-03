@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/las-constituciones-d
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Las-Constituciones-de-Venezuela--Cap-6-y-ltimo-e7s09q"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7257850/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Ffd959240c5499dc462d33cf2a3ad5e0d.m4a"
 palabras: 4409
-sha256_transcripcion: "7b4653b96f39080ce1b3a152e2b5a47f3f9c71c28b1ec41fb8856a6fafe5ce9c"
+sha256_transcripcion: "f440dce545a0a8d9d57b3001aa3f36039e965fa96d9361eee30eee9bcbeb61c6"
 ---
 
 # Las Constituciones de Venezuela. Cap 6 y último.
@@ -66,7 +66,7 @@ URD, Unión Republicana Democrática, se va a fundar el 17 de febrero de 1946. P
 
 Y estos van a ser entonces los partidos concurrentes a la convocatoria de elecciones en esa Asamblea Nacional Constituyente que se instala el 17 de diciembre de 1946, con un presidente nada menos. El presidente de esta asamblea fue nada menos que Andrés Eloy Blanco y, una vez en funciones, investida pues de la soberanía popular, la Asamblea procede a ratificar a la Junta Revolucionaria de Gobierno, la que presidía Betancourt desde el 18 de octubre de 1945. La Asamblea designa una comisión redactora de la nueva Carta Magna y esa comisión va a tomar como base los trabajos preliminares de la comisión anterior.
 
-¿Quiénes integraban esta comisión redactora? Gustavo Machado, Juan Bautista Fuenmayor, Lorenzo Fernández, Panchita Subletz, Saluso, Mercedes Carvajal de Arrocha, Luis Augusto Dubuque, entre otros, y comienzan a trabajar el 30 de enero de 1947. La Constitución se aprueba el 5 de julio de 1947 y queda derogada la Constitución Nacional de 1936, que había sido modificada, como dijimos, en 1945. Los debates para la redacción de la nueva Constitución duraron seis meses y aquí hubo una novedad muy importante: esos debates eran transmitidos por radio.
+¿Quiénes integraban esta comisión redactora? Gustavo Machado, Juan Bautista Fuenmayor, Lorenzo Fernández, Panchita Soublette Saluzzo, Mercedes Carvajal de Arocha, Luis Augusto Dubuc, entre otros, y comienzan a trabajar el 30 de enero de 1947. La Constitución se aprueba el 5 de julio de 1947 y queda derogada la Constitución Nacional de 1936, que había sido modificada, como dijimos, en 1945. Los debates para la redacción de la nueva Constitución duraron seis meses y aquí hubo una novedad muy importante: esos debates eran transmitidos por radio.
 
 Y la población entera pasaba las tardes escuchando los debates en la radio. Era una gran novedad política escuchar a los líderes de la democracia que estaban discutiendo ordenada y civilizadamente, con argumentos, con dominio del lenguaje, con fundamento, el texto constitucional. Esa Constitución consagra el principio político que venía desarrollándose, y era la de mayor actuación por parte del Estado en los asuntos públicos. Recordemos que estamos en 1947 y, en el mundo occidental, las políticas keynesianas, que le atribuían mayores responsabilidades al Estado, habían incidido directamente en las políticas nacionales de la República en América.
 

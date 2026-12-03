@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-2-ramon-j-velasquez-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales--Cap-2--Ramn-J--Velsquez-2-ea3lij"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/9606163/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-10%2Fc5dee121c18641783f90969a8ecda3b9.m4a"
-palabras: 5948
-sha256_transcripcion: "7a9b6979c96e8180aaf665cfe3254bc67933aea5293d6def51923551f8ede743"
+palabras: 5950
+sha256_transcripcion: "c7066be90f850f6a2ff400edbe65287b7c6f9518a45c1b1d89a626dd6f36781e"
 ---
 
 # Excepcionales. Cap 2. Ramón J. Velásquez (2)
@@ -78,7 +78,7 @@ Le pregunto: “¿Añadiría algunas otras?”. Y él dice: “Esto al lado de G
 
 “Segundo, se está refiriendo a las obras de Gómez, el Plan Nacional de Vialidad del año 1911, que buscó unir a todas las regiones entre sí y a unir todas las regiones con la capital. Se crearon tres comisiones con los más eminentes ingenieros de la época: por ejemplo, la de Occidente la presidió Alfredo Yang, la de Oriente Luis Supriano Pérez. Ellos estuvieron en todas las regiones y trazaron las líneas; que las carreteras las ejecutaran coroneles, esa es otra cosa, pero la concepción de la red vial nacional la hicieron, y la reforma fiscal y la reforma de las finanzas públicas, Román Cárdenas”.
 
-“Y otro tercer aporte de Gómez que se tiene que señalar al comienzo es el de Samuel McHill: es la creación de la Escuela Militar. McHill era chileno y creó la escuela con un general tropero, pero muy inteligente, que se llamó Félix Galaviz. Ahora, me parece que la gente más importante con Betancourt, por una parte, fue Raúl Leoni, que lo acompañó en la tarea de pensar un partido, pensar en un cuerpo ideológico y discutir desde el año 31 hasta el año 36 en cartas que iban y venían de Barranquilla, y luego en la tarea del gobierno. Aun cuando después se distanciaron, fue Prieto con la educación y fue Juan Pablo Pérez Alfonso, con toda su visión de la política petrolera”.
+“Y otro tercer aporte de Gómez que se tiene que señalar al comienzo es el de Samuel Mac Gill: es la creación de la Escuela Militar. Mac Gill era chileno y creó la escuela con un general tropero, pero muy inteligente, que se llamó Félix Galavís. Ahora, me parece que la gente más importante con Betancourt, por una parte, fue Raúl Leoni, que lo acompañó en la tarea de pensar un partido, pensar en un cuerpo ideológico y discutir desde el año 31 hasta el año 36 en cartas que iban y venían de Barranquilla, y luego en la tarea del gobierno. Aun cuando después se distanciaron, fue Prieto con la educación y fue Juan Pablo Pérez Alfonso, con toda su visión de la política petrolera”.
 
 “Otras dos figuras de extraordinaria importancia histórica son Jóvito Villalba y Rafael Caldera. Jóvito, que nunca llegó al poder pero que fue el gran tribuno, y luego era un hombre con una excelente formación en derecho constitucional, fue profesor de la Universidad Central. Villalba nunca quiso figurar en la fila socialista. Nunca. Y cuando fundó un partido, el primer partido que se funda en el año 46 como respuesta al golpe de Estado, que es Unión Republicana Democrática, aunque él no lo funda, lo fundan Isaac Pardo y Elías Toro, y cuando hay un roce entre ellos queda Jóvito, pero es Jóvito el verdadero creador, el que lo hace un partido en diversas regiones, lo llama Partido Liberal y busca el color amarillo”.
 
@@ -126,7 +126,7 @@ Bien, qué interesante toda esta interpretación del proceso social venezolano y
 
 Y él dice: “Ese es un tema que se va a resolver en el futuro con la Comunidad Andina de Naciones. Las dos repúblicas se fundaron creándose un conflicto entre la raya fronteriza. Uno ve que eso se ha podido resolver entre los congresos de la década del 30 del siglo XIX, pero había un pretexto sanfaustino, y cuando uno estudia todo el proceso de las delegaciones colombo-venezolanas a lo largo del siglo XIX, hasta que llega Guzmán al poder, que está detrás de todo, ve cómo este conflicto forma parte de la vecindad”.
 
-“Somos hermanos, tenemos el mismo origen racial indígena, los blancos y los negros, pero hay una cosa: Colombia es un país desde la colonia de letrados, minucioso, estudioso, y Venezuela perdía la primera república en que desaparecen los letrados, los diplomáticos, venezolanos, los grandes diplomáticos. Fortíquen, Arbarte, Nicanor Borges y Eduardo Calcaño siempre estuvieron bajo la preocupación del dictado del caudillo que estuviera de turno”.
+“Somos hermanos, tenemos el mismo origen racial indígena, los blancos y los negros, pero hay una cosa: Colombia es un país desde la colonia de letrados, minucioso, estudioso, y Venezuela perdía la primera república en que desaparecen los letrados, los diplomáticos, venezolanos, los grandes diplomáticos. Fortique, Narvarte, Nicanor Borges y Eduardo Calcaño siempre estuvieron bajo la preocupación del dictado del caudillo que estuviera de turno”.
 
 “Fíjese que ese es un conflicto que se ha reflejado en las redacciones, no solamente en lo de los límites, en todos los acuerdos, porque siempre el gobernante venezolano, no cualquiera que sea su fallido, tiene un poder en casi todas las ocasiones superior a la de los tratados. El estilo con el que trató Cipriano Castro las relaciones con Colombia fue de amor-odio, porque él era liberal, también en Colombia, y el régimen colombiano de esa etapa era conservador, Marroquín, y antes Rafael Núñez. Entonces el riesgo era hasta cerrar un río común en ese momento, el río Zulia y Catatumbo, por el que subían las cargas de café colombiano hacia el mar Caribe, y llegaba la mercancía a la provincia tan pronto”.
 

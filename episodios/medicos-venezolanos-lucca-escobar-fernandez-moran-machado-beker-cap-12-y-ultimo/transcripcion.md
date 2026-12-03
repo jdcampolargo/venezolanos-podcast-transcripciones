@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Mdicos-Venezolanos--Lucca-Escobar--Fernndez-Morn--Machado--Beker--Cap-12-y-ltimo-e8at0q"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7746010/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2Fa00bf12381c82ff61abdac87b66a33a2.m4a"
 palabras: 4399
-sha256_transcripcion: "2fe2c3c9cc484e731a35781cfc0a615d284da88947ed19a60128c7a79603b77b"
+sha256_transcripcion: "2f841d6dc2527156e12b705865d3e6b8a51a2235b4d454c9ac24a2a6dbfc2915"
 ---
 
 # Médicos Venezolanos. Lucca Escobar, Fernández Morán, Machado, Beker. Cap 12 y último.
@@ -100,7 +100,7 @@ Fue un hombre extraordinariamente reconocido en Venezuela y fuera de Venezuela; 
 
 Hablamos de Alfredo Machado Núñez, Antonio María Pineda, el barquisimetano, de Luis Razetti y el eminente médico Pablo Acosta Ortiz, de Samuel Darío Maldonado. Hablamos de Andrés Herrera Vegas, de Plácido Daniel Rodríguez Rivero. Hablamos de Elías Toro, de Rafael Rangel, de Augusto P. Zunier, de Carlos J. Bello, Domingo Luciani y José Izquierdo, también conocido como Pepe Izquierdo, un caraqueño queridísimo. Hablamos de la primera mujer que se graduó de médico, la primera venezolana, Virginia Pereira Álvarez, que se graduó de médico en los Estados Unidos.
 
-Hablamos de Leopoldo Aguerrevere, de Enrique Tejera Guevara, de José Francisco Torre Alba, de Ida Malek de Petkoff, la madre de Teodoro Petkoff-Malek. Hablamos de Martín Vega Sánchez, de Pedro González Rincones, de Gustavo H. Machado Hernández, de José Ignacio Valdós Sules, de Manuel Antonio Pulido Méndez, de Antonio José Castillo. Hablamos de Pastor Oropeza Riera, ese gran caroreño; de Miguel Pérez Carreño; de Arnoldo Gavaldón Carrillo, el gran trujillano que acabó con el paludismo en Venezuela, un trabajo sostenido y respaldado por distintos gobiernos venezolanos.
+Hablamos de Leopoldo Aguerrevere, de Enrique Tejera Guevara, de José Francisco Torre Alba, de Ida Malek de Petkoff, la madre de Teodoro Petkoff-Malek. Hablamos de Martín Vega Sánchez, de Pedro González Rincones, de Gustavo H. Machado Hernández, de José Ignacio Baldó Soulés, de Manuel Antonio Pulido Méndez, de Antonio José Castillo. Hablamos de Pastor Oropeza Riera, ese gran caroreño; de Miguel Pérez Carreño; de Arnoldo Gavaldón Carrillo, el gran trujillano que acabó con el paludismo en Venezuela, un trabajo sostenido y respaldado por distintos gobiernos venezolanos.
 
 Hablamos de Frans Condé-Yan, de Ricardo Archila, hablamos de Félix Pifano Capdevielle, ese eminente médico yaracuyano. Hablamos de Carmelo Lauría Boquiquio, ese eminente médico cogedeño. Hablamos de Jacinto Convit, del I. A. Hímberg de Coronil, de Hernán Méndez Castellano, de Óscar Boyer Gratterol, del doctor Francisco de Venanzi, de Marcel Granier D'Ollet, de Miguel Lairice, de Domingo Lucca Romero, de Humberto Fernández Morán, de Gustavo Enrique Machado Rivero, de Simón Becker Gorenstein, de Pedro Rincón Gutiérrez y de Roberto Lucca Escobar. Un buen número de médicos venezolanos, alrededor de unos 50 y tantos. Hay muchos más, quizás en el futuro reiniciemos otra serie de médicos venezolanos.
 

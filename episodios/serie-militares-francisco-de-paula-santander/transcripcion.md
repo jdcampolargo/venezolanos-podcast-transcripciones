@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-militares-fran
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Francisco-de-Paula-Santander-e13jevd"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/36338093/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-06-28%2F6e717c6497df00ce9bf51b0e33a98083.m4a"
 palabras: 5647
-sha256_transcripcion: "5978ec9b9327ce27b8363f9bcbfb357e95acff81771ed2bf7d11fc3ab6b33520"
+sha256_transcripcion: "a2f3e778d0058b45a542f9ef8f257a49f765f53dbc0c35a21d20475032809c4e"
 ---
 
 # Serie Militares. Francisco de Paula Santander.
@@ -50,7 +50,7 @@ Es una nueva decisión de Mariño frente al mando de Bolívar, cosa que ocurrió
 
 Y ambas versiones coinciden en lo siguiente: los realistas estaban buscando el lugar del descanso de Bolívar en su hamaca, colgada de una mata, un árbol. Y lo hallaron gracias a la confidencia forzada de alguien que conocía su paradero. Los realistas atraparon a alguien y lo obligaron mediante métodos de tortura para confesar dónde estaba Bolívar, y estaban dialogando, Bolívar y Santander; Bolívar se estaba calzando las botas sentado en la hamaca.
 
-Comenzó una descarga que casi da con la vida de ambos, y de Pedro Meriseño Méndez, que estaba por allí, y de Diego Ibarra, que también estaba por ahí. Felizmente ninguno fue alcanzado por los disparos; los favoreció la oscuridad nocturna y lograron escapar a pie hasta que al amanecer hallaron unos caballos con los que poder volver al campamento y guarecerse. Los realistas estaban dominando los llanos centrales y Bolívar, que no lograba vencerlos, va a buscar refugio en Angostura, adonde llega impetuoso el 5 de junio de 1818, entre tanto Mariño y Bermúdez ganan y pierden escaramuzas en Oriente cada uno por su lado, ya que estaban distanciados una vez más.
+Comenzó una descarga que casi da con la vida de ambos, y de Pedro Briceño Méndez, que estaba por allí, y de Diego Ibarra, que también estaba por ahí. Felizmente ninguno fue alcanzado por los disparos; los favoreció la oscuridad nocturna y lograron escapar a pie hasta que al amanecer hallaron unos caballos con los que poder volver al campamento y guarecerse. Los realistas estaban dominando los llanos centrales y Bolívar, que no lograba vencerlos, va a buscar refugio en Angostura, adonde llega impetuoso el 5 de junio de 1818, entre tanto Mariño y Bermúdez ganan y pierden escaramuzas en Oriente cada uno por su lado, ya que estaban distanciados una vez más.
 
 Bolívar aboga por una reconciliación y la logra gracias a las habilidades diplomáticas de Urdaneta. Desde Angostura se propone reconstruir el ejército para los planes que tienen en mente. A su vez, las gestiones que ha encargado a Luis López Méndez en Londres rinden sus frutos. Y la Legión Británica comienza a llegar a Margarita.
 

@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Siglo-XIX-venezolano--Cap-9-e8cbsu"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7794014/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F79ba92af436d9252a0faa383531286ae.m4a"
 palabras: 5032
-sha256_transcripcion: "8869c59073c26724e664e370cfdd720883ad685551801431e6c3d9952b849f77"
+sha256_transcripcion: "36c1eb932fc20b8942410d2da3704255ad5c588e3528a2b20c3755e9d8b01c0a"
 ---
 
 # Siglo XIX Venezolano. Cap 9.
@@ -84,7 +84,7 @@ Y el 27 de agosto de 1828, Bolívar sustituye la Constitución de Cúcuta de 182
 
 En otras palabras, la derrota sufrida en la Convención de Ocaña se convirtió en las razones de la asunción de poderes dictatoriales y la centralización absoluta del poder en su persona. Bueno, por supuesto sus opositores ya no eran ni pocos ni indefensos y reaccionaron rápido. Y en menos de un mes, atentaron contra la vida del Libertador. Es así como ocurre ese tercer atentado que él padece, esta vez el 25 de septiembre de 1828.
 
-Hay unos conjurados que toman la decisión de asesinar a Bolívar. ¿Quiénes formaban parte de esto? Pedro Carujo, el inefable Pedro Carujo, Ramón Guerra, Luis Vargas Tejada, Florentino González, Rudecindo Silva, Agustín Ormento, Enselado Sulaíbar, José Ignacio López, Pedro Asuedos, todos de comprobada participación quienes ejecutan la acción la noche del 25 de septiembre en el Palacio de San Carlos, en Bogotá. Ellos irrumpen al palacio y hallan a un joven edecán, Andrés Ibarra, en camino hacia la alcoba que Bolívar compartía con su mujer, con Manuela Sáenz, que ya estaba definitivamente separada del doctor Thorne.
+Hay unos conjurados que toman la decisión de asesinar a Bolívar. ¿Quiénes formaban parte de esto? Pedro Carujo, el inefable Pedro Carujo, Ramón Guerra, Luis Vargas Tejada, Florentino González, Rudecindo Silva, Agustín Horment, Wenceslao Zuláibar, José Ignacio López, Pedro Azuero, todos de comprobada participación quienes ejecutan la acción la noche del 25 de septiembre en el Palacio de San Carlos, en Bogotá. Ellos irrumpen al palacio y hallan a un joven edecán, Andrés Ibarra, en camino hacia la alcoba que Bolívar compartía con su mujer, con Manuela Sáenz, que ya estaba definitivamente separada del doctor Thorne.
 
 Y Manuela, al advertir lo que pasa, le sugiere al Libertador que escape por ventana mientras ella distrae a los conjurados y eso se logró. Cuando ellos logran irrumpir en la habitación ya ella estaba sola, le dieron patadas en el piso, la maltrataron esperando que confesara dónde estaba Bolívar, pero Bolívar se había lanzado por la ventana y había corrido hacia el arroyo de la quebrada San Agustín.
 

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "historia-de-caracas"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-cap-1-la-fundacion"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Historia-de-Caracas--Cap-1--La-fundacin-e2pbve5"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/92715909/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387701766-44100-2-2580293288b79.m4a"
-palabras: 5083
-sha256_transcripcion: "ca0e0f2c37161b58b4dd8b67052665f6dec5bee8fca5c480eca2311821d443f0"
+palabras: 5082
+sha256_transcripcion: "0999a82cd79f7c5ead97f81277424d4c9a5eafc89e2a6ee526b15c78e653c880"
 ---
 
 # Historia de Caracas. Cap 1. La fundación.
@@ -104,7 +104,7 @@ El 23 de mayo de 1569 va a fallecer el gobernador Pedro Ponce de León en Barqui
 
 No eran suficientes los méritos de Losada, por supuesto estos que lo eran. Pero prevalecieron los vínculos familiares de Hernández de Chávez con quienes tenían que tomar la decisión en Santo Domingo. Losada regresa muy triste a Borburata y, según las Elegías de Juan de Castellanos, falleció allí en el año 1569. Pero no sabemos el día exacto.
 
-Dice Castellanos: "Después del proveimiento de la audiencia a Losada le dio cierta dolencia, volvió de la española sin el mando y su calentura con recelo llegó a Borburata y en llegando allí murió con todo desconsuelo, perdón de sus pecados demandando al sumo hacedor de tierra y cielo". Bien, un final melancólico para Losada que no se compadece con lo que había hecho, pero bueno las ingratitudes van parejas con las reparaciones. Losada provenía de una estirpe cuyo rastro sigue Jerónimo Martínez Mendoza, hasta el siglo XII, en una obra que se llama La estirpe del Don Diego de los Águas. Y sus ejecutorias venezolanas van a comenzar en 1533, cuando desembarca en Maracapana.
+Dice Castellanos: "Después del proveimiento de la audiencia a Losada le dio cierta dolencia, volvió de la española sin el mando y su calentura con recelo llegó a Borburata y en llegando allí murió con todo desconsuelo, perdón de sus pecados demandando al sumo hacedor de tierra y cielo". Bien, un final melancólico para Losada que no se compadece con lo que había hecho, pero bueno las ingratitudes van parejas con las reparaciones. Losada provenía de una estirpe cuyo rastro sigue Jerónimo Martínez Mendoza, hasta el siglo XII, en una obra que se llama La estirpe de don Diego de Losada. Y sus ejecutorias venezolanas van a comenzar en 1533, cuando desembarca en Maracapana.
 
 Proveniente de Puerto Rico, Maracapana era como se denominaba la costa central de Venezuela; por eso mucha gente pensó y todavía piensa que ese debía ser el nombre de nuestro país. Losada había nacido en 1511, de modo que tiene 22 años cuando llega a Venezuela y muere en Borburata en 1569, tenía 58 años, que para el promedio de vida de la época era mucho. Era un anciano; su vida adulta va a transcurrir completa en Venezuela salvo puntuales viajes a Santo Domingo. Lo vamos a tener en la fundación de Barquisimeto en 1552.
 

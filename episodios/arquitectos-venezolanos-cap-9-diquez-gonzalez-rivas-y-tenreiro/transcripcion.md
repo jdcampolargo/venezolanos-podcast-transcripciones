@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "arquitectura-e-infraestructura-en-venezuela", 
 url_canonica: "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-cap-9-diquez-gonzalez-rivas-y-tenreiro"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arquitectos-venezolanos--Cap-9--Dquez--Gonzlez--Rivas-y-Tenreiro-e9fpjn"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/8954935/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-04%2F3e98dc84d222d6b512d61f0d1bce36ba.m4a"
-palabras: 4584
-sha256_transcripcion: "43703058cddc31ba8761aa60200bdca3616e9fb1f56b1836cf5f3e07501f49ce"
+palabras: 4583
+sha256_transcripcion: "8bc64f3d564a043feb48ccb6048c38279d76e6c3b351580cf68eafa7c9b75fb8"
 ---
 
 # Arquitectos Venezolanos. Cap 9. Díquez, González, Rivas y Tenreiro.
@@ -120,7 +120,7 @@ Y en los años 80, entonces, nueva urbanización: La Alameda. Construyeron vario
 
 Y en ese entonces también hicieron el diseño interior del Hotel Jirajara, que entonces se llamaba Hotel Barquisimeto Hilton, un hotel diseñado por Jimmy Alcock y Manuel Fuentes, pero el diseño interior fue de Díquez González y Rivas. Lo mismo hicieron con el diseño interior del Hotel Caracas Hilton: hicieron la torre y el diseño interior.
 
-En 1983 construyeron un edificio que a mí me parece particularmente bien integrado en una esquina de El Rosal; es el edificio Atrium. Ahí queda la Alcaldía de Chacao, que da la Bolsa de Valores de Caracas. Que yo recuerde, es un edificio que fue trabajado en armonía con el lugar donde se desarrolló y creó allí una esquina como un espacio público amplio, generoso. Y este edificio es muy hermoso, realmente.
+En 1983 construyeron un edificio que a mí me parece particularmente bien integrado en una esquina de El Rosal; es el edificio Atrium. Ahí queda la Alcaldía de Chacao, queda la Bolsa de Valores de Caracas. Que yo recuerde, es un edificio que fue trabajado en armonía con el lugar donde se desarrolló y creó allí una esquina como un espacio público amplio, generoso. Y este edificio es muy hermoso, realmente.
 
 Este edificio de oficinas tiene 24 mil metros cuadrados. No tiene las dimensiones de General de Seguros, pero es un edificio de gran belleza, realmente. En el año 84 hicieron también el diseño interior del Aruba Concorde, del Curazao Concorde, de Moca.
 
@@ -128,7 +128,7 @@ En hotelería y en diseño exterior fueron desarrollando un trabajo importante t
 
 Está en una esquina, en ese semáforo donde se cruzan la avenida que sube hacia El Hatillo y una avenida que atraviesa desde La Trinidad hacia la quebrada de La Guairita. Allí hay un semáforo por todos los caraqueños conocido, y ahí está el edificio sede de la Procter & Gamble.
 
-Ese edificio crea un patio interior muy grande donde se forma un microclima. Entiendo que fue concebido para que en ese patio interior ocurrieran eventos culturales, conciertos, exposiciones, ferias, conferencias, pero, dada la naturaleza de la empresa Procter & Gamble, esto yo creo que no ha prosperado demasiado. Sin embargo, ahí está el patio y, cuando uno visita esas oficinas por algún motivo profesional o laboral, no se da cuenta de que allí se creó un espacio interior importante, perfectamente premeditado por los arquitectos.
+Ese edificio crea un patio interior muy grande donde se forma un microclima. Entiendo que fue concebido para que en ese patio interior ocurrieran eventos culturales, conciertos, exposiciones, ferias, conferencias, pero, dada la naturaleza de la empresa Procter & Gamble, esto yo creo que no ha prosperado demasiado. Sin embargo, ahí está el patio y, cuando uno visita esas oficinas por algún motivo profesional o laboral, uno se da cuenta de que allí se creó un espacio interior importante, perfectamente premeditado por los arquitectos.
 
 Estamos hablando de un edificio muy grande, son 65 mil metros cuadrados de construcción y oficinas, y yo creo que en el sureste de la ciudad este es un edificio de la mayor importancia.
 

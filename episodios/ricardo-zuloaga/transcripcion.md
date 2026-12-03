@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/ricardo-zuloaga"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Ricardo-Zuloaga-e5rol3"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5152867/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F4dfb68cc3e22aa455ee9b8172e49027d.m4a"
 palabras: 5207
-sha256_transcripcion: "3742f97997e3c5798e3c7ecf7748574a10060191a6395d9117a41c92ea09b533"
+sha256_transcripcion: "c708223e0171b44de4debea4b85d20873759fb06178292ca8e8115aac4d275d0"
 ---
 
 # Ricardo Zuloaga
@@ -90,7 +90,7 @@ De modo que Zuloaga comienza, al comprar la empresa, a establecer centrales elé
 
 Y bueno, comienza también Zuloaga a fabricar diques para que, represando las aguas, pudiesen tener un mayor caudal que moviese las turbinas con mayor fuerza; es el caso del dique El Peñón, que es construido entre 1918 y 1920. Y luego comienza una empresa titánica en 1919, el ingeniero Zuloaga, que es la construcción del dique de Petaquire. ¿Qué buscaba Zuloaga con este dique? Resolver el problema del verano y del invierno: en el invierno había mucha agua, en el verano no había nada.
 
-Si se creaba un dique de grandes proporciones se garantizaba un caudal de agua sostenido en el tiempo que garantizara el funcionamiento de las turbinas los 365 días del año. Entonces, ¿dónde construir este dique que represara las aguas y que pudiese alimentar su sistema hidroeléctrico de Mamo? Bueno, el sitio que se consigue es en Petaquire; estamos hablando un sitio aledaño a El Junquito, entre El Junquito y la Colonia Tovar, del valle de Petaquire, que está a unos 1.300 metros sobre el nivel del mar. Allí van a trabajar su sobrino Oscar Zuloaga, que era ingeniero; Pedro José Aspuro Afeo; y un joven de Ciudad Bolívar que ya comienza a trabajar con él, que se llama Óscar Augusto Machado.
+Si se creaba un dique de grandes proporciones se garantizaba un caudal de agua sostenido en el tiempo que garantizara el funcionamiento de las turbinas los 365 días del año. Entonces, ¿dónde construir este dique que represara las aguas y que pudiese alimentar su sistema hidroeléctrico de Mamo? Bueno, el sitio que se consigue es en Petaquire; estamos hablando un sitio aledaño a El Junquito, entre El Junquito y la Colonia Tovar, del valle de Petaquire, que está a unos 1.300 metros sobre el nivel del mar. Allí van a trabajar su sobrino Oscar Zuloaga, que era ingeniero; Pedro José Azpúrua Feo; y un joven de Ciudad Bolívar que ya comienza a trabajar con él, que se llama Óscar Augusto Machado.
 
 Óscar Augusto Machado va a ser, a lo largo de mucho tiempo, subgerente de Electricidad de Caracas; así lo va a designar Zuloaga. Machado venía de trabajar en la compañía minera La Cumarágua, en las inmediaciones de Aroa, y era procedente de Ciudad Bolívar, donde son los Machado Hernández. Óscar Augusto Machado va a acompañar a Zuloaga en la aventura del dique Petaquire. Primero se compran los terrenos; después viene la construcción propiamente del dique como tal, es decir, una muralla de 50 metros con un largo de 300 metros que iba a albergar 2 millones de metros cúbicos de agua, en 1 kilómetro y medio de longitud, y a un costo final de dos millones de bolívares, que para la fecha era muchísimo dinero.
 

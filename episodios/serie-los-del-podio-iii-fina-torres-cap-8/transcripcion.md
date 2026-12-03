@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-fina-torres-cap-8"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-los-del-podio-III--Fina-Torres--Cap-8-e2jlr9t"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/86747901/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-4-14%2F377627108-44100-2-6eddf21903f53.m4a"
-palabras: 6384
-sha256_transcripcion: "131859014bd39a8bb88ad9579f5b51a3241e724f2a273bba389a46fe15ba7347"
+palabras: 6380
+sha256_transcripcion: "eced397bf4084c79da330d8560f8d747a33777cc4ca9a2fef3bc8eb5eeb52664"
 ---
 
 # Serie los del podio III. Fina Torres. Cap 8.
@@ -50,9 +50,9 @@ Mientras tanto yo empecé... Yo empecé la fotografía a los 17. Cuando entré e
 
 Como fotógrafa. ¿Y te planteaste Francia o alguna otra alternativa? ¿O siempre querías Francia?
 
-No, no, yo siempre fui... En eso sí fui súper clara de chiquita porque mi familia materna es corsa, y son totalmente francófilos. O sea, en mi familia materna la adoración por Francia, la cultura francesa, es muy fuerte. Entonces para mí yo no quería irme a nada: los Estados Unidos nada que ver. Yo quería ir a Francia, a París, al IDEC, donde había estudiado Margot, que era supuestamente la mejor escuela de cine del mundo. Margot, buena serrafa.
+No, no, yo siempre fui... En eso sí fui súper clara de chiquita porque mi familia materna es corsa, y son totalmente francófilos. O sea, en mi familia materna la adoración por Francia, la cultura francesa, es muy fuerte. Entonces para mí yo no quería irme a nada: los Estados Unidos nada que ver. Yo quería ir a Francia, a París, al IDEC, donde había estudiado Margot, que era supuestamente la mejor escuela de cine del mundo. Margot Benacerraf.
 
-Buena serrafas, y entonces yo así muy enfocada. Y bueno, ya creo que cuando uno se enfoca de esa manera de tan joven, que pone todas sus energías, termina uno consiguiendo lo que busca. Claro. Una vez que te gradúas allí en el Instituto de Altos Estudios de la Cinematografía, el IDEC, ejerces como editora, como operadora de cámara y script mientras vas soñando con tus propios proyectos. ¿Cómo fue esa primera experiencia profesional allá en Francia?
+Benacerraf, y entonces yo así muy enfocada. Y bueno, ya creo que cuando uno se enfoca de esa manera de tan joven, que pone todas sus energías, termina uno consiguiendo lo que busca. Claro. Una vez que te gradúas allí en el Instituto de Altos Estudios de la Cinematografía, el IDEC, ejerces como editora, como operadora de cámara y script mientras vas soñando con tus propios proyectos. ¿Cómo fue esa primera experiencia profesional allá en Francia?
 
 Bueno, mira, así como técnica trabajando para otros, sí. Bueno, cuando yo me gradué del IDEC yo me fui a Venezuela porque pensé que iba a poder trabajar en Venezuela, pero me di cuenta que en ese momento, que era el año 77, pues no había mucho todavía donde ejercer. Entonces yo regresé a Francia y empecé a buscar trabajo. Ok. Y claro, como yo tenía una experiencia cuando entré al IDEC, yo tengo una experiencia previa de fotografía porque había trabajado varios años de fotografías y en el IDEC aprendí montaje, edición y otras cosas.
 
@@ -78,7 +78,7 @@ Y entonces ella me acuerdo que nos fuimos desde acá para pasar unos días con s
 
 Y bueno, entonces yo, estando todavía en el IDEC, empecé a trabajarlo como un cortometraje, pero me di cuenta de que esa película yo no la podía hacer por nada del mundo en Francia, esa película tenía que ser venezolana. Y entonces lo que hice en este momento fue toda una concatenación de factores. En ese momento abre el CENAC, que en esa época se llamaba Foncine. Abre como una convocatoria que empieza a funcionar y entonces yo, bueno, empiezo a trabajar ese guion basado en el cuento, pero bueno el cuento no daba para un largo, entonces yo tenía que inventar y componer e inventar y completar cosas que hice primero con un guionista francés no muy bueno, por cierto.
 
-Y luego trabajando con un compañero mío del IDEC, que se llama Juan La Complez, tenía como 25, 26, 27, era un alumno perfecto, qué cosa tan loca que entre los dos con ese juventud escribimos el guion de Oriana. El guion de Oriana tal y como está filmado, o sea, el guion definitivo, el guion Oriana. Y bueno, cuando terminamos este guion yo lo metí inmediatamente en el CENAC, en el Foncine, y me dieron el crédito, que esa época funcionaba como crédito. No fue fácil en esa época porque pues yo tenía muchos años fuera de Venezuela, ya había gente que estaba en contra, pero yo tuve el apoyo increíble de Thelma Mugueyes y de Mauricio Wallerstein.
+Y luego trabajando con un compañero mío del IDEC, que se llama Antoine Lacomblez, tenía como 25, 26, 27, era un alumno perfecto, qué cosa tan loca que entre los dos con ese juventud escribimos el guion de Oriana. El guion de Oriana tal y como está filmado, o sea, el guion definitivo, el guion Oriana. Y bueno, cuando terminamos este guion yo lo metí inmediatamente en el CENAC, en el Foncine, y me dieron el crédito, que esa época funcionaba como crédito. No fue fácil en esa época porque pues yo tenía muchos años fuera de Venezuela, ya había gente que estaba en contra, pero yo tuve el apoyo increíble de Thelma Mugueyes y de Mauricio Wallerstein.
 
 Que les gustó muchísimo a Giorgi, que era parte del jurado de Foncine, y me apoyaron contra Vito María y, total, fue que me dieron el crédito. Así fue como empezó. Con ese crédito, con ese aval de Foncine, yo conseguí también un apoyo en Francia, del Ministerio de Relaciones Exteriores, y así armé la coproducción.
 
@@ -118,11 +118,11 @@ Claro, ya lo habías hecho el primer corto que hiciste, pero retomaste el tema, 
 
 Así es, retomé el tema. Y entonces hice Mecánica Celeste, que es una película totalmente así como volada, con mucha imaginación. Con... creo que divertida. Lo es, yo la recuerdo como una película muy onírica, un poco loca y muy divertida, ¿no?
 
-Sí, pero, pero, pero, con su contenido, además con una cosa con la música que a mí me gustaba mucho, porque es muy ecléctica, ¿no? Que sin música lírica está toda la obra de Rossini en La Cenerentola, con música del... cada personaje tiene su música. Está él, el santero o el brujo afrocaribeño, con su música de salsa. Está la cosa más posmoderna, Ariel Dombal, con sus músicas ochentosas y así, ¿no? En todos estos universos está.
+Sí, pero, pero, pero, con su contenido, además con una cosa con la música que a mí me gustaba mucho, porque es muy ecléctica, ¿no? Que sin música lírica está toda la obra de Rossini en La Cenerentola, con música del... cada personaje tiene su música. Está él, el santero o el brujo afrocaribeño, con su música de salsa. Está la cosa más posmoderna, Arielle Dombasle, con sus músicas ochentosas y así, ¿no? En todos estos universos está.
 
 ¿Con quién la coescribiste, quién te ayudó a eso?
 
-Eso sí la escribí con Vario. La escribí primero yo y después la fui corrigiendo y enriqueciendo como con tres o cuatro diferentes guionistas. No con Antoine esta vez. Ok. Irvelobro, ya me acuerdo, con Ted Shea Borman, que era la hija de Bormann, y en realidad pues fue un... Yo me divertí mucho filmándola porque además yo estaba muy enamorada del París entre dos guerras.
+Eso sí la escribí con Vario. La escribí primero yo y después la fui corrigiendo y enriqueciendo como con tres o cuatro diferentes guionistas. No con Antoine esta vez. Ok. Irvelobro, ya me acuerdo, con Telsche Boorman, que era la hija de Bormann, y en realidad pues fue un... Yo me divertí mucho filmándola porque además yo estaba muy enamorada del París entre dos guerras.
 
 Esa época que era súper interesante y era el París de las películas de, ¿cómo se llama?, donde son Fando y Pajarití, de todas esas películas... Entonces se me fue el nombre, perdón. Que la escenografía era un gran, gran escenógrafo, se llamaba Alexandre Trauner, y yo estaba enamorada de ese París porque era el París como en su esencia más pura, su París más popular. Y tuve la suerte enorme de que todavía cuando yo filmé esa película, que fue en los 90, todavía había barrios parisinos en el 19 o 20 que eran barrios con mucho sabor, es decir, con mucho sabor, con esta característica, y pude entonces hacer una cosa muy imaginaria, claro, obvio, porque se supone que es contemporánea, pero yo la sitúo visualmente en un París como de los años 50 a 60, ¿no?
 

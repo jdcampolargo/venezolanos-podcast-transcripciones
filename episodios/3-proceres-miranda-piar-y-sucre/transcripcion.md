@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/3-proceres-miranda-p
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/3-Prceres--Miranda--Piar-y-Sucre-e7sb04"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7268804/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fdb4936d5b344733becaf55439071826d.m4a"
 palabras: 4535
-sha256_transcripcion: "f0852970a4984562ea64481198316b293f67e39c2352d88d1d82beb8358b21a0"
+sha256_transcripcion: "38501c3f2de517bc70739e265d967f389f837f4074bacc136ed5a1042203d44b"
 ---
 
 # 3 Próceres. Miranda, Piar y Sucre
@@ -34,7 +34,7 @@ Y en ese gran tour que solían hacer los gentilhombres de su tiempo, Miranda fue
 
 No se nos olvida tampoco que se trataba de un corresponsal de medio mundo o un conspirador nato. Y para el momento en que termina su vida política, hecho preso en La Guaira, para los estándares de la época era un hombre ya muy mayor, era lo que se llamaba un anciano. Hoy en día sería un hombre joven, por las expectativas de vida y por cómo ha ido cambiando el panorama médico y la expectativa de vida de la gente, pero en aquel momento ya era, digamos, un anciano. También recordemos que su padre se había sentido tremendamente ofendido cuando los mantuanos caraqueños le impidieron la entrada al hijo, a Francisco de Miranda, para la carrera de las milicias en Venezuela.
 
-Se exigía una limpieza de sangre que él no tenía y, bueno, él optó por irse; su padre tenía recursos, se fue a España y más bien ingresó en el ejército del rey de España. Como sabemos, no son pocas las peripecias de Miranda en África. Y a Europa va a irse siendo casi un adolescente y tiempo después ya va a cosechar aquellos triunfos en la batalla de Balmí, de Amberes, de Briquené. Todos esos triunfos le llevaron a que su nombre esté allí esculpido en el Arco del Triunfo de París.
+Se exigía una limpieza de sangre que él no tenía y, bueno, él optó por irse; su padre tenía recursos, se fue a España y más bien ingresó en el ejército del rey de España. Como sabemos, no son pocas las peripecias de Miranda en África. Y a Europa va a irse siendo casi un adolescente y tiempo después ya va a cosechar aquellos triunfos en las batallas de Valmy, de Amberes, de Briquenay. Todos esos triunfos le llevaron a que su nombre esté allí esculpido en el Arco del Triunfo de París.
 
 Cuando se va de Caracas tampoco sospechaba que pasaría días y días leyendo y trabajando en su biblioteca, en su casa en Londres donde vivió muchos años, mientras tramaba y tejía apoyos europeos para invadir a Venezuela y liberarla del Imperio español, que fue su obsesión principal. Podemos decirlo así, ¿verdad? Y tampoco sospechaba cuando se fue de Caracas que iba a experimentar aquel cúmulo de episodios en el que sus amantes constataron la envergadura de las facultades amatorias.
 
@@ -114,7 +114,7 @@ Me estoy refiriendo a Bolivia. Y, habiendo sido aceptado como presidente vitalic
 
 Luego añade: "Concilié los ánimos, he formado un pueblo que tiene leyes propias, que va cambiando su educación y sus hábitos coloniales; que está reconocido por sus vecinos, que está exento de deudas exteriores y solo tiene una interior pequeña, y en su provecho, y que dirigido por un gobierno prudente, será feliz". Fíjense que en este texto el mariscal Sucre privilegia por encima de todas las virtudes la prudencia. Más adelante señala otras. En un párrafo luminoso dice el mariscal Sucre.
 
-Dice: "En medio de los partidos que se agitaron quince años y la desolación del país, no he hecho gemir a ningún boliviano, ninguna viuda, ningún huérfano solloza por mi causa. He levantado al suplicio porción de infelices condenados por la ley y es señalado mi gobierno por la clemencia, la tolerancia y la bondad". ¡Qué belleza, qué belleza! ¡Qué ejemplo! Bueno, antes, con la victoria en Ayacucho y sobre el campo mismo de batalla frente a los derrotados, el mariscal Sucre dictó un parte de guerra que lo eleva al Olimpo de la magnanimidad, repito.
+Dice: "En medio de los partidos que se agitaron quince años y la desolación del país, no he hecho gemir a ningún boliviano, ninguna viuda, ningún huérfano solloza por mi causa. He levantado del suplicio porción de infelices condenados por la ley y he señalado mi gobierno por la clemencia, la tolerancia y la bondad". ¡Qué belleza, qué belleza! ¡Qué ejemplo! Bueno, antes, con la victoria en Ayacucho y sobre el campo mismo de batalla frente a los derrotados, el mariscal Sucre dictó un parte de guerra que lo eleva al Olimpo de la magnanimidad, repito.
 
 La magnanimidad, dice Sucre: "Creí digno de la generosidad americana conceder algunos honores a los rendidos". Y fíjense que así fue como al ejército español vencido se le devuelven sus pertrechos y se le envía a España con cargo al presupuesto nacional, y a esos derrotados y vencidos se les trata con la mayor consideración, sin la más mínima sed de venganza. Este es el trato que le daba el general Sucre a los vencidos, un gran hombre sin la menor duda.
 

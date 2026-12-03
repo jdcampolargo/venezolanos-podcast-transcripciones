@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "independencia-de-venezuela", "personajes-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/jose-cortes-de-madariaga"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Jos-Corts-de-Madariaga-e5rocl"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5152597/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Fa20011be595326e886ed269524599a15.m4a"
-palabras: 5497
-sha256_transcripcion: "9d28917dc82ec04513ac3fa2b0dbe0a4e3dfffe4a2f4a24dc26bc54412ece142"
+palabras: 5498
+sha256_transcripcion: "172047d8174dc6b561be04671c9eb4b657b62168c692ca5b2798b2c6fec5176b"
 ---
 
 # José Cortés de Madariaga
@@ -100,7 +100,7 @@ Cortés de Madariaga y Santiago Mariño deciden organizar el Congreso de Cariaco
 
 A su vez, Mariño es designado jefe supremo del Ejército y Luis Brión de la Armada. En ese congreso estuvieron presentes Francisco Antonio Zea, Diego Bautista Urbaneja, Luis Brión, Manuel Izaba, Diego Vallenilla, Francisco Javier y Diego Alcalá, Manuel Maneiro, Francisco de Paula Navas y, por supuesto, Cortés de Madariaga. Bolívar, que no estaba de acuerdo con la fórmula federal, hace silencio y al no apoyar el Congreso, el Congreso también se va debilitando.
 
-Y le escribe a Bolívar una carta a su amigo de infancia de siempre, Martín Tobar Ponte. Le escribe una carta que voy a leerles porque se explica por sí sola en relación con lo que el canónigo Cortés de Madariaga está proponiendo. Dice Bolívar en esta carta: "El canónigo restableció el gobierno que tú deseas, se refiere a Martín Tobar Ponte, y ha durado tanto como casabe en caldo caliente. Nadie lo ha atacado y él se ha disuelto por cinismo.
+Y le escribe a Bolívar una carta a su amigo de infancia de siempre, Martín Tobar Ponte. Le escribe una carta que voy a leerles porque se explica por sí sola en relación con lo que el canónigo Cortés de Madariaga está proponiendo. Dice Bolívar en esta carta: "El canónigo restableció el gobierno que tú deseas, se refiere a Martín Tobar Ponte, y ha durado tanto como casabe en caldo caliente. Nadie lo ha atacado y él se ha disuelto por sí mismo.
 
 En Margarita lo desobedecieron, en Carúpano lo quisieron prender a bordo, lo quisieran poner un cañón, se entiende para llevar azotes. Se refiere a Cortés. Aquí ha llegado y aún no se le ha visto la cara porque sus individuos se dispersaron, no de miedo sino de vergüenza, que los muchachos lo silbasen. Yo he usado la moderación de no haber escrito ni una sola palabra ni de haber dicho nada contra el tal gobierno federal y, sin embargo, no ha podido sostenerse contra todo el influjo de la opinión.
 

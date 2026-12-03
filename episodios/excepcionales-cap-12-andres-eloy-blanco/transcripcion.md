@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-12
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales--Cap-12--Andrs-Eloy-Blanco-eatki5"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/10457093/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-18%2F1cf19702f9d8d2b17129d20328fe45ba.m4a"
 palabras: 5202
-sha256_transcripcion: "88376305bdbf885fb76354901abbb48d447f60ae90242cf8f9570a1a2e156062"
+sha256_transcripcion: "c4948b94f2ed148c65e75bca72f038d524b4998d4d938ea74ca2ac79ddcae9f8"
 ---
 
 # Excepcionales. Cap 12. Andrés Eloy Blanco.
@@ -122,4 +122,4 @@ Bien, pues les comentaba antes el insólito fenómeno que se ha dado en relació
 
 "Los que escaparon de Herodes para caer en Hiroshima, entreabiertos los ojos como los niños de la guerra. Porque basta para que salga toda la luz un niño, una rendija china o una mirada japonesa. Cuando se tienen dos hijos se tiene todo el miedo del planeta, todo el miedo a los hombres luminosos que quieren asesinar la luz y arrear las velas, y ensangrentar las pelotas de goma y zambullir en llanto los ferrocarriles de cuerda". "Cuando se tienen dos hijos se tiene la alegría y el ay del mundo en dos cabezas, toda la angustia y toda la esperanza, la luz y el llanto, a ver cuál es el que nos llega, si el modo de llorar del universo o el modo de alumbrar de las estrellas".
 
-Bello poema, "Los hijos infinitos". Los dos hijos de Andrés Eloy Blanco que viven aquí en Caracas son Luis Felipe y Andrés Eloy Blanco Iturbe, amigos ambos. Bien, este ha sido el Venezolanos de hoy dedicado a Andrés Eloy Blanco, una deuda que tenía desde hace un buen tiempo. Ha sido verdaderamente un gusto hablar para ustedes, me acompañan en la producción Inmaculada, Sebastiano y Fernando Camacho y en la dirección técnica, Giancarlos Caraballo. A mí me consiguen en mi correo electrónico Rafael Arráiz arroba Hotmail o en Twitter arroba Rafael Arráiz. Hasta nuestro próximo encuentro.
+Bello poema, "Los hijos infinitos". Los dos hijos de Andrés Eloy Blanco que viven aquí en Caracas son Luis Felipe y Andrés Eloy Blanco Iturbe, amigos ambos. Bien, este ha sido el Venezolanos de hoy dedicado a Andrés Eloy Blanco, una deuda que tenía desde hace un buen tiempo. Ha sido verdaderamente un gusto hablar para ustedes, me acompañan en la producción Inmaculada Sebastiano y Fernando Camacho y en la dirección técnica, Giancarlos Caraballo. A mí me consiguen en mi correo electrónico Rafael Arráiz arroba Hotmail o en Twitter arroba Rafael Arráiz. Hasta nuestro próximo encuentro.

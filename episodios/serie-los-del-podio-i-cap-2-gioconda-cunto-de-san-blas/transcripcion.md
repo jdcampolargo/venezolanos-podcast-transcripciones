@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Los-del-podio-I--Cap-2--Gioconda-Cunto-de-San-Blas-e1u829b"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/64276203/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F64276203%2F757af29a127b78852571de275844a3b5.m4a"
 palabras: 5215
-sha256_transcripcion: "212e57df83259f63b9efa50cdf53516f23cf2d37634346f18f71cc7ad9efaef1"
+sha256_transcripcion: "969487d4440643f1dc210e51d3ad12b0a7e6dd8154491c4f0b6cd6aece3fec7c"
 ---
 
 # Serie Los del podio I. Cap 2. Gioconda Cunto de San Blas.
@@ -50,7 +50,7 @@ Entonces, en realidad yo no soy micóloga ni mi esposo tampoco, nosotros nunca n
 
 Le cuento una... y ahí hicimos la carrera, ¿no? Bien, vamos a una pausa y al regreso le comienzo refiriéndole una anécdota bellísima del doctor Carbonell y de su esposa, Julie Salas de Carbonell. Ya regresamos. En breve continúa Venezolanos, somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural, este y otros programas de Venezolanos.
 
-Los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarays@hotmail.com. Y en Twitter, arroba Rafael Arráiz. Somos Unión Radio Cultural. Estamos de regreso con Unión Radio Cultural. Estamos de vuelta con la doctora Gioconda Cunto de San Blas.
+Los puedes oír en formato podcast a través de anchor.fm. Para alguna sugerencia sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Y en Twitter, arroba Rafael Arráiz. Somos Unión Radio Cultural. Estamos de regreso con Unión Radio Cultural. Estamos de vuelta con la doctora Gioconda Cunto de San Blas.
 
 Le decía, doctora, que una anécdota muy hermosa del doctor Carbonell y de Julie Salas de Carbonell es que por vueltas de la vida fueron mis alumnos en la Universidad Metropolitana. El doctor Carbonell estaba probablemente cerca de los 80 años y Julie tendría 70 y algo y decidieron volver a estudiar e hicieron un diplomado en Estudios de la Venezolanidad, por supuesto fueron los mejores alumnos. Y para mí era un honor y un placer grandísimo dar clases de Historia de Venezuela con ellos dos presentes porque eran como unos testigos también de la historia venezolana en el área científica y política, bellísimas personas ambos, ¿no?
 
@@ -106,7 +106,7 @@ Y la vida de San Antonio también es una vida muy grata, sí. Entonces aquí tam
 
 Porque es así y digamos son actividades paralelas porque a mí siempre me ha llamado mucho la atención eso desde muy joven. Siempre me llamó la atención la actividad política, aunque yo nunca milité en partidos, ¿no? Sí, pero usted ha sentido una responsabilidad ciudadana que se expresa en ese foro y se expresa también en sus artículos. En los artículos de Tal Cual, de los que vamos a hablar en la próxima parte del programa, ¿verdad?
 
-De una vez coloco ese tema sobre la mesa de trabajo, pero también en esa próxima parte del programa, además de sus inquietudes y su responsabilidad, de su llamado por la vida ciudadana y política, vamos a hablar también de su pasión por la música que le ha acompañado, entiendo yo, desde muy joven, pero entonces hagamos una pausa y ya regresamos. En breve continúa Venezolanos, somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm, para algunas sugerencias sobre este espacio pueden escribirnos al correo rafaelarays@hotmail.com. Y en Twitter, arroba Rafael Arráiz. Somos Unión Radio Cultural.
+De una vez coloco ese tema sobre la mesa de trabajo, pero también en esa próxima parte del programa, además de sus inquietudes y su responsabilidad, de su llamado por la vida ciudadana y política, vamos a hablar también de su pasión por la música que le ha acompañado, entiendo yo, desde muy joven, pero entonces hagamos una pausa y ya regresamos. En breve continúa Venezolanos, somos Unión Radio Cultural. Estás escuchando Unión Radio Cultural. Este y otros programas de Venezolanos los puedes oír en formato podcast a través de anchor.fm, para algunas sugerencias sobre este espacio pueden escribirnos al correo rafaelarraiz@hotmail.com. Y en Twitter, arroba Rafael Arráiz. Somos Unión Radio Cultural.
 
 Estamos de regreso con Venezolanos, somos Unión Radio Cultural. Bueno, en esta última parte del programa, a esta conversación que sostenemos con la doctora Gioconda Cunto de San Blas, una científica venezolana en primer orden, la primera mujer que se incorporó como individuo de número a la Academia de Ciencias Físicas, Matemáticas y Naturales, estamos viendo también sus facetas no científicas, sus facetas que hemos visto, la faceta familiar. Hemos tocado la puerta de las facetas de su llamado ciudadano político, que se expresa en su columna del periódico Tal Cual, y ahora vamos a tocar el de sus estudios musicales.
 

@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "arte-y-musica-en-venezuela", "cultura-en-venez
 url_canonica: "https://www.venezolanospodcast.com/episodios/armando-reveron"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Armando-Revern-e5rogd"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5152717/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Fcf3f141bf03c93d6e1e540dd0fb3bc85.m4a"
-palabras: 5411
-sha256_transcripcion: "1e8e6ce33a66e4b4f0e2c6169472ba9aed3826078741dd870ecc31aea33df962"
+palabras: 5413
+sha256_transcripcion: "002e4c5fda86986626bd6a1a0597e8ce78ead492971946552129d16ed8a80082"
 ---
 
 # Armando Reverón
@@ -32,7 +32,7 @@ Armando Julio Reverón Travieso, que era como se llamaba, porque el padre y la m
 
 También allá vamos a tener un cuadro de fiebre tifoidea. Estamos hablando de que esto va a ocurrir en 1902, es decir, Armando es un adolescente de 13 años y lo afecta severamente la fiebre tifoidea. Y según su biógrafo Alfredo Boulton, después del ataque de fiebre tifoidea Reverón se torna triste, melancólico, irascible e insociable.
 
-Incluso muchos años después el psiquiatra que lo trata por sus afecciones psicológicas, el doctor Vaefinol, va a preguntarse si sus dolencias de adulto no guardaban alguna relación con aquel episodio de fiebre tifoidea. Es una hipótesis difícil de demostrar. En todo caso, en aquel momento que le ocurre esta fiebre él tiene una suerte de regresión, según señalan los testimonios a la familia: comienza a jugar con muñecas y las acaricia, y comienza a dibujar con un lápiz, a dibujar en el papel. No cabe la menor duda de que el episodio de la fiebre en la adolescencia va a ser un momento importante de su psicología.
+Incluso muchos años después el psiquiatra que lo trata por sus afecciones psicológicas, el doctor Báez Finol, va a preguntarse si sus dolencias de adulto no guardaban alguna relación con aquel episodio de fiebre tifoidea. Es una hipótesis difícil de demostrar. En todo caso, en aquel momento que le ocurre esta fiebre él tiene una suerte de regresión, según señalan los testimonios a la familia: comienza a jugar con muñecas y las acaricia, y comienza a dibujar con un lápiz, a dibujar en el papel. No cabe la menor duda de que el episodio de la fiebre en la adolescencia va a ser un momento importante de su psicología.
 
 Ya después, adentrándonos en su educación formal como pintor, vamos a tener que se inicia en 1908, cuando Reverón es un joven de 19 años. Se puede decir que ha entrado tarde a la Academia de Bellas Artes de Caracas, porque tiene 19 años y, digamos, lo usual era al salir del bachillerato, entre los 16 y los 17 años.
 
@@ -138,7 +138,7 @@ Ya estamos hablando de un hombre de unos 49 años que ha construido un mundo pro
 
 “Reverón ese día dijo: ‘Ah, mira Vicente, estoy haciendo algo muy especial, quiero mostrártelo’. Nos llevó a un rancho que había hecho; en la puerta del rancho había una jaula con un canario de cartón pintado de amarillo y comentó: ‘Ese es mi canario’. Y comenzó a silbar como el canario.
 
-Luego entramos al rancho a ver lo que estaba haciendo. Había una escalera hecha con alambres que iba a una mezzanina, todo esto hecho por él mismo. Debajo había una señora, una muñeca, cosiendo en una máquina hecha por él mismo. Al lado, o a la izquierda, había un altar con una virgen, unos candelabros, todos hechos con papel celofán. Había una vitrina con unas copas del mismo papel y un fondo de vino pintado. Entonces ordenó Reverón: ‘Vamos a ponernos en fila’. Colocó a los niños, la escalera, a los hijos de Gerbasi, de chiquitos grandes. A mí me situó adelante diciendo: ‘A ti te pongo adelante porque tú eres Monseñor Pellín en esta ocasión, y ahora vamos a caminar hacia la Virgen de Coromoto’, y él también brindó con nosotros.
+Luego entramos al rancho a ver lo que estaba haciendo. Había una escalera hecha con alambres que iba a una mezzanina, todo esto hecho por él mismo. Debajo había una señora, una muñeca, cosiendo en una máquina hecha por él mismo. Al lado, o a la izquierda, había un altar con una virgen, unos candelabros, todos hechos con papel celofán. Había una vitrina con unas copas del mismo papel y un fondo de vino pintado. Entonces ordenó Reverón: ‘Vamos a ponernos en fila’. Colocó a los niños en escalera, a los hijos de Gerbasi, de chiquitos a grandes. A mí me situó adelante diciendo: ‘A ti te pongo adelante porque tú eres Monseñor Pellín en esta ocasión, y ahora vamos a caminar hacia la Virgen de Coromoto’, y él también brindó con nosotros.
 
 Después inmediatamente llamó, dijo: ‘Reverón, Marqués de los Olivares’. Había arriba un señor vestido de frac con pompa, un muñeco hecho por Reverón, y una señora vestida española a la que le dijo —también una muñeca hecha por Reverón—: ‘Buenos días, señor Marqués de los Olivares, buenos días, señora Marquesa de los Olivares. Les presento al poeta Vicente Gerbasi, a su familia y a sus amigos’. Entonces él mismo contestaba como si fueran los marqueses: ‘Buenos días, señor Gerbasi’, y con voz de mujer decía: ‘Buenos días, señor Gerbasi’.
 

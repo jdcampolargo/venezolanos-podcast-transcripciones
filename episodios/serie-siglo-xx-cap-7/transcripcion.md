@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-siglo-xx-cap-7
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Siglo-XX--Cap-7-e1f68ql"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/48488725/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F48488725%2F05391a7a72631542b299e6002d74a49f.m4a"
 palabras: 5255
-sha256_transcripcion: "0fa1fab456aba93666e5e8d55692cca830510291143cd089093274c7ed7d958c"
+sha256_transcripcion: "bfc09dcb9dfac4fbc8509aa4eef693e923fa3d4d8b663277ebbc1f341a90559a"
 ---
 
 # Serie Siglo XX. Cap 7
@@ -128,4 +128,4 @@ Es evidente que el modelo económico venezolano, fundado inicialmente en la indu
 
 En materia internacional el gobierno Herrera diseñó una política para Centroamérica que buscaba el cese al fuego y la reinstauración de la democracia. Y no fueron pocos los esfuerzos en este sentido. Por otra parte, el gobierno organizó con generosidad las exequias de Rómulo Betancourt, fallecido en Nueva York el 28 de septiembre de 1981. Se organizó con esmero el Bicentenario del Natalicio del Libertador en 1983 y se inauguró el Teatro Teresa Carreño.
 
-El complejo cultural Teresa Carreño. También se inauguró la primera línea de Metro de Caracas, que entró en funcionamiento en enero de 1983 después de que el gobierno de Herrera aceleró su construcción en 1979. Bien, en nuestro próximo capítulo veremos el final del gobierno de Luis Herrera Campins y entraremos en el comienzo del gobierno de Jaime Lusinchi. Hasta aquí nuestro programa de hoy, el séptimo capítulo de esta serie que estamos haciendo sobre el siglo XX venezolano. Habló para ustedes Rafael Arráiz Lucca, me consiguen en mi correo electrónico rafaelarais@hotmail.com y en Twitter @RafaelArraiz. Me acompañan en la producción Inmaculada Sebastiano y, en el control técnico, Giancarlos Caraballo. Hasta nuestro próximo encuentro.
+El complejo cultural Teresa Carreño. También se inauguró la primera línea de Metro de Caracas, que entró en funcionamiento en enero de 1983 después de que el gobierno de Herrera aceleró su construcción en 1979. Bien, en nuestro próximo capítulo veremos el final del gobierno de Luis Herrera Campins y entraremos en el comienzo del gobierno de Jaime Lusinchi. Hasta aquí nuestro programa de hoy, el séptimo capítulo de esta serie que estamos haciendo sobre el siglo XX venezolano. Habló para ustedes Rafael Arráiz Lucca, me consiguen en mi correo electrónico rafaelarraiz@hotmail.com y en Twitter @RafaelArraiz. Me acompañan en la producción Inmaculada Sebastiano y, en el control técnico, Giancarlos Caraballo. Hasta nuestro próximo encuentro.

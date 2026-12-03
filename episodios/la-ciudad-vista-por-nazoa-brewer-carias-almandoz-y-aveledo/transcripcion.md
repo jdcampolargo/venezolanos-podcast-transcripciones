@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/la-ciudad-vista-por-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-ciudad-vista-por-Nazoa--Brewer-Caras--Almandoz-y-Aveledo-e7s8ud"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/7266701/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2Fb4707538a6eb5f496ef2fdd95a3160fd.m4a"
 palabras: 4883
-sha256_transcripcion: "68328dba21c051c9e73a7c7a4b826fed2a2572a17e211515a5c691bf8f3ab584"
+sha256_transcripcion: "78d419c87dd33a9e552f6fa38310be207cce7e67fe7d004e6fabc82a463abf92"
 ---
 
 # La ciudad vista por Nazoa, Brewer Carías, Almandoz y Aveledo
@@ -36,7 +36,7 @@ Desde sus primeros libros y hasta los últimos acometió unos poemas infantiles 
 
 Desarrolló un humorismo que jamás fue grueso ni incurrió en la burla soez o en señalamientos curiosos, sino que fue maestro del humor porque era un hombre fino y se detenía a mirar el punto de tejido más delgado. Su poesía, como puede suponerse, no se adentró en las zonas más profundas del misterio ni de la trascendencia; se esmeró en cantar a aquello que, por estar en la superficie, no dejaba de tener su hondura. Nazoa tocaba las sensibilidades más hondas desde su relación amorosa, pero de ninguna manera quiero decir que su poesía fuese superficial, para nada. Lo que quiero decir es que llegaba al alma por otras vías y ciertamente no lo llamaba la indagación ontológica trascendente, sino una realidad tamizada por los ojos del amor infantil, del humor.
 
-Con estos instrumentos, Nazoa rápidamente vio cómo su poesía se hizo tremendamente popular, tanto como lo fue la poesía de Domingo Ramón Hernández y Francisco Guacai Puropardo en el siglo XIX, que fueron unos poetas que leían muchísima gente. Y tanto como la de Andrés Eloy Blanco en el siglo XX, quizás la poesía más divulgada en Venezuela a lo largo de esa centuria. Y uno se pregunta: ¿Nazoa era un juglar?, ¿era un cantor? La respuesta es sí, pero no por ello un poeta con menores logros, todo lo contrario; ahí está su obra de una enorme belleza.
+Con estos instrumentos, Nazoa rápidamente vio cómo su poesía se hizo tremendamente popular, tanto como lo fue la poesía de Domingo Ramón Hernández y Francisco Guaicaipuro Pardo en el siglo XIX, que fueron unos poetas que leían muchísima gente. Y tanto como la de Andrés Eloy Blanco en el siglo XX, quizás la poesía más divulgada en Venezuela a lo largo de esa centuria. Y uno se pregunta: ¿Nazoa era un juglar?, ¿era un cantor? La respuesta es sí, pero no por ello un poeta con menores logros, todo lo contrario; ahí está su obra de una enorme belleza.
 
 Pues nuestro último juglar, miren, eso es probable que sí en los términos en que se dibuja la figura del juglar. No descarto que aparezcan otros con variantes, pero digamos que el último juglar reconocible fue Nazoa, y la muerte que se lo llevó en sus alas, de una manera trágica, pues alimentó el mito popular que ha habido alrededor de Aquiles Nazoa y falleció, como les dije antes, en un accidente automovilístico, cuando apenas tenía 56 años. Ahora les leo la "Balada pesimista"; con eso concluimos esta parte del programa. Dice: "A mi mujer de rato en rato le dará ataque al corazón.
 

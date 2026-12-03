@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/serie-hispanoamerica
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Hispanoamrica--Cap-9-ltimo-e2ne9ve"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/90695086/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-7-21%2F385092274-44100-2-2e39413c7e42d.m4a"
 palabras: 4112
-sha256_transcripcion: "a3776a15d02a6453186fd913672c40023752fd9027c8a2999403cf4a5bf746c0"
+sha256_transcripcion: "9fa9655039ae24c42ba2aa10ac2767f6d26bd54a24bfb481579fdf62ffb018b7"
 ---
 
 # Serie Hispanoamérica. Cap 9 (último)
@@ -22,7 +22,7 @@ sha256_transcripcion: "a3776a15d02a6453186fd913672c40023752fd9027c8a2999403cf4a5
 
 ## Introducción y contexto
 
-Nuestro programa es posible gracias al equipo conformado por Hitanhali Suárez, Inmaculada Sebastiano, Melani Pieruzzi, Carlos Javier Virgüez, Fernando Camacho y Giancarlos Caraballo.
+Nuestro programa es posible gracias al equipo conformado por Gitanjali Suárez, Inmaculada Sebastiano, Melani Pieruzzi, Carlos Javier Virgüez, Fernando Camacho y Giancarlos Caraballo.
 
 También puede seguir la transmisión en vivo en mundour.com. Recuerda que nos puede seguir en arroba MundoURWeb, arroba RadioEscuelaUR, arroba RafaelArraiz en X y arroba rafael.arraiz en Instagram.
 

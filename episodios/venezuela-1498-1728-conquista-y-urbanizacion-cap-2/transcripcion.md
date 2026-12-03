@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/venezuela-1498-1728-conquista-y-urbanizacion-cap-2"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1498-1728--Conquista-y-Urbanizacin--Cap-2-e6fnmv"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5807263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-9-11%2F27484602-44100-2-116b0bcaffa34.mp3"
-palabras: 5244
-sha256_transcripcion: "3fba8f13ef5425566da353ff300f34b9a665e5a55ac2ea36dfcf2e935093e125"
+palabras: 5243
+sha256_transcripcion: "c205baeddfa216edb5f35896b0bb22f25bc6fa09439f45aaa91eba5eb7bb1d66"
 ---
 
 # Venezuela: 1498-1728. Conquista y Urbanización. Cap 2
@@ -158,7 +158,7 @@ El cabildo estaba formado, era la unidad política fundamental de las ciudades, 
 
 La Real Audiencia decide enviar al obispo a meter en cintura a toda esta situación con los alemanes. El obispo de alguna manera lo logra, establece algún tipo de orden y regresa a Santo Domingo, porque su tarea no era permanecer de manera... Vamos a tenerlo de regreso en Santo Domingo en enero de 1535. Sayler, que era uno de los factores de la compañía guipuzcoana, sobre el que recaían ya unos reclamos que pasaban lo elemental y entraban dentro del terreno de lo delictivo.
 
-Se lleva preso a Sayler y finalmente llega un nuevo gobernador alemán, Jorge de Jozermut, a quien se le conoce como Jorge de Espira. Todos estos apellidos alemanes los españoles los castellanizaban. Jozermut se convirtió en Jorge de Espira. Con Jorge de Espira va a regresar Nicolás Federmann, que va a ser un personaje central de nuestra historia en nuestro próximo programa.
+Se lleva preso a Sayler y finalmente llega un nuevo gobernador alemán, Jorge Hohermuth, a quien se le conoce como Jorge de Espira. Todos estos apellidos alemanes los españoles los castellanizaban. Jozermut se convirtió en Jorge de Espira. Con Jorge de Espira va a regresar Nicolás Federmann, que va a ser un personaje central de nuestra historia en nuestro próximo programa.
 
 Hoy llegamos hasta aquí, hasta la manera como el obispo Bastidas resuelve los pleitos de los alemanes en Coro, y en nuestros próximos programas veremos qué hace Nicolás Federmann y cómo es que Nicolás Federmann participa en la fundación de Bogotá. Hasta aquí nuestro programa de hoy.
 

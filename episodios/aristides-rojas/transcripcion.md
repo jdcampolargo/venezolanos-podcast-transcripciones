@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/aristides-rojas"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arstides-Rojas-e6a8pg"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/5628144/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F938a0f95e7e4a7f83cdf50f6b4d6dec9.m4a"
 palabras: 5265
-sha256_transcripcion: "c5254180364c5056ce71489fde7fc1ba3c98bfd3c4642238e809791b32c75674"
+sha256_transcripcion: "2a6b9a92f12ae4d059b4a5bbd1ac5d07cf855f12b23040044fcb1f8825f92023"
 ---
 
 # Arístides Rojas
@@ -148,7 +148,7 @@ Esto lo deprime. Ya está viejo para los estándares de la época y finalmente R
 
 Y ustedes dirán: bueno, pero ¿cuál es el problema? ¿Por qué no se publican los libros de Rojas? Pues un tema muy difícil de resolver: Rojas escribía a mano, como era la costumbre de la época, y la caligrafía de Rojas es endemoniada. Prácticamente nadie la entiende. Los documentos están —Pedro Grases certifica que están— todos en la Biblioteca Nacional de Venezuela. Allí deben estar, pero no hay quien tenga paciencia para descifrar los jeroglíficos de Rojas, que escribía con una letra imposible de desentrañar.
 
-Esto requeriría un trabajo muy particular, de mucha paciencia. Lo hizo el notable bibliógrafo Manuel II Sánchez y se animó a descifrar un texto en Rojas y casi lo logra, pero no logró, por eso dije casi, y más bien abandona la tarea. Era una tarea prácticamente imposible.
+Esto requeriría un trabajo muy particular, de mucha paciencia. Lo hizo el notable bibliógrafo Manuel Segundo Sánchez y se animó a descifrar un texto en Rojas y casi lo logra, pero no logró, por eso dije casi, y más bien abandona la tarea. Era una tarea prácticamente imposible.
 
 Yo no sé si hoy en día con las modernas tecnologías podría crearse un programa que leyera los jeroglíficos y pudiera traducirlos en palabras comprensibles. No me suena probable, pero quizás más adelante la tecnología llegue a algo así y podamos tener en la mano los doce títulos de Rojas que nunca pudieron publicarse. Dios quiera que así sea.
 

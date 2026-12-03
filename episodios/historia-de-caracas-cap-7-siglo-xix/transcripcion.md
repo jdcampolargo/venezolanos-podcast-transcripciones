@@ -12,8 +12,8 @@ temas: ["historia-de-venezuela", "historia-de-caracas"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/historia-de-caracas-cap-7-siglo-xix"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Historia-de-Caracas--Cap-7--Siglo-XIX-e2r610e"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/94618062/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-18%2F390055259-44100-2-ae842226691b7.m4a"
-palabras: 5207
-sha256_transcripcion: "f8b6413173fc5e27512ed0e7dfc480a5230826767e5a8a3c0b71ed71b38c34d2"
+palabras: 5208
+sha256_transcripcion: "77161cc742aef17ff036a8a61b52dcdb41cd22d439c6029ff9c98728a4d1c071"
 ---
 
 # Historia de Caracas. Cap 7. Siglo XIX.
@@ -44,7 +44,7 @@ Bueno, son unas cifras diferentes porque 35 mil personas es muy distinto a 50 mi
 
 Los dos quedan en cautiverio en Valençay y pasa a ser España reino de Francia. Cuando esas noticias llegan a las provincias americanas comienza el proceso de independencia, pero la espita, la clave y el motivo o la causa fueron los sucesos de Bayona. El 19 de abril de 1810 en Caracas el cabildo caraqueño rechaza al rey francés y se declara la Junta Conservadora de los Derechos de Fernando VII y se forma un gobierno. Es la primera vez que los venezolanos forman un gobierno propio para actuar en nombre de Fernando VII, que está preso.
 
-Estos sucesos no vienen al caso en la historia que estamos haciendo de la ciudad de Caracas, pero sí es necesario referirlos aunque sea muy, muy someramente. Veamos ahora a Robert Semple, que también pasa por aquí en un libro que publica después en Londres en 1812, y él pasa por Caracas en 1810. ¿Qué dice Semple allí sobre la ciudad que nos pueda interesar? Afirma Semple: "La población de Caracas pasa de 40 mil habitantes, una tercera parte de los cuales es de blancos. Entre los restantes hay muy pocos indios, pero las mezclas de sangre india; de general casi todos los oficios son realizados por libres de color, quienes son generalmente ingeniosos, pero indolentes e indiferentes en alto grado. Ellos prometen sin la menor intención de cumplir y se quedan perfectamente inconmovibles cuando se les reprocha su falsedad".
+Estos sucesos no vienen al caso en la historia que estamos haciendo de la ciudad de Caracas, pero sí es necesario referirlos aunque sea muy, muy someramente. Veamos ahora a Robert Semple, que también pasa por aquí en un libro que publica después en Londres en 1812, y él pasa por Caracas en 1810. ¿Qué dice Semple allí sobre la ciudad que nos pueda interesar? Afirma Semple: "La población de Caracas pasa de 40 mil habitantes, una tercera parte de los cuales es de blancos. Entre los restantes hay muy pocos indios, pero la mezcla en la sangre india es general. Casi todos los oficios son realizados por libres de color, quienes son generalmente ingeniosos, pero indolentes e indiferentes en alto grado. Ellos prometen sin la menor intención de cumplir y se quedan perfectamente inconmovibles cuando se les reprocha su falsedad".
 
 Algo similar apuntaron los viajeros franceses de 1783, la misión secreta referida por Carlos Duarte. Y más adelante señala Robert Semple: "El libre pensamiento está propagándose, sin embargo, con mucha rapidez entre la gente joven y puede suceder que más tarde produzca muy importantes efectos". Bueno, tenía razón, pues así fue. Luego le atribuye Semple la rapidez y viveza del caraqueño a las bondades del valle, al clima, y confirma lo que es un apunte generalizado en la literatura de los viajeros: me refiero a la belleza de la mujer caraqueña.
 

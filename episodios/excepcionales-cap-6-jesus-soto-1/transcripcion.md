@@ -13,7 +13,7 @@ url_canonica: "https://www.venezolanospodcast.com/episodios/excepcionales-cap-6-
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Excepcionales--Cap-6--Jess-Soto-1-ea3m2j"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/9606675/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-10%2F1c8b3f764b7bbb6f1fe617c89070faa2.m4a"
 palabras: 6728
-sha256_transcripcion: "81327b30d2c8326649d29a7542dc23fd588c0378fce06b221b9a77ade0e99114"
+sha256_transcripcion: "6716f5d611d05e678e62a871067f3f0c42a8e523b6fec49f3236418c64d2093e"
 ---
 
 # Excepcionales. Cap 6. Jesús Soto (1)
@@ -144,7 +144,7 @@ Y estuvieron contentos porque así se quedaron más tranquilos. Entonces me vine
 
 De ahí me dieron trabajo también en la Escuela Normal. Me dieron un trabajo en dos liceos, el Gran Liceo de Maracaibo, después otro liceo más pequeño. Así que estaba viviendo bien de mi trabajo y pintaba en la escuela, porque la escuela trabajaba a mediodía. El otro mediodía yo lo escogí como taller y allí hice una cantidad de cosas. En esa búsqueda de la abstracción, que era lo único que no me preocupaba, yo podía enseñar a mis profesores; ellos me enseñaron hasta el cubismo, me decían: «Sí, abstracción existe, pero nosotros no tenemos ni práctica».
 
-Entonces ahí yo decidí buscarme una beca para irme a París y me dieron una beca por un año en Maracaibo, que se los agradezco toda la vida. Cuando terminó la beca yo peleé por la guitarra. Yo llegué a París el año 50 y en el 51 ya yo había aprendido un poco de guitarra. Me busqué un gran profesor que era un joven griego que después fue el gran profesor de París; se llamaba Alejandro Lacollet, él murió hace poco. En un momento dado él me dijo: «Bueno, no te voy a cobrar, pero tú me enseñas español y yo te doy clases de guitarra».
+Entonces ahí yo decidí buscarme una beca para irme a París y me dieron una beca por un año en Maracaibo, que se los agradezco toda la vida. Cuando terminó la beca yo peleé por la guitarra. Yo llegué a París el año 50 y en el 51 ya yo había aprendido un poco de guitarra. Me busqué un gran profesor que era un joven griego que después fue el gran profesor de París; se llamaba Alejandro Lagoya, él murió hace poco. En un momento dado él me dijo: «Bueno, no te voy a cobrar, pero tú me enseñas español y yo te doy clases de guitarra».
 
 Y estuve trabajando con él; después se casó con la más grande guitarrista después de Segovia en época. Era mayor que Alirio, ¡y se fueron a dar conciertos por el mundo! Bien... En la próxima parte del programa ya entramos en la vida parisina de Soto en los años 50, ya regresamos. En esta última parte del programa, este primer programa de la conversación con Jesús Soto, le digo lo siguiente: usted del año 50 tenía 27 años, tenía ya su formación aquí en Caracas, tenía tres años de experiencia en Maracaibo como docente y como director de la escuela, ¿y cómo es que decide irse?
 
