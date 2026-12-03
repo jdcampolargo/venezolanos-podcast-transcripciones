@@ -2,18 +2,33 @@ name: Actualizar archivo
 
 on:
   schedule:
-    - cron: "17 9 1 * *"
+    - cron: "17 9 * * *"
   workflow_dispatch:
+  pull_request:
 
 permissions:
-  contents: write
-
-concurrency:
-  group: actualizar-archivo
-  cancel-in-progress: false
+  contents: read
 
 jobs:
+  validar:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -m unittest discover -s tests
+      - run: python3 scripts/validar_archivo.py
+
   sincronizar:
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: write
+    concurrency:
+      group: actualizar-archivo
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -30,23 +45,23 @@ jobs:
         run: python3 -m unittest discover -s tests
 
       - name: Sincronizar desde la web pública
-        run: python3 scripts/sincronizar_desde_web.py
+        run: python3 scripts/sincronizar_desde_web.py --workers 4
 
       - name: Validar el archivo completo
         run: |
           python3 scripts/validar_archivo.py
-          git diff --check
+          git add -- episodios indice datos
+          git diff --cached --check
 
       - name: Publicar solo si hay cambios
         shell: bash
         run: |
-          if git diff --quiet -- episodios indice datos; then
+          if git diff --cached --quiet; then
             echo "No hay cambios publicados."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- episodios indice datos
           git commit -m "Actualizar transcripciones publicadas"
           git push

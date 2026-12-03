@@ -72,7 +72,7 @@ episodios/
 │   ├── sincronizar_desde_web.py
 │   └── validar_archivo.py
 └── .github/workflows/
-    └── actualizar-archivo.yml  # Sincronización mensual y manual
+    └── actualizar-archivo.yml  # Sincronización diaria y manual
 ```
 
 ## Usarlo con IA

@@ -19,6 +19,11 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 
+if __package__:
+    from .validar_archivo import read_episodes, validate_archive
+else:
+    from validar_archivo import read_episodes, validate_archive
+
 
 ARCHIVE_URL = "https://www.venezolanospodcast.com/for-ai.json"
 MINIMUM_TRANSCRIPTS = 300
@@ -115,7 +120,7 @@ def transcript_body(blocks: Any, slug: str) -> str:
     return body
 
 
-def extract_episode(record: dict[str, Any]) -> dict[str, Any]:
+def extract_episode_page(record: dict[str, Any]) -> tuple[str, dict[str, Any]]:
     slug = record.get("slug")
     url = record.get("canonicalUrl")
     if not isinstance(slug, str) or not SLUG_PATTERN.fullmatch(slug):
@@ -137,6 +142,9 @@ def extract_episode(record: dict[str, Any]) -> dict[str, Any]:
     except (json.JSONDecodeError, KeyError, TypeError) as error:
         raise RuntimeError(f"{slug}: datos de página inválidos: {error}") from error
 
+    build_id = data.get("buildId")
+    if not isinstance(build_id, str) or not build_id:
+        raise RuntimeError(f"{slug}: falta el identificador de compilación de la página")
     if episode.get("slug") != slug:
         raise RuntimeError(
             f"{slug}: la página devolvió otro episodio: {episode.get('slug')!r}"
@@ -161,7 +169,9 @@ def extract_episode(record: dict[str, Any]) -> dict[str, Any]:
         raise RuntimeError(f"{slug}: los temas difieren entre el índice y la página")
 
     sha256 = hashlib.sha256(body.encode("utf-8")).hexdigest()
-    return {
+    if "transcriptSha256" in record and record["transcriptSha256"] != sha256:
+        raise RuntimeError(f"{slug}: la huella de la página difiere de la del manifiesto")
+    return build_id, {
         "slug": slug,
         "titulo": normalize_text(record.get("title")),
         "descripcion": normalize_text(record.get("description")),
@@ -183,6 +193,10 @@ def extract_episode(record: dict[str, Any]) -> dict[str, Any]:
         "sha256_transcripcion": sha256,
         "_body": body,
     }
+
+
+def extract_episode(record: dict[str, Any]) -> dict[str, Any]:
+    return extract_episode_page(record)[1]
 
 
 def yaml_scalar(value: Any) -> str:
@@ -289,7 +303,9 @@ def build_generated_tree(
     for topic in archive.get("topics", []):
         slug = topic.get("slug")
         members = episodes_by_topic.get(slug, [])
-        if not slug or not members:
+        if not isinstance(slug, str) or not SLUG_PATTERN.fullmatch(slug):
+            raise RuntimeError(f"Slug de tema inválido: {slug!r}")
+        if not members:
             continue
         title = normalize_text(topic.get("name"))
         topic_lines.append(
@@ -357,71 +373,14 @@ def build_generated_tree(
     )
 
 
-def validate_generated_tree(root: Path, expected_count: int) -> None:
-    manifest = json.loads((root / "datos" / "archivo.json").read_text("utf-8"))
-    episodes = manifest.get("episodios")
-    if not isinstance(episodes, list) or len(episodes) != expected_count:
-        raise RuntimeError("El catálogo generado no conserva todos los episodios")
-
-    paths = list((root / "episodios").glob("*/transcripcion.md"))
-    if len(paths) != expected_count:
-        raise RuntimeError("El árbol generado no conserva todas las transcripciones")
-
-    for episode in episodes:
-        path = root / "episodios" / episode["slug"] / "transcripcion.md"
-        text = path.read_text("utf-8")
-        marker = "\n## Transcripción\n\n"
-        if marker not in text:
-            raise RuntimeError(f"{episode['slug']}: falta el cuerpo de transcripción")
-        body = text.split(marker, 1)[1]
-        digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
-        if digest != episode["sha256_transcripcion"]:
-            raise RuntimeError(f"{episode['slug']}: huella de contenido inconsistente")
-
-
-def current_count(root: Path) -> int:
-    path = root / "datos" / "archivo.json"
-    if not path.exists():
-        return 0
-    try:
-        data = json.loads(path.read_text("utf-8"))
-        return int(data.get("cantidad_transcripciones", 0))
-    except (OSError, ValueError, TypeError, json.JSONDecodeError):
-        raise RuntimeError("El catálogo existente no se puede validar")
-
-
 def load_existing_episodes(root: Path) -> list[dict[str, Any]]:
     """Load the current archive so a partial public index cannot delete history."""
     path = root / "datos" / "archivo.json"
     if not path.exists():
+        if any((root / name).exists() for name in GENERATED_DIRECTORIES):
+            raise RuntimeError("Falta el catálogo del archivo existente")
         return []
-
-    try:
-        data = json.loads(path.read_text("utf-8"))
-    except (OSError, UnicodeDecodeError, json.JSONDecodeError) as error:
-        raise RuntimeError("El catálogo existente no se puede leer") from error
-
-    records = data.get("episodios")
-    if not isinstance(records, list):
-        raise RuntimeError("El catálogo existente no contiene una lista de episodios")
-
-    episodes: list[dict[str, Any]] = []
-    for record in records:
-        if not isinstance(record, dict):
-            raise RuntimeError("El catálogo existente contiene un episodio inválido")
-        slug = record.get("slug")
-        if not isinstance(slug, str) or not SLUG_PATTERN.fullmatch(slug):
-            raise RuntimeError(f"Slug existente inválido: {slug!r}")
-        transcript_path = root / "episodios" / slug / "transcripcion.md"
-        try:
-            text = transcript_path.read_text("utf-8")
-        except OSError as error:
-            raise RuntimeError(f"{slug}: falta la transcripción existente") from error
-        marker = "\n## Transcripción\n\n"
-        if marker not in text:
-            raise RuntimeError(f"{slug}: transcripción existente inválida")
-        episodes.append({**record, "_body": text.split(marker, 1)[1]})
-    return episodes
+    return read_episodes(root, 0)
 
 
 def merge_with_existing(
@@ -490,6 +449,7 @@ def parse_args() -> argparse.Namespace:
 def main() -> int:
     args = parse_args()
     root = args.root.resolve()
+    existing_episodes = load_existing_episodes(root)
     archive = fetch_json(args.archive_url)
     records = [
         record
@@ -510,13 +470,16 @@ def main() -> int:
 
     print(f"Recuperando {len(records)} transcripciones públicas…", flush=True)
     episodes: list[dict[str, Any]] = []
+    builds: set[str] = set()
     failures: list[str] = []
     with ThreadPoolExecutor(max_workers=max(1, args.workers)) as executor:
-        futures = {executor.submit(extract_episode, record): record for record in records}
+        futures = {executor.submit(extract_episode_page, record): record for record in records}
         for position, future in enumerate(as_completed(futures), start=1):
             record = futures[future]
             try:
-                episodes.append(future.result())
+                build_id, episode = future.result()
+                builds.add(build_id)
+                episodes.append(episode)
             except Exception as error:
                 failures.append(f"{record.get('slug')}: {error}")
             if position % 25 == 0 or position == len(records):
@@ -528,11 +491,24 @@ def main() -> int:
             f"Fallaron {len(failures)} episodios; no se modificó el archivo:\n{sample}"
         )
 
-    existing_episodes = load_existing_episodes(root)
+    if len(builds) > 1:
+        raise RuntimeError("Las páginas proceden de compilaciones distintas. Repita la sincronización.")
+
+    previous = {episode["slug"]: episode for episode in existing_episodes}
+    public_slugs = {episode["slug"] for episode in episodes}
+    new_count = len(public_slugs - previous.keys())
+    changed = [
+        episode for episode in episodes
+        if episode["slug"] in previous and episode != previous[episode["slug"]]
+    ]
+    body_changes = sum(
+        episode["sha256_transcripcion"] != previous[episode["slug"]]["sha256_transcripcion"]
+        for episode in changed
+    )
     episodes, preserved_count = merge_with_existing(
         episodes, existing_episodes, args.allow_decrease
     )
-    previous_count = current_count(root)
+    previous_count = len(existing_episodes)
     if previous_count and len(episodes) < previous_count and not args.allow_decrease:
         raise RuntimeError(
             f"El total bajaría de {previous_count} a {len(episodes)} después de "
@@ -541,7 +517,7 @@ def main() -> int:
     if preserved_count:
         print(
             f"Conservando {preserved_count} transcripciones históricas que ya no "
-            "aparecen en el índice público.",
+            "aparecen en el índice público: " + ", ".join(sorted(previous.keys() - public_slugs)),
             flush=True,
         )
 
@@ -556,15 +532,23 @@ def main() -> int:
     temporary = Path(tempfile.mkdtemp(prefix=".sync-", dir=root))
     try:
         build_generated_tree(temporary, archive, episodes, args.archive_url)
-        validate_generated_tree(temporary, len(episodes))
+        count, _ = validate_archive(temporary, len(episodes))
+        if count != len(episodes):
+            raise RuntimeError("El catálogo generado no coincide con los episodios recuperados")
         replace_generated_directories(root, temporary)
     finally:
         shutil.rmtree(temporary, ignore_errors=True)
 
-    print(
+    summary = (
         f"Archivo sincronizado: {len(episodes)} transcripciones "
-        f"({len(records)} públicas, {preserved_count} históricas preservadas)."
+        f"({len(records)} públicas, {preserved_count} históricas preservadas). "
+        f"Nuevas: {new_count}. Cuerpos actualizados: {body_changes}. "
+        f"Solo metadatos: {len(changed) - body_changes}."
     )
+    print(summary)
+    if summary_path := os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(summary_path, "a", encoding="utf-8") as stream:
+            print(summary, file=stream)
     return 0
 
 

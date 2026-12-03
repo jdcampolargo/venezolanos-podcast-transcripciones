@@ -14,7 +14,7 @@ from typing import Any
 MINIMUM_TRANSCRIPTS = 300
 SLUG_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 MARKER = "\n## Transcripción\n\n"
-MARKDOWN_LINK = re.compile(r"\[[^\]]+\]\(([^)]+\.md)\)")
+MARKDOWN_LINK = re.compile(r"\]\(([^)\n]+\.md)\)")
 
 
 def fail(message: str) -> None:
@@ -35,7 +35,7 @@ def required_string(record: dict[str, Any], key: str, slug: str) -> str:
     return value
 
 
-def validate_episode(root: Path, record: dict[str, Any]) -> None:
+def validate_episode(root: Path, record: dict[str, Any]) -> str:
     slug = required_string(record, "slug", "<sin-slug>")
     if not SLUG_PATTERN.fullmatch(slug):
         fail(f"{slug}: formato de slug inválido")
@@ -73,26 +73,53 @@ def validate_episode(root: Path, record: dict[str, Any]) -> None:
     if len(body.split()) < 50:
         fail(f"{slug}: transcripción inesperadamente corta")
 
-    expected_lines = {
-        f"titulo: {json.dumps(record['titulo'], ensure_ascii=False)}",
-        f"slug: {json.dumps(slug, ensure_ascii=False)}",
-        f"fecha_publicacion: {json.dumps(record['fecha_publicacion'])}",
-        f"url_canonica: {json.dumps(record['url_canonica'])}",
-        "programa: \"Venezolanos\"",
-        "presentador: \"Rafael Arráiz Lucca\"",
-        "idioma: \"es-VE\"",
+    try:
+        _, header, content = text.split("---\n", 2)
+        fields = {}
+        for line in header.splitlines():
+            key, value = line.split(": ", 1)
+            if key in fields:
+                fail(f"{slug}: campo duplicado en el frontmatter: {key}")
+            fields[key] = json.loads(value)
+    except ValueError as error:
+        raise RuntimeError(f"{slug}: frontmatter inválido") from error
+    expected = {
+        key: record[key] for key in (
+            "titulo", "slug", "fecha_publicacion", "descripcion", "serie", "serie_slug",
+            "url_canonica", "url_spotify", "url_audio", "palabras", "sha256_transcripcion",
+        )
     }
-    frontmatter = text.split("---", 2)[1]
-    missing = [line for line in expected_lines if line not in frontmatter.splitlines()]
-    if missing:
-        fail(f"{slug}: frontmatter incompleto: {missing}")
+    expected.update(
+        programa="Venezolanos",
+        presentador="Rafael Arráiz Lucca",
+        idioma="es-VE",
+        temas=[topic["slug"] for topic in record["temas"]],
+    )
+    if not content.startswith(f"\n# {record['titulo']}\n\n## Transcripción\n\n"):
+        fail(f"{slug}: encabezado de la transcripción inválido")
+    for key, value in expected.items():
+        if key not in fields or fields[key] != value:
+            fail(f"{slug}: el campo {key} del frontmatter difiere del catálogo")
+    return body
 
 
-def validate_links(root: Path) -> int:
+def validate_links(root: Path, slugs: set[str]) -> int:
+    for name in ("README.md", "episodios.md", "series.md"):
+        if not (root / "indice" / name).is_file():
+            fail(f"Falta indice/{name}")
+
     checked = 0
     for index_file in sorted((root / "indice").rglob("*.md")):
         text = index_file.read_text("utf-8")
-        for target in MARKDOWN_LINK.findall(text):
+        targets = MARKDOWN_LINK.findall(text)
+        if index_file in (root / "indice" / "episodios.md", root / "indice" / "series.md"):
+            episode_links = [
+                target for target in targets if target.endswith("/transcripcion.md")
+            ]
+            expected = {f"../episodios/{slug}/transcripcion.md" for slug in slugs}
+            if len(episode_links) != len(slugs) or set(episode_links) != expected:
+                fail(f"{index_file.name}: el índice debe enlazar cada episodio una vez")
+        for target in targets:
             if "://" in target:
                 continue
             resolved = (index_file.parent / target).resolve()
@@ -106,9 +133,8 @@ def validate_links(root: Path) -> int:
     return checked
 
 
-def main() -> int:
-    args = parse_args()
-    root = args.root.resolve()
+def read_episodes(root: Path, minimum: int) -> list[dict[str, Any]]:
+    root = root.resolve()
     manifest_path = root / "datos" / "archivo.json"
     if not manifest_path.is_file():
         fail("Falta datos/archivo.json")
@@ -117,17 +143,14 @@ def main() -> int:
     records = manifest.get("episodios")
     if not isinstance(records, list):
         fail("episodios debe ser una lista")
-    if len(records) < args.minimum:
-        fail(f"Solo hay {len(records)} transcripciones; mínimo: {args.minimum}")
+    if len(records) < minimum:
+        fail(f"Solo hay {len(records)} transcripciones; mínimo: {minimum}")
     if manifest.get("cantidad_transcripciones") != len(records):
         fail("El total del catálogo no coincide con su lista de episodios")
 
     slugs = [record.get("slug") for record in records if isinstance(record, dict)]
     if len(slugs) != len(records) or len(set(slugs)) != len(slugs):
         fail("Hay registros inválidos o slugs duplicados")
-
-    for record in records:
-        validate_episode(root, record)
 
     paths = sorted((root / "episodios").glob("*/transcripcion.md"))
     if len(paths) != len(records):
@@ -139,9 +162,20 @@ def main() -> int:
     if actual_slugs != set(slugs):
         fail("El catálogo y las carpetas de episodios no contienen los mismos slugs")
 
-    link_count = validate_links(root)
+    return [{**record, "_body": validate_episode(root, record)} for record in records]
+
+
+def validate_archive(root: Path, minimum: int) -> tuple[int, int]:
+    root = root.resolve()
+    episodes = read_episodes(root, minimum)
+    return len(episodes), validate_links(root, {episode["slug"] for episode in episodes})
+
+
+def main() -> int:
+    args = parse_args()
+    count, link_count = validate_archive(args.root, args.minimum)
     print(
-        f"Validación correcta: {len(records)} transcripciones y "
+        f"Validación correcta: {count} transcripciones y "
         f"{link_count} enlaces internos."
     )
     return 0

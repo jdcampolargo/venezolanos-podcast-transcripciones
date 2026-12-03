@@ -1,14 +1,6 @@
-import importlib.util
-import json
-import tempfile
 import unittest
-from pathlib import Path
 
-
-MODULE_PATH = Path(__file__).parents[1] / "scripts" / "sincronizar_desde_web.py"
-SPEC = importlib.util.spec_from_file_location("sync_archive", MODULE_PATH)
-SYNC = importlib.util.module_from_spec(SPEC)
-SPEC.loader.exec_module(SYNC)
+from scripts import sincronizar_desde_web as SYNC
 
 
 def episode(slug, title):
