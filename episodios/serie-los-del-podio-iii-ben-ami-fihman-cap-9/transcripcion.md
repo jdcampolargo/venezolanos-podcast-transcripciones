@@ -5,7 +5,7 @@ fecha_publicacion: "2024-05-25"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
-descripcion: "Bien, estamos en el programa Venezolanos, en esta serie Los del Podio 3, y hoy tenemos el gran gusto, el placer de recibir en el estudio a Benamí Fihman."
+descripcion: "Bien, estamos en el programa Venezolanos, en esta serie Los del Podio 3, y hoy tenemos el gran gusto, el placer de recibir en el estudio a Ben Amí Fihman."
 serie: "Serie Los del Podio"
 serie_slug: "serie-los-del-podio"
 temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos"]

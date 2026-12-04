@@ -5,7 +5,7 @@ fecha_publicacion: "2020-01-10"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
-descripcion: "Rafael Arráiz Lucca. Hispanoamérica, Iglesia católica, jesuita de Ramón J. Velásquez y el tercero y el cuarto a la vida y obra de Carlos Cruz-Diez."
+descripcion: "En la parte de atrás del pequeño jardín de la casa había un estudio donde el maestro escribía y fumaba sin cesar. Me recibió amablemente una tarde de junio de 1986."
 serie: "Excepcionales"
 serie_slug: "excepcionales"
 temas: ["historia-de-venezuela", "literatura-venezolana", "personajes-venezolanos"]

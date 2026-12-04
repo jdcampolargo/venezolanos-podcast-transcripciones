@@ -5,7 +5,7 @@ fecha_publicacion: "2019-10-13"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
-descripcion: "Otros productores rusos como Bunguey y Palashkovsky comenzaron a construir un ferrocarril que les permitiría vender petróleo al mar Negro, que estaba desasistido."
+descripcion: "Otros productores rusos como Bunge y Palashkovsky comenzaron a construir un ferrocarril que les permitiría vender petróleo al mar Negro, que estaba desasistido."
 serie: "El Petróleo en Venezuela"
 serie_slug: "el-petroleo-en-venezuela"
 temas: ["historia-de-venezuela", "economia-en-venezuela", "petroleo-y-energia-en-venezuela", "empresas-e-industria-en-venezuela"]

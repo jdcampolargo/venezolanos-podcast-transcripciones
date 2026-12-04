@@ -5,7 +5,7 @@ fecha_publicacion: "2019-10-04"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
-descripcion: "El abuelo es Juan Liscano, va a ser un hombre importante de la política de finales del siglo XIX y principios del XX."
+descripcion: "El abuelo de Juan Liscano va a ser un hombre importante de la política de finales del siglo XIX y principios del XX."
 serie: "Íconos de la Venezuela que Piensa, Lucha y Crea"
 serie_slug: "iconos-de-la-venezuela-que-piensa-lucha-y-crea"
 temas: ["historia-de-venezuela", "personajes-venezolanos"]
