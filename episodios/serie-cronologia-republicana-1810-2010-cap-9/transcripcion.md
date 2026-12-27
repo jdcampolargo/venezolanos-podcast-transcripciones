@@ -12,7 +12,7 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-9"
 url_spotify: ""
 url_youtube: "https://www.youtube.com/watch?v=MsS1L8UCrCM"
-url_audio: ""
+url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/120245110/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-19%2F424493782-44100-2-038fabfcfa1a6.m4a"
 palabras: 4976
 sha256_transcripcion: "31d8d9ee913d9322c44918becf128b65b31cae718965dd5a477872c9174fd7af"
 ---

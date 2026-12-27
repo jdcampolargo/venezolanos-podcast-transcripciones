@@ -1,6 +1,6 @@
 # Todos los episodios con transcripción
 
-Total: **396**.
+Total: **398**.
 
 - [Venezuela: tres puntos de inflexión](../episodios/venezuela-tres-puntos-de-inflexion/transcripcion.md) — 2026-11-11
 - [Venezuela esencial](../episodios/venezuela-esencial/transcripcion.md) — 2026-11-11
@@ -357,6 +357,7 @@ Total: **396**.
 - [Venezuela: 1498-1728. Conquista y Urbanización. Cap 1](../episodios/venezuela-1498-1728-conquista-y-urbanizacion-cap-1/transcripcion.md) — 2019-10-11
 - [Manuel Caballero](../episodios/manuel-caballero/transcripcion.md) — 2019-10-09
 - [Juan Nuño](../episodios/juan-nuno/transcripcion.md) — 2019-10-09
+- [Juan Antonio Pérez Bonalde](../episodios/juan-antonio-perez-bonalde/transcripcion.md) — 2019-10-09
 - [José María Vargas](../episodios/jose-maria-vargas/transcripcion.md) — 2019-10-09
 - [Historia de la Banca en Venezuela. Cap 5 y último](../episodios/historia-de-la-banca-en-venezuela-cap-5-y-ultimo/transcripcion.md) — 2019-10-09
 - [Historia de la Banca en Venezuela. Cap 4](../episodios/historia-de-la-banca-en-venezuela-cap-4/transcripcion.md) — 2019-10-09
@@ -368,6 +369,7 @@ Total: **396**.
 - [Alfredo Boulton](../episodios/alfredo-boulton/transcripcion.md) — 2019-10-09
 - [Rómulo Gallegos. Presidente de la República (1948)](../episodios/romulo-gallegos-presidente-de-la-republica-1948/transcripcion.md) — 2019-10-05
 - [La Batalla de Carabobo. 24 de junio de 1821.](../episodios/la-batalla-de-carabobo-24-de-junio-de-1821/transcripcion.md) — 2019-10-05
+- [Francisco de Miranda](../episodios/francisco-de-miranda/transcripcion.md) — 2019-10-05
 - [Elizabeth Schön](../episodios/elizabeth-schon/transcripcion.md) — 2019-10-05
 - [Carlos Raúl Villanueva](../episodios/carlos-raul-villanueva/transcripcion.md) — 2019-10-05
 - [Arístides Rojas](../episodios/aristides-rojas/transcripcion.md) — 2019-10-05

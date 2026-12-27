@@ -4,7 +4,7 @@ Historia de la Independencia de Venezuela: 19 de abril de 1810, Carabobo, próce
 
 [Explorar este tema en VenezolanosPodcast.com](https://www.venezolanospodcast.com/temas/independencia-de-venezuela)
 
-## 28 transcripciones
+## 29 transcripciones
 
 - [Serie Hispanoamérica. Cap 4.](../../episodios/serie-hispanoamerica-cap-4/transcripcion.md) — 2024-07-10
 - [Serie Militares. Antonio José de Sucre](../../episodios/serie-militares-antonio-jose-de-sucre/transcripcion.md) — 2021-07-08
@@ -31,6 +31,7 @@ Historia de la Independencia de Venezuela: 19 de abril de 1810, Carabobo, próce
 - [Venezuela: 1728-1830. Guipuzcoana e Independencia. Cap 2](../../episodios/venezuela-1728-1830-guipuzcoana-e-independencia-cap-2/transcripcion.md) — 2019-10-11
 - [Venezuela: 1728-1830. Guipuzcoana e Independencia. Cap 1](../../episodios/venezuela-1728-1830-guipuzcoana-e-independencia-cap-1/transcripcion.md) — 2019-10-11
 - [La Batalla de Carabobo. 24 de junio de 1821.](../../episodios/la-batalla-de-carabobo-24-de-junio-de-1821/transcripcion.md) — 2019-10-05
+- [Francisco de Miranda](../../episodios/francisco-de-miranda/transcripcion.md) — 2019-10-05
 - [Juan Germán Roscio](../../episodios/juan-german-roscio/transcripcion.md) — 2019-10-04
 - [José Cortés de Madariaga](../../episodios/jose-cortes-de-madariaga/transcripcion.md) — 2019-10-04
 - [19 de abril de 1810](../../episodios/19-de-abril-de-1810/transcripcion.md) — 2019-10-04

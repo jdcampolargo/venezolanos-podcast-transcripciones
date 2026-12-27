@@ -94,7 +94,7 @@
 
 ## Íconos de la Venezuela que Piensa, Lucha y Crea
 
-28 episodios.
+30 episodios.
 
 - [Juan Germán Roscio](../episodios/juan-german-roscio/transcripcion.md) — 2019-10-04
 - [Juan Liscano](../episodios/juan-liscano/transcripcion.md) — 2019-10-04
@@ -113,17 +113,19 @@
 - [Raúl Leoni. Presidente de la República (1964-1969)](../episodios/raul-leoni-presidente-de-la-republica-1964-1969/transcripcion.md) — 2019-10-04
 - [Hanni Ossott](../episodios/hanni-ossott/transcripcion.md) — 2019-10-04
 - [José Gil Fortoul](../episodios/jose-gil-fortoul/transcripcion.md) — 2019-10-04
+- [Francisco de Miranda](../episodios/francisco-de-miranda/transcripcion.md) — 2019-10-05
 - [La Batalla de Carabobo. 24 de junio de 1821.](../episodios/la-batalla-de-carabobo-24-de-junio-de-1821/transcripcion.md) — 2019-10-05
+- [Carlos Raúl Villanueva](../episodios/carlos-raul-villanueva/transcripcion.md) — 2019-10-05
 - [Elizabeth Schön](../episodios/elizabeth-schon/transcripcion.md) — 2019-10-05
 - [Arístides Rojas](../episodios/aristides-rojas/transcripcion.md) — 2019-10-05
 - [Rómulo Gallegos. Presidente de la República (1948)](../episodios/romulo-gallegos-presidente-de-la-republica-1948/transcripcion.md) — 2019-10-05
 - [Arturo Michelena](../episodios/arturo-michelena/transcripcion.md) — 2019-10-09
+- [Juan Antonio Pérez Bonalde](../episodios/juan-antonio-perez-bonalde/transcripcion.md) — 2019-10-09
 - [José María Vargas](../episodios/jose-maria-vargas/transcripcion.md) — 2019-10-09
 - [Eugenio Montejo](../episodios/eugenio-montejo/transcripcion.md) — 2019-10-09
 - [Alfredo Boulton](../episodios/alfredo-boulton/transcripcion.md) — 2019-10-09
 - [Manuel Caballero](../episodios/manuel-caballero/transcripcion.md) — 2019-10-09
 - [Juan Nuño](../episodios/juan-nuno/transcripcion.md) — 2019-10-09
-- [Carlos Raúl Villanueva](../episodios/carlos-raul-villanueva/transcripcion.md) — 2019-10-05
 
 ## Venezolanos de Honor: Hombres y Mujeres que Forjaron Nuestro País
 

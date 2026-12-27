@@ -4,7 +4,7 @@ Podcast sobre literatura venezolana, escritores, poetas, ensayistas, narradores 
 
 [Explorar este tema en VenezolanosPodcast.com](https://www.venezolanospodcast.com/temas/literatura-venezolana)
 
-## 28 transcripciones
+## 29 transcripciones
 
 - [Serie Literatura Venezolana Siglo XIX. Cap 7 (último)](../../episodios/serie-literatura-venezolana-siglo-xix-cap-7-ultimo/transcripcion.md) — 2022-11-21
 - [Serie Literatura Venezolana Siglo XIX. Cap 6.](../../episodios/serie-literatura-venezolana-siglo-xix-cap-6/transcripcion.md) — 2022-11-14
@@ -26,6 +26,7 @@ Podcast sobre literatura venezolana, escritores, poetas, ensayistas, narradores 
 - [2 poetas. Guillermo Sucre y Yolanda Pantin](../../episodios/2-poetas-guillermo-sucre-y-yolanda-pantin/transcripcion.md) — 2019-10-19
 - [Francisco Rivera](../../episodios/francisco-rivera/transcripcion.md) — 2019-10-16
 - [Antonio Arráiz](../../episodios/antonio-arraiz/transcripcion.md) — 2019-10-16
+- [Juan Antonio Pérez Bonalde](../../episodios/juan-antonio-perez-bonalde/transcripcion.md) — 2019-10-09
 - [Eugenio Montejo](../../episodios/eugenio-montejo/transcripcion.md) — 2019-10-09
 - [Rómulo Gallegos. Presidente de la República (1948)](../../episodios/romulo-gallegos-presidente-de-la-republica-1948/transcripcion.md) — 2019-10-05
 - [Vicente Gerbasi](../../episodios/vicente-gerbasi/transcripcion.md) — 2019-10-04

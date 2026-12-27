@@ -5,7 +5,7 @@
   "idioma": "es-VE",
   "sitio": "https://www.venezolanospodcast.com",
   "fuente_indice": "https://www.venezolanospodcast.com/for-ai.json",
-  "cantidad_transcripciones": 396,
+  "cantidad_transcripciones": 398,
   "episodios": [
     {
       "slug": "venezuela-tres-puntos-de-inflexion",
@@ -511,7 +511,7 @@
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-cap-8",
       "url_spotify": "",
       "url_youtube": "https://www.youtube.com/watch?v=8_HqkFEMv8w",
-      "url_audio": "",
+      "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/120244974/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-19%2F424493613-44100-2-117253f9f377d.m4a",
       "serie": "Cronología republicana 1810-2010",
       "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
@@ -535,7 +535,7 @@
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-9",
       "url_spotify": "",
       "url_youtube": "https://www.youtube.com/watch?v=MsS1L8UCrCM",
-      "url_audio": "",
+      "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/120245110/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-19%2F424493782-44100-2-038fabfcfa1a6.m4a",
       "serie": "Cronología republicana 1810-2010",
       "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
@@ -8899,6 +8899,37 @@
       "sha256_transcripcion": "702ba40271810850090c06caf51ccc1bda8db057427a0f3637ced59617ce8b66"
     },
     {
+      "slug": "juan-antonio-perez-bonalde",
+      "titulo": "Juan Antonio Pérez Bonalde",
+      "descripcion": "Para entonces, el joven Pérez Bonalde ya había recibido las primeras nociones del alemán gracias a la amistad de sus padres con Carlos Zappe, un alemán que se…",
+      "fecha_publicacion": "2019-10-09",
+      "url_canonica": "https://www.venezolanospodcast.com/episodios/juan-antonio-perez-bonalde",
+      "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Juan-Antonio-Prez-Bonalde-e6ekvc",
+      "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/5771692/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2F594b5ea4277231903bb76e0a302c91e6.m4a",
+      "serie": "Íconos de la Venezuela que Piensa, Lucha y Crea",
+      "serie_slug": "iconos-de-la-venezuela-que-piensa-lucha-y-crea",
+      "temas": [
+        {
+          "slug": "historia-de-venezuela",
+          "nombre": "Historia de Venezuela"
+        },
+        {
+          "slug": "personajes-venezolanos",
+          "nombre": "Personajes venezolanos"
+        },
+        {
+          "slug": "cultura-en-venezuela",
+          "nombre": "Cultura en Venezuela"
+        },
+        {
+          "slug": "literatura-venezolana",
+          "nombre": "Literatura venezolana"
+        }
+      ],
+      "palabras": 5254,
+      "sha256_transcripcion": "47afd28dc91954366531d4180229f7d8f0881b9cc71828dfe38777ef6bf46b16"
+    },
+    {
       "slug": "jose-maria-vargas",
       "titulo": "José María Vargas",
       "descripcion": "¿Cuándo nace José María Vargas y dónde? Nace en La Guaira el 10 de marzo de 1786 y muere en Nueva York en 1854.",
@@ -9210,6 +9241,33 @@
       ],
       "palabras": 4935,
       "sha256_transcripcion": "1a0602c3e6ae7c7d4d4cfc9c578ab8db267df4d9d94a93f8bd23ebe197111f79"
+    },
+    {
+      "slug": "francisco-de-miranda",
+      "titulo": "Francisco de Miranda",
+      "descripcion": "Miranda vive 66 años: nace en Caracas en 1750 y fallece a los 66, en 1816, en esas circunstancias desgraciadas de estar preso en la Carraca, en Cádiz.",
+      "fecha_publicacion": "2019-10-05",
+      "url_canonica": "https://www.venezolanospodcast.com/episodios/francisco-de-miranda",
+      "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Francisco-de-Miranda-e637ql",
+      "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/5397781/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F0cb09b9401529e19f790b5a9cc6ced20.m4a",
+      "serie": "Íconos de la Venezuela que Piensa, Lucha y Crea",
+      "serie_slug": "iconos-de-la-venezuela-que-piensa-lucha-y-crea",
+      "temas": [
+        {
+          "slug": "historia-de-venezuela",
+          "nombre": "Historia de Venezuela"
+        },
+        {
+          "slug": "independencia-de-venezuela",
+          "nombre": "Independencia de Venezuela"
+        },
+        {
+          "slug": "personajes-venezolanos",
+          "nombre": "Personajes venezolanos"
+        }
+      ],
+      "palabras": 4917,
+      "sha256_transcripcion": "7627cd9fd9a140da5850338dda0fa4bca92de9b8e316e9fdda462686e4412255"
     },
     {
       "slug": "elizabeth-schon",

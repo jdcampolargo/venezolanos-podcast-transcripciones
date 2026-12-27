@@ -4,7 +4,7 @@ Episodios sobre la cultura en Venezuela, sus escritores, artistas, músicos, pen
 
 [Explorar este tema en VenezolanosPodcast.com](https://www.venezolanospodcast.com/temas/cultura-en-venezuela)
 
-## 33 transcripciones
+## 34 transcripciones
 
 - [Serie El Sistema, 50 años. Cap 5 (último).](../../episodios/serie-el-sistema-50-anos-cap-5-ultimo/transcripcion.md) — 2025-05-05
 - [Serie El Sistema, 50 años. Cap 4.](../../episodios/serie-el-sistema-50-anos-cap-4/transcripcion.md) — 2025-05-05
@@ -30,6 +30,7 @@ Episodios sobre la cultura en Venezuela, sus escritores, artistas, músicos, pen
 - [2 poetas. Guillermo Sucre y Yolanda Pantin](../../episodios/2-poetas-guillermo-sucre-y-yolanda-pantin/transcripcion.md) — 2019-10-19
 - [2 artistas y 1 crítico. Zapata, Zuloaga de Tovar y Palenzuela.](../../episodios/2-artistas-y-1-critico-zapata-zuloaga-de-tovar-y-palenzuela/transcripcion.md) — 2019-10-19
 - [Antonio Arráiz](../../episodios/antonio-arraiz/transcripcion.md) — 2019-10-16
+- [Juan Antonio Pérez Bonalde](../../episodios/juan-antonio-perez-bonalde/transcripcion.md) — 2019-10-09
 - [Eugenio Montejo](../../episodios/eugenio-montejo/transcripcion.md) — 2019-10-09
 - [Arturo Michelena](../../episodios/arturo-michelena/transcripcion.md) — 2019-10-09
 - [Rómulo Gallegos. Presidente de la República (1948)](../../episodios/romulo-gallegos-presidente-de-la-republica-1948/transcripcion.md) — 2019-10-05

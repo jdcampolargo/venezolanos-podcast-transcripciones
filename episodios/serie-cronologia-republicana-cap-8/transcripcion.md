@@ -12,7 +12,7 @@ temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-cap-8"
 url_spotify: ""
 url_youtube: "https://www.youtube.com/watch?v=8_HqkFEMv8w"
-url_audio: ""
+url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/120244974/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-19%2F424493613-44100-2-117253f9f377d.m4a"
 palabras: 5414
 sha256_transcripcion: "7daf8395a9f4014823969114eab54ef37fc100c4a4e574dda95ab2e02e190a51"
 ---

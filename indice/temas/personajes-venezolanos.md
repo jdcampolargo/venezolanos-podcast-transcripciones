@@ -4,7 +4,7 @@ Biografías y conversaciones sobre venezolanos que marcaron la historia, la cult
 
 [Explorar este tema en VenezolanosPodcast.com](https://www.venezolanospodcast.com/temas/personajes-venezolanos)
 
-## 151 transcripciones
+## 153 transcripciones
 
 - [Los del Podio IV · Sergio Dahbar](../../episodios/serie-los-del-podio-i-4-sergio-dahbar/transcripcion.md) — 2026-11-11
 - [Los del Podio IV · Adrián Pujol](../../episodios/los-del-podio-4-adrian-pujol/transcripcion.md) — 2026-10-01
@@ -132,12 +132,14 @@ Biografías y conversaciones sobre venezolanos que marcaron la historia, la cult
 - [Antonio Arráiz](../../episodios/antonio-arraiz/transcripcion.md) — 2019-10-16
 - [Manuel Caballero](../../episodios/manuel-caballero/transcripcion.md) — 2019-10-09
 - [Juan Nuño](../../episodios/juan-nuno/transcripcion.md) — 2019-10-09
+- [Juan Antonio Pérez Bonalde](../../episodios/juan-antonio-perez-bonalde/transcripcion.md) — 2019-10-09
 - [José María Vargas](../../episodios/jose-maria-vargas/transcripcion.md) — 2019-10-09
 - [Eugenio Montejo](../../episodios/eugenio-montejo/transcripcion.md) — 2019-10-09
 - [Arturo Michelena](../../episodios/arturo-michelena/transcripcion.md) — 2019-10-09
 - [Alfredo Boulton](../../episodios/alfredo-boulton/transcripcion.md) — 2019-10-09
 - [Rómulo Gallegos. Presidente de la República (1948)](../../episodios/romulo-gallegos-presidente-de-la-republica-1948/transcripcion.md) — 2019-10-05
 - [La Batalla de Carabobo. 24 de junio de 1821.](../../episodios/la-batalla-de-carabobo-24-de-junio-de-1821/transcripcion.md) — 2019-10-05
+- [Francisco de Miranda](../../episodios/francisco-de-miranda/transcripcion.md) — 2019-10-05
 - [Elizabeth Schön](../../episodios/elizabeth-schon/transcripcion.md) — 2019-10-05
 - [Carlos Raúl Villanueva](../../episodios/carlos-raul-villanueva/transcripcion.md) — 2019-10-05
 - [Arístides Rojas](../../episodios/aristides-rojas/transcripcion.md) — 2019-10-05
