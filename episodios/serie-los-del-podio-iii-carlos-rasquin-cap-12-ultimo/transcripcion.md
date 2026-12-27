@@ -1,5 +1,5 @@
 ---
-titulo: "Serie los del podio III. Carlos Rasquin. Cap 12 (último)"
+titulo: "Los del Podio III · Cap. 12 · Carlos Rasquin"
 slug: "serie-los-del-podio-iii-carlos-rasquin-cap-12-ultimo"
 fecha_publicacion: "2024-06-14"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5434
 sha256_transcripcion: "c7013e769e42157c0f8cd233615e44f3ee6d29da31e8fee961d356795d5194c9"
 ---
 
-# Serie los del podio III. Carlos Rasquin. Cap 12 (último)
+# Los del Podio III · Cap. 12 · Carlos Rasquin
 
 ## Transcripción
 

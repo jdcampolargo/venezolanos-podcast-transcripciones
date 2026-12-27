@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Fueras de Serie. Santos Michelena. Cap 6."
+titulo: "Serie Fueras de Serie. Santos Michelena. Cap 6"
 slug: "serie-fueras-de-serie-santos-michelena-cap-6"
 fecha_publicacion: "2024-03-02"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4912
 sha256_transcripcion: "ac6fc6c3bb3c5237aed44ca6d954ebb0424fe30c2097f5a6a688964249fb78a0"
 ---
 
-# Serie Fueras de Serie. Santos Michelena. Cap 6.
+# Serie Fueras de Serie. Santos Michelena. Cap 6
 
 ## Transcripción
 

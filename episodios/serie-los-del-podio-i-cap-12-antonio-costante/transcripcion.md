@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio I. Cap 12. Antonio Costante"
+titulo: "Los del Podio I · Cap. 12 · Antonio Costante"
 slug: "serie-los-del-podio-i-cap-12-antonio-costante"
 fecha_publicacion: "2023-04-17"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5993
 sha256_transcripcion: "2c696b2680fcfec6d1c870b63a048cd94204d826e79acdf20cc870f1fe6ade4e"
 ---
 
-# Serie Los del podio I. Cap 12. Antonio Costante
+# Los del Podio I · Cap. 12 · Antonio Costante
 
 ## Transcripción
 

@@ -1,12 +1,12 @@
 ---
-titulo: "Serie Cronología republicana 1810-2010. Cap 6"
+titulo: "Cronología republicana 1810-2010 · Cap. 6"
 slug: "serie-cronologia-republicana-1810-2010-cap-6"
 fecha_publicacion: "2026-05-01"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "Habíamos comenzado en el capítulo quinto de esta serie con lo que podemos llamar la era Guzmán Blanco, que comienza en 1870, con su primera presidencia de las tres…"
-serie: "Cronología republicana 1810-2010."
+serie: "Cronología republicana 1810-2010"
 serie_slug: "cronologia-republicana-1810-2010"
 temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-6"
@@ -16,7 +16,7 @@ palabras: 5084
 sha256_transcripcion: "f1d92531e50caf6671a885b040b3817f484713eb33b6a1a1c9fea3da334c4a58"
 ---
 
-# Serie Cronología republicana 1810-2010. Cap 6
+# Cronología republicana 1810-2010 · Cap. 6
 
 ## Transcripción
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio I. Cap 11. Gloria Cuenca"
+titulo: "Los del Podio I · Cap. 11 · Gloria Cuenca"
 slug: "serie-los-del-podio-i-cap-11-gloria-cuenca"
 fecha_publicacion: "2023-04-03"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6992
 sha256_transcripcion: "b988706d7eb1426010b55667f103ec478b872f6378eb00a9bc6d315bc79047ad"
 ---
 
-# Serie Los del podio I. Cap 11. Gloria Cuenca
+# Los del Podio I · Cap. 11 · Gloria Cuenca
 
 ## Transcripción
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio II. Cap 12 (último). Ana Teresa Torres"
+titulo: "Los del Podio II · Cap. 12 · Ana Teresa Torres"
 slug: "serie-los-del-podio-ii-cap-12-ultimo-ana-teresa-torres"
 fecha_publicacion: "2023-12-12"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6306
 sha256_transcripcion: "994b75c790f643f81013f4a4efd132d40302ec6273194ca64a281d9cf28fae93"
 ---
 
-# Serie Los del podio II. Cap 12 (último). Ana Teresa Torres
+# Los del Podio II · Cap. 12 · Ana Teresa Torres
 
 ## Transcripción
 

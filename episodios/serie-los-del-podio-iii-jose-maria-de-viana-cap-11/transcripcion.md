@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio III. José María de Viana. Cap 11."
+titulo: "Los del Podio III · Cap. 11 · José María de Viana"
 slug: "serie-los-del-podio-iii-jose-maria-de-viana-cap-11"
 fecha_publicacion: "2024-06-07"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6938
 sha256_transcripcion: "1d6892113e617161fb7a6abcbf13ff962a8b8e68d6fc6f3df834223159e18a99"
 ---
 
-# Serie Los del podio III. José María de Viana. Cap 11.
+# Los del Podio III · Cap. 11 · José María de Viana
 
 ## Transcripción
 

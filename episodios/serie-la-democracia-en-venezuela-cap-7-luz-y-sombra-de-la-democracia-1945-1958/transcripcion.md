@@ -1,5 +1,5 @@
 ---
-titulo: "Serie La Democracia en Venezuela. Cap 7. Luz y sombra de la democracia (1945-1958)"
+titulo: "Serie La democracia en Venezuela. Cap 7. Luz y sombra de la democracia (1945-1958)"
 slug: "serie-la-democracia-en-venezuela-cap-7-luz-y-sombra-de-la-democracia-1945-1958"
 fecha_publicacion: "2023-06-20"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5742
 sha256_transcripcion: "91b466b900b099f99ceda0016e0ac14b43513fe22acb0b05a1c3df41f2fc1c1f"
 ---
 
-# Serie La Democracia en Venezuela. Cap 7. Luz y sombra de la democracia (1945-1958)
+# Serie La democracia en Venezuela. Cap 7. Luz y sombra de la democracia (1945-1958)
 
 ## Transcripción
 

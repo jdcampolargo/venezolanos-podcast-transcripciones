@@ -1,5 +1,5 @@
 ---
-titulo: "Siglo XIX Venezolano. Cap 16 y último."
+titulo: "Siglo XIX venezolano. Cap 16 y último."
 slug: "siglo-xix-venezolano-cap-16-y-ultimo"
 fecha_publicacion: "2019-10-29"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5075
 sha256_transcripcion: "4b25370008878e317d07e2c555efbfa63cbd9664507022048d2563566bd2f5b9"
 ---
 
-# Siglo XIX Venezolano. Cap 16 y último.
+# Siglo XIX venezolano. Cap 16 y último.
 
 ## Transcripción
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Arquitectos Venezolanos. Domínguez, Galia, Ferris y Beckhoff. Cap 4."
+titulo: "Arquitectos venezolanos. Domínguez, Galia, Ferris y Beckhoff. Cap 4."
 slug: "arquitectos-venezolanos-dominguez-galia-ferris-y-beckhoff-cap-4"
 fecha_publicacion: "2019-11-03"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4505
 sha256_transcripcion: "0460d871022e5a30b126d15026f7f7ad51809051a315280fc1a1b23b2607b7cf"
 ---
 
-# Arquitectos Venezolanos. Domínguez, Galia, Ferris y Beckhoff. Cap 4.
+# Arquitectos venezolanos. Domínguez, Galia, Ferris y Beckhoff. Cap 4.
 
 ## Transcripción
 

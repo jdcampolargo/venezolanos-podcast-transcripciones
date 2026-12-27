@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio II. Cap 7. Víctor Guédez."
+titulo: "Los del Podio II · Cap. 7 · Víctor Guédez"
 slug: "serie-los-del-podio-ii-cap-7-victor-guedez"
 fecha_publicacion: "2023-11-09"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6032
 sha256_transcripcion: "f79ee1497bb81d611e4d1ec1f349b37137aed1fd7e3eadf726a5b827177ef952"
 ---
 
-# Serie Los del podio II. Cap 7. Víctor Guédez.
+# Los del Podio II · Cap. 7 · Víctor Guédez
 
 ## Transcripción
 

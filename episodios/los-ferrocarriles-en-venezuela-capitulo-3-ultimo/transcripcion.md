@@ -1,5 +1,5 @@
 ---
-titulo: "Los Ferrocarriles en Venezuela. Capítulo 3 (último)"
+titulo: "Los ferrocarriles en Venezuela. Capítulo 3 (último)"
 slug: "los-ferrocarriles-en-venezuela-capitulo-3-ultimo"
 fecha_publicacion: "2019-10-04"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4897
 sha256_transcripcion: "1bc0473af235d5e902ba33dd910ad1ec5f58248403209752cabbe2c09758dffe"
 ---
 
-# Los Ferrocarriles en Venezuela. Capítulo 3 (último)
+# Los ferrocarriles en Venezuela. Capítulo 3 (último)
 
 ## Transcripción
 

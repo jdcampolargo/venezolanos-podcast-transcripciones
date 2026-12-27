@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Fueras de Serie. Andrés Bello.. Cap 4"
+titulo: "Serie Fueras de Serie. Andrés Bello. Cap 4"
 slug: "serie-fueras-de-serie-andres-bello-cap-4"
 fecha_publicacion: "2024-02-15"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5174
 sha256_transcripcion: "fa6aa6219c420fe7914c129ca5078264715d1f58d02b886d8dc3edf7b7766fb5"
 ---
 
-# Serie Fueras de Serie. Andrés Bello.. Cap 4
+# Serie Fueras de Serie. Andrés Bello. Cap 4
 
 ## Transcripción
 

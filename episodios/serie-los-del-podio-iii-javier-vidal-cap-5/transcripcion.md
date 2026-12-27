@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio III. Javier Vidal. Cap 5."
+titulo: "Los del Podio III · Cap. 5 · Javier Vidal"
 slug: "serie-los-del-podio-iii-javier-vidal-cap-5"
 fecha_publicacion: "2024-05-01"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6525
 sha256_transcripcion: "95c26c671809516265e63e107d71ac19e85ed89406435e576b03a9ade8910384"
 ---
 
-# Serie Los del podio III. Javier Vidal. Cap 5.
+# Los del Podio III · Cap. 5 · Javier Vidal
 
 ## Transcripción
 

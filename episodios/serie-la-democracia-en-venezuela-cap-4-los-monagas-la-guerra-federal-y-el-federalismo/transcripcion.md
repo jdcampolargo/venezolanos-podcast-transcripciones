@@ -1,5 +1,5 @@
 ---
-titulo: "Serie La Democracia en Venezuela. Cap 4. Los Monagas. La Guerra Federal y el Federalismo."
+titulo: "Serie La democracia en Venezuela. Cap 4. Los Monagas. La Guerra Federal y el Federalismo."
 slug: "serie-la-democracia-en-venezuela-cap-4-los-monagas-la-guerra-federal-y-el-federalismo"
 fecha_publicacion: "2023-05-31"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5619
 sha256_transcripcion: "ee6414f40854e5b2b8a1c5d2f475e49f4fadb4acb945b72d7e32fecb95a7a6a7"
 ---
 
-# Serie La Democracia en Venezuela. Cap 4. Los Monagas. La Guerra Federal y el Federalismo.
+# Serie La democracia en Venezuela. Cap 4. Los Monagas. La Guerra Federal y el Federalismo.
 
 ## Transcripción
 

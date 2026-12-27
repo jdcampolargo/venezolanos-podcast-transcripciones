@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del Podio I 4. Nelson Ortiz"
+titulo: "Los del Podio IV · Nelson Ortiz"
 slug: "serie-los-del-podio-i-4-nelson-ortiz"
 fecha_publicacion: "2026-08-30"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6922
 sha256_transcripcion: "e5ddb3a1c90a76ead54ca75f07c28515c043d03d0661d3f7153621c1330bdf3f"
 ---
 
-# Serie Los del Podio I 4. Nelson Ortiz
+# Los del Podio IV · Nelson Ortiz
 
 ## Transcripción
 

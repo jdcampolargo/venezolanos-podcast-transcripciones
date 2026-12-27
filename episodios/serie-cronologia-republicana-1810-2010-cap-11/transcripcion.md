@@ -1,12 +1,12 @@
 ---
-titulo: "Serie Cronología republicana 1810-2010. Cap 11."
+titulo: "Cronología republicana 1810-2010 · Cap. 11"
 slug: "serie-cronologia-republicana-1810-2010-cap-11"
 fecha_publicacion: "2026-05-28"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "Y este capítulo lo comenzamos con el 23 de enero de 1958. Recordemos que en noviembre de 1957 Pérez Jiménez anunció que las elecciones tendrían lugar bajo la…"
-serie: "Cronología republicana 1810-2010."
+serie: "Cronología republicana 1810-2010"
 serie_slug: "cronologia-republicana-1810-2010"
 temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-11"
@@ -16,7 +16,7 @@ palabras: 5068
 sha256_transcripcion: "6f44d17d8f7d73398c118801ea72273786e4f37cb6a420a2df1b04650312fda4"
 ---
 
-# Serie Cronología republicana 1810-2010. Cap 11.
+# Cronología republicana 1810-2010 · Cap. 11
 
 ## Transcripción
 

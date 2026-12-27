@@ -1,5 +1,5 @@
 ---
-titulo: "Médicos Venezolanos. Machado, Pineda, Razetti y Acosta Ortíz. Cap 3"
+titulo: "Médicos venezolanos. Machado, Pineda, Razetti y Acosta Ortíz. Cap 3"
 slug: "medicos-venezolanos-machado-pineda-razetti-y-acosta-ortiz-cap-3"
 fecha_publicacion: "2019-10-23"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4604
 sha256_transcripcion: "55a7439ade16fce5c5ece62b3bf58e36991d0e2317bf8514a1ebfbe640d761a4"
 ---
 
-# Médicos Venezolanos. Machado, Pineda, Razetti y Acosta Ortíz. Cap 3
+# Médicos venezolanos. Machado, Pineda, Razetti y Acosta Ortíz. Cap 3
 
 ## Transcripción
 

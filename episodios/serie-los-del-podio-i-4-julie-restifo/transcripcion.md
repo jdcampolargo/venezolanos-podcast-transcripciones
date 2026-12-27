@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del Podio I 4. Julie Restifo"
+titulo: "Los del Podio IV · Julie Restifo"
 slug: "serie-los-del-podio-i-4-julie-restifo"
 fecha_publicacion: "2026-08-06"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6564
 sha256_transcripcion: "86d20b939a4e9befbf356e12bdc01dbfad3ad30dde771bec960ec0ceeed2a1d4"
 ---
 
-# Serie Los del Podio I 4. Julie Restifo
+# Los del Podio IV · Julie Restifo
 
 ## Transcripción
 

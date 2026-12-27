@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio III. Ivanova Decán Gambús. Cap 4."
+titulo: "Los del Podio III · Cap. 4 · Ivanova Decán Gambús"
 slug: "serie-los-del-podio-iii-ivanova-decan-gambus-cap-4"
 fecha_publicacion: "2024-04-13"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6232
 sha256_transcripcion: "6ef76e5ec18da7b5a4fb6a16512413a4f22ac6b330a19c5131a9c533c1f7b254"
 ---
 
-# Serie Los del podio III. Ivanova Decán Gambús. Cap 4.
+# Los del Podio III · Cap. 4 · Ivanova Decán Gambús
 
 ## Transcripción
 

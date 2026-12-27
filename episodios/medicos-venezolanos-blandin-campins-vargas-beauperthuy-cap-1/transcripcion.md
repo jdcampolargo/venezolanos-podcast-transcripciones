@@ -1,5 +1,5 @@
 ---
-titulo: "Médicos Venezolanos. Blandín, Campíns, Vargas, Beauperthuy. Cap 1"
+titulo: "Médicos venezolanos. Blandín, Campíns, Vargas, Beauperthuy. Cap 1"
 slug: "medicos-venezolanos-blandin-campins-vargas-beauperthuy-cap-1"
 fecha_publicacion: "2019-10-23"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4411
 sha256_transcripcion: "edc00c791927a67076d910e2b5461e11882ca243d87e57a0cd447a3e44a8ec36"
 ---
 
-# Médicos Venezolanos. Blandín, Campíns, Vargas, Beauperthuy. Cap 1
+# Médicos venezolanos. Blandín, Campíns, Vargas, Beauperthuy. Cap 1
 
 ## Transcripción
 

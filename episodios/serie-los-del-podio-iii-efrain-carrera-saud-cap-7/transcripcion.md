@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio III. Efraín Carrera Saud. Cap 7."
+titulo: "Los del Podio III · Cap. 7 · Efraín Carrera Saud"
 slug: "serie-los-del-podio-iii-efrain-carrera-saud-cap-7"
 fecha_publicacion: "2024-05-10"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5369
 sha256_transcripcion: "91792d5b7af87d8cdacc452adcbdc33f032b6589b128fa9b2a47850bf92c4947"
 ---
 
-# Serie Los del podio III. Efraín Carrera Saud. Cap 7.
+# Los del Podio III · Cap. 7 · Efraín Carrera Saud
 
 ## Transcripción
 

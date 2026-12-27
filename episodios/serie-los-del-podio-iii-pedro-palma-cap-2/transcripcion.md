@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio III. Pedro Palma. Cap 2."
+titulo: "Los del Podio III · Cap. 2 · Pedro Palma"
 slug: "serie-los-del-podio-iii-pedro-palma-cap-2"
 fecha_publicacion: "2024-03-28"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6454
 sha256_transcripcion: "462cf6c0b0b5cceb4bc26ab9330bdbe30e30aeafcea354a70e227517ba48bd11"
 ---
 
-# Serie Los del podio III. Pedro Palma. Cap 2.
+# Los del Podio III · Cap. 2 · Pedro Palma
 
 ## Transcripción
 

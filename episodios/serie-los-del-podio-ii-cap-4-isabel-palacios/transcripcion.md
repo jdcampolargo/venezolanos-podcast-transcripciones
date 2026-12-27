@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio II. Cap 4. Isabel Palacios"
+titulo: "Los del Podio II · Cap. 4 · Isabel Palacios"
 slug: "serie-los-del-podio-ii-cap-4-isabel-palacios"
 fecha_publicacion: "2023-10-17"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 8095
 sha256_transcripcion: "9582637f8062174afcc9ecd517d004a83ca0654191aba3aa2c391da089592ee6"
 ---
 
-# Serie Los del podio II. Cap 4. Isabel Palacios
+# Los del Podio II · Cap. 4 · Isabel Palacios
 
 ## Transcripción
 

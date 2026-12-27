@@ -1,5 +1,5 @@
 ---
-titulo: "Serie 2 Presidentes. Rafael Caldera. Cap 2."
+titulo: "Serie 2 presidentes. Rafael Caldera. Cap 2."
 slug: "serie-2-presidentes-rafael-caldera-cap-2"
 fecha_publicacion: "2022-03-29"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5227
 sha256_transcripcion: "7a5b314569d26842867dc583c12761e917b137c80d8031a0744fc06523c2c1f7"
 ---
 
-# Serie 2 Presidentes. Rafael Caldera. Cap 2.
+# Serie 2 presidentes. Rafael Caldera. Cap 2.
 
 ## Transcripción
 

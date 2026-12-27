@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Fueras de Serie. Santos Michelena. Cap 7."
+titulo: "Serie Fueras de Serie. Santos Michelena. Cap 7"
 slug: "serie-fueras-de-serie-santos-michelena-cap-7"
 fecha_publicacion: "2024-03-06"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4575
 sha256_transcripcion: "24d440f004ccde56bd374955b7877b90912f2548842eb3557feabfbd617f9b9e"
 ---
 
-# Serie Fueras de Serie. Santos Michelena. Cap 7.
+# Serie Fueras de Serie. Santos Michelena. Cap 7
 
 ## Transcripción
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio I. Cap 1. Rafael Cadenas"
+titulo: "Los del Podio I · Cap. 1 · Rafael Cadenas"
 slug: "serie-los-del-podio-i-cap-1-rafael-cadenas"
 fecha_publicacion: "2023-01-25"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 3619
 sha256_transcripcion: "9cbc8008fe32f1fdd796e80bbaa475ec03dd0e2d9b8069cfafcbe316fdc56596"
 ---
 
-# Serie Los del podio I. Cap 1. Rafael Cadenas
+# Los del Podio I · Cap. 1 · Rafael Cadenas
 
 ## Transcripción
 

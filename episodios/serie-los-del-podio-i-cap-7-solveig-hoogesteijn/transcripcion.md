@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio I. Cap 7. Solveig Hoogesteijn"
+titulo: "Los del Podio I · Cap. 7 · Solveig Hoogesteijn"
 slug: "serie-los-del-podio-i-cap-7-solveig-hoogesteijn"
 fecha_publicacion: "2023-03-11"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5577
 sha256_transcripcion: "70a96ca938473feabd2c1af6e5258d5e8154af05e6f7b5502a465a72904b4bb3"
 ---
 
-# Serie Los del podio I. Cap 7. Solveig Hoogesteijn
+# Los del Podio I · Cap. 7 · Solveig Hoogesteijn
 
 ## Transcripción
 

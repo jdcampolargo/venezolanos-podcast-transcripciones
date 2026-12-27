@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Economía Venezolana: Una Visión Histórica. Cap 2."
+titulo: "Serie Economía Venezolana: una visión histórica. Cap 2."
 slug: "serie-economia-venezolana-una-vision-historica-cap-2"
 fecha_publicacion: "2022-05-24"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4818
 sha256_transcripcion: "226216c71eb426d3cf885e649a6dc9fbebc35ad50b8617b2c18db760dc7c02d1"
 ---
 
-# Serie Economía Venezolana: Una Visión Histórica. Cap 2.
+# Serie Economía Venezolana: una visión histórica. Cap 2.
 
 ## Transcripción
 

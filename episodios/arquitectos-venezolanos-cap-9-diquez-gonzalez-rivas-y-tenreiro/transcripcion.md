@@ -1,5 +1,5 @@
 ---
-titulo: "Arquitectos Venezolanos. Cap 9. Díquez, González, Rivas y Tenreiro."
+titulo: "Arquitectos venezolanos. Cap 9. Díquez, González, Rivas y Tenreiro."
 slug: "arquitectos-venezolanos-cap-9-diquez-gonzalez-rivas-y-tenreiro"
 fecha_publicacion: "2019-12-12"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4583
 sha256_transcripcion: "8bc64f3d564a043feb48ccb6048c38279d76e6c3b351580cf68eafa7c9b75fb8"
 ---
 
-# Arquitectos Venezolanos. Cap 9. Díquez, González, Rivas y Tenreiro.
+# Arquitectos venezolanos. Cap 9. Díquez, González, Rivas y Tenreiro.
 
 ## Transcripción
 

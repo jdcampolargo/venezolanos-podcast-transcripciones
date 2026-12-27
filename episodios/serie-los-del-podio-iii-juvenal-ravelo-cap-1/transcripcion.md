@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio III. Juvenal Ravelo. Cap 1."
+titulo: "Los del Podio III · Cap. 1 · Juvenal Ravelo"
 slug: "serie-los-del-podio-iii-juvenal-ravelo-cap-1"
 fecha_publicacion: "2024-03-20"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5433
 sha256_transcripcion: "b69504d83d10def2ab122b0552c2e2f8ef93c0608c2f77c1d6b34def8bbde9cb"
 ---
 
-# Serie Los del podio III. Juvenal Ravelo. Cap 1.
+# Los del Podio III · Cap. 1 · Juvenal Ravelo
 
 ## Transcripción
 

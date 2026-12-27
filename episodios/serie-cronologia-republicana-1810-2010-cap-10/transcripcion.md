@@ -1,12 +1,12 @@
 ---
-titulo: "Serie Cronología republicana 1810-2010. Cap 10."
+titulo: "Cronología republicana 1810-2010 · Cap. 10"
 slug: "serie-cronologia-republicana-1810-2010-cap-10"
 fecha_publicacion: "2026-05-28"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "El líder del partido, Caldera, no figuró en la directiva porque entonces era procurador general de la República."
-serie: "Cronología republicana 1810-2010."
+serie: "Cronología republicana 1810-2010"
 serie_slug: "cronologia-republicana-1810-2010"
 temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-10"
@@ -16,7 +16,7 @@ palabras: 5190
 sha256_transcripcion: "7d1bbb15ac3832f4ff5be1c38ec2dadc53ce6870e71978d63e547f16f4327ac3"
 ---
 
-# Serie Cronología republicana 1810-2010. Cap 10.
+# Cronología republicana 1810-2010 · Cap. 10
 
 ## Transcripción
 

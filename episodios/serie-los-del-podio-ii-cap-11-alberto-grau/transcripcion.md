@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio II. Cap 11. Alberto Grau"
+titulo: "Los del Podio II · Cap. 11 · Alberto Grau"
 slug: "serie-los-del-podio-ii-cap-11-alberto-grau"
 fecha_publicacion: "2023-12-05"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4985
 sha256_transcripcion: "430a7b43a5ca57319e0fc9fcc2db7ccc57ca5a8c9f8f6357a91e1df55f02263c"
 ---
 
-# Serie Los del podio II. Cap 11. Alberto Grau
+# Los del Podio II · Cap. 11 · Alberto Grau
 
 ## Transcripción
 

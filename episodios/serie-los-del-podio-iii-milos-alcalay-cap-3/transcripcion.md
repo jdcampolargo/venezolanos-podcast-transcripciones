@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio III. Milos Alcalay. Cap 3."
+titulo: "Los del Podio III · Cap. 3 · Milos Alcalay"
 slug: "serie-los-del-podio-iii-milos-alcalay-cap-3"
 fecha_publicacion: "2024-04-12"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6048
 sha256_transcripcion: "b4f51d2fadab37f44966bfdda2930d4e4cff22e34fa2b0aee2a985faec664d6e"
 ---
 
-# Serie Los del podio III. Milos Alcalay. Cap 3.
+# Los del Podio III · Cap. 3 · Milos Alcalay
 
 ## Transcripción
 

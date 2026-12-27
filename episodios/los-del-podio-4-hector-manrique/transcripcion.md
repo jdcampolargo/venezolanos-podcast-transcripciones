@@ -1,13 +1,13 @@
 ---
-titulo: "Los del podio 4. Héctor Manrique."
+titulo: "Los del Podio IV · Héctor Manrique"
 slug: "los-del-podio-4-hector-manrique"
 fecha_publicacion: "2026-09-29"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "Bienvenidos a Venezolanos, un programa sobre el país y su historia, en esta serie que venimos desarrollando en su cuarta temporada: Los del Podio."
-serie: "Los"
-serie_slug: "los"
+serie: "Serie Los del Podio"
+serie_slug: "serie-los-del-podio"
 temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/los-del-podio-4-hector-manrique"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-del-podio-4--Hctor-Manrique-e3phoco"
@@ -16,7 +16,7 @@ palabras: 6084
 sha256_transcripcion: "e5ae18aabba563a103d7588c3ce0d72f76c04d467b894bac79cfc7726b962e89"
 ---
 
-# Los del podio 4. Héctor Manrique.
+# Los del Podio IV · Héctor Manrique
 
 ## Transcripción
 

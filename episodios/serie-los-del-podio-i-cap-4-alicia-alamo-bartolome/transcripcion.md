@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio I. Cap 4. Alicia Alamo Bartolomé"
+titulo: "Los del Podio I · Cap. 4 · Alicia Alamo Bartolomé"
 slug: "serie-los-del-podio-i-cap-4-alicia-alamo-bartolome"
 fecha_publicacion: "2023-02-14"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 7034
 sha256_transcripcion: "93dbefb4c92306db2b6dceb079eda0b566137d9f72d496de718ba221567a21c0"
 ---
 
-# Serie Los del podio I. Cap 4. Alicia Alamo Bartolomé
+# Los del Podio I · Cap. 4 · Alicia Alamo Bartolomé
 
 ## Transcripción
 

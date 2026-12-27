@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio II. Cap 6. Virginia Betancourt Valverde"
+titulo: "Los del Podio II · Cap. 6 · Virginia Betancourt Valverde"
 slug: "serie-los-del-podio-ii-cap-6-virginia-betancourt-valverde"
 fecha_publicacion: "2023-11-06"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5414
 sha256_transcripcion: "7922da0d846cf7b8eb30df174a77456fa00cb91eeceb485833d26fb22b03f4db"
 ---
 
-# Serie Los del podio II. Cap 6. Virginia Betancourt Valverde
+# Los del Podio II · Cap. 6 · Virginia Betancourt Valverde
 
 ## Transcripción
 

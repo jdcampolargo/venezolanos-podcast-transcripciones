@@ -148,3 +148,32 @@ class SyncIntegrityTests(unittest.TestCase):
         path.write_text(path.read_text().replace(self.digest, "0" * 64))
         with self.assertRaisesRegex(RuntimeError, "sha256_transcripcion"):
             validate_archive(self.root, 1)
+
+    def test_youtube_source_and_editorial_collection(self):
+        self.record["collectionSlug"] = "venezuela-en-perspectiva"
+        url = "https://www.youtube.com/watch?v=abcdefghijk"
+
+        def page(source):
+            return self.page(source).replace(
+                b'"topics": []',
+                json.dumps({"topics": [], "series": "Venezuela en perspectiva",
+                            "video": "abcdefghijk", "link": url}).encode()[1:-1],
+            )
+
+        self.run_sync(page)
+        episode = json.loads((self.root / "datos/archivo.json").read_text())["episodios"][0]
+        self.assertEqual(episode["url_spotify"], "")
+        self.assertEqual(episode["url_youtube"], url)
+        self.assertEqual(episode["serie_slug"], "venezuela-en-perspectiva")
+        md = self.root / "episodios" / self.slug / "transcripcion.md"
+        self.assertIn(f'url_youtube: "{url}"', md.read_text())
+
+    def test_series_index_follows_website_order_on_same_day(self):
+        self.record["collectionPosition"] = 1
+        other = self.source_record("zeta")
+        other["collectionPosition"] = 2
+        self.manifest["counts"]["transcripts"] = 2
+        self.manifest["episodes"].append(other)
+        self.run_sync()
+        index = (self.root / "indice/series.md").read_text()
+        self.assertLess(index.index("/una-historia/"), index.index("/zeta/"))

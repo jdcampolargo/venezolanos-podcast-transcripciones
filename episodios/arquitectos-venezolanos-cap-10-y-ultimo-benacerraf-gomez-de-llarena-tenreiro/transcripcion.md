@@ -1,5 +1,5 @@
 ---
-titulo: "Arquitectos Venezolanos. Cap 10 y último. Benacerraf, Gómez de Llarena, Tenreiro."
+titulo: "Arquitectos venezolanos. Cap 10 y último. Benacerraf, Gómez de Llarena, Tenreiro."
 slug: "arquitectos-venezolanos-cap-10-y-ultimo-benacerraf-gomez-de-llarena-tenreiro"
 fecha_publicacion: "2019-12-12"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5095
 sha256_transcripcion: "2bf57799ed0e2fc1a64f105be23fdc303a92570c622fd2a1401e8340ccdf32fb"
 ---
 
-# Arquitectos Venezolanos. Cap 10 y último. Benacerraf, Gómez de Llarena, Tenreiro.
+# Arquitectos venezolanos. Cap 10 y último. Benacerraf, Gómez de Llarena, Tenreiro.
 
 ## Transcripción
 

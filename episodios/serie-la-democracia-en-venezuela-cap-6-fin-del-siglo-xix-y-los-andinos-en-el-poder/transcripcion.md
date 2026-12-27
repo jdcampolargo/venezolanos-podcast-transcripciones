@@ -1,5 +1,5 @@
 ---
-titulo: "Serie La Democracia en Venezuela. Cap 6. Fin del siglo XIX y los andinos en el poder"
+titulo: "Serie La democracia en Venezuela. Cap 6. Fin del siglo XIX y los andinos en el poder"
 slug: "serie-la-democracia-en-venezuela-cap-6-fin-del-siglo-xix-y-los-andinos-en-el-poder"
 fecha_publicacion: "2023-06-14"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5362
 sha256_transcripcion: "79d6bf3b8e1e2d69bd6d56b5efe07c804e507e39ebbfa730565143e5db7d38a3"
 ---
 
-# Serie La Democracia en Venezuela. Cap 6. Fin del siglo XIX y los andinos en el poder
+# Serie La democracia en Venezuela. Cap 6. Fin del siglo XIX y los andinos en el poder
 
 ## Transcripción
 

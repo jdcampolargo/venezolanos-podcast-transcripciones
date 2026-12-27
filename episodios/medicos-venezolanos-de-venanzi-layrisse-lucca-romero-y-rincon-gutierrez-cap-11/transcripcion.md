@@ -1,5 +1,5 @@
 ---
-titulo: "Médicos Venezolanos. De Venanzi, Layrisse, Lucca Romero y Rincón Gutiérrez. Cap 11."
+titulo: "Médicos venezolanos. De Venanzi, Layrisse, Lucca Romero y Rincón Gutiérrez. Cap 11."
 slug: "medicos-venezolanos-de-venanzi-layrisse-lucca-romero-y-rincon-gutierrez-cap-11"
 fecha_publicacion: "2019-10-29"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4236
 sha256_transcripcion: "1f59454f57b783ec576354a6818bf047cab869bd68679d585fa762d28b87b18d"
 ---
 
-# Médicos Venezolanos. De Venanzi, Layrisse, Lucca Romero y Rincón Gutiérrez. Cap 11.
+# Médicos venezolanos. De Venanzi, Layrisse, Lucca Romero y Rincón Gutiérrez. Cap 11.
 
 ## Transcripción
 

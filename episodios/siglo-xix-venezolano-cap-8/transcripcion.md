@@ -1,5 +1,5 @@
 ---
-titulo: "Siglo XIX Venezolano. Cap 8."
+titulo: "Siglo XIX venezolano. Cap 8."
 slug: "siglo-xix-venezolano-cap-8"
 fecha_publicacion: "2019-10-29"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5155
 sha256_transcripcion: "40ab28094a8e309e740df2441ff2c77a42b6f8965a19a399f0eff3488fb284d5"
 ---
 
-# Siglo XIX Venezolano. Cap 8.
+# Siglo XIX venezolano. Cap 8.
 
 ## Transcripción
 

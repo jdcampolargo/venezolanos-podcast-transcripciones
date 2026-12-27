@@ -5,7 +5,7 @@
   "idioma": "es-VE",
   "sitio": "https://www.venezolanospodcast.com",
   "fuente_indice": "https://www.venezolanospodcast.com/for-ai.json",
-  "cantidad_transcripciones": 389,
+  "cantidad_transcripciones": 396,
   "episodios": [
     {
       "slug": "venezuela-tres-puntos-de-inflexion",
@@ -15,8 +15,8 @@
       "url_canonica": "https://www.venezolanospodcast.com/episodios/venezuela-tres-puntos-de-inflexion",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-tres-puntos-de-inflexin-e3s736l",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/129256085/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485377-44100-2-49f0eeb50e467.m4a",
-      "serie": "Venezuela",
-      "serie_slug": "venezuela",
+      "serie": "Venezuela en perspectiva",
+      "serie_slug": "venezuela-en-perspectiva",
       "temas": [
         {
           "slug": "historia-de-venezuela",
@@ -34,8 +34,8 @@
       "url_canonica": "https://www.venezolanospodcast.com/episodios/venezuela-esencial",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-esencial-e3s73b6",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/129256230/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485548-44100-2-fb9afc3344442.m4a",
-      "serie": "Venezuela",
-      "serie_slug": "venezuela",
+      "serie": "Venezuela en perspectiva",
+      "serie_slug": "venezuela-en-perspectiva",
       "temas": [
         {
           "slug": "historia-de-venezuela",
@@ -47,7 +47,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-4-sergio-dahbar",
-      "titulo": "Serie Los del Podio I 4. Sergio Dahbar",
+      "titulo": "Los del Podio IV · Sergio Dahbar",
       "descripcion": "Y hoy tenemos de invitado a un extraordinario periodista y editor venezolano, Sergio Dahbar. Bienvenido, Sergio. Muchas gracias, me encanta estar aquí.",
       "fecha_publicacion": "2026-11-11",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-4-sergio-dahbar",
@@ -80,8 +80,8 @@
       "url_canonica": "https://www.venezolanospodcast.com/episodios/el-recuerdo-de-venecia",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/El-recuerdo-de-Venecia-e3s73j5",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/129256485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436485878-44100-2-d6cd1462f4d47.m4a",
-      "serie": "El",
-      "serie_slug": "el",
+      "serie": "Venezuela en perspectiva",
+      "serie_slug": "venezuela-en-perspectiva",
       "temas": [
         {
           "slug": "historia-de-venezuela",
@@ -93,14 +93,14 @@
     },
     {
       "slug": "los-del-podio-4-adrian-pujol",
-      "titulo": "Los del podio 4. Adrián Pujol",
+      "titulo": "Los del Podio IV · Adrián Pujol",
       "descripcion": "Claro, claro que sí. Esta es la idea de estas entrevistas. Tú llegaste a Venezuela el 14 de septiembre de 1974 y tenías 24 años.",
       "fecha_publicacion": "2026-10-01",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/los-del-podio-4-adrian-pujol",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-del-podio-4--Adrin-Pujol-e3pltst",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/126596445/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-1%2F433044763-44100-2-3aaebf6cc5f86.m4a",
-      "serie": "Los",
-      "serie_slug": "los",
+      "serie": "Serie Los del Podio",
+      "serie_slug": "serie-los-del-podio",
       "temas": [
         {
           "slug": "historia-de-venezuela",
@@ -120,14 +120,14 @@
     },
     {
       "slug": "los-del-podio-4-vasco-szinetar-gabaldon",
-      "titulo": "Los del podio 4. Vasco Szinetar Gabaldón",
+      "titulo": "Los del Podio IV · Vasco Szinetar Gabaldón",
       "descripcion": "Oye, estoy muy feliz de poder estar en este programa y estar con Rafa, con quien me une una amistad casi desde la adolescencia.",
       "fecha_publicacion": "2026-09-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/los-del-podio-4-vasco-szinetar-gabaldon",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-del-podio-4--Vasco-Szinetar-Gabaldn-e3pho6f",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/126459535/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-29%2F432867312-44100-2-ebe2b692af885.m4a",
-      "serie": "Los",
-      "serie_slug": "los",
+      "serie": "Serie Los del Podio",
+      "serie_slug": "serie-los-del-podio",
       "temas": [
         {
           "slug": "historia-de-venezuela",
@@ -147,14 +147,14 @@
     },
     {
       "slug": "los-del-podio-4-hector-manrique",
-      "titulo": "Los del podio 4. Héctor Manrique.",
+      "titulo": "Los del Podio IV · Héctor Manrique",
       "descripcion": "Bienvenidos a Venezolanos, un programa sobre el país y su historia, en esta serie que venimos desarrollando en su cuarta temporada: Los del Podio.",
       "fecha_publicacion": "2026-09-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/los-del-podio-4-hector-manrique",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-del-podio-4--Hctor-Manrique-e3phoco",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/126459736/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-29%2F432867544-44100-2-8a74a0295c039.m4a",
-      "serie": "Los",
-      "serie_slug": "los",
+      "serie": "Serie Los del Podio",
+      "serie_slug": "serie-los-del-podio",
       "temas": [
         {
           "slug": "historia-de-venezuela",
@@ -174,14 +174,14 @@
     },
     {
       "slug": "los-del-podio-4-elisa-vegas",
-      "titulo": "Los del podio 4. Elisa Vegas",
+      "titulo": "Los del Podio IV · Elisa Vegas",
       "descripcion": "En esta cuarta temporada de la serie Los del Podio, hoy tenemos el gusto de tener entre nosotros a Elisa Vegas, con quien vamos a conversar.",
       "fecha_publicacion": "2026-09-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/los-del-podio-4-elisa-vegas",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-del-podio-4--Elisa-Vegas-e3phnuh",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/126459281/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-29%2F432867001-44100-2-bfb03ef892a75.m4a",
-      "serie": "Los",
-      "serie_slug": "los",
+      "serie": "Serie Los del Podio",
+      "serie_slug": "serie-los-del-podio",
       "temas": [
         {
           "slug": "historia-de-venezuela",
@@ -201,7 +201,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-4-sunil-daryanani",
-      "titulo": "Serie Los del Podio I 4. Sunil Daryanani",
+      "titulo": "Los del Podio IV · Sunil Daryanani",
       "descripcion": "Bienvenidos todos a Venezolanos, un programa sobre el país y su historia, en esta nueva temporada de Los del Podio.",
       "fecha_publicacion": "2026-08-30",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-4-sunil-daryanani",
@@ -228,7 +228,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-4-nelson-ortiz",
-      "titulo": "Serie Los del Podio I 4. Nelson Ortiz",
+      "titulo": "Los del Podio IV · Nelson Ortiz",
       "descripcion": "¿Cómo fue esa llegada, cómo era el mundo al que llegaron tú y tu hermano Arturo? Gracias Rafael por este privilegio que me has brindado de compartir mis…",
       "fecha_publicacion": "2026-08-30",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-4-nelson-ortiz",
@@ -255,7 +255,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-4-bartolome-diaz-sahagun",
-      "titulo": "Serie Los del Podio I 4. Bartolomé Díaz Sahagún",
+      "titulo": "Los del Podio IV · Bartolomé Díaz Sahagún",
       "descripcion": "Hoy vamos a conversar con un músico venezolano muy importante que, además de ser ejecutante de la guitarra clásica, es compositor y director de orquesta.",
       "fecha_publicacion": "2026-08-30",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-4-bartolome-diaz-sahagun",
@@ -282,14 +282,14 @@
     },
     {
       "slug": "serie-los-de-podio-4-carlos-machado-allison",
-      "titulo": "Serie los de podio 4. Carlos Machado Allison",
+      "titulo": "Los del Podio IV · Carlos Machado Allison",
       "descripcion": "Y hoy tenemos el gusto de tener en el estudio al doctor Carlos Machado Allison, individuo de número de la Academia de Ciencias Físicas, Matemáticas y Naturales, y…",
       "fecha_publicacion": "2026-08-30",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-de-podio-4-carlos-machado-allison",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-los-de-podio-4--Carlos-Machado-Allison-e3o3i9q",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/124946170/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-30%2F430833190-44100-2-3ae9abce35dc7.m4a",
-      "serie": "Serie los de podio 4",
-      "serie_slug": "serie-los-de-podio-4",
+      "serie": "Serie Los del Podio",
+      "serie_slug": "serie-los-del-podio",
       "temas": [
         {
           "slug": "historia-de-venezuela",
@@ -298,6 +298,10 @@
         {
           "slug": "deporte-en-venezuela",
           "nombre": "Deporte en Venezuela"
+        },
+        {
+          "slug": "personajes-venezolanos",
+          "nombre": "Personajes venezolanos"
         }
       ],
       "palabras": 5604,
@@ -305,7 +309,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-4-maria-isabel-guinand",
-      "titulo": "Serie Los del Podio I 4. María Isabel Guinand",
+      "titulo": "Los del Podio IV · María Isabel Guinand",
       "descripcion": "Bienvenidos todos a Venezolanos, en esta serie Los del Podio, cuarta temporada. Hoy vamos a conversar con María Isabel Guinand de Patiño.",
       "fecha_publicacion": "2026-08-06",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-4-maria-isabel-guinand",
@@ -332,7 +336,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-4-julie-restifo",
-      "titulo": "Serie Los del Podio I 4. Julie Restifo",
+      "titulo": "Los del Podio IV · Julie Restifo",
       "descripcion": "Bienvenida, Julie Restifo, una gran amiga de hace muchísimos años: 48 años actuando en cine, en televisión y en teatro, sobre todo en teatro.",
       "fecha_publicacion": "2026-08-06",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-4-julie-restifo",
@@ -359,7 +363,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-4-edgardo-mondolfi-gudat",
-      "titulo": "Serie Los del Podio I 4. Edgardo Mondolfi Gudat",
+      "titulo": "Los del Podio IV · Edgardo Mondolfi Gudat",
       "descripcion": "Bienvenidos todos a \"Venezolanos\", un programa sobre el país y su historia. En la continuación de esta serie que venimos desarrollando, titulada \"Los del Podio\"…",
       "fecha_publicacion": "2026-08-06",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-4-edgardo-mondolfi-gudat",
@@ -386,14 +390,14 @@
     },
     {
       "slug": "serie-cronologia-republicana-1810-2010-cap-14-ultimo",
-      "titulo": "Serie cronología republicana 1810-2010. Cap 14 (último)",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 14 (último)",
       "descripcion": "Sin embargo, a nosotros nos tocó vivir eso en el siglo XXI venezolano, del que en este programa vamos a hablar durante diez años, porque la cronología termina en…",
       "fecha_publicacion": "2026-06-13",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-14-ultimo",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-cronologa-republicana-1810-2010--Cap-14-ltimo-e3ko5m6",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/121427078/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-13%2F426072030-44100-2-82c515a144176.m4a",
-      "serie": "Serie cronología republicana 1810",
-      "serie_slug": "serie-cronologia-republicana-1810",
+      "serie": "Cronología republicana 1810-2010",
+      "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
         {
           "slug": "historia-de-venezuela",
@@ -409,13 +413,13 @@
     },
     {
       "slug": "serie-cronologia-republicana-1810-2010-cap-13",
-      "titulo": "Serie Cronología republicana 1810-2010. Cap 13",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 13",
       "descripcion": "Bienvenidos todos al capítulo 13 de esta serie que venimos desarrollando, titulada Cronología republicana 1810-2010.",
       "fecha_publicacion": "2026-06-13",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-13",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-13-e3ko5jg",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/121426992/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-13%2F426071919-44100-2-1542bb4c37f.m4a",
-      "serie": "Cronología republicana 1810-2010.",
+      "serie": "Cronología republicana 1810-2010",
       "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
         {
@@ -432,13 +436,13 @@
     },
     {
       "slug": "serie-cronologia-republicana-1810-2010-cap-12",
-      "titulo": "Serie Cronología republicana 1810-2010. Cap 12.",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 12",
       "descripcion": "Bienvenidos todos a Venezolanos, un programa sobre el país y su historia. En esta serie que venimos haciendo, titulada Cronología Republicana, de 1810 al 2010, en…",
       "fecha_publicacion": "2026-06-13",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-12",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-12-e3ko5g2",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/121426882/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-13%2F426071786-44100-2-749c5723f453e.m4a",
-      "serie": "Cronología republicana 1810-2010.",
+      "serie": "Cronología republicana 1810-2010",
       "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
         {
@@ -455,13 +459,13 @@
     },
     {
       "slug": "serie-cronologia-republicana-1810-2010-cap-11",
-      "titulo": "Serie Cronología republicana 1810-2010. Cap 11.",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 11",
       "descripcion": "Y este capítulo lo comenzamos con el 23 de enero de 1958. Recordemos que en noviembre de 1957 Pérez Jiménez anunció que las elecciones tendrían lugar bajo la…",
       "fecha_publicacion": "2026-05-28",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-11",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-11-e3k0euh",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/120650129/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-28%2F425034322-44100-2-23bc41eae287b.m4a",
-      "serie": "Cronología republicana 1810-2010.",
+      "serie": "Cronología republicana 1810-2010",
       "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
         {
@@ -478,13 +482,13 @@
     },
     {
       "slug": "serie-cronologia-republicana-1810-2010-cap-10",
-      "titulo": "Serie Cronología republicana 1810-2010. Cap 10.",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 10",
       "descripcion": "El líder del partido, Caldera, no figuró en la directiva porque entonces era procurador general de la República.",
       "fecha_publicacion": "2026-05-28",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-10",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-10-e3k0eqt",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/120650013/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-28%2F425034134-44100-2-6bb3124572bdd.m4a",
-      "serie": "Cronología republicana 1810-2010.",
+      "serie": "Cronología republicana 1810-2010",
       "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
         {
@@ -500,14 +504,62 @@
       "sha256_transcripcion": "7d1bbb15ac3832f4ff5be1c38ec2dadc53ce6870e71978d63e547f16f4327ac3"
     },
     {
+      "slug": "serie-cronologia-republicana-cap-8",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 8",
+      "descripcion": "Y estamos en 1914. El 15 de abril, la Caribbean Petroleum descubre el primer campo petrolero de importancia en el país, el pozo Zumaque 1, en Mene Grande, estado…",
+      "fecha_publicacion": "2026-05-19",
+      "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-cap-8",
+      "url_spotify": "",
+      "url_youtube": "https://www.youtube.com/watch?v=8_HqkFEMv8w",
+      "url_audio": "",
+      "serie": "Cronología republicana 1810-2010",
+      "serie_slug": "cronologia-republicana-1810-2010",
+      "temas": [
+        {
+          "slug": "historia-de-venezuela",
+          "nombre": "Historia de Venezuela"
+        },
+        {
+          "slug": "politica-y-democracia-en-venezuela",
+          "nombre": "Política y democracia en Venezuela"
+        }
+      ],
+      "palabras": 5414,
+      "sha256_transcripcion": "7daf8395a9f4014823969114eab54ef37fc100c4a4e574dda95ab2e02e190a51"
+    },
+    {
+      "slug": "serie-cronologia-republicana-1810-2010-cap-9",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 9",
+      "descripcion": "En el capítulo 8 de esta serie, Cronología republicana 1810-2010, terminamos con la enumeración de los aspectos fundamentales del Programa de Febrero de 1936, del…",
+      "fecha_publicacion": "2026-05-19",
+      "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-9",
+      "url_spotify": "",
+      "url_youtube": "https://www.youtube.com/watch?v=MsS1L8UCrCM",
+      "url_audio": "",
+      "serie": "Cronología republicana 1810-2010",
+      "serie_slug": "cronologia-republicana-1810-2010",
+      "temas": [
+        {
+          "slug": "historia-de-venezuela",
+          "nombre": "Historia de Venezuela"
+        },
+        {
+          "slug": "politica-y-democracia-en-venezuela",
+          "nombre": "Política y democracia en Venezuela"
+        }
+      ],
+      "palabras": 4976,
+      "sha256_transcripcion": "31d8d9ee913d9322c44918becf128b65b31cae718965dd5a477872c9174fd7af"
+    },
+    {
       "slug": "serie-cronologia-republicana-1810-2010-cap-7",
-      "titulo": "Serie Cronología republicana 1810-2010. Cap 7.",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 7",
       "descripcion": "En el capítulo 6 comenzamos a ver, en esta cronología histórica republicana que estamos haciendo del año 1810 al 2010, los trabajos de Manuel Antonio Matos cuando…",
       "fecha_publicacion": "2026-05-01",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-7",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-7-e3iop6f",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/119349903/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-1%2F41907df9-b976-6a86-ca02-96221e108e66.mp3",
-      "serie": "Cronología republicana 1810-2010.",
+      "serie": "Cronología republicana 1810-2010",
       "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
         {
@@ -524,13 +576,13 @@
     },
     {
       "slug": "serie-cronologia-republicana-1810-2010-cap-6",
-      "titulo": "Serie Cronología republicana 1810-2010. Cap 6",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 6",
       "descripcion": "Habíamos comenzado en el capítulo quinto de esta serie con lo que podemos llamar la era Guzmán Blanco, que comienza en 1870, con su primera presidencia de las tres…",
       "fecha_publicacion": "2026-05-01",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-6",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-6-e3iop4e",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/119349838/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-1%2Fbaef45e7-2ae6-95d9-4559-8e3359ef5833.mp3",
-      "serie": "Cronología republicana 1810-2010.",
+      "serie": "Cronología republicana 1810-2010",
       "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
         {
@@ -547,13 +599,13 @@
     },
     {
       "slug": "serie-cronologia-republicana-1810-2010-cap-5",
-      "titulo": "Serie Cronología republicana 1810-2010. Cap 5.",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 5",
       "descripcion": "Y el año 1848 se inicia con uno de los hechos más lamentables de nuestra historia republicana.",
       "fecha_publicacion": "2026-04-12",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-5",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-5-e3hq6nm",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/118347958/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-12%2Fafde87cb-338c-2c5c-9100-c21164badea6.mp3",
-      "serie": "Cronología republicana 1810-2010.",
+      "serie": "Cronología republicana 1810-2010",
       "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
         {
@@ -570,13 +622,13 @@
     },
     {
       "slug": "serie-cronologia-republicana-1810-2010-cap-4",
-      "titulo": "Serie Cronología republicana 1810-2010. Cap 4.",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 4",
       "descripcion": "Bienvenidos todos a Venezolanos, un programa sobre el país y su historia. En el tercer capítulo de esta serie, el programa anterior, estuvimos viendo el año 1826 y…",
       "fecha_publicacion": "2026-04-12",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-4",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana-1810-2010--Cap-4-e3hq6m2",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/118347906/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-12%2F4cc66953-5e54-da0b-279e-42aa47a4ece3.mp3",
-      "serie": "Cronología republicana 1810-2010.",
+      "serie": "Cronología republicana 1810-2010",
       "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
         {
@@ -593,14 +645,14 @@
     },
     {
       "slug": "serie-cronologia-republicana-1810-2010-cap-3",
-      "titulo": "Serie Cronología republicana. 1810-2010. Cap 3",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 3",
       "descripcion": "Tercer capítulo de esta nueva serie que venimos desarrollando en Venezolanos, haciendo un recorrido cronológico por la historia de Venezuela, contemplando…",
       "fecha_publicacion": "2026-04-12",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-3",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Cronologa-republicana--1810-2010--Cap-3-e3hq6k0",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/118347840/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-12%2F0673b773-6abf-5f3f-090b-f3129ee291ea.mp3",
-      "serie": "Serie Cronología republicana",
-      "serie_slug": "serie-cronologia-republicana",
+      "serie": "Cronología republicana 1810-2010",
+      "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
         {
           "slug": "historia-de-venezuela",
@@ -616,13 +668,13 @@
     },
     {
       "slug": "cronologia-republicana-1810-2010-cap-2",
-      "titulo": "Cronología republicana 1810-2010. Cap 2.",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 2",
       "descripcion": "Bienvenidos a Venezolanos, en esta serie que estamos haciendo de una cronología histórica del siglo XIX y el siglo XX venezolano.",
       "fecha_publicacion": "2026-03-18",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/cronologia-republicana-1810-2010-cap-2",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Cronologa-republicana-1810-2010--Cap-2-e3gle4d",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/117143117/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-18%2F420314000-44100-2-e5ec7717d287e.m4a",
-      "serie": "Cronología republicana 1810-2010.",
+      "serie": "Cronología republicana 1810-2010",
       "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
         {
@@ -639,13 +691,13 @@
     },
     {
       "slug": "cronologia-republicana-1810-2010-cap-1",
-      "titulo": "Cronología republicana 1810-2010. Cap 1",
+      "titulo": "Cronología republicana 1810-2010 · Cap. 1",
       "descripcion": "Saludos para todos desde Venezolanos, como siempre, y hoy iniciamos una nueva serie: Cronología republicana, donde vamos a ir viendo día a día y año a año los…",
       "fecha_publicacion": "2026-03-18",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/cronologia-republicana-1810-2010-cap-1",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Cronologa-republicana-1810-2010--Cap-1-e3gldvt",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/117142973/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-18%2F420313808-44100-2-3712c7ee19ff.m4a",
-      "serie": "Cronología republicana 1810-2010.",
+      "serie": "Cronología republicana 1810-2010",
       "serie_slug": "cronologia-republicana-1810-2010",
       "temas": [
         {
@@ -941,7 +993,7 @@
       "url_canonica": "https://www.venezolanospodcast.com/episodios/la-cultura-en-venezuela-siglo-xx-cap-3-ultimo",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-cultura-en-Venezuela--Siglo-XX--Cap-3-ltimo-e31326a",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/100812426/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-4%2F397788388-44100-2-a52fc627d42b.m4a",
-      "serie": "La cultura en Venezuela. Siglo XX.",
+      "serie": "La cultura en Venezuela. Siglo XX",
       "serie_slug": "la-cultura-en-venezuela-siglo-xx",
       "temas": [
         {
@@ -964,7 +1016,7 @@
       "url_canonica": "https://www.venezolanospodcast.com/episodios/la-cultura-en-venezuela-siglo-xx-cap-2",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-cultura-en-Venezuela--Siglo-XX--Cap-2-e30i4nd",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/100257965/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-23%2F397083544-44100-2-0ef22e0a57aec.m4a",
-      "serie": "La cultura en Venezuela. Siglo XX.",
+      "serie": "La cultura en Venezuela. Siglo XX",
       "serie_slug": "la-cultura-en-venezuela-siglo-xx",
       "temas": [
         {
@@ -987,7 +1039,7 @@
       "url_canonica": "https://www.venezolanospodcast.com/episodios/la-cultura-en-venezuela-siglo-xx-cap-1",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-cultura-en-Venezuela--Siglo-XX--Cap-1-e30dn0l",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/100112853/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-20%2F396899583-44100-2-e9dc9c5efd2d4.m4a",
-      "serie": "La cultura en Venezuela. Siglo XX.",
+      "serie": "La cultura en Venezuela. Siglo XX",
       "serie_slug": "la-cultura-en-venezuela-siglo-xx",
       "temas": [
         {
@@ -1010,8 +1062,8 @@
       "url_canonica": "https://www.venezolanospodcast.com/episodios/la-radio-en-venezuela-programa-especial",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/La-radio-en-Venezuela--Programa-especial-e2v41pv",
       "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/98747647/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-19%2F395188471-44100-2-6ad0df1684157.m4a",
-      "serie": "La",
-      "serie_slug": "la",
+      "serie": "Venezuela en perspectiva",
+      "serie_slug": "venezuela-en-perspectiva",
       "temas": [
         {
           "slug": "historia-de-venezuela",
@@ -1660,7 +1712,7 @@
     },
     {
       "slug": "serie-los-del-podio-iii-carlos-rasquin-cap-12-ultimo",
-      "titulo": "Serie los del podio III. Carlos Rasquin. Cap 12 (último)",
+      "titulo": "Los del Podio III · Cap. 12 · Carlos Rasquin",
       "descripcion": "Bueno, Los del Podio, tercera temporada de nuestro programa Venezolanos. Hoy tenemos el gusto o el placer de recibir al doctor Carlos Rasquín Montiel, médico…",
       "fecha_publicacion": "2024-06-14",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-carlos-rasquin-cap-12-ultimo",
@@ -1687,7 +1739,7 @@
     },
     {
       "slug": "serie-los-del-podio-iii-jose-maria-de-viana-cap-11",
-      "titulo": "Serie Los del podio III. José María de Viana. Cap 11.",
+      "titulo": "Los del Podio III · Cap. 11 · José María de Viana",
       "descripcion": "Bueno, José María, tú eres hijo de Santos de Viana y de Milagros del Barrio, inmigrantes vascos que llegaron a Venezuela después de la Segunda Guerra Mundial.",
       "fecha_publicacion": "2024-06-07",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-jose-maria-de-viana-cap-11",
@@ -1714,7 +1766,7 @@
     },
     {
       "slug": "serie-los-del-podio-iii-manuel-riber-cap-10",
-      "titulo": "Serie Los del podio III. Manuel Riber. Cap 10.",
+      "titulo": "Los del Podio III · Cap. 10 · Manuel Riber",
       "descripcion": "En Los del Podio, tercera temporada, en nuestro programa Venezolanos, hoy vamos a conversar con el Dr.",
       "fecha_publicacion": "2024-05-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-manuel-riber-cap-10",
@@ -1741,7 +1793,7 @@
     },
     {
       "slug": "serie-los-del-podio-iii-ben-ami-fihman-cap-9",
-      "titulo": "Serie los del podio III. Ben Amí Fihman. Cap 9.",
+      "titulo": "Los del Podio III · Cap. 9 · Ben Amí Fihman",
       "descripcion": "Bien, estamos en el programa Venezolanos, en esta serie Los del Podio 3, y hoy tenemos el gran gusto, el placer de recibir en el estudio a Ben Amí Fihman.",
       "fecha_publicacion": "2024-05-25",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-ben-ami-fihman-cap-9",
@@ -1768,7 +1820,7 @@
     },
     {
       "slug": "serie-los-del-podio-iii-fina-torres-cap-8",
-      "titulo": "Serie los del podio III. Fina Torres. Cap 8.",
+      "titulo": "Los del Podio III · Cap. 8 · Fina Torres",
       "descripcion": "En la tercera temporada de Los del Podio hoy tenemos el gusto, el placer de conversar con Fina Torres, la cineasta venezolana que nació en Caracas en octubre de…",
       "fecha_publicacion": "2024-05-14",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-fina-torres-cap-8",
@@ -1795,7 +1847,7 @@
     },
     {
       "slug": "serie-los-del-podio-iii-efrain-carrera-saud-cap-7",
-      "titulo": "Serie Los del podio III. Efraín Carrera Saud. Cap 7.",
+      "titulo": "Los del Podio III · Cap. 7 · Efraín Carrera Saud",
       "descripcion": "Gracias Rafael, aquí estamos para aclararlo, aclarar muy bien. Como sabes, esta es una entrevista de personalidad; vamos a recorrer tu vida.",
       "fecha_publicacion": "2024-05-10",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-efrain-carrera-saud-cap-7",
@@ -1822,7 +1874,7 @@
     },
     {
       "slug": "serie-los-del-podio-iii-luisa-pernalete-cap-6",
-      "titulo": "Serie Los del podio III. Luisa Pernalete. Cap 6.",
+      "titulo": "Los del Podio III · Cap. 6 · Luisa Pernalete",
       "descripcion": "Venezolanos. Nuestro programa Los del Podio. Querida en Venezuela por todo su trabajo. Bienvenida, Luisa.",
       "fecha_publicacion": "2024-05-01",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-luisa-pernalete-cap-6",
@@ -1849,7 +1901,7 @@
     },
     {
       "slug": "serie-los-del-podio-iii-javier-vidal-cap-5",
-      "titulo": "Serie Los del podio III. Javier Vidal. Cap 5.",
+      "titulo": "Los del Podio III · Cap. 5 · Javier Vidal",
       "descripcion": "Listo, estamos en Venezolanos, en la tercera temporada de Los del Podio, y tenemos hoy un invitado especialísimo: Javier Vidal, encantado de tenerte acá en nuestro…",
       "fecha_publicacion": "2024-05-01",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-javier-vidal-cap-5",
@@ -1876,7 +1928,7 @@
     },
     {
       "slug": "serie-los-del-podio-iii-ivanova-decan-gambus-cap-4",
-      "titulo": "Serie Los del podio III. Ivanova Decán Gambús. Cap 4.",
+      "titulo": "Los del Podio III · Cap. 4 · Ivanova Decán Gambús",
       "descripcion": "Bueno, Ivanova, como tú has visto estas conversaciones, vamos a hacer un recorrido a lo largo de tu vida en las distintas facetas que ha tenido.",
       "fecha_publicacion": "2024-04-13",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-ivanova-decan-gambus-cap-4",
@@ -1903,7 +1955,7 @@
     },
     {
       "slug": "serie-los-del-podio-iii-milos-alcalay-cap-3",
-      "titulo": "Serie Los del podio III. Milos Alcalay. Cap 3.",
+      "titulo": "Los del Podio III · Cap. 3 · Milos Alcalay",
       "descripcion": "Bueno, estamos en Los del Podio, tercera temporada. En esta oportunidad vamos a conversar con un diplomático venezolano de larga trayectoria que nos hace el honor…",
       "fecha_publicacion": "2024-04-12",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-milos-alcalay-cap-3",
@@ -1930,7 +1982,7 @@
     },
     {
       "slug": "serie-los-del-podio-iii-pedro-palma-cap-2",
-      "titulo": "Serie Los del podio III. Pedro Palma. Cap 2.",
+      "titulo": "Los del Podio III · Cap. 2 · Pedro Palma",
       "descripcion": "Pero vamos, Pedro, a hacer un recorrido por tu vida. ¿Cómo es esa casa a la que tú llegas? ¿Cómo está formada, cuántos hermanos hay, dónde vivían?",
       "fecha_publicacion": "2024-03-28",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-pedro-palma-cap-2",
@@ -1957,7 +2009,7 @@
     },
     {
       "slug": "serie-los-del-podio-iii-juvenal-ravelo-cap-1",
-      "titulo": "Serie Los del podio III. Juvenal Ravelo. Cap 1.",
+      "titulo": "Los del Podio III · Cap. 1 · Juvenal Ravelo",
       "descripcion": "En esta tercera temporada tenemos el placer, el gusto de tener en estudio a un extraordinario artista plástico venezolano cuyo nombre es Juvenal Ravelo.",
       "fecha_publicacion": "2024-03-20",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-iii-juvenal-ravelo-cap-1",
@@ -2007,7 +2059,7 @@
     },
     {
       "slug": "serie-fueras-de-serie-santos-michelena-cap-7",
-      "titulo": "Serie Fueras de Serie. Santos Michelena. Cap 7.",
+      "titulo": "Serie Fueras de Serie. Santos Michelena. Cap 7",
       "descripcion": "Bueno, estamos de nuevo en Venezolanos, en esta serie que venimos desarrollando, que se titula Fueras de Serie, y vamos a continuar con la segunda y última parte…",
       "fecha_publicacion": "2024-03-06",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-fueras-de-serie-santos-michelena-cap-7",
@@ -2034,7 +2086,7 @@
     },
     {
       "slug": "serie-fueras-de-serie-santos-michelena-cap-6",
-      "titulo": "Serie Fueras de Serie. Santos Michelena. Cap 6.",
+      "titulo": "Serie Fueras de Serie. Santos Michelena. Cap 6",
       "descripcion": "Estamos en Venezolanos, en esta serie titulada Fueras de Serie, y hoy vamos a hablar de un personaje extraordinario, uno de los grandes civiles venezolanos, muy…",
       "fecha_publicacion": "2024-03-02",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-fueras-de-serie-santos-michelena-cap-6",
@@ -2084,7 +2136,7 @@
     },
     {
       "slug": "serie-fueras-de-serie-andres-bello-cap-4",
-      "titulo": "Serie Fueras de Serie. Andrés Bello.. Cap 4",
+      "titulo": "Serie Fueras de Serie. Andrés Bello. Cap 4",
       "descripcion": "En este Venezolanos vamos a hablar de un compatriota fundamental. Andrés Bello nació en Caracas en 1781 y falleció en Santiago de Chile en 1865.",
       "fecha_publicacion": "2024-02-15",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-fueras-de-serie-andres-bello-cap-4",
@@ -2176,7 +2228,7 @@
     },
     {
       "slug": "serie-los-del-podio-ii-cap-12-ultimo-ana-teresa-torres",
-      "titulo": "Serie Los del podio II. Cap 12 (último). Ana Teresa Torres",
+      "titulo": "Los del Podio II · Cap. 12 · Ana Teresa Torres",
       "descripcion": "Gracias, Rafael, gracias por la invitación. Una caraqueña nacida en la Clínica Córdoba en el año 1945, en la parroquia La Candelaria, hija de Miguel Torres…",
       "fecha_publicacion": "2023-12-12",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-12-ultimo-ana-teresa-torres",
@@ -2203,7 +2255,7 @@
     },
     {
       "slug": "serie-los-del-podio-ii-cap-11-alberto-grau",
-      "titulo": "Serie Los del podio II. Cap 11. Alberto Grau",
+      "titulo": "Los del Podio II · Cap. 11 · Alberto Grau",
       "descripcion": "Dolcet, nacido en Vic, Barcelona, el 7 de noviembre de 1937, estamos hablando de un gran compositor, pedagogo y prácticamente fundador del movimiento coral…",
       "fecha_publicacion": "2023-12-05",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-11-alberto-grau",
@@ -2230,7 +2282,7 @@
     },
     {
       "slug": "serie-los-del-podio-ii-cap-10-leopoldo-baptista",
-      "titulo": "Serie Los del podio II. Cap 10. Leopoldo Baptista",
+      "titulo": "Los del Podio II · Cap. 10 · Leopoldo Baptista",
       "descripcion": "Bienvenido, Leopoldo. Muchísimas gracias, Rafael, por esta invitación. Bueno, gracias a ti por venir, vamos a recorrer tu vida.",
       "fecha_publicacion": "2023-12-04",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-10-leopoldo-baptista",
@@ -2257,7 +2309,7 @@
     },
     {
       "slug": "serie-los-del-podio-ii-cap-9-marco-negron",
-      "titulo": "Serie Los del podio II. Cap 9. Marco Negrón",
+      "titulo": "Los del Podio II · Cap. 9 · Marco Negrón",
       "descripcion": "Bien, en un nuevo programa de Venezolanos, en esta serie que venimos haciendo titulada Los del podio, hoy tenemos el honor y el gusto de conversar con Marco Negrón.",
       "fecha_publicacion": "2023-11-21",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-9-marco-negron",
@@ -2284,7 +2336,7 @@
     },
     {
       "slug": "serie-los-del-podio-ii-cap-8-maria-guinand",
-      "titulo": "Serie Los del podio II. Cap 8. María Guinand",
+      "titulo": "Los del Podio II · Cap. 8 · María Guinand",
       "descripcion": "Bien, nuestro programa Venezolanos, en esta serie Los del podio, segunda temporada, hoy tiene el lujo, el placer, el honor de contar con María Guinand en el estudio.",
       "fecha_publicacion": "2023-11-16",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-8-maria-guinand",
@@ -2311,7 +2363,7 @@
     },
     {
       "slug": "serie-los-del-podio-ii-cap-7-victor-guedez",
-      "titulo": "Serie Los del podio II. Cap 7. Víctor Guédez.",
+      "titulo": "Los del Podio II · Cap. 7 · Víctor Guédez",
       "descripcion": "Un venezolano excepcional que se ha desarrollado en varias áreas del conocimiento, del arte y la intelectualidad.",
       "fecha_publicacion": "2023-11-09",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-7-victor-guedez",
@@ -2338,7 +2390,7 @@
     },
     {
       "slug": "serie-los-del-podio-ii-cap-6-virginia-betancourt-valverde",
-      "titulo": "Serie Los del podio II. Cap 6. Virginia Betancourt Valverde",
+      "titulo": "Los del Podio II · Cap. 6 · Virginia Betancourt Valverde",
       "descripcion": "Virginia, te saludamos. Gracias, yo también estoy contenta de estar contigo. Muchas gracias, Virginia, hija de Rómulo Betancourt Bello y de Carmen Valverde, una…",
       "fecha_publicacion": "2023-11-06",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-6-virginia-betancourt-valverde",
@@ -2365,7 +2417,7 @@
     },
     {
       "slug": "serie-los-del-podio-ii-cap-5-rodolfo-izaguirre",
-      "titulo": "Serie Los del podio II. Cap 5. Rodolfo Izaguirre",
+      "titulo": "Los del Podio II · Cap. 5 · Rodolfo Izaguirre",
       "descripcion": "Bueno, aquí estamos en Los del Podio, segunda temporada, en casa de Rodolfo Izaguirre, qué alegría y qué honor.",
       "fecha_publicacion": "2023-10-25",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-5-rodolfo-izaguirre",
@@ -2392,7 +2444,7 @@
     },
     {
       "slug": "serie-los-del-podio-ii-cap-4-isabel-palacios",
-      "titulo": "Serie Los del podio II. Cap 4. Isabel Palacios",
+      "titulo": "Los del Podio II · Cap. 4 · Isabel Palacios",
       "descripcion": "Los del Podio, segunda temporada. Hoy tenemos el gusto, el honor de contar con Isabel Palacios en el estudio. Te saludamos Isabel, un gusto que estés aquí.",
       "fecha_publicacion": "2023-10-17",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-4-isabel-palacios",
@@ -2419,7 +2471,7 @@
     },
     {
       "slug": "serie-los-del-podio-ii-cap-3-arnoldo-jose-gabaldon",
-      "titulo": "Serie Los del podio II. Cap 3. Arnoldo José Gabaldón",
+      "titulo": "Los del Podio II · Cap. 3 · Arnoldo José Gabaldón",
       "descripcion": "Estamos en Venezolanos en esta segunda temporada de la serie Los del Podio y tenemos el honor y el gusto de tener en la cabina a Arnoldo José Gabaldón Berti…",
       "fecha_publicacion": "2023-10-17",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-3-arnoldo-jose-gabaldon",
@@ -2446,7 +2498,7 @@
     },
     {
       "slug": "serie-los-del-podio-ii-cap-2-elisa-lerner",
-      "titulo": "Serie Los del podio II. Cap 2. Elisa Lerner",
+      "titulo": "Los del Podio II · Cap. 2 · Elisa Lerner",
       "descripcion": "Bueno, hoy tenemos el gusto en Venezolanos, en esta serie Los del podio, segunda temporada, de entrevistar, de conversar con una de las grandes escritoras…",
       "fecha_publicacion": "2023-10-05",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-2-elisa-lerner",
@@ -2473,7 +2525,7 @@
     },
     {
       "slug": "serie-los-del-podio-ii-cap-1-laureano-marquez",
-      "titulo": "Serie Los del podio II. Cap 1. Laureano Márquez",
+      "titulo": "Los del Podio II · Cap. 1 · Laureano Márquez",
       "descripcion": "Bueno, hoy comenzamos una nueva serie, Los del podio II, nada menos que con nuestro amigo, nuestro admiradísimo amigo Laureano Márquez.",
       "fecha_publicacion": "2023-09-28",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-ii-cap-1-laureano-marquez",
@@ -2500,7 +2552,7 @@
     },
     {
       "slug": "serie-la-democracia-en-venezuela-cap-10-ultimo-gobierna-la-izquierda-1999-2023",
-      "titulo": "Serie La Democracia en Venezuela. Cap 10 (último). Gobierna la izquierda (1999-2023).",
+      "titulo": "Serie La democracia en Venezuela. Cap 10 (último). Gobierna la izquierda (1999-2023).",
       "descripcion": "En este nuestro último capítulo sobre la democracia en Venezuela comenzamos con el proceso consultivo para la convocatoria de una Asamblea Nacional Constituyente.",
       "fecha_publicacion": "2023-07-10",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-10-ultimo-gobierna-la-izquierda-1999-2023",
@@ -2523,7 +2575,7 @@
     },
     {
       "slug": "serie-la-democracia-en-venezuela-cap-9-el-bipartidismo-la-antipolitica-la-descentralizacion-1974-1998",
-      "titulo": "Serie La Democracia en Venezuela. Cap 9. El bipartidismo, la antipolítica, la descentralización (1974-1998)",
+      "titulo": "Serie La democracia en Venezuela. Cap 9. El bipartidismo, la antipolítica, la descentralización (1974-1998)",
       "descripcion": "Veníamos hablando de cómo se fue conformando un sistema bipartidista, que va a tener una vigencia electoral de 20 años entre 1973 y las elecciones de 1993, donde…",
       "fecha_publicacion": "2023-07-04",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-9-el-bipartidismo-la-antipolitica-la-descentralizacion-1974-1998",
@@ -2546,7 +2598,7 @@
     },
     {
       "slug": "serie-la-democracia-en-venezuela-cap-8-el-pacto-de-puntofijo-y-cuatro-gobiernos-democraticos-1958-1979",
-      "titulo": "Serie La Democracia en Venezuela. Cap 8. El Pacto de Puntofijo y cuatro gobiernos democráticos (1958-1979)",
+      "titulo": "Serie La democracia en Venezuela. Cap 8. El Pacto de Puntofijo y cuatro gobiernos democráticos (1958-1979)",
       "descripcion": "¡Un saludo para todos! Este es nuestro capítulo número ocho de esta serie que venimos desarrollando, La democracia en Venezuela.",
       "fecha_publicacion": "2023-06-30",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-8-el-pacto-de-puntofijo-y-cuatro-gobiernos-democraticos-1958-1979",
@@ -2569,7 +2621,7 @@
     },
     {
       "slug": "serie-la-democracia-en-venezuela-cap-7-luz-y-sombra-de-la-democracia-1945-1958",
-      "titulo": "Serie La Democracia en Venezuela. Cap 7. Luz y sombra de la democracia (1945-1958)",
+      "titulo": "Serie La democracia en Venezuela. Cap 7. Luz y sombra de la democracia (1945-1958)",
       "descripcion": "Les habla Rafael Arráiz Lucca y estamos en el séptimo capítulo de esta serie que venimos haciendo sobre la democracia venezolana.",
       "fecha_publicacion": "2023-06-20",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-7-luz-y-sombra-de-la-democracia-1945-1958",
@@ -2592,7 +2644,7 @@
     },
     {
       "slug": "serie-la-democracia-en-venezuela-cap-6-fin-del-siglo-xix-y-los-andinos-en-el-poder",
-      "titulo": "Serie La Democracia en Venezuela. Cap 6. Fin del siglo XIX y los andinos en el poder",
+      "titulo": "Serie La democracia en Venezuela. Cap 6. Fin del siglo XIX y los andinos en el poder",
       "descripcion": "Por supuesto, con muchos matices en cuanto a lo que significa la democracia en los cuatro gobiernos, tanto de Cipriano Castro como de Juan Vicente Gómez, de…",
       "fecha_publicacion": "2023-06-14",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-6-fin-del-siglo-xix-y-los-andinos-en-el-poder",
@@ -2615,7 +2667,7 @@
     },
     {
       "slug": "serie-la-democracia-en-venezuela-cap-5-guzman-blanco-avances-y-retrocesos",
-      "titulo": "Serie La Democracia en Venezuela. Cap 5. Guzmán Blanco: avances y retrocesos.",
+      "titulo": "Serie La democracia en Venezuela. Cap 5. Guzmán Blanco: avances y retrocesos.",
       "descripcion": "En este quinto capítulo de esta serie que venimos desarrollando, La democracia en Venezuela, vamos a hablar de los años de gran influencia de Antonio Guzmán Blanco.",
       "fecha_publicacion": "2023-06-05",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-5-guzman-blanco-avances-y-retrocesos",
@@ -2638,7 +2690,7 @@
     },
     {
       "slug": "serie-la-democracia-en-venezuela-cap-4-los-monagas-la-guerra-federal-y-el-federalismo",
-      "titulo": "Serie La Democracia en Venezuela. Cap 4. Los Monagas. La Guerra Federal y el Federalismo.",
+      "titulo": "Serie La democracia en Venezuela. Cap 4. Los Monagas. La Guerra Federal y el Federalismo.",
       "descripcion": "Este es el cuarto capítulo de esta serie que venimos haciendo sobre la democracia en Venezuela y vamos a hablar, en particular, de la Guerra Federal.",
       "fecha_publicacion": "2023-05-31",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-4-los-monagas-la-guerra-federal-y-el-federalismo",
@@ -2661,7 +2713,7 @@
     },
     {
       "slug": "serie-la-democracia-en-venezuela-cap-3-el-proyecto-liberal-de-los-conservadores",
-      "titulo": "Serie La Democracia en Venezuela. Cap 3. El proyecto liberal de los conservadores.",
+      "titulo": "Serie La democracia en Venezuela. Cap 3. El proyecto liberal de los conservadores.",
       "descripcion": "En este tercer capítulo de la democracia en Venezuela, vamos a abordar esta etapa tan interesante entre 1830 y 1847, cuando se adelanta lo que pudiéramos llamar el…",
       "fecha_publicacion": "2023-05-25",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-3-el-proyecto-liberal-de-los-conservadores",
@@ -2684,7 +2736,7 @@
     },
     {
       "slug": "serie-la-democracia-en-venezuela-cap-2-el-centralismo-bolivariano-y-la-republica-de-colombia",
-      "titulo": "Serie La Democracia en Venezuela. Cap 2. El centralismo bolivariano y la República de Colombia",
+      "titulo": "Serie La democracia en Venezuela. Cap 2. El centralismo bolivariano y la República de Colombia",
       "descripcion": "En este segundo capítulo de La democracia en Venezuela, un proyecto inconcluso, vamos a hablar del centralismo bolivariano y la Constitución de 1819.",
       "fecha_publicacion": "2023-05-15",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-2-el-centralismo-bolivariano-y-la-republica-de-colombia",
@@ -2707,7 +2759,7 @@
     },
     {
       "slug": "serie-la-democracia-en-venezuela-cap-1",
-      "titulo": "Serie La Democracia en Venezuela. Cap 1.",
+      "titulo": "Serie La democracia en Venezuela. Cap 1.",
       "descripcion": "¿Acaso hubo democracia en Venezuela en los tiempos coloniales? Hoy comenzaremos por allí para preguntarnos y respondernos esto que acabo de decir.",
       "fecha_publicacion": "2023-05-10",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-la-democracia-en-venezuela-cap-1",
@@ -2730,7 +2782,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-14-y-ultimo-alberto-barrera-tyszka",
-      "titulo": "Serie Los del podio I. Cap 14 (y último) Alberto Barrera Tyszka.",
+      "titulo": "Los del Podio I · Cap. 14 · Alberto Barrera Tyszka",
       "descripcion": "Venezolanos. Un escritor y un guionista, y vamos a recorrer con Alberto las partes esenciales de su vida y, sobre todo, lo esencial del trabajo u obra.",
       "fecha_publicacion": "2023-05-03",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-14-y-ultimo-alberto-barrera-tyszka",
@@ -2757,7 +2809,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-13-klaus-jaffe-carbonell",
-      "titulo": "Serie Los del podio I. Cap 13. Klaus Jaffe Carbonell",
+      "titulo": "Los del Podio I · Cap. 13 · Klaus Jaffe Carbonell",
       "descripcion": "¿Cómo llega a Venezuela y a qué se dedicaba? Rolf Jaffé llega justo antes de comenzar la Segunda Guerra Mundial.",
       "fecha_publicacion": "2023-04-22",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-13-klaus-jaffe-carbonell",
@@ -2784,7 +2836,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-12-antonio-costante",
-      "titulo": "Serie Los del podio I. Cap 12. Antonio Costante",
+      "titulo": "Los del Podio I · Cap. 12 · Antonio Costante",
       "descripcion": "Nació en Puerto Ciudad Bolívar, Italia, el 10 de diciembre de 1937 y llegó a Venezuela en la década de los años 50, siendo algo más que un adolescente.",
       "fecha_publicacion": "2023-04-17",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-12-antonio-costante",
@@ -2811,7 +2863,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-11-gloria-cuenca",
-      "titulo": "Serie Los del podio I. Cap 11. Gloria Cuenca",
+      "titulo": "Los del Podio I · Cap. 11 · Gloria Cuenca",
       "descripcion": "Hispanoamérica merecedora de medallas. Así estás en Caracas en el año cuarenta, viuda de Adolfo Herrera, un periodista muy querido en Venezuela.",
       "fecha_publicacion": "2023-04-03",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-11-gloria-cuenca",
@@ -2838,7 +2890,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-10-charles-brewer-carias",
-      "titulo": "Serie Los del podio I. Cap 10. Charles Brewer-Carías",
+      "titulo": "Los del Podio I · Cap. 10 · Charles Brewer-Carías",
       "descripcion": "Aventurero venezolano en nuestra historia, porque a lo que él se ha dedicado muy pocas personas en Venezuela se han dedicado, que es a la exploración con criterios…",
       "fecha_publicacion": "2023-03-28",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-10-charles-brewer-carias",
@@ -2865,7 +2917,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-9-maria-teresa-parima",
-      "titulo": "Serie Los del podio I. Cap 9. María Teresa Parima",
+      "titulo": "Los del Podio I · Cap. 9 · María Teresa Parima",
       "descripcion": "Venezolanos. En El Podio hoy, que nos ha hecho el honor de venir a esta entrevista, me refiero a María Teresa Parima.",
       "fecha_publicacion": "2023-03-22",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-9-maria-teresa-parima",
@@ -2892,7 +2944,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-8-tomas-straka",
-      "titulo": "Serie Los del podio I. Cap 8. Tomás Straka",
+      "titulo": "Los del Podio I · Cap. 8 · Tomás Straka",
       "descripcion": "Venezolano, Germán González Oropeza de la Universidad Católica Andrés Bello y allí dirige el doctorado en Historia.",
       "fecha_publicacion": "2023-03-15",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-8-tomas-straka",
@@ -2919,7 +2971,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-7-solveig-hoogesteijn",
-      "titulo": "Serie Los del podio I. Cap 7. Solveig Hoogesteijn",
+      "titulo": "Los del Podio I · Cap. 7 · Solveig Hoogesteijn",
       "descripcion": "Venezolana en Suecia, en agosto de 1946, y radicada en Venezuela desde muy niña. Es una de las mujeres que más logros ha recibido en la historia del cine…",
       "fecha_publicacion": "2023-03-11",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-7-solveig-hoogesteijn",
@@ -2946,7 +2998,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-6-jimmy-alcock",
-      "titulo": "Serie Los del podio I. Cap 6. Jimmy Alcock",
+      "titulo": "Los del Podio I · Cap. 6 · Jimmy Alcock",
       "descripcion": "Jimmy Alcock Pérez Matos. Y Jimmy, comencemos por el principio. ¿Cómo fue esa infancia tuya?",
       "fecha_publicacion": "2023-03-02",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-6-jimmy-alcock",
@@ -2973,7 +3025,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-5-carlos-oteyza",
-      "titulo": "Serie Los del podio I. Cap 5. Carlos Oteyza",
+      "titulo": "Los del Podio I · Cap. 5 · Carlos Oteyza",
       "descripcion": "Venezolano en plena producción cinematográfica. Y vamos a recorrer su vida y su filmografía.",
       "fecha_publicacion": "2023-02-25",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-5-carlos-oteyza",
@@ -3000,7 +3052,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-4-alicia-alamo-bartolome",
-      "titulo": "Serie Los del podio I. Cap 4. Alicia Alamo Bartolomé",
+      "titulo": "Los del Podio I · Cap. 4 · Alicia Alamo Bartolomé",
       "descripcion": "Aquí vamos a conversar con Alicia, recorriendo algunas etapas de su vida porque en una vida tan larga es imposible cubrirlas todas.",
       "fecha_publicacion": "2023-02-14",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-4-alicia-alamo-bartolome",
@@ -3027,7 +3079,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-3-benjamin-scharifker",
-      "titulo": "Serie Los del Podio I. Cap 3. Benjamín Scharifker",
+      "titulo": "Los del Podio I · Cap. 3 · Benjamín Scharifker",
       "descripcion": "Estos apellidos son, entiendo, de Ucrania, de una región de Ucrania. ¿Fueron sus abuelos los que emigraron a América o fueron sus padres?",
       "fecha_publicacion": "2023-02-07",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-3-benjamin-scharifker",
@@ -3058,7 +3110,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-2-gioconda-cunto-de-san-blas",
-      "titulo": "Serie Los del podio I. Cap 2. Gioconda Cunto de San Blas.",
+      "titulo": "Los del Podio I · Cap. 2 · Gioconda Cunto de San Blas",
       "descripcion": "Me refiero a la doctora Gioconda Cunto de San Blas, bienvenida doctora Cunto de San Blas, un gusto saludarla, gracias igualmente.",
       "fecha_publicacion": "2023-01-30",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-2-gioconda-cunto-de-san-blas",
@@ -3085,7 +3137,7 @@
     },
     {
       "slug": "serie-los-del-podio-i-cap-1-rafael-cadenas",
-      "titulo": "Serie Los del podio I. Cap 1. Rafael Cadenas",
+      "titulo": "Los del Podio I · Cap. 1 · Rafael Cadenas",
       "descripcion": "Rafael, muchísimas gracias por aceptar esta conversación para nuestro programa Venezolanos. Esta serie se titula Los del Podio y es un honor comenzarla contigo.",
       "fecha_publicacion": "2023-01-25",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-los-del-podio-i-cap-1-rafael-cadenas",
@@ -3405,6 +3457,41 @@
       "sha256_transcripcion": "9c63aaaf520fbff39dc476c465b57a08130a3c372c14d59bdaa2125f21850fff"
     },
     {
+      "slug": "serie-la-electricidad-de-caracas-cap-2",
+      "titulo": "Serie La Electricidad de Caracas. Cap 2",
+      "descripcion": "En esta serie que venimos realizando sobre la historia de La Electricidad de Caracas, este es nuestro segundo capítulo.",
+      "fecha_publicacion": "2022-06-20",
+      "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-la-electricidad-de-caracas-cap-2",
+      "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-La-Electricidad-de-Caracas--Cap-2-e1k7e0b",
+      "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/53769675/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fefcb9f4%2F53769675%2Fb7a62ddfbeed3836d3de45519b0f1682.m4a",
+      "serie": "Serie La Electricidad de Caracas",
+      "serie_slug": "serie-la-electricidad-de-caracas",
+      "temas": [
+        {
+          "slug": "historia-de-venezuela",
+          "nombre": "Historia de Venezuela"
+        },
+        {
+          "slug": "petroleo-y-energia-en-venezuela",
+          "nombre": "Petróleo y energía en Venezuela"
+        },
+        {
+          "slug": "historia-de-caracas",
+          "nombre": "Historia de Caracas"
+        },
+        {
+          "slug": "economia-en-venezuela",
+          "nombre": "Economía en Venezuela"
+        },
+        {
+          "slug": "arquitectura-e-infraestructura-en-venezuela",
+          "nombre": "Arquitectura e infraestructura en Venezuela"
+        }
+      ],
+      "palabras": 5367,
+      "sha256_transcripcion": "8f42e2549d437aee19b51e606b1cee5f3af49d54fa1d4b3018e3c5c97a3973ce"
+    },
+    {
       "slug": "serie-la-electricidad-de-caracas-cap-1",
       "titulo": "Serie La Electricidad de Caracas. Cap 1.",
       "descripcion": "La Electricidad de Caracas es una clásica empresa de servicios públicos, específicamente dedicada a la producción, distribución y comercialización de energía…",
@@ -3441,7 +3528,7 @@
     },
     {
       "slug": "serie-economia-venezolana-una-vision-historica-cap-4-ultimo",
-      "titulo": "Serie Economía Venezolana: Una Visión Histórica. Cap 4 (último)",
+      "titulo": "Serie Economía Venezolana: una visión histórica. Cap 4 (último)",
       "descripcion": "¡Bien! En este cuarto y último capítulo de la serie Economía Venezolana: una visión histórica vamos a comenzar revisando el financiamiento del desarrollo…",
       "fecha_publicacion": "2022-06-07",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-economia-venezolana-una-vision-historica-cap-4-ultimo",
@@ -3464,7 +3551,7 @@
     },
     {
       "slug": "serie-economia-venezolana-una-vision-historica-cap-3",
-      "titulo": "Serie Economía Venezolana: Una Visión Histórica. Cap 3.",
+      "titulo": "Serie Economía Venezolana: una visión histórica. Cap 3.",
       "descripcion": "La etapa comprendida entre 1914 y 1921-1922, cuando las petroleras Shell, Standard Oil y Gulf inician operaciones en el país.",
       "fecha_publicacion": "2022-06-02",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-economia-venezolana-una-vision-historica-cap-3",
@@ -3487,7 +3574,7 @@
     },
     {
       "slug": "serie-economia-venezolana-una-vision-historica-cap-2",
-      "titulo": "Serie Economía Venezolana: Una Visión Histórica. Cap 2.",
+      "titulo": "Serie Economía Venezolana: una visión histórica. Cap 2.",
       "descripcion": "Bien, entonces en este segundo capítulo de la historia económica venezolana, o la economía venezolana: una visión histórica, como hemos llamado a esta serie, vamos…",
       "fecha_publicacion": "2022-05-24",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-economia-venezolana-una-vision-historica-cap-2",
@@ -3510,7 +3597,7 @@
     },
     {
       "slug": "serie-economia-venezolana-una-vision-historica-cap-1",
-      "titulo": "Serie Economía Venezolana: Una Visión Histórica. Cap 1.",
+      "titulo": "Serie Economía Venezolana: una visión histórica. Cap 1.",
       "descripcion": "Desde aquel momento en que Cristóbal Colón se detuvo en el delta del Orinoco en 1498 y hasta nuestros días vamos a hacer un panorama, un vistazo, una visión global.",
       "fecha_publicacion": "2022-05-17",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-economia-venezolana-una-vision-historica-cap-1",
@@ -3602,7 +3689,7 @@
     },
     {
       "slug": "serie-2-presidentes-carlos-andres-perez-cap-2",
-      "titulo": "Serie 2 Presidentes. Carlos Andrés Pérez. Cap 2.",
+      "titulo": "Serie 2 presidentes. Carlos Andrés Pérez. Cap 2.",
       "descripcion": "No obstante, lo cierto es que Pérez había afirmado durante su campaña que no acudiría ante el Fondo Monetario Internacional, mientras el diseño del paquete…",
       "fecha_publicacion": "2022-04-17",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-2-presidentes-carlos-andres-perez-cap-2",
@@ -3629,7 +3716,7 @@
     },
     {
       "slug": "serie-2-presidentes-carlos-andres-perez-cap-1",
-      "titulo": "Serie 2 Presidentes. Carlos Andrés Pérez. Cap 1.",
+      "titulo": "Serie 2 presidentes. Carlos Andrés Pérez. Cap 1.",
       "descripcion": "Recordemos que durante ese período la Acción Democrática fue ilegalizada. Carlos Andrés Pérez vivió en el exilio, en su mayor parte en Costa Rica.",
       "fecha_publicacion": "2022-04-05",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-2-presidentes-carlos-andres-perez-cap-1",
@@ -3656,7 +3743,7 @@
     },
     {
       "slug": "serie-2-presidentes-rafael-caldera-cap-2",
-      "titulo": "Serie 2 Presidentes. Rafael Caldera. Cap 2.",
+      "titulo": "Serie 2 presidentes. Rafael Caldera. Cap 2.",
       "descripcion": "Y en este programa, el capítulo 2 y último sobre Caldera. La próxima semana comenzaremos los dos capítulos dedicados a Carlos Andrés Pérez, su vida y su obra…",
       "fecha_publicacion": "2022-03-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-2-presidentes-rafael-caldera-cap-2",
@@ -3683,7 +3770,7 @@
     },
     {
       "slug": "serie-2-presidentes-rafael-caldera-cap-1",
-      "titulo": "Serie 2 Presidentes. Rafael Caldera. Cap 1.",
+      "titulo": "Serie 2 presidentes. Rafael Caldera. Cap 1.",
       "descripcion": "Rafael Arráiz Lucca. Cada uno para un total de cuatro en esta serie de dos presidentes. Comencemos entonces con Rafael Caldera.",
       "fecha_publicacion": "2022-03-23",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-2-presidentes-rafael-caldera-cap-1",
@@ -4342,6 +4429,29 @@
       ],
       "palabras": 6256,
       "sha256_transcripcion": "0093875f95ebfc480b76e9fdeb606125cb07a15e517dd56a1ce9dfd68e4f9d83"
+    },
+    {
+      "slug": "serie-militares-carlos-soublette",
+      "titulo": "Serie Militares. Carlos Soublette",
+      "descripcion": "Como vemos, Soublette es un apellido del País Vasco francés. De tal modo que en Carlos Soublette desemboca una larga tradición de la élite caraqueña y un…",
+      "fecha_publicacion": "2021-06-09",
+      "url_canonica": "https://www.venezolanospodcast.com/episodios/serie-militares-carlos-soublette",
+      "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-Militares--Carlos-Soublette-e12g293",
+      "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/35178211/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-06-09%2Fd631302e311280c18150fe602f23d2c9.m4a",
+      "serie": "Serie Militares",
+      "serie_slug": "serie-militares",
+      "temas": [
+        {
+          "slug": "historia-de-venezuela",
+          "nombre": "Historia de Venezuela"
+        },
+        {
+          "slug": "politica-y-democracia-en-venezuela",
+          "nombre": "Política y democracia en Venezuela"
+        }
+      ],
+      "palabras": 6546,
+      "sha256_transcripcion": "c8c5633c3b5da35f75b25364c1594bfb83b9a1f4db2da1470461f34b4485f291"
     },
     {
       "slug": "serie-militares-jose-antonio-anzoategui",
@@ -5064,7 +5174,7 @@
     },
     {
       "slug": "arquitectos-venezolanos-cap-9-diquez-gonzalez-rivas-y-tenreiro",
-      "titulo": "Arquitectos Venezolanos. Cap 9. Díquez, González, Rivas y Tenreiro.",
+      "titulo": "Arquitectos venezolanos. Cap 9. Díquez, González, Rivas y Tenreiro.",
       "descripcion": "Rafael Arráiz Lucca. Un programa de ocho entregas: la vida y obra de un buen conjunto de arquitectos venezolanos.",
       "fecha_publicacion": "2019-12-12",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-cap-9-diquez-gonzalez-rivas-y-tenreiro",
@@ -5091,7 +5201,7 @@
     },
     {
       "slug": "arquitectos-venezolanos-cap-8-alcock-borges-pimentel",
-      "titulo": "Arquitectos Venezolanos. Cap 8. Alcock, Borges, Pimentel.",
+      "titulo": "Arquitectos venezolanos. Cap 8. Alcock, Borges, Pimentel.",
       "descripcion": "Ha sido profesor en la Universidad Central y en la Universidad Simón Bolívar, tanto de diseño arquitectónico como de arquitectura paisajista.",
       "fecha_publicacion": "2019-12-12",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-cap-8-alcock-borges-pimentel",
@@ -5118,7 +5228,7 @@
     },
     {
       "slug": "arquitectos-venezolanos-cap-10-y-ultimo-benacerraf-gomez-de-llarena-tenreiro",
-      "titulo": "Arquitectos Venezolanos. Cap 10 y último. Benacerraf, Gómez de Llarena, Tenreiro.",
+      "titulo": "Arquitectos venezolanos. Cap 10 y último. Benacerraf, Gómez de Llarena, Tenreiro.",
       "descripcion": "Bueno, pero ¿por qué estamos hablando al final, si el programa es cronológico, de alguien que nació en 1924?",
       "fecha_publicacion": "2019-12-12",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-cap-10-y-ultimo-benacerraf-gomez-de-llarena-tenreiro",
@@ -5172,7 +5282,7 @@
     },
     {
       "slug": "arquitectos-venezolanos-volante-sanabria-pietri-cap-5",
-      "titulo": "Arquitectos Venezolanos. Volante, Sanabria, Pietri. Cap 5.",
+      "titulo": "Arquitectos venezolanos. Volante, Sanabria, Pietri. Cap 5.",
       "descripcion": "Este es el quinto programa de esta serie que venimos haciendo y hoy comenzamos con un arquitecto venezolano de origen argentino.",
       "fecha_publicacion": "2019-11-04",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-volante-sanabria-pietri-cap-5",
@@ -5198,8 +5308,35 @@
       "sha256_transcripcion": "2c74b0698165bc27c51eeb7ffa23dbd397132be0041d2e175841a2597e9b3b4d"
     },
     {
+      "slug": "arquitectos-venezolanos-gasparini-vegas-vivas-cap-6",
+      "titulo": "Arquitectos venezolanos. Gasparini, Vegas, Vivas. Cap 6.",
+      "descripcion": "Hoy comenzaremos con Graciano Gasparini, un venezolano que nació en Italia, en Gorizia, el 31 de julio de 1924, y llegó a Venezuela en 1948.",
+      "fecha_publicacion": "2019-11-04",
+      "url_canonica": "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-gasparini-vegas-vivas-cap-6",
+      "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arquitectos-venezolanos--Gasparini--Vegas--Vivas--Cap-6-e8ot5a",
+      "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/8204906/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-28%2F67fdfe8fd73bcda988a58e523bcbb328.m4a",
+      "serie": "Arquitectos Venezolanos",
+      "serie_slug": "arquitectos-venezolanos",
+      "temas": [
+        {
+          "slug": "historia-de-venezuela",
+          "nombre": "Historia de Venezuela"
+        },
+        {
+          "slug": "arquitectura-e-infraestructura-en-venezuela",
+          "nombre": "Arquitectura e infraestructura en Venezuela"
+        },
+        {
+          "slug": "personajes-venezolanos",
+          "nombre": "Personajes venezolanos"
+        }
+      ],
+      "palabras": 5510,
+      "sha256_transcripcion": "5113449ca53c492c0b6f5152f6bac69cf84b60945cd3e6a0bb2cb75aed9e2767"
+    },
+    {
       "slug": "arquitectos-venezolanos-dominguez-galia-ferris-y-beckhoff-cap-4",
-      "titulo": "Arquitectos Venezolanos. Domínguez, Galia, Ferris y Beckhoff. Cap 4.",
+      "titulo": "Arquitectos venezolanos. Domínguez, Galia, Ferris y Beckhoff. Cap 4.",
       "descripcion": "Domínguez fue ingeniero, arquitecto y doctor en Ciencias Físicas y Matemáticas. También se desempeñó en la docencia, fue profesor universitario.",
       "fecha_publicacion": "2019-11-03",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-dominguez-galia-ferris-y-beckhoff-cap-4",
@@ -5226,8 +5363,8 @@
     },
     {
       "slug": "arquitectos-venezolanos-malaussena-chataing-wallis-y-mujica-millan-cap-2",
-      "titulo": "Arquitectos Venezolanos. Malaussena, Chataing, Wallis y Mujica Millán. Cap 2.",
-      "descripcion": "Y en este programa, en este segundo programa vamos a comenzar con Antonio Malaussena Lebrero.",
+      "titulo": "Arquitectos venezolanos. Malaussena, Chataing, Wallis y Mujica Millán. Cap 2.",
+      "descripcion": "Y en este programa, en este segundo programa vamos a comenzar con Antonio Malaussena Levrero.",
       "fecha_publicacion": "2019-10-30",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-malaussena-chataing-wallis-y-mujica-millan-cap-2",
       "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Arquitectos-venezolanos--Malaussena--Chataing--Wallis-y-Mujica-Milln--Cap-2-e8e848",
@@ -5253,7 +5390,7 @@
     },
     {
       "slug": "arquitectos-venezolanos-lutowski-meneses-urdaneta-y-hurtado-manrique-cap-1",
-      "titulo": "Arquitectos Venezolanos. Lutowski, Meneses, Urdaneta y Hurtado Manrique. Cap 1",
+      "titulo": "Arquitectos venezolanos. Lutowski, Meneses, Urdaneta y Hurtado Manrique. Cap 1",
       "descripcion": "Rafael Arráiz Lucca narra Hispanoamérica, Iglesia católica, hasta llegar a los arquitectos contemporáneos y la arquitectura en Venezuela, como se sabe, es una…",
       "fecha_publicacion": "2019-10-30",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-lutowski-meneses-urdaneta-y-hurtado-manrique-cap-1",
@@ -5280,7 +5417,7 @@
     },
     {
       "slug": "arquitectos-venezolanos-guinand-villanueva-malaussena-cap-3",
-      "titulo": "Arquitectos Venezolanos. Guinand, Villanueva, Malaussena. Cap 3",
+      "titulo": "Arquitectos venezolanos. Guinand, Villanueva, Malaussena. Cap 3",
       "descripcion": "Vamos a hablar ahora de Carlos Raúl Villanueva. Digamos que lo que vamos a basarlo en la biografía del profesor Juan José Pérez Rancel recogida en la Biblioteca…",
       "fecha_publicacion": "2019-10-30",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/arquitectos-venezolanos-guinand-villanueva-malaussena-cap-3",
@@ -5307,7 +5444,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-9",
-      "titulo": "Siglo XIX Venezolano. Cap 9.",
+      "titulo": "Siglo XIX venezolano. Cap 9.",
       "descripcion": "Y empiezan muchos problemas para el Libertador. Esos problemas se pueden resumir en un párrafo de una carta que le manda Santander a Bolívar el 6 de julio de 1826.",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-9",
@@ -5330,7 +5467,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-8",
-      "titulo": "Siglo XIX Venezolano. Cap 8.",
+      "titulo": "Siglo XIX venezolano. Cap 8.",
       "descripcion": "Comienza por el hecho de que Bolívar le ordena a Páez avanzar desde Apure hacia el centro.",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-8",
@@ -5353,7 +5490,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-7",
-      "titulo": "Siglo XIX Venezolano. Cap 7",
+      "titulo": "Siglo XIX venezolano. Cap 7",
       "descripcion": "Vamos a comenzar por recordar que el proyecto de traer soldados profesionales se lo plantea Simón Bolívar a Luis López Méndez por carta, el 5 de enero de 1817, y…",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-7",
@@ -5376,7 +5513,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-6",
-      "titulo": "Siglo XIX Venezolano. Cap 6.",
+      "titulo": "Siglo XIX venezolano. Cap 6.",
       "descripcion": "Voy a referirles este hecho extraño. El teniente coronel Páez, entonces teniente coronel en 1816, viene de ganar las batallas de Mantecal y El Yagual y su…",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-6",
@@ -5399,7 +5536,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-5",
-      "titulo": "Siglo XIX Venezolano. Cap 5.",
+      "titulo": "Siglo XIX venezolano. Cap 5.",
       "descripcion": "José Tomás Boves en La Puerta, el 15 de junio de 1814. Y ese día, a la medianoche, Bolívar escribe un parte de guerra y en él se puede leer lo siguiente: \"De…",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-5",
@@ -5422,7 +5559,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-4",
-      "titulo": "Siglo XIX Venezolano. Cap 4.",
+      "titulo": "Siglo XIX venezolano. Cap 4.",
       "descripcion": "Ese texto se conoce históricamente como el Manifiesto de Cartagena. Antes del Manifiesto de Cartagena, Bolívar le ha enviado al Congreso de la Nueva Granada, en…",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-4",
@@ -5445,7 +5582,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-3",
-      "titulo": "Siglo XIX Venezolano. Cap 3",
+      "titulo": "Siglo XIX venezolano. Cap 3",
       "descripcion": "En el programa anterior quedamos en el acta del 5 de julio de 1811, revisamos todo ese proceso y hoy vamos a comenzar con una reacción inmediata por parte de los…",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-3",
@@ -5468,7 +5605,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-2",
-      "titulo": "Siglo XIX Venezolano. Cap 2",
+      "titulo": "Siglo XIX venezolano. Cap 2",
       "descripcion": "Y llegan noticias de esa Junta de Sevilla a Caracas, ¿verdad? Entonces los criollos que forman la élite caraqueña forman, a semejanza de la Junta de Sevilla, una…",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-2",
@@ -5491,7 +5628,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-16-y-ultimo",
-      "titulo": "Siglo XIX Venezolano. Cap 16 y último.",
+      "titulo": "Siglo XIX venezolano. Cap 16 y último.",
       "descripcion": "Me refiero a la Guayana inglesa y a Colombia. Y el gobierno de Andueza responsabilizó a Guzmán Blanco de la usurpación inglesa de la Guayana y lo sometió al…",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-16-y-ultimo",
@@ -5514,7 +5651,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-15",
-      "titulo": "Siglo XIX Venezolano. Cap 15",
+      "titulo": "Siglo XIX venezolano. Cap 15",
       "descripcion": "Iglesia católica, como el septenio. Y quedamos en revisar la Constitución de 1874, que fue la primera que él promovió durante su égida.",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-15",
@@ -5537,7 +5674,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-14",
-      "titulo": "Siglo XIX Venezolano. Cap 14.",
+      "titulo": "Siglo XIX venezolano. Cap 14.",
       "descripcion": "Rafael Arráiz Lucca. Ecos posteriores a la firma del Tratado de Coche, cuando se llega al fin de la Guerra Federal mediante un Tratado de Paz, producto de unas…",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-14",
@@ -5560,7 +5697,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-13",
-      "titulo": "Siglo XIX Venezolano. Cap 13.",
+      "titulo": "Siglo XIX venezolano. Cap 13.",
       "descripcion": "Vimos que esa convención lo designa de manera interina a Julián Castro hasta tanto se realizasen las elecciones pautadas, y esa convención estableció que Manuel…",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-13",
@@ -5583,7 +5720,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-12",
-      "titulo": "Siglo XIX Venezolano. Cap 12.",
+      "titulo": "Siglo XIX venezolano. Cap 12.",
       "descripcion": "El período de Páez y el Partido Conservador se extendió demasiado, llevando las expectativas del gobierno por parte del Partido Liberal hasta la desesperación.",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-12",
@@ -5602,7 +5739,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-11",
-      "titulo": "Siglo XIX Venezolano. Cap 11.",
+      "titulo": "Siglo XIX venezolano. Cap 11.",
       "descripcion": "Rafael Arráiz Lucca. Venezuela: José María Vargas y todo lo que ocurrió allí. Referimos el golpe de Estado que padeció.",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-11",
@@ -5621,7 +5758,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-10",
-      "titulo": "Siglo XIX Venezolano. Cap 10.",
+      "titulo": "Siglo XIX venezolano. Cap 10.",
       "descripcion": "Como sabemos, sobre los últimos días del Libertador se ha escrito abundantemente. Solo podemos agregar que el deterioro de su salud fue paulatino y vinculado con…",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-10",
@@ -5644,7 +5781,7 @@
     },
     {
       "slug": "siglo-xix-venezolano-cap-1",
-      "titulo": "Siglo XIX Venezolano. Cap 1",
+      "titulo": "Siglo XIX venezolano. Cap 1",
       "descripcion": "Rafael Arráiz Lucca. Venezolanos, pero por supuesto haremos menciones a su historia económica, cultural, social, etcétera.",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/siglo-xix-venezolano-cap-1",
@@ -5694,7 +5831,7 @@
     },
     {
       "slug": "medicos-venezolanos-de-venanzi-layrisse-lucca-romero-y-rincon-gutierrez-cap-11",
-      "titulo": "Médicos Venezolanos. De Venanzi, Layrisse, Lucca Romero y Rincón Gutiérrez. Cap 11.",
+      "titulo": "Médicos venezolanos. De Venanzi, Layrisse, Lucca Romero y Rincón Gutiérrez. Cap 11.",
       "descripcion": "Estamos hablando de un gran investigador científico, de un profesor universitario y uno de los más estimados rectores que ha tenido la Universidad Central de…",
       "fecha_publicacion": "2019-10-29",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-de-venanzi-layrisse-lucca-romero-y-rincon-gutierrez-cap-11",
@@ -5721,7 +5858,7 @@
     },
     {
       "slug": "medicos-venezolanos-imber-mendez-castellanos-beaujon-granier-cap-10",
-      "titulo": "Médicos Venezolanos. Ímber, Méndez Castellanos, Beaujon, Granier. Cap 10",
+      "titulo": "Médicos venezolanos. Ímber, Méndez Castellanos, Beaujon, Granier. Cap 10",
       "descripcion": "Donde Lía Ímber logra graduarse de médico en la Universidad Central de Venezuela, y es la primera mujer en obtener ese título con la tesis doctoral \"Ensayo de…",
       "fecha_publicacion": "2019-10-28",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-imber-mendez-castellanos-beaujon-granier-cap-10",
@@ -5748,7 +5885,7 @@
     },
     {
       "slug": "medicos-venezolanos-lauria-pifano-y-convit-cap-9",
-      "titulo": "Médicos Venezolanos. Lauría, Pifano y Convit. Cap 9",
+      "titulo": "Médicos venezolanos. Lauría, Pifano y Convit. Cap 9",
       "descripcion": "Y dice Briseño que dirigió numerosas tesis médicas, muchísimos aspirantes a titularse como médico.",
       "fecha_publicacion": "2019-10-25",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-lauria-pifano-y-convit-cap-9",
@@ -5775,7 +5912,7 @@
     },
     {
       "slug": "medicos-venezolanos-tejera-guevara-aguerrevere-torrealba-malec-de-petkoff-y-vegas-cap-6",
-      "titulo": "Médicos Venezolanos. Tejera Guevara, Aguerrevere, Torrealba, Malec de Petkoff y Vegas. Cap 6.",
+      "titulo": "Médicos venezolanos. Tejera Guevara, Aguerrevere, Torrealba, Malec de Petkoff y Vegas. Cap 6.",
       "descripcion": "Un hombre de vida muy larga, estamos hablando de 91 años. Quienes lo conocimos los recordamos con su proverbial barba, eso se llama una pera, no era una barba…",
       "fecha_publicacion": "2019-10-24",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-tejera-guevara-aguerrevere-torrealba-malec-de-petkoff-y-vegas-cap-6",
@@ -5802,7 +5939,7 @@
     },
     {
       "slug": "medicos-venezolanos-pi-suner-bello-luciani-izquierdo-y-pereira-alvarez-cap-5",
-      "titulo": "Médicos Venezolanos. Pi Suñer, Bello, Luciani, Izquierdo y Pereira Álvarez. Cap 5",
+      "titulo": "Médicos venezolanos. Pi Suñer, Bello, Luciani, Izquierdo y Pereira Álvarez. Cap 5",
       "descripcion": "Buena parte de sus investigaciones ocurrieron aquí, buena parte de sus trabajos escritos fueron escritos aquí y de sus libros publicados también fueron muchos…",
       "fecha_publicacion": "2019-10-24",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-pi-suner-bello-luciani-izquierdo-y-pereira-alvarez-cap-5",
@@ -5829,7 +5966,7 @@
     },
     {
       "slug": "medicos-venezolanos-oropeza-conde-jahn-perez-carreno-gabaldon-y-archila-cap-8",
-      "titulo": "Médicos Venezolanos. Oropeza, Conde Jahn, Pérez Carreño, Gabaldón y Archila. Cap 8.",
+      "titulo": "Médicos venezolanos. Oropeza, Conde Jahn, Pérez Carreño, Gabaldón y Archila. Cap 8.",
       "descripcion": "Además, fue un investigador y un docente y, por supuesto, un médico pediatra en ejercicio de muchos años.",
       "fecha_publicacion": "2019-10-24",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-oropeza-conde-jahn-perez-carreno-gabaldon-y-archila-cap-8",
@@ -5856,7 +5993,7 @@
     },
     {
       "slug": "medicos-venezolanos-gonzalez-rincones-machado-castillo-baldo-soules-y-pulido-mendez-cap-7",
-      "titulo": "Médicos Venezolanos. González Rincones, Machado, Castillo, Baldó Soulés y Pulido Méndez. Cap 7",
+      "titulo": "Médicos venezolanos. González Rincones, Machado, Castillo, Baldó Soulés y Pulido Méndez. Cap 7",
       "descripcion": "¿Por qué estamos hablando del doctor González Rincones en este programa? ¿Cuáles son sus aportes a la medicina?",
       "fecha_publicacion": "2019-10-24",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-gonzalez-rincones-machado-castillo-baldo-soules-y-pulido-mendez-cap-7",
@@ -5883,7 +6020,7 @@
     },
     {
       "slug": "medicos-venezolanos-villavicencio-hernandez-risquez-y-dominici-cap-2",
-      "titulo": "Médicos Venezolanos. Villavicencio, Hernández, Rísquez y Dominici. Cap 2",
+      "titulo": "Médicos venezolanos. Villavicencio, Hernández, Rísquez y Dominici. Cap 2",
       "descripcion": "Se gradúa de médico en 1860, cuando tiene 22 años, y se gradúa de farmacia en paralelo, en 1858, de modo que tuvo las dos titulaciones.",
       "fecha_publicacion": "2019-10-23",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-villavicencio-hernandez-risquez-y-dominici-cap-2",
@@ -5910,7 +6047,7 @@
     },
     {
       "slug": "medicos-venezolanos-maldonado-herrera-vegastoro-rodriguez-rivero-y-rangel-cap-4",
-      "titulo": "Médicos Venezolanos. Maldonado, Herrera Vegas,Toro, Rodríguez Rivero y Rangel. Cap 4",
+      "titulo": "Médicos venezolanos. Maldonado, Herrera Vegas,Toro, Rodríguez Rivero y Rangel. Cap 4",
       "descripcion": "En esta serie que venimos haciendo, este es el primer caso de un médico venezolano que va a especializarse allá en otorrinolaringología, una de las palabras más…",
       "fecha_publicacion": "2019-10-23",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-maldonado-herrera-vegastoro-rodriguez-rivero-y-rangel-cap-4",
@@ -5937,7 +6074,7 @@
     },
     {
       "slug": "medicos-venezolanos-machado-pineda-razetti-y-acosta-ortiz-cap-3",
-      "titulo": "Médicos Venezolanos. Machado, Pineda, Razetti y Acosta Ortíz. Cap 3",
+      "titulo": "Médicos venezolanos. Machado, Pineda, Razetti y Acosta Ortíz. Cap 3",
       "descripcion": "Del médico que vamos a hablar ahora es también verdaderamente una eminencia médica, me estoy refiriendo al barquisimetano Antonio María Pineda que nació en 1850 y…",
       "fecha_publicacion": "2019-10-23",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-machado-pineda-razetti-y-acosta-ortiz-cap-3",
@@ -5964,7 +6101,7 @@
     },
     {
       "slug": "medicos-venezolanos-blandin-campins-vargas-beauperthuy-cap-1",
-      "titulo": "Médicos Venezolanos. Blandín, Campíns, Vargas, Beauperthuy. Cap 1",
+      "titulo": "Médicos venezolanos. Blandín, Campíns, Vargas, Beauperthuy. Cap 1",
       "descripcion": "El acento está en los aportes que ellos hayan tenido a la medicina venezolana y, en algunos casos, a la medicina mundial.",
       "fecha_publicacion": "2019-10-23",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/medicos-venezolanos-blandin-campins-vargas-beauperthuy-cap-1",
@@ -6106,7 +6243,7 @@
     },
     {
       "slug": "historia-del-hipismo-en-venezuela-cap-1",
-      "titulo": "Historia del Hipismo en Venezuela. Cap 1",
+      "titulo": "Historia del hipismo en Venezuela. Cap 1",
       "descripcion": "En otro momento, ya más cerca de nuestro tiempo, dice la historiadora Anne-Charlish que las actuales carreras de caballos provienen de la Inglaterra del siglo XI…",
       "fecha_publicacion": "2019-10-22",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/historia-del-hipismo-en-venezuela-cap-1",
@@ -6547,7 +6684,7 @@
     },
     {
       "slug": "la-energia-electrica-en-venezuela-cap-3-y-ultimo",
-      "titulo": "La Energía Eléctrica en Venezuela. Cap 3 y último",
+      "titulo": "La energía eléctrica en Venezuela. Cap 3 y último",
       "descripcion": "En 1950, según los censos oficiales, era de 693.896 habitantes y en 1961, 11 años apenas después, era 1.336.464 habitantes.",
       "fecha_publicacion": "2019-10-19",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/la-energia-electrica-en-venezuela-cap-3-y-ultimo",
@@ -6574,7 +6711,7 @@
     },
     {
       "slug": "la-energia-electrica-en-venezuela-cap-2",
-      "titulo": "La Energía Eléctrica en Venezuela. Cap 2",
+      "titulo": "La energía eléctrica en Venezuela. Cap 2",
       "descripcion": "Bien dicho esto, volvamos a nuestra historia de la energía en Venezuela. En el programa anterior estuvimos viendo cómo Ricardo Zuloaga, fundador de la Electricidad…",
       "fecha_publicacion": "2019-10-19",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/la-energia-electrica-en-venezuela-cap-2",
@@ -6601,7 +6738,7 @@
     },
     {
       "slug": "la-energia-electrica-en-venezuela-cap-1",
-      "titulo": "La Energía Eléctrica en Venezuela. Cap 1",
+      "titulo": "La energía eléctrica en Venezuela. Cap 1",
       "descripcion": "De modo que vamos a dibujar un panorama del desarrollo de la energía en Venezuela desde sus inicios y hasta nuestros días.",
       "fecha_publicacion": "2019-10-19",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/la-energia-electrica-en-venezuela-cap-1",
@@ -6775,6 +6912,29 @@
       ],
       "palabras": 5354,
       "sha256_transcripcion": "2af06d7598f75ed1d384aa289435ff8aa7930119116ec7f2705a3c48c68e60a3"
+    },
+    {
+      "slug": "colombia-y-venezuela-cap-4",
+      "titulo": "Colombia y Venezuela. Cap 4",
+      "descripcion": "Vamos a comenzar por un libro ya prácticamente un clásico, que es el libro Colombia, una nación a pesar de sí misma, del profesor David Bushnell.",
+      "fecha_publicacion": "2019-10-19",
+      "url_canonica": "https://www.venezolanospodcast.com/episodios/colombia-y-venezuela-cap-4",
+      "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Colombia-y-Venezuela--Cap-4-e7s1gk",
+      "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/7259092/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F285c4ff6b1aed3ea0aa57772678ea4c0.m4a",
+      "serie": "Colombia y Venezuela",
+      "serie_slug": "colombia-y-venezuela",
+      "temas": [
+        {
+          "slug": "historia-de-venezuela",
+          "nombre": "Historia de Venezuela"
+        },
+        {
+          "slug": "venezuela-e-hispanoamerica",
+          "nombre": "Venezuela e Hispanoamérica"
+        }
+      ],
+      "palabras": 5265,
+      "sha256_transcripcion": "10d73a6d85930a18ef3b8d311ab43d0b31cf5dfefb12a50e899720fef389e50d"
     },
     {
       "slug": "colombia-y-venezuela-cap-3",
@@ -7720,7 +7880,7 @@
     },
     {
       "slug": "el-petroleo-en-venezuela-cap-15",
-      "titulo": "El Petróleo en Venezuela. Cap 15",
+      "titulo": "El petróleo en Venezuela. Cap 15",
       "descripcion": "Rafael Arráiz Lucca. Venezuela. Después de las elecciones presidenciales del 5 de diciembre de 1993, Caldera va a asumir en los primeros meses de 1994 y va a…",
       "fecha_publicacion": "2019-10-14",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venezuela-cap-15",
@@ -7999,7 +8159,7 @@
     },
     {
       "slug": "el-petroleo-en-venezuela-cap-1",
-      "titulo": "El Petróleo en Venezuela. Cap 1",
+      "titulo": "El petróleo en Venezuela. Cap 1",
       "descripcion": "Es decir, esta no es una historia técnica del petróleo y no es una historia exclusivamente política o jurídica o económica, o social o cultural, sino todas esas…",
       "fecha_publicacion": "2019-10-13",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/el-petroleo-en-venezuela-cap-1",
@@ -8516,6 +8676,25 @@
       ],
       "palabras": 5102,
       "sha256_transcripcion": "ee7c8b8024189cfe080199b4542aaccf3157e43f18b4afcfcd66f695f145d351"
+    },
+    {
+      "slug": "venezuela-1498-1728-conquista-y-urbanizacion-cap-6",
+      "titulo": "Venezuela: 1498-1728. Conquista y Urbanización. Cap 6",
+      "descripcion": "Les habla Rafael Arráiz Lucca y esto es \"Venezolanos\", un programa sobre el país y su historia. Hoy vamos a dedicarnos a diversos temas.",
+      "fecha_publicacion": "2019-10-11",
+      "url_canonica": "https://www.venezolanospodcast.com/episodios/venezuela-1498-1728-conquista-y-urbanizacion-cap-6",
+      "url_spotify": "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Venezuela-1498-1728--Conquista-y-Urbanizacin--Cap-6-e6mvll",
+      "url_audio": "https://anchor.fm/s/efcb9f4/podcast/play/6044789/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-9-11%2F27771297-44100-2-24f27ffd1b1d2.mp3",
+      "serie": "Venezuela: 1498-1728. Conquista y Urbanización",
+      "serie_slug": "venezuela-1498-1728-conquista-y-urbanizacion",
+      "temas": [
+        {
+          "slug": "historia-de-venezuela",
+          "nombre": "Historia de Venezuela"
+        }
+      ],
+      "palabras": 5433,
+      "sha256_transcripcion": "534c51fb635cfa4c323e32c2d461cb58ff91ab2ba411f2d74f493004efab695d"
     },
     {
       "slug": "venezuela-1498-1728-conquista-y-urbanizacion-cap-5",
@@ -9300,7 +9479,7 @@
     },
     {
       "slug": "los-ferrocarriles-en-venezuela-capitulo-3-ultimo",
-      "titulo": "Los Ferrocarriles en Venezuela. Capítulo 3 (último)",
+      "titulo": "Los ferrocarriles en Venezuela. Capítulo 3 (último)",
       "descripcion": "De modo que esa es la que se escoge; todavía no hay una fábrica de cemento en Venezuela para cuando esto se instituye y tampoco se está utilizando el asfalto.",
       "fecha_publicacion": "2019-10-04",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/los-ferrocarriles-en-venezuela-capitulo-3-ultimo",
@@ -9331,7 +9510,7 @@
     },
     {
       "slug": "los-ferrocarriles-en-venezuela-capitulo-2",
-      "titulo": "Los Ferrocarriles en Venezuela. Capítulo 2",
+      "titulo": "Los ferrocarriles en Venezuela. Capítulo 2",
       "descripcion": "Para que esas vías férreas fuesen rentables, sobre todo si la República de Venezuela no tenía los recursos para construirlas, y tampoco tenía la tecnología…",
       "fecha_publicacion": "2019-10-04",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/los-ferrocarriles-en-venezuela-capitulo-2",
@@ -9362,7 +9541,7 @@
     },
     {
       "slug": "los-ferrocarriles-en-venezuela-capitulo-1",
-      "titulo": "Los Ferrocarriles en Venezuela. Capítulo 1",
+      "titulo": "Los ferrocarriles en Venezuela. Capítulo 1",
       "descripcion": "Comenzaremos hoy con los ferrocarriles. Recordamos un hecho central en la historia de los ferrocarriles en el mundo y se trata de la primera línea comercial que se…",
       "fecha_publicacion": "2019-10-04",
       "url_canonica": "https://www.venezolanospodcast.com/episodios/los-ferrocarriles-en-venezuela-capitulo-1",

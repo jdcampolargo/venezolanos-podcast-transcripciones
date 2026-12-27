@@ -89,6 +89,8 @@ def validate_episode(root: Path, record: dict[str, Any]) -> str:
             "url_canonica", "url_spotify", "url_audio", "palabras", "sha256_transcripcion",
         )
     }
+    if "url_youtube" in record:
+        expected["url_youtube"] = record["url_youtube"]
     expected.update(
         programa="Venezolanos",
         presentador="Rafael Arráiz Lucca",

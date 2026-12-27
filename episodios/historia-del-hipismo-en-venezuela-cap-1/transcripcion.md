@@ -1,5 +1,5 @@
 ---
-titulo: "Historia del Hipismo en Venezuela. Cap 1"
+titulo: "Historia del hipismo en Venezuela. Cap 1"
 slug: "historia-del-hipismo-en-venezuela-cap-1"
 fecha_publicacion: "2019-10-22"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4786
 sha256_transcripcion: "9d7feb8f3c80c941827b59ae30a5e1ac9fdd06df5c2e2bcfadf92cdbde95a8fa"
 ---
 
-# Historia del Hipismo en Venezuela. Cap 1
+# Historia del hipismo en Venezuela. Cap 1
 
 ## Transcripción
 

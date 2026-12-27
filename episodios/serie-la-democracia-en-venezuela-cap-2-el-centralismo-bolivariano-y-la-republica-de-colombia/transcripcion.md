@@ -1,5 +1,5 @@
 ---
-titulo: "Serie La Democracia en Venezuela. Cap 2. El centralismo bolivariano y la República de Colombia"
+titulo: "Serie La democracia en Venezuela. Cap 2. El centralismo bolivariano y la República de Colombia"
 slug: "serie-la-democracia-en-venezuela-cap-2-el-centralismo-bolivariano-y-la-republica-de-colombia"
 fecha_publicacion: "2023-05-15"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5402
 sha256_transcripcion: "eead54f053e7136d3f7027104ccec6b1458a0c06c8719041784125288269643f"
 ---
 
-# Serie La Democracia en Venezuela. Cap 2. El centralismo bolivariano y la República de Colombia
+# Serie La democracia en Venezuela. Cap 2. El centralismo bolivariano y la República de Colombia
 
 ## Transcripción
 

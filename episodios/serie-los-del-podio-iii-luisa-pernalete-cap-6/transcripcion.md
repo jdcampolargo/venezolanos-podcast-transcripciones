@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio III. Luisa Pernalete. Cap 6."
+titulo: "Los del Podio III · Cap. 6 · Luisa Pernalete"
 slug: "serie-los-del-podio-iii-luisa-pernalete-cap-6"
 fecha_publicacion: "2024-05-01"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6998
 sha256_transcripcion: "2e32eb305687fd1b90fa57b66a72245de15ba22a284da422c1ca0659c47ffa66"
 ---
 
-# Serie Los del podio III. Luisa Pernalete. Cap 6.
+# Los del Podio III · Cap. 6 · Luisa Pernalete
 
 ## Transcripción
 

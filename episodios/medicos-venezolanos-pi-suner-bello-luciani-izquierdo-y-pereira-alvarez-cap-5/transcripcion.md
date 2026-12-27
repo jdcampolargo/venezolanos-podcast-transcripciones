@@ -1,5 +1,5 @@
 ---
-titulo: "Médicos Venezolanos. Pi Suñer, Bello, Luciani, Izquierdo y Pereira Álvarez. Cap 5"
+titulo: "Médicos venezolanos. Pi Suñer, Bello, Luciani, Izquierdo y Pereira Álvarez. Cap 5"
 slug: "medicos-venezolanos-pi-suner-bello-luciani-izquierdo-y-pereira-alvarez-cap-5"
 fecha_publicacion: "2019-10-24"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4461
 sha256_transcripcion: "fc4d08533c06100916bc90ff073ba3144c442f8d8ea19f6196d7f64dbb22f75b"
 ---
 
-# Médicos Venezolanos. Pi Suñer, Bello, Luciani, Izquierdo y Pereira Álvarez. Cap 5
+# Médicos venezolanos. Pi Suñer, Bello, Luciani, Izquierdo y Pereira Álvarez. Cap 5
 
 ## Transcripción
 

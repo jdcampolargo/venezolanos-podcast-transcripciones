@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del Podio I 4. Bartolomé Díaz Sahagún"
+titulo: "Los del Podio IV · Bartolomé Díaz Sahagún"
 slug: "serie-los-del-podio-i-4-bartolome-diaz-sahagun"
 fecha_publicacion: "2026-08-30"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 7673
 sha256_transcripcion: "49da8f769b5ed087871a79c5b46d3aeb04183d1a114298b2a3e0ef7bfbbd3573"
 ---
 
-# Serie Los del Podio I 4. Bartolomé Díaz Sahagún
+# Los del Podio IV · Bartolomé Díaz Sahagún
 
 ## Transcripción
 

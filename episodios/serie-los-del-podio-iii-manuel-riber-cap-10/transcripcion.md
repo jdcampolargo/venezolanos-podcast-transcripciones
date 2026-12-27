@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio III. Manuel Riber. Cap 10."
+titulo: "Los del Podio III · Cap. 10 · Manuel Riber"
 slug: "serie-los-del-podio-iii-manuel-riber-cap-10"
 fecha_publicacion: "2024-05-29"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4495
 sha256_transcripcion: "22cf22db6870e76902006e1a6c3d493b7e89829db65c4faa9e17aed165616cce"
 ---
 
-# Serie Los del podio III. Manuel Riber. Cap 10.
+# Los del Podio III · Cap. 10 · Manuel Riber
 
 ## Transcripción
 

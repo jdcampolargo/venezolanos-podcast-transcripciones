@@ -1,14 +1,14 @@
 ---
-titulo: "Serie los de podio 4. Carlos Machado Allison"
+titulo: "Los del Podio IV · Carlos Machado Allison"
 slug: "serie-los-de-podio-4-carlos-machado-allison"
 fecha_publicacion: "2026-08-30"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "Y hoy tenemos el gusto de tener en el estudio al doctor Carlos Machado Allison, individuo de número de la Academia de Ciencias Físicas, Matemáticas y Naturales, y…"
-serie: "Serie los de podio 4"
-serie_slug: "serie-los-de-podio-4"
-temas: ["historia-de-venezuela", "deporte-en-venezuela"]
+serie: "Serie Los del Podio"
+serie_slug: "serie-los-del-podio"
+temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-los-de-podio-4-carlos-machado-allison"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-los-de-podio-4--Carlos-Machado-Allison-e3o3i9q"
 url_audio: "https://anchor.fm/s/efcb9f4/podcast/play/124946170/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-30%2F430833190-44100-2-3ae9abce35dc7.m4a"
@@ -16,7 +16,7 @@ palabras: 5604
 sha256_transcripcion: "667741d5760eb385df67555990047d84809e745b211b484b55a4ad8cc90f6cea"
 ---
 
-# Serie los de podio 4. Carlos Machado Allison
+# Los del Podio IV · Carlos Machado Allison
 
 ## Transcripción
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Los Ferrocarriles en Venezuela. Capítulo 2"
+titulo: "Los ferrocarriles en Venezuela. Capítulo 2"
 slug: "los-ferrocarriles-en-venezuela-capitulo-2"
 fecha_publicacion: "2019-10-04"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5054
 sha256_transcripcion: "713349a1f54c4f2d641e7e387d5bc4f7147c415c751718eaf06f4fe3436c34ba"
 ---
 
-# Los Ferrocarriles en Venezuela. Capítulo 2
+# Los ferrocarriles en Venezuela. Capítulo 2
 
 ## Transcripción
 

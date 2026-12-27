@@ -4,7 +4,7 @@ Historia de Caracas desde su fundación hasta el siglo XXI: urbanismo, servicios
 
 [Explorar este tema en VenezolanosPodcast.com](https://www.venezolanospodcast.com/temas/historia-de-caracas)
 
-## 27 transcripciones
+## 28 transcripciones
 
 - [Historia de Caracas. Cap 18 (último).](../../episodios/historia-de-caracas-cap-18-ultimo/transcripcion.md) — 2025-02-10
 - [Historia de Caracas. Cap 17. Siglo XX y XXI](../../episodios/historia-de-caracas-cap-17-siglo-xx-y-xxi/transcripcion.md) — 2025-02-06
@@ -27,6 +27,7 @@ Historia de Caracas desde su fundación hasta el siglo XXI: urbanismo, servicios
 - [Serie La Electricidad de Caracas. Cap 5 (último)](../../episodios/serie-la-electricidad-de-caracas-cap-5-ultimo/transcripcion.md) — 2022-07-16
 - [Serie La Electricidad de Caracas. Cap 4.](../../episodios/serie-la-electricidad-de-caracas-cap-4/transcripcion.md) — 2022-07-05
 - [Serie La Electricidad de Caracas. Cap 3.](../../episodios/serie-la-electricidad-de-caracas-cap-3/transcripcion.md) — 2022-06-27
+- [Serie La Electricidad de Caracas. Cap 2](../../episodios/serie-la-electricidad-de-caracas-cap-2/transcripcion.md) — 2022-06-20
 - [Serie La Electricidad de Caracas. Cap 1.](../../episodios/serie-la-electricidad-de-caracas-cap-1/transcripcion.md) — 2022-06-13
 - [Municipio Chacao. Cap 4 y último](../../episodios/municipio-chacao-cap-4-y-ultimo/transcripcion.md) — 2019-10-21
 - [Municipio Chacao. Cap 3](../../episodios/municipio-chacao-cap-3/transcripcion.md) — 2019-10-21

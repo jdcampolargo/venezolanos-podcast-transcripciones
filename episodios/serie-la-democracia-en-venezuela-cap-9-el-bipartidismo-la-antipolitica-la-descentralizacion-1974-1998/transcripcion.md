@@ -1,5 +1,5 @@
 ---
-titulo: "Serie La Democracia en Venezuela. Cap 9. El bipartidismo, la antipolítica, la descentralización (1974-1998)"
+titulo: "Serie La democracia en Venezuela. Cap 9. El bipartidismo, la antipolítica, la descentralización (1974-1998)"
 slug: "serie-la-democracia-en-venezuela-cap-9-el-bipartidismo-la-antipolitica-la-descentralizacion-1974-1998"
 fecha_publicacion: "2023-07-04"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5223
 sha256_transcripcion: "5074736ba1789c828d06b0c8335cbf0fb651b9ee31e7c7764d1fe03ad0bd2e40"
 ---
 
-# Serie La Democracia en Venezuela. Cap 9. El bipartidismo, la antipolítica, la descentralización (1974-1998)
+# Serie La democracia en Venezuela. Cap 9. El bipartidismo, la antipolítica, la descentralización (1974-1998)
 
 ## Transcripción
 

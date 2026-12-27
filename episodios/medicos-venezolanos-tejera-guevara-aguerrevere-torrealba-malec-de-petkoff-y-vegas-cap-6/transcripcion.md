@@ -1,5 +1,5 @@
 ---
-titulo: "Médicos Venezolanos. Tejera Guevara, Aguerrevere, Torrealba, Malec de Petkoff y Vegas. Cap 6."
+titulo: "Médicos venezolanos. Tejera Guevara, Aguerrevere, Torrealba, Malec de Petkoff y Vegas. Cap 6."
 slug: "medicos-venezolanos-tejera-guevara-aguerrevere-torrealba-malec-de-petkoff-y-vegas-cap-6"
 fecha_publicacion: "2019-10-24"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4340
 sha256_transcripcion: "ace3f3a8bb4f2e9c5c35b1ddd19c486ca81e4062a53df12b9c5f2d92100efe32"
 ---
 
-# Médicos Venezolanos. Tejera Guevara, Aguerrevere, Torrealba, Malec de Petkoff y Vegas. Cap 6.
+# Médicos venezolanos. Tejera Guevara, Aguerrevere, Torrealba, Malec de Petkoff y Vegas. Cap 6.
 
 ## Transcripción
 

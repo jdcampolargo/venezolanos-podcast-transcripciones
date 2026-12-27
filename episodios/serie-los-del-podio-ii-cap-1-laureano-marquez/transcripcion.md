@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio II. Cap 1. Laureano Márquez"
+titulo: "Los del Podio II · Cap. 1 · Laureano Márquez"
 slug: "serie-los-del-podio-ii-cap-1-laureano-marquez"
 fecha_publicacion: "2023-09-28"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6845
 sha256_transcripcion: "1226c96728418fbd3e6bc8fed334bce6f7dcc887089c9a73e08999cc99c10372"
 ---
 
-# Serie Los del podio II. Cap 1. Laureano Márquez
+# Los del Podio II · Cap. 1 · Laureano Márquez
 
 ## Transcripción
 

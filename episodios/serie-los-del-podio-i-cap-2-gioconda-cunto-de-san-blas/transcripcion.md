@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio I. Cap 2. Gioconda Cunto de San Blas."
+titulo: "Los del Podio I · Cap. 2 · Gioconda Cunto de San Blas"
 slug: "serie-los-del-podio-i-cap-2-gioconda-cunto-de-san-blas"
 fecha_publicacion: "2023-01-30"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5215
 sha256_transcripcion: "969487d4440643f1dc210e51d3ad12b0a7e6dd8154491c4f0b6cd6aece3fec7c"
 ---
 
-# Serie Los del podio I. Cap 2. Gioconda Cunto de San Blas.
+# Los del Podio I · Cap. 2 · Gioconda Cunto de San Blas
 
 ## Transcripción
 

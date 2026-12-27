@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio I. Cap 5. Carlos Oteyza"
+titulo: "Los del Podio I · Cap. 5 · Carlos Oteyza"
 slug: "serie-los-del-podio-i-cap-5-carlos-oteyza"
 fecha_publicacion: "2023-02-25"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 7485
 sha256_transcripcion: "187a1733de2e8742ac25133128bc373a2a933f11cce99b132bbf5a22d3c995e4"
 ---
 
-# Serie Los del podio I. Cap 5. Carlos Oteyza
+# Los del Podio I · Cap. 5 · Carlos Oteyza
 
 ## Transcripción
 

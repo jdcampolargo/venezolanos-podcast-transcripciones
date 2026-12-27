@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del Podio I. Cap 3. Benjamín Scharifker"
+titulo: "Los del Podio I · Cap. 3 · Benjamín Scharifker"
 slug: "serie-los-del-podio-i-cap-3-benjamin-scharifker"
 fecha_publicacion: "2023-02-07"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6767
 sha256_transcripcion: "bcd513ae84b84ccde41bccf37bcd89aaea1cc71505ec44fc27078957138490a9"
 ---
 
-# Serie Los del Podio I. Cap 3. Benjamín Scharifker
+# Los del Podio I · Cap. 3 · Benjamín Scharifker
 
 ## Transcripción
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Economía Venezolana: Una Visión Histórica. Cap 4 (último)"
+titulo: "Serie Economía Venezolana: una visión histórica. Cap 4 (último)"
 slug: "serie-economia-venezolana-una-vision-historica-cap-4-ultimo"
 fecha_publicacion: "2022-06-07"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5457
 sha256_transcripcion: "7857d2ec0b4ebc0f480f3ed757598c9d9eec2b5c8aebaa88938b78db4f703974"
 ---
 
-# Serie Economía Venezolana: Una Visión Histórica. Cap 4 (último)
+# Serie Economía Venezolana: una visión histórica. Cap 4 (último)
 
 ## Transcripción
 

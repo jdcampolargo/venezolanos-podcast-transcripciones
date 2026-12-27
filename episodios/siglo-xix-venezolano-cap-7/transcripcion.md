@@ -1,5 +1,5 @@
 ---
-titulo: "Siglo XIX Venezolano. Cap 7"
+titulo: "Siglo XIX venezolano. Cap 7"
 slug: "siglo-xix-venezolano-cap-7"
 fecha_publicacion: "2019-10-29"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5242
 sha256_transcripcion: "56cfb7cc76a9bccbe0b752b01dd738f3a5d78bb8e32d60842648af5eec3df3ee"
 ---
 
-# Siglo XIX Venezolano. Cap 7
+# Siglo XIX venezolano. Cap 7
 
 ## Transcripción
 

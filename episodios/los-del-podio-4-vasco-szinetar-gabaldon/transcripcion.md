@@ -1,13 +1,13 @@
 ---
-titulo: "Los del podio 4. Vasco Szinetar Gabaldón"
+titulo: "Los del Podio IV · Vasco Szinetar Gabaldón"
 slug: "los-del-podio-4-vasco-szinetar-gabaldon"
 fecha_publicacion: "2026-09-29"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "Oye, estoy muy feliz de poder estar en este programa y estar con Rafa, con quien me une una amistad casi desde la adolescencia."
-serie: "Los"
-serie_slug: "los"
+serie: "Serie Los del Podio"
+serie_slug: "serie-los-del-podio"
 temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/los-del-podio-4-vasco-szinetar-gabaldon"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-del-podio-4--Vasco-Szinetar-Gabaldn-e3pho6f"
@@ -16,7 +16,7 @@ palabras: 5855
 sha256_transcripcion: "096dd842ccf3e5a29408b8e9dc2546656f1ece4cea3653d9a45d95084cec7663"
 ---
 
-# Los del podio 4. Vasco Szinetar Gabaldón
+# Los del Podio IV · Vasco Szinetar Gabaldón
 
 ## Transcripción
 

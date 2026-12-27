@@ -6,7 +6,7 @@ programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "Bienvenidos todos a Venezolanos, un programa sobre el país y su historia. Hoy iniciamos una nueva serie que se titula La cultura en el siglo XX venezolano."
-serie: "La cultura en Venezuela. Siglo XX."
+serie: "La cultura en Venezuela. Siglo XX"
 serie_slug: "la-cultura-en-venezuela-siglo-xx"
 temas: ["historia-de-venezuela", "cultura-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/la-cultura-en-venezuela-siglo-xx-cap-1"

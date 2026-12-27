@@ -1,5 +1,5 @@
 ---
-titulo: "Serie los del podio III. Ben Amí Fihman. Cap 9."
+titulo: "Los del Podio III · Cap. 9 · Ben Amí Fihman"
 slug: "serie-los-del-podio-iii-ben-ami-fihman-cap-9"
 fecha_publicacion: "2024-05-25"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5079
 sha256_transcripcion: "277afec9c7b5de66eabf9e8825b8b4e9d8944cd75e4530b9fff93e761ab61da9"
 ---
 
-# Serie los del podio III. Ben Amí Fihman. Cap 9.
+# Los del Podio III · Cap. 9 · Ben Amí Fihman
 
 ## Transcripción
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Serie 2 Presidentes. Carlos Andrés Pérez. Cap 1."
+titulo: "Serie 2 presidentes. Carlos Andrés Pérez. Cap 1."
 slug: "serie-2-presidentes-carlos-andres-perez-cap-1"
 fecha_publicacion: "2022-04-05"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5189
 sha256_transcripcion: "7ed54193dc9132d0866cc351eb90eefab04bced9869216ac9afc26f259bfd775"
 ---
 
-# Serie 2 Presidentes. Carlos Andrés Pérez. Cap 1.
+# Serie 2 presidentes. Carlos Andrés Pérez. Cap 1.
 
 ## Transcripción
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Serie La Democracia en Venezuela. Cap 8. El Pacto de Puntofijo y cuatro gobiernos democráticos (1958-1979)"
+titulo: "Serie La democracia en Venezuela. Cap 8. El Pacto de Puntofijo y cuatro gobiernos democráticos (1958-1979)"
 slug: "serie-la-democracia-en-venezuela-cap-8-el-pacto-de-puntofijo-y-cuatro-gobiernos-democraticos-1958-1979"
 fecha_publicacion: "2023-06-30"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5374
 sha256_transcripcion: "af91822de89ab1c6c65f13bc0b6ba6a54e214ce038ce87f3c7975a257508cc0e"
 ---
 
-# Serie La Democracia en Venezuela. Cap 8. El Pacto de Puntofijo y cuatro gobiernos democráticos (1958-1979)
+# Serie La democracia en Venezuela. Cap 8. El Pacto de Puntofijo y cuatro gobiernos democráticos (1958-1979)
 
 ## Transcripción
 

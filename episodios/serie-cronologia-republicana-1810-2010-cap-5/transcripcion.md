@@ -1,12 +1,12 @@
 ---
-titulo: "Serie Cronología republicana 1810-2010. Cap 5."
+titulo: "Cronología republicana 1810-2010 · Cap. 5"
 slug: "serie-cronologia-republicana-1810-2010-cap-5"
 fecha_publicacion: "2026-04-12"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "Y el año 1848 se inicia con uno de los hechos más lamentables de nuestra historia republicana."
-serie: "Cronología republicana 1810-2010."
+serie: "Cronología republicana 1810-2010"
 serie_slug: "cronologia-republicana-1810-2010"
 temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-5"
@@ -16,7 +16,7 @@ palabras: 4464
 sha256_transcripcion: "c96069e9c6319508db5cabd2cdfbda1b26c12479011e519cae150a0cb77fe2ca"
 ---
 
-# Serie Cronología republicana 1810-2010. Cap 5.
+# Cronología republicana 1810-2010 · Cap. 5
 
 ## Transcripción
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Médicos Venezolanos. Ímber, Méndez Castellanos, Beaujon, Granier. Cap 10"
+titulo: "Médicos venezolanos. Ímber, Méndez Castellanos, Beaujon, Granier. Cap 10"
 slug: "medicos-venezolanos-imber-mendez-castellanos-beaujon-granier-cap-10"
 fecha_publicacion: "2019-10-28"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4492
 sha256_transcripcion: "6710700a5c474112557bf6bb9804393e5fe54c52296311a9a9da82ac433895f1"
 ---
 
-# Médicos Venezolanos. Ímber, Méndez Castellanos, Beaujon, Granier. Cap 10
+# Médicos venezolanos. Ímber, Méndez Castellanos, Beaujon, Granier. Cap 10
 
 ## Transcripción
 

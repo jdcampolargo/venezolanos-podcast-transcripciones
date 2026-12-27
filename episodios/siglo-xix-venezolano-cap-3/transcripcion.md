@@ -1,5 +1,5 @@
 ---
-titulo: "Siglo XIX Venezolano. Cap 3"
+titulo: "Siglo XIX venezolano. Cap 3"
 slug: "siglo-xix-venezolano-cap-3"
 fecha_publicacion: "2019-10-29"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5174
 sha256_transcripcion: "b69a8ac2c11fc747689014557d402225e331673b8e31b50ebac74bb4a9967c31"
 ---
 
-# Siglo XIX Venezolano. Cap 3
+# Siglo XIX venezolano. Cap 3
 
 ## Transcripción
 

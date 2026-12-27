@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio I. Cap 9. María Teresa Parima"
+titulo: "Los del Podio I · Cap. 9 · María Teresa Parima"
 slug: "serie-los-del-podio-i-cap-9-maria-teresa-parima"
 fecha_publicacion: "2023-03-22"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5697
 sha256_transcripcion: "a54e5abe761e6edf2297e37a29a64d50d6808200070ddf7d2d17001e2867baaf"
 ---
 
-# Serie Los del podio I. Cap 9. María Teresa Parima
+# Los del Podio I · Cap. 9 · María Teresa Parima
 
 ## Transcripción
 

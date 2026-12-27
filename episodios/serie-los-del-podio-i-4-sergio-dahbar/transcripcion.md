@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del Podio I 4. Sergio Dahbar"
+titulo: "Los del Podio IV · Sergio Dahbar"
 slug: "serie-los-del-podio-i-4-sergio-dahbar"
 fecha_publicacion: "2026-11-11"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5840
 sha256_transcripcion: "412a66e3814a71933612b53e13d66cf1e9cf3f7e9973d8c346d8daeff4600a17"
 ---
 
-# Serie Los del Podio I 4. Sergio Dahbar
+# Los del Podio IV · Sergio Dahbar
 
 ## Transcripción
 

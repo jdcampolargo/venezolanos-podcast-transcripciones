@@ -1,5 +1,5 @@
 ---
-titulo: "Médicos Venezolanos. Villavicencio, Hernández, Rísquez y Dominici. Cap 2"
+titulo: "Médicos venezolanos. Villavicencio, Hernández, Rísquez y Dominici. Cap 2"
 slug: "medicos-venezolanos-villavicencio-hernandez-risquez-y-dominici-cap-2"
 fecha_publicacion: "2019-10-23"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4425
 sha256_transcripcion: "ab359d583edf86971a830ba6aa111d3d47e5a770146a2bb22b80bb91fea695c4"
 ---
 
-# Médicos Venezolanos. Villavicencio, Hernández, Rísquez y Dominici. Cap 2
+# Médicos venezolanos. Villavicencio, Hernández, Rísquez y Dominici. Cap 2
 
 ## Transcripción
 

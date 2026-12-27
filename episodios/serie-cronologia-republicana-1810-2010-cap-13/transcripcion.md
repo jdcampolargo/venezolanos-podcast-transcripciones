@@ -1,12 +1,12 @@
 ---
-titulo: "Serie Cronología republicana 1810-2010. Cap 13"
+titulo: "Cronología republicana 1810-2010 · Cap. 13"
 slug: "serie-cronologia-republicana-1810-2010-cap-13"
 fecha_publicacion: "2026-06-13"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "Bienvenidos todos al capítulo 13 de esta serie que venimos desarrollando, titulada Cronología republicana 1810-2010."
-serie: "Cronología republicana 1810-2010."
+serie: "Cronología republicana 1810-2010"
 serie_slug: "cronologia-republicana-1810-2010"
 temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-13"
@@ -16,7 +16,7 @@ palabras: 4559
 sha256_transcripcion: "284a1f0072892b91d13f3fb41920a54bde1f4c1f75ae08a7c2bb44ee66bbe9b7"
 ---
 
-# Serie Cronología republicana 1810-2010. Cap 13
+# Cronología republicana 1810-2010 · Cap. 13
 
 ## Transcripción
 

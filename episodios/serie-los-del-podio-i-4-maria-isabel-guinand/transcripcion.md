@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del Podio I 4. María Isabel Guinand"
+titulo: "Los del Podio IV · María Isabel Guinand"
 slug: "serie-los-del-podio-i-4-maria-isabel-guinand"
 fecha_publicacion: "2026-08-06"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5547
 sha256_transcripcion: "1d4980c657420e8725c5c511e9a2eb7cc82a08009aa06a1c6a27e9308025e769"
 ---
 
-# Serie Los del Podio I 4. María Isabel Guinand
+# Los del Podio IV · María Isabel Guinand
 
 ## Transcripción
 

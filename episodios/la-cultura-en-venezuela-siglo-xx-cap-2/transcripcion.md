@@ -6,7 +6,7 @@ programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "Y que un novelista de talla o magnitud de Gallegos abriera sus propios estudios cinematográficos es muy significativo."
-serie: "La cultura en Venezuela. Siglo XX."
+serie: "La cultura en Venezuela. Siglo XX"
 serie_slug: "la-cultura-en-venezuela-siglo-xx"
 temas: ["historia-de-venezuela", "cultura-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/la-cultura-en-venezuela-siglo-xx-cap-2"

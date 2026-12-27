@@ -1,5 +1,5 @@
 ---
-titulo: "Serie La Democracia en Venezuela. Cap 10 (último). Gobierna la izquierda (1999-2023)."
+titulo: "Serie La democracia en Venezuela. Cap 10 (último). Gobierna la izquierda (1999-2023)."
 slug: "serie-la-democracia-en-venezuela-cap-10-ultimo-gobierna-la-izquierda-1999-2023"
 fecha_publicacion: "2023-07-10"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4970
 sha256_transcripcion: "7c59661fad798825ec52496a50507d2505e79a8739e774e2f6bfc9c64f1dd8bb"
 ---
 
-# Serie La Democracia en Venezuela. Cap 10 (último). Gobierna la izquierda (1999-2023).
+# Serie La democracia en Venezuela. Cap 10 (último). Gobierna la izquierda (1999-2023).
 
 ## Transcripción
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Arquitectos Venezolanos. Lutowski, Meneses, Urdaneta y Hurtado Manrique. Cap 1"
+titulo: "Arquitectos venezolanos. Lutowski, Meneses, Urdaneta y Hurtado Manrique. Cap 1"
 slug: "arquitectos-venezolanos-lutowski-meneses-urdaneta-y-hurtado-manrique-cap-1"
 fecha_publicacion: "2019-10-30"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4790
 sha256_transcripcion: "4454b664aabbaf2e1a8ce1e476be2bf322c88917c45efbbe1cdf933804ed73ac"
 ---
 
-# Arquitectos Venezolanos. Lutowski, Meneses, Urdaneta y Hurtado Manrique. Cap 1
+# Arquitectos venezolanos. Lutowski, Meneses, Urdaneta y Hurtado Manrique. Cap 1
 
 ## Transcripción
 

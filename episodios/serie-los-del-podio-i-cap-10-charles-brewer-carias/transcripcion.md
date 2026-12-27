@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio I. Cap 10. Charles Brewer-Carías"
+titulo: "Los del Podio I · Cap. 10 · Charles Brewer-Carías"
 slug: "serie-los-del-podio-i-cap-10-charles-brewer-carias"
 fecha_publicacion: "2023-03-28"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6423
 sha256_transcripcion: "d3d8d564a90e0722e75864f5820a27917e14e655002a87d925398520f8c677a8"
 ---
 
-# Serie Los del podio I. Cap 10. Charles Brewer-Carías
+# Los del Podio I · Cap. 10 · Charles Brewer-Carías
 
 ## Transcripción
 

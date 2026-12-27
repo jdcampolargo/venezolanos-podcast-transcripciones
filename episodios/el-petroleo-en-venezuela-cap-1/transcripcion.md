@@ -1,5 +1,5 @@
 ---
-titulo: "El Petróleo en Venezuela. Cap 1"
+titulo: "El petróleo en Venezuela. Cap 1"
 slug: "el-petroleo-en-venezuela-cap-1"
 fecha_publicacion: "2019-10-13"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4938
 sha256_transcripcion: "ff5625aeb46e45f90bf0f9055f2cae559fffac4cb0c4f4531f32327496fc53c6"
 ---
 
-# El Petróleo en Venezuela. Cap 1
+# El petróleo en Venezuela. Cap 1
 
 ## Transcripción
 

@@ -4,20 +4,22 @@ Historia política de Venezuela: democracia, constituciones, presidentes, partid
 
 [Explorar este tema en VenezolanosPodcast.com](https://www.venezolanospodcast.com/temas/politica-y-democracia-en-venezuela)
 
-## 91 transcripciones
+## 94 transcripciones
 
-- [Serie cronología republicana 1810-2010. Cap 14 (último)](../../episodios/serie-cronologia-republicana-1810-2010-cap-14-ultimo/transcripcion.md) — 2026-06-13
-- [Serie Cronología republicana 1810-2010. Cap 13](../../episodios/serie-cronologia-republicana-1810-2010-cap-13/transcripcion.md) — 2026-06-13
-- [Serie Cronología republicana 1810-2010. Cap 12.](../../episodios/serie-cronologia-republicana-1810-2010-cap-12/transcripcion.md) — 2026-06-13
-- [Serie Cronología republicana 1810-2010. Cap 11.](../../episodios/serie-cronologia-republicana-1810-2010-cap-11/transcripcion.md) — 2026-05-28
-- [Serie Cronología republicana 1810-2010. Cap 10.](../../episodios/serie-cronologia-republicana-1810-2010-cap-10/transcripcion.md) — 2026-05-28
-- [Serie Cronología republicana 1810-2010. Cap 7.](../../episodios/serie-cronologia-republicana-1810-2010-cap-7/transcripcion.md) — 2026-05-01
-- [Serie Cronología republicana 1810-2010. Cap 6](../../episodios/serie-cronologia-republicana-1810-2010-cap-6/transcripcion.md) — 2026-05-01
-- [Serie Cronología republicana 1810-2010. Cap 5.](../../episodios/serie-cronologia-republicana-1810-2010-cap-5/transcripcion.md) — 2026-04-12
-- [Serie Cronología republicana 1810-2010. Cap 4.](../../episodios/serie-cronologia-republicana-1810-2010-cap-4/transcripcion.md) — 2026-04-12
-- [Serie Cronología republicana. 1810-2010. Cap 3](../../episodios/serie-cronologia-republicana-1810-2010-cap-3/transcripcion.md) — 2026-04-12
-- [Cronología republicana 1810-2010. Cap 2.](../../episodios/cronologia-republicana-1810-2010-cap-2/transcripcion.md) — 2026-03-18
-- [Cronología republicana 1810-2010. Cap 1](../../episodios/cronologia-republicana-1810-2010-cap-1/transcripcion.md) — 2026-03-18
+- [Cronología republicana 1810-2010 · Cap. 14 (último)](../../episodios/serie-cronologia-republicana-1810-2010-cap-14-ultimo/transcripcion.md) — 2026-06-13
+- [Cronología republicana 1810-2010 · Cap. 13](../../episodios/serie-cronologia-republicana-1810-2010-cap-13/transcripcion.md) — 2026-06-13
+- [Cronología republicana 1810-2010 · Cap. 12](../../episodios/serie-cronologia-republicana-1810-2010-cap-12/transcripcion.md) — 2026-06-13
+- [Cronología republicana 1810-2010 · Cap. 11](../../episodios/serie-cronologia-republicana-1810-2010-cap-11/transcripcion.md) — 2026-05-28
+- [Cronología republicana 1810-2010 · Cap. 10](../../episodios/serie-cronologia-republicana-1810-2010-cap-10/transcripcion.md) — 2026-05-28
+- [Cronología republicana 1810-2010 · Cap. 8](../../episodios/serie-cronologia-republicana-cap-8/transcripcion.md) — 2026-05-19
+- [Cronología republicana 1810-2010 · Cap. 9](../../episodios/serie-cronologia-republicana-1810-2010-cap-9/transcripcion.md) — 2026-05-19
+- [Cronología republicana 1810-2010 · Cap. 7](../../episodios/serie-cronologia-republicana-1810-2010-cap-7/transcripcion.md) — 2026-05-01
+- [Cronología republicana 1810-2010 · Cap. 6](../../episodios/serie-cronologia-republicana-1810-2010-cap-6/transcripcion.md) — 2026-05-01
+- [Cronología republicana 1810-2010 · Cap. 5](../../episodios/serie-cronologia-republicana-1810-2010-cap-5/transcripcion.md) — 2026-04-12
+- [Cronología republicana 1810-2010 · Cap. 4](../../episodios/serie-cronologia-republicana-1810-2010-cap-4/transcripcion.md) — 2026-04-12
+- [Cronología republicana 1810-2010 · Cap. 3](../../episodios/serie-cronologia-republicana-1810-2010-cap-3/transcripcion.md) — 2026-04-12
+- [Cronología republicana 1810-2010 · Cap. 2](../../episodios/cronologia-republicana-1810-2010-cap-2/transcripcion.md) — 2026-03-18
+- [Cronología republicana 1810-2010 · Cap. 1](../../episodios/cronologia-republicana-1810-2010-cap-1/transcripcion.md) — 2026-03-18
 - [Serie El Trienio Adeco (1945-1948). Cap 6 (último)](../../episodios/serie-el-trienio-adeco-1945-1948-cap-6-ultimo/transcripcion.md) — 2025-07-13
 - [Serie El Trienio Adeco (1945-1948). Cap 5.](../../episodios/serie-el-trienio-adeco-1945-1948-cap-5/transcripcion.md) — 2025-07-08
 - [Serie El Trienio Adeco (1945-1948). Cap 4.](../../episodios/serie-el-trienio-adeco-1945-1948-cap-4/transcripcion.md) — 2025-06-27
@@ -25,20 +27,20 @@ Historia política de Venezuela: democracia, constituciones, presidentes, partid
 - [Serie El Trienio Adeco (1945-1948). Cap 2.](../../episodios/serie-el-trienio-adeco-1945-1948-cap-2/transcripcion.md) — 2025-06-17
 - [Serie El Trienio Adeco (1945-1948). Cap 1.](../../episodios/serie-el-trienio-adeco-1945-1948-cap-1/transcripcion.md) — 2025-06-17
 - [Serie Hispanoamérica. Cap 5. Militarismo](../../episodios/serie-hispanoamerica-cap-5-militarismo/transcripcion.md) — 2024-07-16
-- [Serie La Democracia en Venezuela. Cap 10 (último). Gobierna la izquierda (1999-2023).](../../episodios/serie-la-democracia-en-venezuela-cap-10-ultimo-gobierna-la-izquierda-1999-2023/transcripcion.md) — 2023-07-10
-- [Serie La Democracia en Venezuela. Cap 9. El bipartidismo, la antipolítica, la descentralización (1974-1998)](../../episodios/serie-la-democracia-en-venezuela-cap-9-el-bipartidismo-la-antipolitica-la-descentralizacion-1974-1998/transcripcion.md) — 2023-07-04
-- [Serie La Democracia en Venezuela. Cap 8. El Pacto de Puntofijo y cuatro gobiernos democráticos (1958-1979)](../../episodios/serie-la-democracia-en-venezuela-cap-8-el-pacto-de-puntofijo-y-cuatro-gobiernos-democraticos-1958-1979/transcripcion.md) — 2023-06-30
-- [Serie La Democracia en Venezuela. Cap 7. Luz y sombra de la democracia (1945-1958)](../../episodios/serie-la-democracia-en-venezuela-cap-7-luz-y-sombra-de-la-democracia-1945-1958/transcripcion.md) — 2023-06-20
-- [Serie La Democracia en Venezuela. Cap 6. Fin del siglo XIX y los andinos en el poder](../../episodios/serie-la-democracia-en-venezuela-cap-6-fin-del-siglo-xix-y-los-andinos-en-el-poder/transcripcion.md) — 2023-06-14
-- [Serie La Democracia en Venezuela. Cap 5. Guzmán Blanco: avances y retrocesos.](../../episodios/serie-la-democracia-en-venezuela-cap-5-guzman-blanco-avances-y-retrocesos/transcripcion.md) — 2023-06-05
-- [Serie La Democracia en Venezuela. Cap 4. Los Monagas. La Guerra Federal y el Federalismo.](../../episodios/serie-la-democracia-en-venezuela-cap-4-los-monagas-la-guerra-federal-y-el-federalismo/transcripcion.md) — 2023-05-31
-- [Serie La Democracia en Venezuela. Cap 3. El proyecto liberal de los conservadores.](../../episodios/serie-la-democracia-en-venezuela-cap-3-el-proyecto-liberal-de-los-conservadores/transcripcion.md) — 2023-05-25
-- [Serie La Democracia en Venezuela. Cap 2. El centralismo bolivariano y la República de Colombia](../../episodios/serie-la-democracia-en-venezuela-cap-2-el-centralismo-bolivariano-y-la-republica-de-colombia/transcripcion.md) — 2023-05-15
-- [Serie La Democracia en Venezuela. Cap 1.](../../episodios/serie-la-democracia-en-venezuela-cap-1/transcripcion.md) — 2023-05-10
-- [Serie 2 Presidentes. Carlos Andrés Pérez. Cap 2.](../../episodios/serie-2-presidentes-carlos-andres-perez-cap-2/transcripcion.md) — 2022-04-17
-- [Serie 2 Presidentes. Carlos Andrés Pérez. Cap 1.](../../episodios/serie-2-presidentes-carlos-andres-perez-cap-1/transcripcion.md) — 2022-04-05
-- [Serie 2 Presidentes. Rafael Caldera. Cap 2.](../../episodios/serie-2-presidentes-rafael-caldera-cap-2/transcripcion.md) — 2022-03-29
-- [Serie 2 Presidentes. Rafael Caldera. Cap 1.](../../episodios/serie-2-presidentes-rafael-caldera-cap-1/transcripcion.md) — 2022-03-23
+- [Serie La democracia en Venezuela. Cap 10 (último). Gobierna la izquierda (1999-2023).](../../episodios/serie-la-democracia-en-venezuela-cap-10-ultimo-gobierna-la-izquierda-1999-2023/transcripcion.md) — 2023-07-10
+- [Serie La democracia en Venezuela. Cap 9. El bipartidismo, la antipolítica, la descentralización (1974-1998)](../../episodios/serie-la-democracia-en-venezuela-cap-9-el-bipartidismo-la-antipolitica-la-descentralizacion-1974-1998/transcripcion.md) — 2023-07-04
+- [Serie La democracia en Venezuela. Cap 8. El Pacto de Puntofijo y cuatro gobiernos democráticos (1958-1979)](../../episodios/serie-la-democracia-en-venezuela-cap-8-el-pacto-de-puntofijo-y-cuatro-gobiernos-democraticos-1958-1979/transcripcion.md) — 2023-06-30
+- [Serie La democracia en Venezuela. Cap 7. Luz y sombra de la democracia (1945-1958)](../../episodios/serie-la-democracia-en-venezuela-cap-7-luz-y-sombra-de-la-democracia-1945-1958/transcripcion.md) — 2023-06-20
+- [Serie La democracia en Venezuela. Cap 6. Fin del siglo XIX y los andinos en el poder](../../episodios/serie-la-democracia-en-venezuela-cap-6-fin-del-siglo-xix-y-los-andinos-en-el-poder/transcripcion.md) — 2023-06-14
+- [Serie La democracia en Venezuela. Cap 5. Guzmán Blanco: avances y retrocesos.](../../episodios/serie-la-democracia-en-venezuela-cap-5-guzman-blanco-avances-y-retrocesos/transcripcion.md) — 2023-06-05
+- [Serie La democracia en Venezuela. Cap 4. Los Monagas. La Guerra Federal y el Federalismo.](../../episodios/serie-la-democracia-en-venezuela-cap-4-los-monagas-la-guerra-federal-y-el-federalismo/transcripcion.md) — 2023-05-31
+- [Serie La democracia en Venezuela. Cap 3. El proyecto liberal de los conservadores.](../../episodios/serie-la-democracia-en-venezuela-cap-3-el-proyecto-liberal-de-los-conservadores/transcripcion.md) — 2023-05-25
+- [Serie La democracia en Venezuela. Cap 2. El centralismo bolivariano y la República de Colombia](../../episodios/serie-la-democracia-en-venezuela-cap-2-el-centralismo-bolivariano-y-la-republica-de-colombia/transcripcion.md) — 2023-05-15
+- [Serie La democracia en Venezuela. Cap 1.](../../episodios/serie-la-democracia-en-venezuela-cap-1/transcripcion.md) — 2023-05-10
+- [Serie 2 presidentes. Carlos Andrés Pérez. Cap 2.](../../episodios/serie-2-presidentes-carlos-andres-perez-cap-2/transcripcion.md) — 2022-04-17
+- [Serie 2 presidentes. Carlos Andrés Pérez. Cap 1.](../../episodios/serie-2-presidentes-carlos-andres-perez-cap-1/transcripcion.md) — 2022-04-05
+- [Serie 2 presidentes. Rafael Caldera. Cap 2.](../../episodios/serie-2-presidentes-rafael-caldera-cap-2/transcripcion.md) — 2022-03-29
+- [Serie 2 presidentes. Rafael Caldera. Cap 1.](../../episodios/serie-2-presidentes-rafael-caldera-cap-1/transcripcion.md) — 2022-03-23
 - [Serie Militares. Rafael Alfonzo Ravard (último capítulo de la serie)](../../episodios/serie-militares-rafael-alfonzo-ravard-ultimo-capitulo-de-la-serie/transcripcion.md) — 2021-12-21
 - [Serie Militares. Wolfgang Larrazábal Ugueto](../../episodios/serie-militares-wolfgang-larrazabal-ugueto/transcripcion.md) — 2021-12-13
 - [Serie Militares. Marcos Pérez Jiménez](../../episodios/serie-militares-marcos-perez-jimenez/transcripcion.md) — 2021-12-07
@@ -59,6 +61,7 @@ Historia política de Venezuela: democracia, constituciones, presidentes, partid
 - [Serie Militares. Francisco de Paula Santander.](../../episodios/serie-militares-francisco-de-paula-santander/transcripcion.md) — 2021-06-28
 - [Serie Militares. José Antonio Páez. Cap 2 (último)](../../episodios/serie-militares-jose-antonio-paez-cap-2-ultimo/transcripcion.md) — 2021-06-21
 - [Serie Militares. José Antonio Páez. Cap 1.](../../episodios/serie-militares-jose-antonio-paez-cap-1/transcripcion.md) — 2021-06-14
+- [Serie Militares. Carlos Soublette](../../episodios/serie-militares-carlos-soublette/transcripcion.md) — 2021-06-09
 - [Serie Militares. José Antonio Anzoátegui](../../episodios/serie-militares-jose-antonio-anzoategui/transcripcion.md) — 2021-06-03
 - [Serie Militares. Santiago Mariño](../../episodios/serie-militares-santiago-marino/transcripcion.md) — 2021-05-27
 - [Serie Militares. Rafael Urdaneta](../../episodios/serie-militares-rafael-urdaneta/transcripcion.md) — 2021-05-19
@@ -70,20 +73,20 @@ Historia política de Venezuela: democracia, constituciones, presidentes, partid
 - [Serie Militares. Manuel Carlos Piar.](../../episodios/serie-militares-manuel-carlos-piar/transcripcion.md) — 2021-04-15
 - [Serie Militares. Francisco de Miranda. Cap 2.](../../episodios/serie-militares-francisco-de-miranda-cap-2/transcripcion.md) — 2021-03-16
 - [Serie Militares. Francisco de Miranda. Cap 1.](../../episodios/serie-militares-francisco-de-miranda-cap-1/transcripcion.md) — 2021-03-16
-- [Siglo XIX Venezolano. Cap 9.](../../episodios/siglo-xix-venezolano-cap-9/transcripcion.md) — 2019-10-29
-- [Siglo XIX Venezolano. Cap 8.](../../episodios/siglo-xix-venezolano-cap-8/transcripcion.md) — 2019-10-29
-- [Siglo XIX Venezolano. Cap 7](../../episodios/siglo-xix-venezolano-cap-7/transcripcion.md) — 2019-10-29
-- [Siglo XIX Venezolano. Cap 6.](../../episodios/siglo-xix-venezolano-cap-6/transcripcion.md) — 2019-10-29
-- [Siglo XIX Venezolano. Cap 5.](../../episodios/siglo-xix-venezolano-cap-5/transcripcion.md) — 2019-10-29
-- [Siglo XIX Venezolano. Cap 4.](../../episodios/siglo-xix-venezolano-cap-4/transcripcion.md) — 2019-10-29
-- [Siglo XIX Venezolano. Cap 3](../../episodios/siglo-xix-venezolano-cap-3/transcripcion.md) — 2019-10-29
-- [Siglo XIX Venezolano. Cap 2](../../episodios/siglo-xix-venezolano-cap-2/transcripcion.md) — 2019-10-29
-- [Siglo XIX Venezolano. Cap 16 y último.](../../episodios/siglo-xix-venezolano-cap-16-y-ultimo/transcripcion.md) — 2019-10-29
-- [Siglo XIX Venezolano. Cap 15](../../episodios/siglo-xix-venezolano-cap-15/transcripcion.md) — 2019-10-29
-- [Siglo XIX Venezolano. Cap 14.](../../episodios/siglo-xix-venezolano-cap-14/transcripcion.md) — 2019-10-29
-- [Siglo XIX Venezolano. Cap 13.](../../episodios/siglo-xix-venezolano-cap-13/transcripcion.md) — 2019-10-29
-- [Siglo XIX Venezolano. Cap 10.](../../episodios/siglo-xix-venezolano-cap-10/transcripcion.md) — 2019-10-29
-- [Siglo XIX Venezolano. Cap 1](../../episodios/siglo-xix-venezolano-cap-1/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 9.](../../episodios/siglo-xix-venezolano-cap-9/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 8.](../../episodios/siglo-xix-venezolano-cap-8/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 7](../../episodios/siglo-xix-venezolano-cap-7/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 6.](../../episodios/siglo-xix-venezolano-cap-6/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 5.](../../episodios/siglo-xix-venezolano-cap-5/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 4.](../../episodios/siglo-xix-venezolano-cap-4/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 3](../../episodios/siglo-xix-venezolano-cap-3/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 2](../../episodios/siglo-xix-venezolano-cap-2/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 16 y último.](../../episodios/siglo-xix-venezolano-cap-16-y-ultimo/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 15](../../episodios/siglo-xix-venezolano-cap-15/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 14.](../../episodios/siglo-xix-venezolano-cap-14/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 13.](../../episodios/siglo-xix-venezolano-cap-13/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 10.](../../episodios/siglo-xix-venezolano-cap-10/transcripcion.md) — 2019-10-29
+- [Siglo XIX venezolano. Cap 1](../../episodios/siglo-xix-venezolano-cap-1/transcripcion.md) — 2019-10-29
 - [Las Constituciones de Venezuela. Cap 6 y último.](../../episodios/las-constituciones-de-venezuela-cap-6-y-ultimo/transcripcion.md) — 2019-10-19
 - [Las Constituciones de Venezuela. Cap 5](../../episodios/las-constituciones-de-venezuela-cap-5/transcripcion.md) — 2019-10-19
 - [Cuatro Presidentes: Betancourt, Caldera, Leoni y Pérez.](../../episodios/cuatro-presidentes-betancourt-caldera-leoni-y-perez/transcripcion.md) — 2019-10-19

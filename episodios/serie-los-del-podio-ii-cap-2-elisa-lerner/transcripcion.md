@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio II. Cap 2. Elisa Lerner"
+titulo: "Los del Podio II · Cap. 2 · Elisa Lerner"
 slug: "serie-los-del-podio-ii-cap-2-elisa-lerner"
 fecha_publicacion: "2023-10-05"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5344
 sha256_transcripcion: "84e427ddab3f69c68bed7e2e89214af6e94c734764dcfc7b51879f049ba79f69"
 ---
 
-# Serie Los del podio II. Cap 2. Elisa Lerner
+# Los del Podio II · Cap. 2 · Elisa Lerner
 
 ## Transcripción
 

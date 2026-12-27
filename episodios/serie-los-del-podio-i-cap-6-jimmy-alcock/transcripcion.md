@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio I. Cap 6. Jimmy Alcock"
+titulo: "Los del Podio I · Cap. 6 · Jimmy Alcock"
 slug: "serie-los-del-podio-i-cap-6-jimmy-alcock"
 fecha_publicacion: "2023-03-02"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6413
 sha256_transcripcion: "a6adf62743ceeb354c08f489b888ee9081374ec9c8ce6e3da7f9e6ef1037ad8c"
 ---
 
-# Serie Los del podio I. Cap 6. Jimmy Alcock
+# Los del Podio I · Cap. 6 · Jimmy Alcock
 
 ## Transcripción
 

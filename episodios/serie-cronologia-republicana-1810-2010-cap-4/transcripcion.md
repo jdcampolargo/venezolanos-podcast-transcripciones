@@ -1,12 +1,12 @@
 ---
-titulo: "Serie Cronología republicana 1810-2010. Cap 4."
+titulo: "Cronología republicana 1810-2010 · Cap. 4"
 slug: "serie-cronologia-republicana-1810-2010-cap-4"
 fecha_publicacion: "2026-04-12"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "Bienvenidos todos a Venezolanos, un programa sobre el país y su historia. En el tercer capítulo de esta serie, el programa anterior, estuvimos viendo el año 1826 y…"
-serie: "Cronología republicana 1810-2010."
+serie: "Cronología republicana 1810-2010"
 serie_slug: "cronologia-republicana-1810-2010"
 temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-4"
@@ -16,7 +16,7 @@ palabras: 5202
 sha256_transcripcion: "4d7e2372f5859c6dce002dba086534bd8dab8a0e367a2665e14558b73d02ccc0"
 ---
 
-# Serie Cronología republicana 1810-2010. Cap 4.
+# Cronología republicana 1810-2010 · Cap. 4
 
 ## Transcripción
 

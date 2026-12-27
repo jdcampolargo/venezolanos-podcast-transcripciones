@@ -1,5 +1,5 @@
 ---
-titulo: "La Energía Eléctrica en Venezuela. Cap 1"
+titulo: "La energía eléctrica en Venezuela. Cap 1"
 slug: "la-energia-electrica-en-venezuela-cap-1"
 fecha_publicacion: "2019-10-19"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4705
 sha256_transcripcion: "a3853bdecaeb5b9dd475ff7520d2c3ee80ff7611994a1dac5e930f859922ae0f"
 ---
 
-# La Energía Eléctrica en Venezuela. Cap 1
+# La energía eléctrica en Venezuela. Cap 1
 
 ## Transcripción
 

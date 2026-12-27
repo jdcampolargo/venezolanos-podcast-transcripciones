@@ -1,5 +1,5 @@
 ---
-titulo: "El Petróleo en Venezuela. Cap 15"
+titulo: "El petróleo en Venezuela. Cap 15"
 slug: "el-petroleo-en-venezuela-cap-15"
 fecha_publicacion: "2019-10-14"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5136
 sha256_transcripcion: "d0b73e3dbafb8886a50341986332c07d6a7ef76fcd48f1d8ab5af2b80f94d2ba"
 ---
 
-# El Petróleo en Venezuela. Cap 15
+# El petróleo en Venezuela. Cap 15
 
 ## Transcripción
 

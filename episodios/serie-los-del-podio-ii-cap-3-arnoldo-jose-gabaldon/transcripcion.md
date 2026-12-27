@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio II. Cap 3. Arnoldo José Gabaldón"
+titulo: "Los del Podio II · Cap. 3 · Arnoldo José Gabaldón"
 slug: "serie-los-del-podio-ii-cap-3-arnoldo-jose-gabaldon"
 fecha_publicacion: "2023-10-17"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5736
 sha256_transcripcion: "69be506e28c4ab439bf20ed043ec143a069ea5d2cf145560316c28da88a1f751"
 ---
 
-# Serie Los del podio II. Cap 3. Arnoldo José Gabaldón
+# Los del Podio II · Cap. 3 · Arnoldo José Gabaldón
 
 ## Transcripción
 

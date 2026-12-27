@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio II. Cap 10. Leopoldo Baptista"
+titulo: "Los del Podio II · Cap. 10 · Leopoldo Baptista"
 slug: "serie-los-del-podio-ii-cap-10-leopoldo-baptista"
 fecha_publicacion: "2023-12-04"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5969
 sha256_transcripcion: "d3472429b0c7b45fa6f8d7f896f5d7c9d62b12b3314978cb1f0e7a91b7e34bf2"
 ---
 
-# Serie Los del podio II. Cap 10. Leopoldo Baptista
+# Los del Podio II · Cap. 10 · Leopoldo Baptista
 
 ## Transcripción
 

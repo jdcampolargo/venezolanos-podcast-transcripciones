@@ -1,5 +1,5 @@
 ---
-titulo: "Médicos Venezolanos. Maldonado, Herrera Vegas,Toro, Rodríguez Rivero y Rangel. Cap 4"
+titulo: "Médicos venezolanos. Maldonado, Herrera Vegas,Toro, Rodríguez Rivero y Rangel. Cap 4"
 slug: "medicos-venezolanos-maldonado-herrera-vegastoro-rodriguez-rivero-y-rangel-cap-4"
 fecha_publicacion: "2019-10-23"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4699
 sha256_transcripcion: "b489d8262b4f69072df8630fbd9f3f3a98d1c4572df44bdf5052fcffec8e0ad9"
 ---
 
-# Médicos Venezolanos. Maldonado, Herrera Vegas,Toro, Rodríguez Rivero y Rangel. Cap 4
+# Médicos venezolanos. Maldonado, Herrera Vegas,Toro, Rodríguez Rivero y Rangel. Cap 4
 
 ## Transcripción
 

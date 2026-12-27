@@ -1,5 +1,5 @@
 ---
-titulo: "La Energía Eléctrica en Venezuela. Cap 3 y último"
+titulo: "La energía eléctrica en Venezuela. Cap 3 y último"
 slug: "la-energia-electrica-en-venezuela-cap-3-y-ultimo"
 fecha_publicacion: "2019-10-19"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4294
 sha256_transcripcion: "d90b674f1f88edfa9373ded4f95c93a85b3eb1d017ca02627ef098d2b677c38f"
 ---
 
-# La Energía Eléctrica en Venezuela. Cap 3 y último
+# La energía eléctrica en Venezuela. Cap 3 y último
 
 ## Transcripción
 

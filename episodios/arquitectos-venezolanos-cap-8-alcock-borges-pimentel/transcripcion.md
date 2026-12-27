@@ -1,5 +1,5 @@
 ---
-titulo: "Arquitectos Venezolanos. Cap 8. Alcock, Borges, Pimentel."
+titulo: "Arquitectos venezolanos. Cap 8. Alcock, Borges, Pimentel."
 slug: "arquitectos-venezolanos-cap-8-alcock-borges-pimentel"
 fecha_publicacion: "2019-12-12"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4694
 sha256_transcripcion: "d82e5a227180bebd311fdbeef7117221e0b85cc4958a9af625f9a17b34259a8a"
 ---
 
-# Arquitectos Venezolanos. Cap 8. Alcock, Borges, Pimentel.
+# Arquitectos venezolanos. Cap 8. Alcock, Borges, Pimentel.
 
 ## Transcripción
 

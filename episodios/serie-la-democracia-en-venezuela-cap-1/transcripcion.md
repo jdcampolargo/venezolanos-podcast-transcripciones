@@ -1,5 +1,5 @@
 ---
-titulo: "Serie La Democracia en Venezuela. Cap 1."
+titulo: "Serie La democracia en Venezuela. Cap 1."
 slug: "serie-la-democracia-en-venezuela-cap-1"
 fecha_publicacion: "2023-05-10"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5179
 sha256_transcripcion: "b3e15355dc1fce092ada81becfc92a4910bc0dd36ba001a652c4407e2029b5d4"
 ---
 
-# Serie La Democracia en Venezuela. Cap 1.
+# Serie La democracia en Venezuela. Cap 1.
 
 ## Transcripción
 

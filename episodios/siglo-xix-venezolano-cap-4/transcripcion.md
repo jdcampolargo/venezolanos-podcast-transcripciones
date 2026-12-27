@@ -1,5 +1,5 @@
 ---
-titulo: "Siglo XIX Venezolano. Cap 4."
+titulo: "Siglo XIX venezolano. Cap 4."
 slug: "siglo-xix-venezolano-cap-4"
 fecha_publicacion: "2019-10-29"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5270
 sha256_transcripcion: "4ca6aed0af3993a2118c3ffb242d0162eafe9891db1a8f62090e8e290840aba0"
 ---
 
-# Siglo XIX Venezolano. Cap 4.
+# Siglo XIX venezolano. Cap 4.
 
 ## Transcripción
 

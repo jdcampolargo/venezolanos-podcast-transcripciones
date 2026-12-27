@@ -11,8 +11,8 @@ Historia del arte y la música en Venezuela: pintores, escultores, fotógrafos, 
 - [Serie El Sistema, 50 años. Cap 3.](../../episodios/serie-el-sistema-50-anos-cap-3/transcripcion.md) — 2025-05-05
 - [Serie El Sistema, 50 años. Cap 2.](../../episodios/serie-el-sistema-50-anos-cap-2/transcripcion.md) — 2025-04-20
 - [Serie El Sistema, 50 años. Cap 1.](../../episodios/serie-el-sistema-50-anos-cap-1/transcripcion.md) — 2025-04-11
-- [Serie Fueras de Serie. Santos Michelena. Cap 7.](../../episodios/serie-fueras-de-serie-santos-michelena-cap-7/transcripcion.md) — 2024-03-06
-- [Serie Fueras de Serie. Santos Michelena. Cap 6.](../../episodios/serie-fueras-de-serie-santos-michelena-cap-6/transcripcion.md) — 2024-03-02
+- [Serie Fueras de Serie. Santos Michelena. Cap 7](../../episodios/serie-fueras-de-serie-santos-michelena-cap-7/transcripcion.md) — 2024-03-06
+- [Serie Fueras de Serie. Santos Michelena. Cap 6](../../episodios/serie-fueras-de-serie-santos-michelena-cap-6/transcripcion.md) — 2024-03-02
 - [Excepcionales. Cap 8. Soledad Bravo](../../episodios/excepcionales-cap-8-soledad-bravo/transcripcion.md) — 2020-02-18
 - [Excepcionales. Cap 7. Jesús Soto (2)](../../episodios/excepcionales-cap-7-jesus-soto-2/transcripcion.md) — 2020-01-13
 - [Excepcionales. Cap 6. Jesús Soto (1)](../../episodios/excepcionales-cap-6-jesus-soto-1/transcripcion.md) — 2020-01-10

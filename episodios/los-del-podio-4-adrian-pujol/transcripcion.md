@@ -1,13 +1,13 @@
 ---
-titulo: "Los del podio 4. Adrián Pujol"
+titulo: "Los del Podio IV · Adrián Pujol"
 slug: "los-del-podio-4-adrian-pujol"
 fecha_publicacion: "2026-10-01"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "Claro, claro que sí. Esta es la idea de estas entrevistas. Tú llegaste a Venezuela el 14 de septiembre de 1974 y tenías 24 años."
-serie: "Los"
-serie_slug: "los"
+serie: "Serie Los del Podio"
+serie_slug: "serie-los-del-podio"
 temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/los-del-podio-4-adrian-pujol"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-del-podio-4--Adrin-Pujol-e3pltst"
@@ -16,7 +16,7 @@ palabras: 2293
 sha256_transcripcion: "dd586b4b17da631beb1447a6fd32e2f9cfee69d2dcba2aa532296c67906d136d"
 ---
 
-# Los del podio 4. Adrián Pujol
+# Los del Podio IV · Adrián Pujol
 
 ## Transcripción
 

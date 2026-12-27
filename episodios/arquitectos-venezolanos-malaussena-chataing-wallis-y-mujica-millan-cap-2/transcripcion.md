@@ -1,11 +1,11 @@
 ---
-titulo: "Arquitectos Venezolanos. Malaussena, Chataing, Wallis y Mujica Millán. Cap 2."
+titulo: "Arquitectos venezolanos. Malaussena, Chataing, Wallis y Mujica Millán. Cap 2."
 slug: "arquitectos-venezolanos-malaussena-chataing-wallis-y-mujica-millan-cap-2"
 fecha_publicacion: "2019-10-30"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
-descripcion: "Y en este programa, en este segundo programa vamos a comenzar con Antonio Malaussena Lebrero."
+descripcion: "Y en este programa, en este segundo programa vamos a comenzar con Antonio Malaussena Levrero."
 serie: "Arquitectos Venezolanos"
 serie_slug: "arquitectos-venezolanos"
 temas: ["historia-de-venezuela", "arquitectura-e-infraestructura-en-venezuela", "personajes-venezolanos"]
@@ -16,7 +16,7 @@ palabras: 4828
 sha256_transcripcion: "5b150980fd55ba1e372336b6a54aeee0a9f26d36bc6968f97ad501fb3891c12e"
 ---
 
-# Arquitectos Venezolanos. Malaussena, Chataing, Wallis y Mujica Millán. Cap 2.
+# Arquitectos venezolanos. Malaussena, Chataing, Wallis y Mujica Millán. Cap 2.
 
 ## Transcripción
 

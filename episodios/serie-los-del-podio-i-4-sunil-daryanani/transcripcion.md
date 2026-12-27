@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del Podio I 4. Sunil Daryanani"
+titulo: "Los del Podio IV · Sunil Daryanani"
 slug: "serie-los-del-podio-i-4-sunil-daryanani"
 fecha_publicacion: "2026-08-30"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5796
 sha256_transcripcion: "9fae9a7bd92a1ca2b333450356d2020485ecb17f1a943d11a6987094e06cf523"
 ---
 
-# Serie Los del Podio I 4. Sunil Daryanani
+# Los del Podio IV · Sunil Daryanani
 
 ## Transcripción
 

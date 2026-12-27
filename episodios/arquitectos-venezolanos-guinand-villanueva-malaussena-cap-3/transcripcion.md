@@ -1,5 +1,5 @@
 ---
-titulo: "Arquitectos Venezolanos. Guinand, Villanueva, Malaussena. Cap 3"
+titulo: "Arquitectos venezolanos. Guinand, Villanueva, Malaussena. Cap 3"
 slug: "arquitectos-venezolanos-guinand-villanueva-malaussena-cap-3"
 fecha_publicacion: "2019-10-30"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4931
 sha256_transcripcion: "5903c0bbeb1a78c18e6e98744699cd69ba2b71c3fa37ed7b7484b1a474da409d"
 ---
 
-# Arquitectos Venezolanos. Guinand, Villanueva, Malaussena. Cap 3
+# Arquitectos venezolanos. Guinand, Villanueva, Malaussena. Cap 3
 
 ## Transcripción
 

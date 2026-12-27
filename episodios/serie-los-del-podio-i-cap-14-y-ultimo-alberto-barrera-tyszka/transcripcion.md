@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio I. Cap 14 (y último) Alberto Barrera Tyszka."
+titulo: "Los del Podio I · Cap. 14 · Alberto Barrera Tyszka"
 slug: "serie-los-del-podio-i-cap-14-y-ultimo-alberto-barrera-tyszka"
 fecha_publicacion: "2023-05-03"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6734
 sha256_transcripcion: "d6e7746eb590d2bbbad051642936d12ef9b2e42a08068fd926262a3197153d6a"
 ---
 
-# Serie Los del podio I. Cap 14 (y último) Alberto Barrera Tyszka.
+# Los del Podio I · Cap. 14 · Alberto Barrera Tyszka
 
 ## Transcripción
 

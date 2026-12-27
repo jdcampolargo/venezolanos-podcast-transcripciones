@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio I. Cap 13. Klaus Jaffe Carbonell"
+titulo: "Los del Podio I · Cap. 13 · Klaus Jaffe Carbonell"
 slug: "serie-los-del-podio-i-cap-13-klaus-jaffe-carbonell"
 fecha_publicacion: "2023-04-22"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6837
 sha256_transcripcion: "b4fc0ace02272a7844626faa041a13f85453ce06f2995e5d09d215c00e63117c"
 ---
 
-# Serie Los del podio I. Cap 13. Klaus Jaffe Carbonell
+# Los del Podio I · Cap. 13 · Klaus Jaffe Carbonell
 
 ## Transcripción
 

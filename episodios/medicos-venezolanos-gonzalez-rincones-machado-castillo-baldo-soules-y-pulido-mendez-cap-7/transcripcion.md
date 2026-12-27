@@ -1,5 +1,5 @@
 ---
-titulo: "Médicos Venezolanos. González Rincones, Machado, Castillo, Baldó Soulés y Pulido Méndez. Cap 7"
+titulo: "Médicos venezolanos. González Rincones, Machado, Castillo, Baldó Soulés y Pulido Méndez. Cap 7"
 slug: "medicos-venezolanos-gonzalez-rincones-machado-castillo-baldo-soules-y-pulido-mendez-cap-7"
 fecha_publicacion: "2019-10-24"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4542
 sha256_transcripcion: "becfda2099b9f89821b747629e3f1254bbd23d21f475cb10a83bd605de40868f"
 ---
 
-# Médicos Venezolanos. González Rincones, Machado, Castillo, Baldó Soulés y Pulido Méndez. Cap 7
+# Médicos venezolanos. González Rincones, Machado, Castillo, Baldó Soulés y Pulido Méndez. Cap 7
 
 ## Transcripción
 

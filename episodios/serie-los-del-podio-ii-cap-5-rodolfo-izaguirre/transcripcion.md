@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio II. Cap 5. Rodolfo Izaguirre"
+titulo: "Los del Podio II · Cap. 5 · Rodolfo Izaguirre"
 slug: "serie-los-del-podio-ii-cap-5-rodolfo-izaguirre"
 fecha_publicacion: "2023-10-25"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5949
 sha256_transcripcion: "d3eda2f7949f7a2474d86ebe10617ce37a7b2878bb606960dd5c4ae1fe71686c"
 ---
 
-# Serie Los del podio II. Cap 5. Rodolfo Izaguirre
+# Los del Podio II · Cap. 5 · Rodolfo Izaguirre
 
 ## Transcripción
 

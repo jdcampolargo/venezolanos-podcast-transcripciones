@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio II. Cap 9. Marco Negrón"
+titulo: "Los del Podio II · Cap. 9 · Marco Negrón"
 slug: "serie-los-del-podio-ii-cap-9-marco-negron"
 fecha_publicacion: "2023-11-21"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5669
 sha256_transcripcion: "64258201b57f1f1906c27bc43413169e44bff118cba1cb70ec01b2686f95d6ae"
 ---
 
-# Serie Los del podio II. Cap 9. Marco Negrón
+# Los del Podio II · Cap. 9 · Marco Negrón
 
 ## Transcripción
 

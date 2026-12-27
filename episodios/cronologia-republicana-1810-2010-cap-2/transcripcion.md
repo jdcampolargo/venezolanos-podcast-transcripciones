@@ -1,12 +1,12 @@
 ---
-titulo: "Cronología republicana 1810-2010. Cap 2."
+titulo: "Cronología republicana 1810-2010 · Cap. 2"
 slug: "cronologia-republicana-1810-2010-cap-2"
 fecha_publicacion: "2026-03-18"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "Bienvenidos a Venezolanos, en esta serie que estamos haciendo de una cronología histórica del siglo XIX y el siglo XX venezolano."
-serie: "Cronología republicana 1810-2010."
+serie: "Cronología republicana 1810-2010"
 serie_slug: "cronologia-republicana-1810-2010"
 temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/cronologia-republicana-1810-2010-cap-2"
@@ -16,7 +16,7 @@ palabras: 5786
 sha256_transcripcion: "df75e7bac31be8fd2799e289a8093a607ce53534fc0ff814233c226d01f495a3"
 ---
 
-# Cronología republicana 1810-2010. Cap 2.
+# Cronología republicana 1810-2010 · Cap. 2
 
 ## Transcripción
 

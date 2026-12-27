@@ -1,5 +1,5 @@
 ---
-titulo: "Serie La Democracia en Venezuela. Cap 3. El proyecto liberal de los conservadores."
+titulo: "Serie La democracia en Venezuela. Cap 3. El proyecto liberal de los conservadores."
 slug: "serie-la-democracia-en-venezuela-cap-3-el-proyecto-liberal-de-los-conservadores"
 fecha_publicacion: "2023-05-25"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5662
 sha256_transcripcion: "9e3c5ba69fafb934a711bf6a19e2a379c55b72e7a187faa91c96dbf89d37dd68"
 ---
 
-# Serie La Democracia en Venezuela. Cap 3. El proyecto liberal de los conservadores.
+# Serie La democracia en Venezuela. Cap 3. El proyecto liberal de los conservadores.
 
 ## Transcripción
 

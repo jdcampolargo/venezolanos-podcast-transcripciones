@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio II. Cap 8. María Guinand"
+titulo: "Los del Podio II · Cap. 8 · María Guinand"
 slug: "serie-los-del-podio-ii-cap-8-maria-guinand"
 fecha_publicacion: "2023-11-16"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5977
 sha256_transcripcion: "178be7a755f2490ee99c3ad0dfdbd74aa925b2c3253f3ca34aa8a50c24a5cc57"
 ---
 
-# Serie Los del podio II. Cap 8. María Guinand
+# Los del Podio II · Cap. 8 · María Guinand
 
 ## Transcripción
 

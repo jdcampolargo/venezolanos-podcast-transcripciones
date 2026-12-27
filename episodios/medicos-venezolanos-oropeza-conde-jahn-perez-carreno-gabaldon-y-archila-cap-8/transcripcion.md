@@ -1,5 +1,5 @@
 ---
-titulo: "Médicos Venezolanos. Oropeza, Conde Jahn, Pérez Carreño, Gabaldón y Archila. Cap 8."
+titulo: "Médicos venezolanos. Oropeza, Conde Jahn, Pérez Carreño, Gabaldón y Archila. Cap 8."
 slug: "medicos-venezolanos-oropeza-conde-jahn-perez-carreno-gabaldon-y-archila-cap-8"
 fecha_publicacion: "2019-10-24"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4306
 sha256_transcripcion: "d0eb126ab4584625608c4868e205c64337195645452a116d8d1ee68449975685"
 ---
 
-# Médicos Venezolanos. Oropeza, Conde Jahn, Pérez Carreño, Gabaldón y Archila. Cap 8.
+# Médicos venezolanos. Oropeza, Conde Jahn, Pérez Carreño, Gabaldón y Archila. Cap 8.
 
 ## Transcripción
 

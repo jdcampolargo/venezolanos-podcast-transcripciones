@@ -1,5 +1,5 @@
 ---
-titulo: "Siglo XIX Venezolano. Cap 13."
+titulo: "Siglo XIX venezolano. Cap 13."
 slug: "siglo-xix-venezolano-cap-13"
 fecha_publicacion: "2019-10-29"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5475
 sha256_transcripcion: "525ba95cb4d14b2bf1d0c8d9c5b1b5755b2cb80ed43ac80c6a5d97197cf592d8"
 ---
 
-# Siglo XIX Venezolano. Cap 13.
+# Siglo XIX venezolano. Cap 13.
 
 ## Transcripción
 

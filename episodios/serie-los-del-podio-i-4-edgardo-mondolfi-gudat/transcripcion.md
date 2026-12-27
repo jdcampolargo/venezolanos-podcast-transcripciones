@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del Podio I 4. Edgardo Mondolfi Gudat"
+titulo: "Los del Podio IV · Edgardo Mondolfi Gudat"
 slug: "serie-los-del-podio-i-4-edgardo-mondolfi-gudat"
 fecha_publicacion: "2026-08-06"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6321
 sha256_transcripcion: "10216124662b8f29f23a96bdde3b3182093caf600b3ac75b82be90f7691ad52d"
 ---
 
-# Serie Los del Podio I 4. Edgardo Mondolfi Gudat
+# Los del Podio IV · Edgardo Mondolfi Gudat
 
 ## Transcripción
 

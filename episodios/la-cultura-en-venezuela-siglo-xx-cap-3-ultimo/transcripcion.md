@@ -6,7 +6,7 @@ programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "De modo que en 1974 y 1975 es todo ese proceso de creación de PDVSA y grandes ingresos para Venezuela por el aumento de los precios del petróleo en el mundo."
-serie: "La cultura en Venezuela. Siglo XX."
+serie: "La cultura en Venezuela. Siglo XX"
 serie_slug: "la-cultura-en-venezuela-siglo-xx"
 temas: ["historia-de-venezuela", "cultura-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/la-cultura-en-venezuela-siglo-xx-cap-3-ultimo"

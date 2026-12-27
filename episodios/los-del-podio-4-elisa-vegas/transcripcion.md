@@ -1,13 +1,13 @@
 ---
-titulo: "Los del podio 4. Elisa Vegas"
+titulo: "Los del Podio IV · Elisa Vegas"
 slug: "los-del-podio-4-elisa-vegas"
 fecha_publicacion: "2026-09-29"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "En esta cuarta temporada de la serie Los del Podio, hoy tenemos el gusto de tener entre nosotros a Elisa Vegas, con quien vamos a conversar."
-serie: "Los"
-serie_slug: "los"
+serie: "Serie Los del Podio"
+serie_slug: "serie-los-del-podio"
 temas: ["historia-de-venezuela", "deporte-en-venezuela", "personajes-venezolanos"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/los-del-podio-4-elisa-vegas"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Los-del-podio-4--Elisa-Vegas-e3phnuh"
@@ -16,7 +16,7 @@ palabras: 7021
 sha256_transcripcion: "6ec1eee473219a4671a89bed88d975848a08692260dd57f3c84369f2df57f198"
 ---
 
-# Los del podio 4. Elisa Vegas
+# Los del Podio IV · Elisa Vegas
 
 ## Transcripción
 

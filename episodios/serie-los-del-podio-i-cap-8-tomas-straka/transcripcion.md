@@ -1,5 +1,5 @@
 ---
-titulo: "Serie Los del podio I. Cap 8. Tomás Straka"
+titulo: "Los del Podio I · Cap. 8 · Tomás Straka"
 slug: "serie-los-del-podio-i-cap-8-tomas-straka"
 fecha_publicacion: "2023-03-15"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 7570
 sha256_transcripcion: "7f5b4eed375a689ba4964bc1dfcaf38500d3e9196cc05211edbd3c24c87601bb"
 ---
 
-# Serie Los del podio I. Cap 8. Tomás Straka
+# Los del Podio I · Cap. 8 · Tomás Straka
 
 ## Transcripción
 

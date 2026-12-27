@@ -182,10 +182,11 @@ def extract_episode_page(record: dict[str, Any]) -> tuple[str, dict[str, Any]]:
         "descripcion": normalize_text(record.get("description")),
         "fecha_publicacion": published_date,
         "url_canonica": url,
-        "url_spotify": str(episode.get("link") or ""),
+        "url_spotify": "" if episode.get("video") else str(episode.get("link") or ""),
+        **({"url_youtube": str(episode["link"])} if episode.get("video") else {}),
         "url_audio": str(episode.get("audioUrl") or ""),
         "serie": normalize_text(episode.get("series")),
-        "serie_slug": str(episode.get("seriesSlug") or ""),
+        "serie_slug": str(record.get("collectionSlug") or episode.get("seriesSlug") or ""),
         "temas": [
             {
                 "slug": str(topic.get("slug") or ""),
@@ -224,6 +225,7 @@ def episode_markdown(episode: dict[str, Any]) -> str:
         f"temas: {yaml_scalar(topic_slugs)}",
         f"url_canonica: {yaml_scalar(episode['url_canonica'])}",
         f"url_spotify: {yaml_scalar(episode['url_spotify'])}",
+        *([f"url_youtube: {yaml_scalar(episode['url_youtube'])}"] if episode.get("url_youtube") else []),
         f"url_audio: {yaml_scalar(episode['url_audio'])}",
         f"palabras: {episode['palabras']}",
         f"sha256_transcripcion: {yaml_scalar(episode['sha256_transcripcion'])}",
@@ -285,12 +287,18 @@ def build_generated_tree(
         series = episode["serie"] or "Sin serie"
         by_series.setdefault(series, []).append(episode)
 
+    positions = {
+        item["slug"]: item["collectionPosition"]
+        for item in archive.get("episodes", [])
+        if isinstance(item, dict) and isinstance(item.get("collectionPosition"), int)
+    }
     series_lines = ["# Series", ""]
     for series, members in sorted(
         by_series.items(), key=lambda item: (-len(item[1]), item[0].casefold())
     ):
         series_lines.extend([f"## {series}", "", f"{len(members)} episodios.", ""])
-        for episode in members:
+        # Episodes preserved only in the archive follow the active sequence.
+        for episode in sorted(members, key=lambda entry: positions.get(entry["slug"], float("inf"))):
             title = markdown_link(episode["titulo"])
             series_lines.append(
                 f"- [{title}](../episodios/{episode['slug']}/transcripcion.md)"

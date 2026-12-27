@@ -1,5 +1,5 @@
 ---
-titulo: "Serie La Democracia en Venezuela. Cap 5. Guzmán Blanco: avances y retrocesos."
+titulo: "Serie La democracia en Venezuela. Cap 5. Guzmán Blanco: avances y retrocesos."
 slug: "serie-la-democracia-en-venezuela-cap-5-guzman-blanco-avances-y-retrocesos"
 fecha_publicacion: "2023-06-05"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5288
 sha256_transcripcion: "fb41b47af640e2cf51d156b0a1758419ff0e6d574661cf97b70ba47ef6ab889a"
 ---
 
-# Serie La Democracia en Venezuela. Cap 5. Guzmán Blanco: avances y retrocesos.
+# Serie La democracia en Venezuela. Cap 5. Guzmán Blanco: avances y retrocesos.
 
 ## Transcripción
 

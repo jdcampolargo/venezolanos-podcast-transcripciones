@@ -1,5 +1,5 @@
 ---
-titulo: "Siglo XIX Venezolano. Cap 11."
+titulo: "Siglo XIX venezolano. Cap 11."
 slug: "siglo-xix-venezolano-cap-11"
 fecha_publicacion: "2019-10-29"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5032
 sha256_transcripcion: "9e1b48d6ae1d770330178d294b64813368e642a6092d458f7a2a4ced3cf836ab"
 ---
 
-# Siglo XIX Venezolano. Cap 11.
+# Siglo XIX venezolano. Cap 11.
 
 ## Transcripción
 

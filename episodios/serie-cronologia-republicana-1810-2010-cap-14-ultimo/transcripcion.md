@@ -1,13 +1,13 @@
 ---
-titulo: "Serie cronología republicana 1810-2010. Cap 14 (último)"
+titulo: "Cronología republicana 1810-2010 · Cap. 14 (último)"
 slug: "serie-cronologia-republicana-1810-2010-cap-14-ultimo"
 fecha_publicacion: "2026-06-13"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "Sin embargo, a nosotros nos tocó vivir eso en el siglo XXI venezolano, del que en este programa vamos a hablar durante diez años, porque la cronología termina en…"
-serie: "Serie cronología republicana 1810"
-serie_slug: "serie-cronologia-republicana-1810"
+serie: "Cronología republicana 1810-2010"
+serie_slug: "cronologia-republicana-1810-2010"
 temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-14-ultimo"
 url_spotify: "https://podcasters.spotify.com/pod/show/rafael-arraiz-lucca/episodes/Serie-cronologa-republicana-1810-2010--Cap-14-ltimo-e3ko5m6"
@@ -16,7 +16,7 @@ palabras: 4247
 sha256_transcripcion: "66cbaadafe2bb534bb17173957126221763911ecc63c19aca028cec1ca8f2d43"
 ---
 
-# Serie cronología republicana 1810-2010. Cap 14 (último)
+# Cronología republicana 1810-2010 · Cap. 14 (último)
 
 ## Transcripción
 

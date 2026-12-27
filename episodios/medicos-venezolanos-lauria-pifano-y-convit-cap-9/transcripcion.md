@@ -1,5 +1,5 @@
 ---
-titulo: "Médicos Venezolanos. Lauría, Pifano y Convit. Cap 9"
+titulo: "Médicos venezolanos. Lauría, Pifano y Convit. Cap 9"
 slug: "medicos-venezolanos-lauria-pifano-y-convit-cap-9"
 fecha_publicacion: "2019-10-25"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 4558
 sha256_transcripcion: "a326c14409c518f1800596566494f137dd5c110db396ed5ffdb0590948245f7d"
 ---
 
-# Médicos Venezolanos. Lauría, Pifano y Convit. Cap 9
+# Médicos venezolanos. Lauría, Pifano y Convit. Cap 9
 
 ## Transcripción
 

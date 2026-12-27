@@ -1,5 +1,5 @@
 ---
-titulo: "Arquitectos Venezolanos. Volante, Sanabria, Pietri. Cap 5."
+titulo: "Arquitectos venezolanos. Volante, Sanabria, Pietri. Cap 5."
 slug: "arquitectos-venezolanos-volante-sanabria-pietri-cap-5"
 fecha_publicacion: "2019-11-04"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 5041
 sha256_transcripcion: "2c74b0698165bc27c51eeb7ffa23dbd397132be0041d2e175841a2597e9b3b4d"
 ---
 
-# Arquitectos Venezolanos. Volante, Sanabria, Pietri. Cap 5.
+# Arquitectos venezolanos. Volante, Sanabria, Pietri. Cap 5.
 
 ## Transcripción
 

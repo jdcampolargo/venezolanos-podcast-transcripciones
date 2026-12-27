@@ -1,5 +1,5 @@
 ---
-titulo: "Serie los del podio III. Fina Torres. Cap 8."
+titulo: "Los del Podio III · Cap. 8 · Fina Torres"
 slug: "serie-los-del-podio-iii-fina-torres-cap-8"
 fecha_publicacion: "2024-05-14"
 programa: "Venezolanos"
@@ -16,7 +16,7 @@ palabras: 6380
 sha256_transcripcion: "eced397bf4084c79da330d8560f8d747a33777cc4ca9a2fef3bc8eb5eeb52664"
 ---
 
-# Serie los del podio III. Fina Torres. Cap 8.
+# Los del Podio III · Cap. 8 · Fina Torres
 
 ## Transcripción
 

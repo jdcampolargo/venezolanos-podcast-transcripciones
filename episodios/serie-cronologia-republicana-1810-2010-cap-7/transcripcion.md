@@ -1,12 +1,12 @@
 ---
-titulo: "Serie Cronología republicana 1810-2010. Cap 7."
+titulo: "Cronología republicana 1810-2010 · Cap. 7"
 slug: "serie-cronologia-republicana-1810-2010-cap-7"
 fecha_publicacion: "2026-05-01"
 programa: "Venezolanos"
 presentador: "Rafael Arráiz Lucca"
 idioma: "es-VE"
 descripcion: "En el capítulo 6 comenzamos a ver, en esta cronología histórica republicana que estamos haciendo del año 1810 al 2010, los trabajos de Manuel Antonio Matos cuando…"
-serie: "Cronología republicana 1810-2010."
+serie: "Cronología republicana 1810-2010"
 serie_slug: "cronologia-republicana-1810-2010"
 temas: ["historia-de-venezuela", "politica-y-democracia-en-venezuela"]
 url_canonica: "https://www.venezolanospodcast.com/episodios/serie-cronologia-republicana-1810-2010-cap-7"
@@ -16,7 +16,7 @@ palabras: 5434
 sha256_transcripcion: "7d7ff1518bb9b46668f57c21eb4800e2f9514c43832079d54447f33c31399091"
 ---
 
-# Serie Cronología republicana 1810-2010. Cap 7.
+# Cronología republicana 1810-2010 · Cap. 7
 
 ## Transcripción
 
